@@ -11,12 +11,18 @@
 <nav class="topnav" aria-label="Site">
   <div class="topnav-in">
     <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
-    <a class="dd-btn" href="schedule.html">Schedule</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: standups and spotlights</a>
+      </div>
+    </div>
     <div class="dd">
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="ddc">
-      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
-      <div class="dd-sep"></div>
       <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
       <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
       <a class="soon" href="#"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story (coming soon)</a>

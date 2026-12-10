@@ -11,12 +11,18 @@
 <nav class="topnav" aria-label="Site">
   <div class="topnav-in">
     <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
-    <a class="dd-btn" href="schedule.html">Schedule</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a class="current" href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: standups and spotlights</a>
+      </div>
+    </div>
     <div class="dd">
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="ddc">
-      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
-      <div class="dd-sep"></div>
       <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
       <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
       <a class="soon" href="#"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story (coming soon)</a>
@@ -50,18 +56,19 @@
 <p class="anchor">Mondays and Wednesdays, 12:00 to 1:50 pm, PH 045. Canvas has final due dates.</p>
 </header>
 
-<p class="lede">Each week has the same rhythm: Monday, a new idea and a skill exercise. Wednesday, lab
-time on your track. Sunday, your work is due.</p>
+<p class="lede">Each week has the same rhythm. Monday: a <a href="speaking.html">story standup</a> in your
+pod, then a new idea and a skill exercise. Wednesday: lab time on your track. Sunday: your work is due.
+When there's no Monday class, the standup moves to Wednesday.</p>
 
 <table class="sumtable">
 <tr><th>Week</th><th>Dates</th><th>Chapter</th><th>Notes</th></tr>
-<tr><td>1</td><td>Wed Jan 6</td><td><a href="chapter1-thinking-like-an-analyst.html">1. Thinking Like an Analyst</a></td><td>First day. Set up Tableau and Claude. First data story due Sunday.</td></tr>
-<tr><td>2</td><td>Mon Jan 11, Wed Jan 13</td><td><a href="chapter2-choosing-the-right-visual.html">2. Choosing the Right Visual</a></td><td>Tell your Week 1 story in small groups. Pick your track. Meet your AI Client.</td></tr>
-<tr><td>3</td><td>Wed Jan 20</td><td>3. Building Dashboards That Tell a Story</td><td>No class Mon Jan 18 (Martin Luther King Jr. Day).</td></tr>
+<tr><td>1</td><td>Wed Jan 6</td><td><a href="chapter1-thinking-like-an-analyst.html">1. Thinking Like an Analyst</a></td><td>Self-guided <a href="first-day.html">first day</a>: welcome video, setup, viz hunt. First data story due Sunday.</td></tr>
+<tr><td>2</td><td>Mon Jan 11, Wed Jan 13</td><td><a href="chapter2-choosing-the-right-visual.html">2. Choosing the Right Visual</a></td><td>Mon: meet your pod, first story standup, guest speaker from industry. Wed: Superstore warm-up, pick your track, meet your AI Client.</td></tr>
+<tr><td>3</td><td>Wed Jan 20</td><td>3. Building Dashboards That Tell a Story</td><td>No class Mon Jan 18 (Martin Luther King Jr. Day). Standup on Wednesday.</td></tr>
 <tr><td>4</td><td>Mon Jan 25, Wed Jan 27</td><td>4. Designing Interactive Dashboards</td><td>Case competition 1 (tentative).</td></tr>
 <tr><td>5</td><td>Mon Feb 1, Wed Feb 3</td><td>5. Seeing Change Over Time</td><td></td></tr>
 <tr><td>6</td><td>Mon Feb 8</td><td>Midterm</td><td>Take-home midterm released after class Mon Feb 8. No class Wed Feb 10. Due Tue Feb 16. Portfolio checkpoint: pick your best three.</td></tr>
-<tr><td>7</td><td>Wed Feb 17</td><td>6. Showing How Parts Make Up the Whole</td><td>No class Mon Feb 15 (Presidents' Day).</td></tr>
+<tr><td>7</td><td>Wed Feb 17</td><td>6. Showing How Parts Make Up the Whole</td><td>No class Mon Feb 15 (Presidents' Day). Standup on Wednesday.</td></tr>
 <tr><td>8</td><td>Mon Feb 22, Wed Feb 24</td><td>7. Cut the Noise, Then Direct Attention</td><td>Case competition 2 (tentative).</td></tr>
 <tr><td>9</td><td>Mon Mar 1, Wed Mar 3</td><td>8. AI and the Data Storyteller</td><td>Wednesday: in-class time to finish your group project.</td></tr>
 <tr><td>10</td><td>Mon Mar 8, Wed Mar 10</td><td>Project presentations</td><td>Teams present their quarter projects.</td></tr>
@@ -75,6 +82,7 @@ time on your track. Sunday, your work is due.</p>
 <li>Your AI Client transcript</li>
 <li>Your AI decision log</li>
 <li>One resume bullet</li>
+<li>Your standup log</li>
 </ol></div>
 
 </main>

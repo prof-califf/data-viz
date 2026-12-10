@@ -11,12 +11,18 @@
 <nav class="topnav" aria-label="Site">
   <div class="topnav-in">
     <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
-    <a class="dd-btn" href="schedule.html">Schedule</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: standups and spotlights</a>
+      </div>
+    </div>
     <div class="dd">
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="ddc">
-      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
-      <div class="dd-sep"></div>
       <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
       <a class="current" href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
       <a class="soon" href="#"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story (coming soon)</a>
@@ -323,17 +329,36 @@ choose the one you'd rather spend ten weeks with. No switching later.</p>
 <tr><td><strong>ER</strong></td><td><a href="data/cascade-valley-er.csv">Cascade Valley Medical Center</a> emergency room visits, 2023 to 2025 (fictional patients)</td><td>The hospital's director of emergency services</td></tr>
 </table>
 
-<p><strong>Monday: skill practice.</strong> In class, you'll build each chart type from section 2 in
-Tableau using Sample Superstore, the practice dataset that ships with Tableau. Learning the clicks on
-data you don't care about frees you to think on data you do.</p>
+<p><strong>Monday: talk, then listen.</strong> You'll meet your pod for your first
+<a href="speaking.html">story standup</a> and tell your NorthStar story in 90 seconds. Then a guest
+from industry will talk about how analysts use data and tell stories with it on the job. Come with a
+question.</p>
 
-<p><strong>Wednesday and after: your track.</strong></p>
+<p><strong>Wednesday: skill practice, then your track.</strong></p>
+<h3 id="superstore">Warm-up: six charts in 30 minutes</h3>
+<p>Before you touch your track's data, build each chart type from section 2 on Sample Superstore, the
+practice data that comes with Tableau. Learning the clicks on data you don't care about frees you to
+think on data you do. Make each chart on its own sheet and name the sheet.</p>
+<table class="sumtable">
+<tr><th>Chart</th><th>Question</th><th>Steps in Tableau</th></tr>
+<tr><td><strong>Connect</strong></td><td></td><td>On the start page, under Saved Data Sources, click <em>Sample - Superstore</em>.</td></tr>
+<tr><td><strong>Bar</strong></td><td>Which sub-categories sell the most?</td><td>Drag <em>Sub-Category</em> to Rows and <em>Sales</em> to Columns. Click the sort descending button in the toolbar.</td></tr>
+<tr><td><strong>Line</strong></td><td>How have sales changed over time?</td><td>Drag <em>Order Date</em> to Columns. Right-click it and choose the second, continuous <em>Month</em>. Drag <em>Sales</em> to Rows.</td></tr>
+<tr><td><strong>Stacked bar</strong></td><td>What share of sales comes from each customer segment?</td><td>Drag <em>Sales</em> to Columns and <em>Segment</em> to Color. Drag <em>Sales</em> again onto Label, right-click that label, and choose Quick Table Calculation, then Percent of Total.</td></tr>
+<tr><td><strong>Histogram</strong></td><td>How big is a typical order line?</td><td>Click <em>Sales</em> in the Data pane, open Show Me, and pick the histogram. Then, on a new sheet, drag <em>Sales</em> to Text, right-click it, and change Measure to Average. Do it again with Median. How far apart are they, and why?</td></tr>
+<tr><td><strong>Scatterplot</strong></td><td>Do customers who buy more also bring more profit?</td><td>Drag <em>Sales</em> to Columns and <em>Profit</em> to Rows. Drag <em>Customer Name</em> to Detail so each dot is a customer.</td></tr>
+<tr><td><strong>Big number</strong></td><td>What were total sales?</td><td>Drag <em>Sales</em> to Text. Make the font large, and add a title that says what the number is.</td></tr>
+</table>
+<p>Finished early? Fix each chart using section 6: title, axis labels with units, readable numbers.</p>
+
+<h3 id="track">Then: your track</h3>
 <ol class="deliver">
 <li><strong>Explore first, no AI.</strong> Open your track's data in Tableau. Make at least three rough exploring charts. Write down two things that surprised you and one thing that looks wrong or confusing.</li>
 <li><strong>Interview your AI Client.</strong> Your client has a business question for you this week. Use Who, What, Why, How, and What if to find out what they need. The link to the AI Client is in Canvas. Save the transcript.</li>
 <li><strong>Get chart options.</strong> Use the prompt in section 8 to ask Claude for two or three chart options. Pick one and write why.</li>
 <li><strong>Build and publish.</strong> Build one explaining chart that answers your client's question. Title it, label it, cite the source. Publish it to Tableau Public.</li>
 <li><strong>Write the client email.</strong> About 150 words to your client: your answer in the first sentence, the link, one or two numbers that back it up, and what you'd look at next.</li>
+<li><strong>Get ready to talk.</strong> Next Monday you'll present this chart at your pod's standup. Write your first line (your point) and your last line (your recommendation).</li>
 </ol>
 
 <div class="callout"><strong>What to submit in Canvas</strong>
@@ -343,6 +368,7 @@ data you don't care about frees you to think on data you do.</p>
 <li>Your AI Client transcript</li>
 <li>Your <strong>AI decision log</strong>: 3 to 5 lines naming the tool you used, what you asked, what you kept, what you rejected, and why</li>
 <li>One resume bullet for this project</li>
+<li>Your standup log from Monday: your pod, the question you got, and one thing you'd do differently</li>
 </ol>
 <p><strong>Due:</strong> Sunday of Week 2 at 11:59 pm.</p></div>
 

@@ -26,6 +26,13 @@ CHAPTERS = [
     (None, "Chapter 8 &middot; Week 9", "AI and the Data Storyteller"),
 ]
 
+COURSE = [
+    ("about.html", "Start here", "About this book"),
+    ("first-day.html", "Week 1 &middot; Wed Jan 6", "First day: self-guided"),
+    ("schedule.html", "Winter 2027", "Schedule"),
+    ("speaking.html", "Every week", "Talking data: standups and spotlights"),
+]
+
 AI_PAGES = [
     ("primer.html", "Read first", "Student AI primer"),
     (None, "Week 2 on", "AI Client: meet your boss"),
@@ -41,6 +48,8 @@ PAGES = [
     ("index.html", BOOK, "home"),
     ("about.html", "About this book", "page"),
     ("schedule.html", "Schedule", "page"),
+    ("first-day.html", "First day", "page"),
+    ("speaking.html", "Talking data", "page"),
     ("primer.html", "Student AI primer", "page"),
 ] + [(f, t, "chapter") for f, _, t in CHAPTERS if f]
 
@@ -60,12 +69,15 @@ def nav(current):
     return f'''<nav class="topnav" aria-label="Site">
   <div class="topnav-in">
     <a class="topnav-brand" href="index.html">{SHORT}</a>
-    <a class="dd-btn" href="schedule.html">Schedule</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      {menu(COURSE, current)}
+      </div>
+    </div>
     <div class="dd">
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="ddc">
-      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
-      <div class="dd-sep"></div>
       {menu(CHAPTERS, current)}
       </div>
     </div>

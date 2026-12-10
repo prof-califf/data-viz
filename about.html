@@ -11,12 +11,18 @@
 <nav class="topnav" aria-label="Site">
   <div class="topnav-in">
     <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
-    <a class="dd-btn" href="schedule.html">Schedule</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a class="current" href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: standups and spotlights</a>
+      </div>
+    </div>
     <div class="dd">
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="ddc">
-      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
-      <div class="dd-sep"></div>
       <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
       <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
       <a class="soon" href="#"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story (coming soon)</a>
@@ -68,7 +74,7 @@ one about storytelling, then use both to answer a real business question and pre
 <li><strong>Two tracks, one all quarter.</strong> You'll learn each skill on Tableau's practice data, then apply it to your track: electric car sales or a hospital emergency room. You pick one in Week 2 and keep it.</li>
 <li><strong>Every week is a small project.</strong> You gather requirements from a client, build a visual, publish it, write to your client, and log how you used AI.</li>
 <li><strong>Everything goes in your portfolio.</strong> Your work is published on Tableau Public, so by the end of the quarter you have real work to show an employer.</li>
-<li><strong>You'll stand up and talk.</strong> Data stories are told, not just built. You'll present in small groups, in two case competitions, and in a final project presentation.</li>
+<li><strong>You'll talk every week.</strong> Data stories are told, not just built. Every week starts with a 90-second <a href="speaking.html">story standup</a> in your pod, and the quarter builds to two case competitions and a final project presentation.</li>
 </ul>
 
 <h2 id="ai"><span class="num">3</span>AI in this book</h2>
