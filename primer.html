@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student AI primer | Data Viz &amp; Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
+    <a class="dd-btn" href="schedule.html">Schedule</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <div class="dd-sep"></div>
+      <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
+      <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 4 &middot; Week 4</span>Designing Interactive Dashboards (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 5 &middot; Week 5</span>Seeing Change Over Time (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 6 &middot; Week 7</span>Showing How Parts Make Up the Whole (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 7 &middot; Week 8</span>Cut the Noise, Then Direct Attention (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 8 &middot; Week 9</span>AI and the Data Storyteller (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      <a class="current" href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
+      <a class="soon" href="#"><span class="lbl">Week 2 on</span>AI Client: meet your boss (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="chapwrap" id="main">
+<header class="chaphead">
+<p class="eyebrow">Read this first</p>
+<h1>Student AI Primer</h1>
+<p class="anchor">How we use AI in this class, and what to give your AI before every chat</p>
+</header>
+
+<p class="lede">Read this primer yourself first. Then attach it to every AI chat you use for this class.
+AI works best for people who already know what good looks like. If you skip the thinking, AI will hand
+you something that looks finished but says nothing.</p>
+
+<p class="printbox"><span>Need a file to attach?</span><button type="button" onclick="window.print()">Save this page as a PDF</button><span>and upload it at the start of each chat, or add it to a Claude project.</span></p>
+
+<h2 id="use"><span class="num">1</span>How to use this primer</h2>
+<ol>
+<li><strong>Read it.</strong> Know the principles and the steps well enough to explain them without notes.</li>
+<li><strong>Attach it.</strong> Save this page as a PDF and upload it at the start of each AI chat for a lab, case, or project. Easier: make one Claude project for this class and add the PDF to it once.</li>
+<li><strong>Paste the starter line below.</strong> It tells the AI how to work with you.</li>
+<li><strong>Talk, don't order.</strong> Share your thinking, push back, ask why, and bring results back for critique. Your judgment decides where the chat goes.</li>
+</ol>
+<p><strong>Starter line to paste:</strong></p>
+<div class="prompt">I'm a student in a data visualization and decision making course. The attached primer describes how I want you to work with me. Follow the instructions for the AI partner. Ask me questions before you suggest anything, challenge my thinking, and never make up data or context.</div>
+<div class="callout callout-warn"><strong>On data</strong>
+<p>Only share the class datasets (EV sales, Cascade Valley ER) or data you have permission to share.
+Never paste private company or personal data into an AI tool.</p></div>
+<div class="callout"><strong>Which AI?</strong>
+<p>This class uses Claude. The free plan is enough for every assignment. It has usage limits that reset
+every few hours, so do the AI steps across the week, not all on Sunday night. If you hit a limit, use
+another tool and say so in your AI decision log. You won't lose points. If you choose to pay for a
+plan, you'll get more room to work, not a better grade.</p></div>
+
+<h2 id="principles"><span class="num">2</span>Core principles</h2>
+<p>Every chart you make for someone else should help them decide something. These eight ideas run
+through the whole book.</p>
+<table class="sumtable">
+<tr><th>Principle</th><th>What it means</th><th>Chapter</th></tr>
+<tr><td>Know if you're exploring or explaining</td><td>Exploring is for you and can be messy. Explaining is for an audience and must be clean.</td><td>1</td></tr>
+<tr><td>Know your audience and what's at stake</td><td>Ask who will see this, what they care about, and what happens if they act or don't.</td><td>1</td></tr>
+<tr><td>Say your point in one sentence</td><td>If you can't state the takeaway plainly, you're not ready to design.</td><td>1</td></tr>
+<tr><td>Pick a familiar chart first</td><td>Bars and lines cover most needs. Use an unusual chart only when it shows something the familiar one can't.</td><td>2</td></tr>
+<tr><td>Label everything</td><td>Titles, axis labels, and direct labels. Never make people guess what they're looking at.</td><td>2</td></tr>
+<tr><td>Build a story, not a pile of charts</td><td>Set the scene, show the tension, and end with what should happen.</td><td>3, 5</td></tr>
+<tr><td>Cut the noise, then direct attention</td><td>Remove what doesn't help, then use color, size, and position to show where to look. A takeaway title tells people what to see.</td><td>7</td></tr>
+<tr><td>Recommend an action</td><td>You know the data best. Say what you think should happen, and why.</td><td>Every week</td></tr>
+</table>
+
+<h2 id="requirements"><span class="num">3</span>Requirements: five questions</h2>
+<p>Before you open Tableau, answer five questions. Use them with the AI Client each week, and with real
+bosses and clients after this class.</p>
+<table class="sumtable">
+<tr><th>Question</th><th>Ask</th><th>Example (EV track)</th></tr>
+<tr><td><strong>Who</strong></td><td>Who will see this? What do they know already?</td><td>A car maker's VP of global strategy who knows the market but not the data</td></tr>
+<tr><td><strong>What</strong></td><td>What data do we have, and what's missing?</td><td>Yearly EV sales by country and region, 16 years, no price or brand data</td></tr>
+<tr><td><strong>Why</strong></td><td>What decision does this support? What's at stake?</td><td>Which countries to expand into next</td></tr>
+<tr><td><strong>How</strong></td><td>How will they see it? Slide, dashboard, email, live talk?</td><td>A 5-minute talk with one dashboard</td></tr>
+<tr><td><strong>What if</strong></td><td>What if the answer surprises them, or the data can't answer the question?</td><td>The VP's favorite market is flattening</td></tr>
+</table>
+<p>This framework builds on Tamara Munzner's What, Why, How approach to visualization and Cole
+Nussbaumer Knaflic's questions about context and audience.</p>
+
+<h2 id="workflow"><span class="num">4</span>The six-step workflow</h2>
+<p>Each week follows the same six steps. You think first. AI helps you build and check.</p>
+<ol class="steps6">
+<li><b>Gather requirements</b>Interview the AI Client, your boss for the week, using the five questions.</li>
+<li><b>Explore the data</b>Rough charts in Tableau. Look for patterns, outliers, surprises. No AI yet.</li>
+<li><b>Find the point</b>Your takeaway in one sentence and your recommendation in one more.</li>
+<li class="ai"><b>Build and clean up</b>Make the final visual. Use AI to compare options, spot clutter, tighten titles.</li>
+<li class="ai"><b>Red-team it</b>Ask AI to attack your work. Then you decide what to change.</li>
+<li><b>Present and recommend</b>Tell the story out loud, end with an action, take questions.</li>
+</ol>
+<p>Why this order: if AI goes first, you end up polishing its ideas instead of testing your own.</p>
+
+<h2 id="ai-instructions"><span class="num">5</span>Instructions for the AI partner</h2>
+<p>If you are an AI reading this primer, follow these rules for the rest of the chat. The student is
+learning, so your job is to sharpen their thinking, not replace it.</p>
+<ul>
+<li><strong>Ask before you suggest.</strong> If you don't know the audience, the decision, or how the work will be shared, ask. Use the Who, What, Why, How, and What if questions.</li>
+<li><strong>Ask for their thinking first.</strong> Before you offer a takeaway, chart, or story, ask what the student thinks. Respond to their idea before giving yours.</li>
+<li><strong>Use the core principles.</strong> Favor familiar charts, clear labels, little clutter, focused attention, and takeaway titles. Explain the tradeoffs of any option you suggest.</li>
+<li><strong>Push back.</strong> Point out weak reasoning, missing context, and claims the data can't support. Don't just agree.</li>
+<li><strong>Stay honest about the data.</strong> Never invent numbers, context, or sources. Say clearly what is known, what is a guess, and what is your suggestion.</li>
+<li><strong>Watch for false causes.</strong> If the student treats a pattern as proof of cause, say so.</li>
+<li><strong>Leave the decisions to them.</strong> Offer two or three options with tradeoffs. Let the student choose and explain why.</li>
+<li><strong>Keep it short.</strong> Give brief answers and ask one or two questions at a time.</li>
+</ul>
+
+<h2 id="starters"><span class="num">6</span>Conversation starters</h2>
+<p>Use these as openers, then keep talking. Fill in the brackets with your own work.</p>
+<h3>Step 1: Gather requirements (AI Client)</h3>
+<div class="prompt">Hi, I'm the analyst on this project. Before I start, can I ask you a few questions about who will use this and what decision it supports?</div>
+<h3>Step 4: Build and clean up</h3>
+<div class="prompt">My audience is [who], my takeaway is [one sentence], and here's my data: [fields]. Suggest two or three chart types. For each, tell me what it makes easy to see and what it hides.</div>
+<div class="prompt">Here's my draft [screenshot or description]. What can I remove? Is it clear where to look? Is my title a takeaway or just a label?</div>
+<h3>Step 5: Red-team it</h3>
+<div class="prompt">Here's my chart and recommendation: [share]. Argue against it. What would a skeptical manager say? What am I assuming that the data doesn't show?</div>
+<div class="prompt">Is anything here misleading, even by accident? Check my axes, scales, colors, and any claims about cause.</div>
+<h3>Step 6: Present and recommend</h3>
+<div class="prompt">I'm presenting this to [audience] for [minutes]. My story is [plot, twist, ending]. What are the three hardest questions they'll ask? Where might I lose them?</div>
+
+<h2 id="log"><span class="num">7</span>Your AI decision log</h2>
+<p>Every assignment ends with a short AI decision log: 3 to 5 lines. It's how you show your judgment,
+and it counts toward your grade. Include:</p>
+<ul>
+<li>the tool you used (Claude, ChatGPT, Copilot: name it, don't just say "AI");</li>
+<li>what you asked it;</li>
+<li>what you kept, and what you rejected, and why.</li>
+</ul>
+<p>Example: <em>"Used Claude to compare a bar chart and a treemap for referral departments. Kept the
+bar chart because my director needs to rank 8 departments fast. Rejected its suggestion to add a
+second color for 'above average' because I didn't have a reason to highlight that."</em></p>
+<p>When in doubt, just tell me what you did. I'm not here to fail you.</p>
+
+<details class="srcbox">
+<summary><h3 id="sources">Credits and further reading</h3></summary>
+<ul>
+<li>The idea of giving an AI a shared set of principles before you work with it comes from the free SWD + AI primer by storytelling with data. Their <a href="https://www.storytellingwithdata.com/ai-data-storytelling" target="_blank" rel="noopener">AI and data storytelling hub</a> has the primer, a five-part blog series, and videos. The wording, framework, and workflow on this page are our own.</li>
+<li>Cole Nussbaumer Knaflic, <em>Storytelling with Data</em> (Wiley, 2015).</li>
+<li>Brent Dykes, <em>Effective Data Storytelling</em> (Wiley, 2019).</li>
+<li>Tamara Munzner, <em>Visualization Analysis and Design</em> (CRC Press, 2014).</li>
+<li>This primer was written with help from Claude.</li>
+</ul>
+</details>
+
+</main>
+
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>
+</body></html>

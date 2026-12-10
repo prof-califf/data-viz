@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choosing the Right Visual | Data Viz &amp; Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
+    <a class="dd-btn" href="schedule.html">Schedule</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <div class="dd-sep"></div>
+      <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
+      <a class="current" href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 4 &middot; Week 4</span>Designing Interactive Dashboards (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 5 &middot; Week 5</span>Seeing Change Over Time (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 6 &middot; Week 7</span>Showing How Parts Make Up the Whole (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 7 &middot; Week 8</span>Cut the Noise, Then Direct Attention (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 8 &middot; Week 9</span>AI and the Data Storyteller (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
+      <a class="soon" href="#"><span class="lbl">Week 2 on</span>AI Client: meet your boss (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="chapwrap" id="main">
+<header class="chaphead">
+<p class="eyebrow">Chapter 2 &middot; Week 2</p>
+<h1>Choosing the Right Visual</h1>
+<p class="anchor">Running examples: <strong>NorthStar Retail</strong> revisited, and electric car sales by country</p>
+<div class="concepts"><span class="clabel">Key concepts</span><span>Match the chart to the question</span><span>Familiar charts first</span><span>Bars start at zero</span><span>Mean vs. median</span><span>Distributions</span><span>Labels and titles</span></div>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#northstar"><span class="tnum">1.</span> Back to NorthStar: what that chart did to you</a>
+<a href="#question"><span class="tnum">2.</span> Start with the question, not the chart</a>
+<a href="#familiar"><span class="tnum">3.</span> Use familiar charts (mostly)</a>
+<a href="#zero"><span class="tnum">4.</span> Bars start at zero</a>
+<a href="#typical"><span class="tnum">5.</span> Typical vs. average: mean, median, and distributions</a>
+<a href="#labels"><span class="tnum">6.</span> Label everything</a>
+<a href="#tryit"><span class="tnum">7.</span> Try it: pick the chart</a>
+<a href="#ai"><span class="tnum">8.</span> Using AI well: options and tradeoffs</a>
+<a href="#vocab"><span class="tnum">9.</span> Vocabulary</a>
+<a href="#discussion"><span class="tnum">10.</span> Discussion questions</a>
+<a href="#lab"><span class="tnum">11.</span> Lab 2: meet your client</a>
+</div>
+<p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
+
+<p class="lede">There is rarely one perfect chart for a set of data. There are usually a few good ones and
+many bad ones. This chapter is about getting into the good group quickly, and knowing why you're there.</p>
+
+<div class="objectives"><span class="obj-tag">Learning objectives</span>
+<p>By the end of this chapter you should be able to:</p>
+<ol>
+<li>Match a business question to a chart type: comparing items, change over time, part of a whole, distribution, or relationship.</li>
+<li>Explain the tradeoff of using an unfamiliar chart.</li>
+<li>Spot a bar chart whose axis doesn't start at zero, and explain why that misleads.</li>
+<li>Choose between the mean and the median, and explain why they can tell very different stories.</li>
+<li>Title and label a chart so no one has to guess what they're looking at.</li>
+<li>Use AI to generate chart options, then pick one and defend the choice yourself.</li>
+</ol>
+</div>
+
+<h2 id="northstar"><span class="num">1</span>Back to NorthStar: what that chart did to you</h2>
+<p>Last week Sarah Chen asked whether NorthStar should roll out its loyalty app to every store. You
+had one chart to go on. Many people's first reaction is "yes, the app stores are way ahead." Here's why
+that reaction feels so natural, and why it's probably wrong.</p>
+<figure class="wide">
+<img src="img/ch2-trap-fixed.png" alt="Two versions of the NorthStar bar chart side by side. On the left, as sent, the y-axis starts at 400 thousand dollars and the app stores' bar looks more than twice as tall as the non-app bar. On the right, fixed, the axis starts at zero and the two bars look almost the same height.">
+<figcaption>Same numbers, two axes. On the left, a 6% gap looks like a landslide. On the right, it
+looks like what it is.</figcaption>
+</figure>
+<p>The chart had at least four problems:</p>
+<ol>
+<li><strong>The axis started at $400K.</strong> The app stores' bar looks about two and a half times
+taller than the other bar. The real gap is $27K, about 6%.</li>
+<li><strong>The pilot stores weren't random.</strong> The small gray note says the app went to 12
+stores in "selected major metro markets." Big-city stores may sell more anyway. That's the "who got
+picked?" question from Chapter 1.</li>
+<li><strong>It covers one quarter: October to December.</strong> Holiday shopping can swamp everything
+else. We don't know what happened the rest of the year.</li>
+<li><strong>There's no before.</strong> We don't know what those 12 stores sold before the app. If they
+were already $30K ahead, the app did nothing.</li>
+</ol>
+<p>None of this means the app failed. It means this chart can't tell us. The strongest answer to Sarah
+was something like: "The app stores are a little ahead, but we picked big-city stores and looked at
+the holidays, so we can't tell if the app did it. Let's compare those stores to their own sales last
+year before we spend money on a rollout."</p>
+<p>If you caught the axis or the metro note, nice work. If you didn't, you're in good company, and now
+you'll never miss it again. This chapter is about building charts that don't play tricks on people,
+including by accident.</p>
+
+<h2 id="question"><span class="num">2</span>Start with the question, not the chart</h2>
+<p>The fastest way to pick a chart is to ask what kind of question your audience is asking. Most
+business questions fall into a handful of types, and each type has one or two charts that usually work.</p>
+<figure class="wide">
+<img src="img/ch2-chart-gallery.png" alt="Six small charts built from 2025 electric car sales. A horizontal bar chart comparing countries, with China highlighted. A line chart of world sales rising from near zero in 2010 to 21 million in 2025. A stacked bar showing China at 63 percent of world sales, Europe 20 percent, United States 7 percent, and everywhere else 10 percent. A histogram showing most countries sold under 50 thousand EVs. A scatterplot of 2020 sales against 2025 sales on log scales, showing countries that sold more in 2020 also sold more in 2025. A big number: 21.2 million electric cars sold worldwide in 2025, up 21 percent from 2024.">
+<figcaption>Six question types, six charts, one dataset. Data: IEA Global EV Outlook 2026, via Our World in Data.</figcaption>
+</figure>
+<table class="sumtable">
+<tr><th>The question</th><th>Usually use</th><th>Watch out for</th></tr>
+<tr><td>How do these items compare?</td><td>Bar chart (horizontal if labels are long), sorted</td><td>Unsorted bars; too many bars</td></tr>
+<tr><td>How did it change over time?</td><td>Line chart</td><td>Too many lines; uneven time gaps</td></tr>
+<tr><td>What are the parts of the whole?</td><td>Stacked bar; sometimes a pie with 2 or 3 slices</td><td>Pies with many slices; parts that don't add to 100%</td></tr>
+<tr><td>How are values spread out?</td><td>Histogram or box plot</td><td>Reporting only the average</td></tr>
+<tr><td>Do two measures move together?</td><td>Scatterplot</td><td>Reading cause into it (see Chapter 1)</td></tr>
+<tr><td>What's the one number that matters?</td><td>The number itself, big, with a sentence</td><td>Making a chart when a number would do</td></tr>
+</table>
+<p>That last row surprises people. Sometimes the best visual is no chart at all. If your audience
+needs one number, show them one number, large, with a sentence that says what it means.</p>
+<p>Notice that question types don't care about your data's subject. A line chart works for EV sales,
+emergency room visits, and quarterly revenue alike. Learn the question types and you can work with any
+data.</p>
+<p>For a longer guide with more chart types and examples, see the <a href="https://www.storytellingwithdata.com/chart-guide" target="_blank" rel="noopener">storytelling with data chart guide</a>.</p>
+
+<h2 id="familiar"><span class="num">3</span>Use familiar charts (mostly)</h2>
+<p>Tableau can make dozens of chart types: treemaps, bubble charts, Sankey diagrams, radial charts.
+Some look impressive. Most of the time, a bar or a line is the better choice.</p>
+<p>The reason is a tradeoff. Before your audience can learn anything from a chart, they first have to
+figure out how to read it. A bar chart costs them almost nothing, because they've read thousands. An
+unusual chart costs time and attention, and if it's a busy executive, you may lose them before they
+get to your point.</p>
+<p>That doesn't mean never use an unusual chart. Use one when:</p>
+<ul>
+<li>it shows something a familiar chart can't, and that something is your point; or</li>
+<li>your audience already reads that chart type every day (for example, engineers and their usual diagrams).</li>
+</ul>
+<p>Even then, help people read it. Add a line of text that says how: "Each box is a department; bigger
+boxes mean more patients."</p>
+<div class="callout"><strong>A few charts to avoid</strong>
+<ul>
+<li><strong>3D charts.</strong> The 3D effect distorts the sizes you're trying to compare. There's no good reason to use one.</li>
+<li><strong>Pies with many slices.</strong> People are bad at comparing angles. With more than three slices, use a bar chart.</li>
+<li><strong>Two y-axes on one chart.</strong> You can make almost any two lines look related by stretching the axes. Use two charts instead.</li>
+</ul></div>
+
+<h2 id="zero"><span class="num">4</span>Bars start at zero</h2>
+<p>NorthStar's chart broke one simple rule: <strong>a bar chart's value axis must start at zero.</strong></p>
+<p>The reason is how we read bars. Our eyes compare bar lengths. If one bar is twice as long, we read
+the value as twice as big. Cut off the bottom of the axis and the lengths lie, even when every number
+printed on the chart is correct.</p>
+<p>Line charts are different. We read a line by its slope and shape, not its length from the bottom.
+So a line chart's axis can start above zero, as long as it's clearly labeled and you're not
+exaggerating a tiny wiggle into a crisis. If a small change matters, say so in words.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">The zero rule</span>
+<p>Bars encode value as length, so the axis must start at zero. Lines encode value as position and
+slope, so the axis can start elsewhere if it's labeled and honest.</p></div>
+<p>Tableau starts bar axes at zero by default. The trap usually comes when someone "zooms in" to make
+a difference more dramatic. Now you'll recognize it.</p>
+
+<h2 id="typical"><span class="num">5</span>Typical vs. average: mean, median, and distributions</h2>
+<p>Suppose your boss asks, "How many EVs does a typical country sell?" You could answer with the
+<strong>mean</strong> (add them up and divide) or the <strong>median</strong> (line them up and take
+the middle one). For 59 countries in 2025, those two answers are very far apart.</p>
+<figure>
+<img src="img/ch2-mean-median.png" alt="Histogram of 2025 EV sales across 59 countries. Most countries sold under 50 thousand. A blue line marks the median at 43 thousand. A dashed line marks the mean at 353 thousand, pulled up by a few very large countries.">
+<figcaption>The mean is more than eight times the median. A few huge markets pull the mean up; the
+median ignores how big they are.</figcaption>
+</figure>
+<div class="stats">
+<div class="stat"><b>353K</b><span>mean EV sales per country, 2025</span></div>
+<div class="stat"><b>43K</b><span>median EV sales per country, 2025</span></div>
+<div class="stat"><b>13.3M</b><span>China alone, the biggest of the 59</span></div>
+</div>
+<p>Which one is "right"? Both are correct math. They answer different questions. The median tells you
+what a typical country looks like: half sold more, half sold fewer. The mean tells you the total spread
+evenly, which is useful for some planning but describes almost no actual country here. Only a handful
+of countries sold anywhere near 353K.</p>
+<p>The general rule: when a few values are much bigger than the rest, the mean gets pulled toward them
+and the median doesn't. Income, home prices, wait times, and company sizes all behave this way. When
+you report a "typical" value for data like this, use the median, or show both.</p>
+<p>Better still, show the <strong>distribution</strong>: how all the values are spread out. The
+histogram above shows it at a glance. Most countries sit in the first bar, and a few sit far to the
+right. A single number can't tell you that. A distribution chart can.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Mean vs. median</span>
+<p>The <strong>mean</strong> is the sum divided by the count. The <strong>median</strong> is the middle
+value. When data has a few very large values, the mean is pulled up and the median better describes a
+typical case. When they're far apart, that gap is itself worth telling your audience.</p></div>
+
+<h2 id="labels"><span class="num">6</span>Label everything</h2>
+<p>A chart should never make people guess what they're looking at. Words do a lot of the work.</p>
+<figure class="wide">
+<img src="img/ch2-labels.png" alt="Two line charts of the same U.S. EV sales data. The left one has no title, no axis labels, and raw numbers in scientific notation on the y-axis. The right one has a title, U.S. electric car sales per year, 2010 to 2025, labeled axes in millions, and the 2025 value of 1.53 million labeled at the end of the line.">
+<figcaption>Same data. On the left you could be looking at anything. On the right you know what, where,
+when, and how much.</figcaption>
+</figure>
+<p>A checklist for every chart you share:</p>
+<ul>
+<li><strong>A title.</strong> At minimum, say what the chart shows: what, where, and when. In Chapter 7
+you'll learn to go further with a <em>takeaway title</em> that states your point.</li>
+<li><strong>Axis titles with units.</strong> "Sales" isn't enough. Sales in what: dollars, units, millions?</li>
+<li><strong>Readable numbers.</strong> 1.5M, not 1500000 or 1.5e6.</li>
+<li><strong>Direct labels instead of legends</strong> when you can. Put the series name at the end of
+the line, so no one has to look back and forth.</li>
+<li><strong>A source line.</strong> Where did the data come from, and how current is it?</li>
+</ul>
+<p>Labeling feels like busywork. It isn't. It's the difference between a chart that works when you're
+in the room and one that still works when it's forwarded to someone who has never met you.</p>
+
+<h2 id="tryit"><span class="num">7</span>Try it: pick the chart</h2>
+<div class="tryit" id="quiz">
+<div class="tryit-head">Try it &middot; Match the question to the chart</div>
+<p class="tryit-intro">Each question comes from a real business request. Pick the chart you'd start with.</p>
+<div id="quizbox"></div>
+<p class="tryit-note">There can be more than one good answer. The feedback explains the usual best start.</p>
+<noscript><p class="tryit-intro">This quiz needs JavaScript. The table in section 2 has the same answers.</p></noscript>
+</div>
+<script>
+(function(){
+  var Q=[
+    ["Our ER director asks: did patient visits go up or down each month over the last three years?","Line chart",["Pie chart","Line chart","Scatterplot"],"Change over time is a line chart's job. Pies can't show time at all."],
+    ["Which of our 8 referral departments gets the most patients?","Sorted bar chart",["Sorted bar chart","Pie chart","Line chart"],"Comparing items: a sorted bar chart. With 8 categories, a pie makes people compare angles they can't judge."],
+    ["How long do patients usually wait? Some wait a few minutes, some a few hours.","Histogram",["Big number (the average)","Histogram","Stacked bar"],"Spread-out values need a distribution chart. One average would hide the long waits."],
+    ["Do countries with more EV chargers sell more EVs?","Scatterplot",["Scatterplot","Two-axis line chart","Bar chart"],"Two measures moving together: a scatterplot. And remember Chapter 1: together is not the same as caused."],
+    ["What share of our patients are fast-tracked vs. standard?","Stacked bar or a 2-slice pie",["Stacked bar or a 2-slice pie","Histogram","Line chart"],"Part of a whole with two parts: a stacked bar works, and a pie is fine with only two slices."],
+    ["The CEO wants one thing on the slide: how many EVs sold worldwide last year.","Big number",["Bar chart of every country","Big number","Line chart"],"One number that matters? Show the number, large, with a sentence about what it means."]
+  ];
+  var box=document.getElementById('quizbox'); if(!box) return;
+  var right=0, done=0;
+  var score=document.createElement('p'); score.className='score';
+  Q.forEach(function(q){
+    var d=document.createElement('div'); d.className='q';
+    var p=document.createElement('p'); p.textContent=q[0]; d.appendChild(p);
+    var o=document.createElement('div'); o.className='opts'; d.appendChild(o);
+    var fb=document.createElement('div'); fb.className='fb'; fb.setAttribute('aria-live','polite');
+    q[2].forEach(function(opt){
+      var b=document.createElement('button'); b.type='button'; b.textContent=opt;
+      b.addEventListener('click',function(){
+        if(d.dataset.done) return; d.dataset.done='1'; done++;
+        var ok=opt===q[1]; if(ok) right++;
+        b.className=ok?'right':'wrong';
+        [].forEach.call(o.children,function(x){ if(x.textContent===q[1]) x.className='right'; x.disabled=true; });
+        fb.textContent=(ok?'Yes. ':'Not quite. ')+q[3];
+        score.textContent=done===Q.length?('You matched '+right+' of '+Q.length+'.'):'';
+      });
+      o.appendChild(b);
+    });
+    d.appendChild(fb); box.appendChild(d);
+  });
+  box.appendChild(score);
+})();
+</script>
+
+<h2 id="ai"><span class="num">8</span>Using AI well: options and tradeoffs</h2>
+<p>This week AI joins your work for the first time. Its job here is narrow: help you see your options
+before you choose one. You still choose.</p>
+<p>Once you know your audience and your point, ask for options like this:</p>
+<div class="prompt">My audience is [who], and my takeaway is [one sentence]. My data has these fields: [list them]. Suggest two or three chart types that could work. For each, tell me what it makes easy to see and what it hides.</div>
+<p>Then decide. Pick one, and write one or two sentences on why it beats the others for this audience.
+That sentence goes in your AI decision log (see the lab below).</p>
+<p>Two things to watch for:</p>
+<ul>
+<li><strong>AI often reaches for something fancy.</strong> If it suggests a radial chart or a dual-axis
+combo, ask yourself the section 3 question: is the extra reading cost worth it?</li>
+<li><strong>AI can't see your data the way you can.</strong> It doesn't know that the EV data mixes
+countries with regions, or that a few countries dwarf the rest. You do, because you explored it first.
+That's why we explore before we ask.</li>
+</ul>
+<div class="callout callout-ai"><strong>Using AI well &middot; Week 2</strong>
+<p>This week's AI skills: <strong>gathering requirements from the AI Client</strong>, and
+<strong>asking a co-pilot for chart options, then deciding yourself.</strong> See the
+<a href="primer.html">student AI primer</a> for the starter line to paste and more conversation starters.</p></div>
+
+<div class="takeaways"><span class="obj-tag">Key takeaways</span>
+<ul>
+<li>Start from the type of question: compare, change over time, part of a whole, distribution, relationship, or one number.</li>
+<li>Familiar charts cost your audience almost nothing to read. Use something unusual only when it shows what a familiar chart can't.</li>
+<li>Bar axes start at zero. Every time.</li>
+<li>When a few values are huge, the median describes the typical case better than the mean. Show the distribution when you can.</li>
+<li>Title it, label the axes with units, label the lines directly, and say where the data came from.</li>
+<li>AI can list options. You pick, and you explain why.</li>
+</ul></div>
+
+<h2 id="vocab"><span class="num">9</span>Vocabulary</h2>
+<dl class="vocab">
+<div><dt>Bar chart</dt><dd>Compares values across items using bar length. The axis must start at zero.</dd></div>
+<div><dt>Line chart</dt><dd>Shows change over time by connecting values in order.</dd></div>
+<div><dt>Stacked bar</dt><dd>Shows how parts make up a whole within one bar.</dd></div>
+<div><dt>Histogram</dt><dd>Shows a distribution by counting how many values fall in each range.</dd></div>
+<div><dt>Scatterplot</dt><dd>Plots two measures against each other to show whether they move together.</dd></div>
+<div><dt>Distribution</dt><dd>How values are spread out: where most sit, and how far the rest reach.</dd></div>
+<div><dt>Mean</dt><dd>The sum of values divided by how many there are. Pulled toward extreme values.</dd></div>
+<div><dt>Median</dt><dd>The middle value when all values are lined up. Not pulled by extremes.</dd></div>
+<div><dt>Truncated axis</dt><dd>An axis that doesn't start at zero. Misleading on bar charts.</dd></div>
+<div><dt>Direct label</dt><dd>A label placed right next to the data it names, in place of a legend.</dd></div>
+</dl>
+
+<h2 id="discussion"><span class="num">10</span>Discussion questions</h2>
+<ol class="dq">
+<li>Did you catch NorthStar's axis or the metro note last week? What made the chart convincing at first glance?</li>
+<li>Find a chart in the news this week that uses an unusual chart type. Was it worth the reading cost? What familiar chart could replace it?</li>
+<li>A real estate site reports the "average home price" in your town. Would you rather know the mean or the median? Why?</li>
+<li>When would showing both the mean and the median be the most honest choice?</li>
+<li>Someone argues that labels clutter a chart and should be cut. When are they right, and when are they wrong?</li>
+</ol>
+
+<h2 id="lab"><span class="num">11</span>Lab 2: meet your client</h2>
+<p><strong>This week you pick your track.</strong> You'll work with the same dataset all quarter, so
+choose the one you'd rather spend ten weeks with. No switching later.</p>
+<table class="sumtable">
+<tr><th>Track</th><th>Data</th><th>Your client</th></tr>
+<tr><td><strong>EV</strong></td><td><a href="data/electric-car-sales.csv">Electric car sales</a> by country and region, 2010 to 2025</td><td>A strategy leader at a car maker deciding where to grow</td></tr>
+<tr><td><strong>ER</strong></td><td><a href="data/cascade-valley-er.csv">Cascade Valley Medical Center</a> emergency room visits, 2023 to 2025 (fictional patients)</td><td>The hospital's director of emergency services</td></tr>
+</table>
+
+<p><strong>Monday: skill practice.</strong> In class, you'll build each chart type from section 2 in
+Tableau using Sample Superstore, the practice dataset that ships with Tableau. Learning the clicks on
+data you don't care about frees you to think on data you do.</p>
+
+<p><strong>Wednesday and after: your track.</strong></p>
+<ol class="deliver">
+<li><strong>Explore first, no AI.</strong> Open your track's data in Tableau. Make at least three rough exploring charts. Write down two things that surprised you and one thing that looks wrong or confusing.</li>
+<li><strong>Interview your AI Client.</strong> Your client has a business question for you this week. Use Who, What, Why, How, and What if to find out what they need. The link to the AI Client is in Canvas. Save the transcript.</li>
+<li><strong>Get chart options.</strong> Use the prompt in section 8 to ask Claude for two or three chart options. Pick one and write why.</li>
+<li><strong>Build and publish.</strong> Build one explaining chart that answers your client's question. Title it, label it, cite the source. Publish it to Tableau Public.</li>
+<li><strong>Write the client email.</strong> About 150 words to your client: your answer in the first sentence, the link, one or two numbers that back it up, and what you'd look at next.</li>
+</ol>
+
+<div class="callout"><strong>What to submit in Canvas</strong>
+<ol>
+<li>Your Tableau Public link</li>
+<li>Your client email</li>
+<li>Your AI Client transcript</li>
+<li>Your <strong>AI decision log</strong>: 3 to 5 lines naming the tool you used, what you asked, what you kept, what you rejected, and why</li>
+<li>One resume bullet for this project</li>
+</ol>
+<p><strong>Due:</strong> Sunday of Week 2 at 11:59 pm.</p></div>
+
+<div class="callout callout-warn"><strong>Data notes before you start</strong>
+<ul>
+<li><strong>EV track:</strong> the file mixes single countries with groups like "World," "Europe," and "European Union (27)." Filter those out before you compare countries, or you'll count cars twice. "Electric" includes plug-in hybrids.</li>
+<li><strong>ER track:</strong> each row is one visit. Not every patient filled out a satisfaction survey, so that column has blanks. Explore before you trust any column.</li>
+</ul></div>
+
+<details class="srcbox">
+<summary><h3 id="sources">Sources and further reading</h3></summary>
+<ul>
+<li>Cole Nussbaumer Knaflic, <em>Storytelling with Data: A Data Visualization Guide for Business Professionals</em> (Wiley, 2015), on choosing effective visuals and the case for familiar charts.</li>
+<li>Cole Nussbaumer Knaflic, Mike Cisneros, and Alex Velez, <em>storytelling with data: before &amp; after</em> (Wiley, 2025), on titling and labeling every graph.</li>
+<li>storytelling with data, <a href="https://www.storytellingwithdata.com/chart-guide" target="_blank" rel="noopener">chart guide</a>.</li>
+<li>Electric car sales: IEA (2026), <em>Global EV Outlook 2026</em>, licence CC BY 4.0, as processed by <a href="https://ourworldindata.org/grapher/electric-car-sales" target="_blank" rel="noopener">Our World in Data</a>. Mean and median computed from 59 countries with 2025 data, excluding regional totals.</li>
+<li>Cascade Valley Medical Center is fictional. The ER dataset is adapted from the Real World Fake Data hospital emergency room dataset.</li>
+<li>NorthStar Retail is fictional, made up for teaching.</li>
+</ul>
+</details>
+
+<nav class="pn" aria-label="Chapters"><a href="chapter1-thinking-like-an-analyst.html"><span class="pn-k">&larr; Chapter 1</span><span class="pn-t">Thinking Like an Analyst</span></a><a class="pn-next" href="#" aria-disabled="true"><span class="pn-k">Chapter 3 &rarr;</span><span class="pn-t">Building Dashboards That Tell a Story (coming soon)</span></a></nav>
+
+</main>
+<a href="#toc" class="tocbtn" id="tocbtn" hidden>Contents &uarr;</a>
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>
+</body></html>

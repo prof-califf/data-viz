@@ -1,0 +1,138 @@
+"""Builds the site: wraps every page in src/ with the shared head, navigation,
+and scripts, and writes the finished page to the repo root.
+
+    python3 build.py
+
+Edit pages in src/, never the built copies in the root. Add a chapter by
+writing src/<file>.html and flipping its entry in CHAPTERS from None to the file.
+"""
+import os
+import re
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(ROOT, "src")
+BOOK = "Data Visualization &amp; Storytelling in an AI World"
+SHORT = "Data Viz &amp; Storytelling"
+
+# (file or None if not written yet, label, title)
+CHAPTERS = [
+    ("chapter1-thinking-like-an-analyst.html", "Chapter 1 &middot; Week 1", "Thinking Like an Analyst"),
+    ("chapter2-choosing-the-right-visual.html", "Chapter 2 &middot; Week 2", "Choosing the Right Visual"),
+    (None, "Chapter 3 &middot; Week 3", "Building Dashboards That Tell a Story"),
+    (None, "Chapter 4 &middot; Week 4", "Designing Interactive Dashboards"),
+    (None, "Chapter 5 &middot; Week 5", "Seeing Change Over Time"),
+    (None, "Chapter 6 &middot; Week 7", "Showing How Parts Make Up the Whole"),
+    (None, "Chapter 7 &middot; Week 8", "Cut the Noise, Then Direct Attention"),
+    (None, "Chapter 8 &middot; Week 9", "AI and the Data Storyteller"),
+]
+
+AI_PAGES = [
+    ("primer.html", "Read first", "Student AI primer"),
+    (None, "Week 2 on", "AI Client: meet your boss"),
+]
+
+DATA = [
+    ("data/electric-car-sales.csv", "EV track", "Electric car sales by country, 2010 to 2025 (.csv)"),
+    ("data/cascade-valley-er.csv", "ER track", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
+]
+
+# (src file, page title, kind)
+PAGES = [
+    ("index.html", BOOK, "home"),
+    ("about.html", "About this book", "page"),
+    ("schedule.html", "Schedule", "page"),
+    ("primer.html", "Student AI primer", "page"),
+] + [(f, t, "chapter") for f, _, t in CHAPTERS if f]
+
+
+def menu(items, current):
+    out = []
+    for href, label, title in items:
+        if href is None:
+            out.append(f'<a class="soon" href="#"><span class="lbl">{label}</span>{title} (coming soon)</a>')
+        else:
+            cls = ' class="current"' if href == current else ""
+            out.append(f'<a{cls} href="{href}"><span class="lbl">{label}</span>{title}</a>')
+    return "\n      ".join(out)
+
+
+def nav(current):
+    return f'''<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">{SHORT}</a>
+    <a class="dd-btn" href="schedule.html">Schedule</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <div class="dd-sep"></div>
+      {menu(CHAPTERS, current)}
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      {menu(AI_PAGES, current)}
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      {menu(DATA, current)}
+      </div>
+    </div>
+  </div>
+</nav>'''
+
+
+SCRIPTS = '''<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>'''
+
+
+def page(fname, title, kind, body):
+    full_title = title if kind == "home" else f"{title} | {SHORT}"
+    if kind == "home":
+        main = body
+    else:
+        main = f'<main class="chapwrap" id="main">\n{body}\n</main>'
+    tocbtn = '<a href="#toc" class="tocbtn" id="tocbtn" hidden>Contents &uarr;</a>' if 'id="toc"' in body else ""
+    return f'''<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{full_title}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+{nav(fname)}
+{main}
+{tocbtn}
+{SCRIPTS}
+</body></html>
+'''
+
+
+def main():
+    for fname, title, kind in PAGES:
+        body = open(os.path.join(SRC, fname), encoding="utf-8").read()
+        html = page(fname, title, kind, body)
+        if "—" in html or "&mdash;" in html:
+            raise SystemExit(f"{fname}: em dash found. The house style uses none.")
+        open(os.path.join(ROOT, fname), "w", encoding="utf-8").write(html)
+        print("built", fname)
+
+
+if __name__ == "__main__":
+    main()
