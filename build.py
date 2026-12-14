@@ -19,7 +19,7 @@ CHAPTERS = [
     ("chapter1-thinking-like-an-analyst.html", "Chapter 1 &middot; Week 1", "Thinking Like an Analyst"),
     ("chapter2-choosing-the-right-visual.html", "Chapter 2 &middot; Week 2", "Choosing the Right Visual"),
     ("chapter3-building-dashboards-that-tell-a-story.html", "Chapter 3 &middot; Week 3", "Building Dashboards That Tell a Story"),
-    (None, "Chapter 4 &middot; Week 4", "Designing Interactive Dashboards"),
+    ("chapter4-designing-interactive-dashboards.html", "Chapter 4 &middot; Week 4", "Designing Interactive Dashboards"),
     (None, "Chapter 5 &middot; Week 5", "Seeing Change Over Time"),
     (None, "Chapter 6 &middot; Week 7", "Showing How Parts Make Up the Whole"),
     (None, "Chapter 7 &middot; Week 8", "Cut the Noise, Then Direct Attention"),
@@ -41,6 +41,7 @@ AI_PAGES = [
 DATA = [
     ("data/electric-car-sales.csv", "EV track", "Electric car sales by country, 2010 to 2025 (.csv)"),
     ("data/cascade-valley-er.csv", "ER track", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
+    ("data/harbor-lane-coffee.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee weekly sales, 2023 to 2025 (.csv)"),
 ]
 
 # (src file, page title, kind)

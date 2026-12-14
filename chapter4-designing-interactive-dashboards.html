@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Designing Interactive Dashboards | Data Viz &amp; Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: standups and spotlights</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
+      <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
+      <a href="chapter3-building-dashboards-that-tell-a-story.html"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story</a>
+      <a class="current" href="chapter4-designing-interactive-dashboards.html"><span class="lbl">Chapter 4 &middot; Week 4</span>Designing Interactive Dashboards</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 5 &middot; Week 5</span>Seeing Change Over Time (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 6 &middot; Week 7</span>Showing How Parts Make Up the Whole (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 7 &middot; Week 8</span>Cut the Noise, Then Direct Attention (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 8 &middot; Week 9</span>AI and the Data Storyteller (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
+      <a class="soon" href="#"><span class="lbl">Week 2 on</span>AI Client: meet your boss (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/harbor-lane-coffee.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee weekly sales, 2023 to 2025 (.csv)</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="chapwrap" id="main">
+<header class="chaphead">
+<p class="eyebrow">Chapter 4 &middot; Week 4</p>
+<h1>Designing Interactive Dashboards</h1>
+<p class="anchor">Running example: <strong>NorthStar Retail</strong>, six months into the app rollout. Case competition: <strong>Harbor Lane Coffee</strong></p>
+<div class="concepts"><span class="clabel">Key concepts</span><span>When to add interactivity</span><span>Overview, filter, details</span><span>Filters, highlights, tooltips</span><span>Design for people who never click</span><span>Averages hide groups</span></div>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#audiences"><span class="tnum">1.</span> One dashboard, eight audiences</a>
+<a href="#when"><span class="tnum">2.</span> When interactivity helps, and when it hurts</a>
+<a href="#mantra"><span class="tnum">3.</span> Overview first, then filter, then details</a>
+<a href="#tools"><span class="tnum">4.</span> Three tools: filters, highlights, tooltips</a>
+<a href="#noclick"><span class="tnum">5.</span> Design for the person who never clicks</a>
+<a href="#groups"><span class="tnum">6.</span> Averages hide groups</a>
+<a href="#tryit"><span class="tnum">7.</span> Try it: which interaction?</a>
+<a href="#ai"><span class="tnum">8.</span> Using AI well: a first-time user test</a>
+<a href="#vocab"><span class="tnum">9.</span> Vocabulary</a>
+<a href="#discussion"><span class="tnum">10.</span> Discussion questions</a>
+<a href="#practice"><span class="tnum">11.</span> Skill practice: make Superstore interactive</a>
+<a href="#case"><span class="tnum">12.</span> Case competition 1: Harbor Lane Coffee</a>
+</div>
+<p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
+
+<p class="lede">Last week's dashboard answered one question for one person. Sometimes many people need
+answers from the same data, and each one needs a slightly different answer. That's when you let them
+click. This chapter is about adding interaction without burying your point.</p>
+
+<div class="objectives"><span class="obj-tag">Learning objectives</span>
+<p>By the end of this chapter you should be able to:</p>
+<ol>
+<li>Decide whether a dashboard needs interactivity at all.</li>
+<li>Apply "overview first, then filter, then details" to a dashboard's design.</li>
+<li>Choose between a filter, a highlight, and a tooltip for a given need.</li>
+<li>Design a default view that tells the story even if nobody clicks anything.</li>
+<li>Explain how an overall average can hide groups moving in different directions.</li>
+<li>Use AI as a stand-in first-time user, then test with a real person.</li>
+</ol>
+</div>
+
+<h2 id="audiences"><span class="num">1</span>One dashboard, eight audiences</h2>
+<p>NorthStar ran the test from Chapter 3. Stores with sign-up staff gained, stores without them didn't,
+and Sarah rolled the app out to every store, with sign-up staff. Six months later she has a new
+problem. Eight regional managers each run 8 to 16 stores, and each wants to know how their own
+stores are doing.</p>
+<p>You could build eight dashboards. Then a ninth for Sarah, who wants the whole chain. Then you'd
+update all nine every month, forever. Or you could build one dashboard where each manager picks a region
+and sees their own stores:</p>
+<figure class="wide">
+<img src="img/ch4-interactive.png" alt="A dashboard titled Northwest: app sign-ups nearly doubled in six months. At the top left is a dropdown that reads Pick your region: Northwest. Below it, a sorted bar chart of the eight Northwest stores, from Portland Pearl at 31 percent of shoppers signed up down to Salem at 21 percent. Portland Pearl is highlighted in blue, and a tooltip box beside it reads: Portland Pearl, 31 percent of shoppers signed up in month 6, up from 15 percent in month 1, 1st of 8 in Northwest. Orange notes point out the filter and the tooltip.">
+<figcaption>One dashboard, eight views. The filter picks the region. The tooltip adds detail for anyone
+who hovers. NorthStar's data is fictional.</figcaption>
+</figure>
+<p>That's the main reason to make a dashboard interactive: <strong>one design serves many people who
+each have a slightly different question.</strong> The Northwest manager and the Southeast manager ask the
+same thing ("How are my stores doing?") and need different answers.</p>
+
+<h2 id="when"><span class="num">2</span>When interactivity helps, and when it hurts</h2>
+<p>Tableau makes interaction easy, so beginners add it everywhere. Five filters, three dropdowns, a slider,
+and a "click here to explore" button. It feels generous. It often isn't.</p>
+<p>Every control asks the reader to do work. They have to notice it, figure out what it does, decide
+whether to use it, and remember what they changed. A busy executive won't. They'll look at whatever
+shows up first and leave.</p>
+<table class="sumtable">
+<tr><th>Interactivity helps when</th><th>Interactivity hurts when</th></tr>
+<tr><td>Different readers need different slices of the same data (each manager, their region)</td><td>You have one reader with one question. Just answer it.</td></tr>
+<tr><td>Readers will come back often and know what they're looking for</td><td>The reader will see it once, in a meeting, on a projector</td></tr>
+<tr><td>Readers have follow-up questions you can predict ("Which store is pulling us down?")</td><td>You add controls because you couldn't decide what to show</td></tr>
+<tr><td>The details matter to some readers but would clutter the view for everyone</td><td>The point only appears after someone clicks the right thing</td></tr>
+</table>
+<p>That last row is the one to remember. If your story depends on a click, most of your audience will
+miss it. Interaction should let people go <em>deeper</em> into your point, not hunt for it.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Explaining vs. exploring, again</span>
+<p>In Chapter 1 you learned that exploring is for you and explaining is for your audience. Interactive
+dashboards sit in the middle: they <strong>explain first</strong>, then let the reader
+<strong>explore a little</strong> along paths you chose. You decide which questions they can ask.</p></div>
+
+<h2 id="mantra"><span class="num">3</span>Overview first, then filter, then details</h2>
+<p>In 1996 a computer scientist named Ben Shneiderman summed up good interactive design in one line that
+designers still quote. In plain words: <strong>show the overview first, let people zoom and filter, then
+give details on demand.</strong></p>
+<table class="sumtable">
+<tr><th>Step</th><th>What the reader gets</th><th>On NorthStar's dashboard</th></tr>
+<tr><td><strong>1. Overview</strong></td><td>The big picture, before any clicking</td><td>The title and the chart for their region, with the main finding stated</td></tr>
+<tr><td><strong>2. Filter</strong></td><td>A way to narrow to what they care about</td><td>A region dropdown</td></tr>
+<tr><td><strong>3. Details on demand</strong></td><td>Exact numbers and context, only for people who ask</td><td>A tooltip on each store's bar</td></tr>
+</table>
+<p>The order matters. People need the overview to know what's worth filtering. They need the filtered
+view to know which details to ask for. A dashboard that opens on details (a giant table, say) has
+skipped the first two steps.</p>
+
+<h2 id="tools"><span class="num">4</span>Three tools: filters, highlights, tooltips</h2>
+<p>Tableau has many ways to interact. You can do almost everything a business reader needs with three.</p>
+
+<h3 id="filters">Filters: show less</h3>
+<p>A <strong>filter</strong> removes data from the view. Pick "Northwest" and every other region
+disappears. Use a filter when readers only care about their slice and the rest is noise to them.</p>
+<ul>
+<li><strong>Label it in plain words.</strong> "Pick your region," not "Region (All)."</li>
+<li><strong>Use the right control.</strong> A dropdown for one choice from a list. Checkboxes only when
+people really need several at once. A slider for a range of dates or numbers.</li>
+<li><strong>Keep it to one or two.</strong> Each extra filter doubles the ways your dashboard can look,
+and some of those ways will be confusing or empty.</li>
+<li><strong>Put it where it acts.</strong> Top left if it changes everything; right next to a chart if it
+changes only that chart.</li>
+</ul>
+
+<h3 id="highlights">Highlights and click-to-filter: show what's connected</h3>
+<p>A <strong>highlight</strong> keeps everything in view but makes the selected part stand out and fades
+the rest. Click "Southeast" on one chart and the Southeast stores light up on the others. Use it when
+the comparison to everything else is part of the point.</p>
+<p>You can also make a chart act as a filter for the rest of the dashboard: click a region's bar, and
+the other charts change to show only that region. Tableau calls these <strong>dashboard actions</strong>.
+They feel natural, but readers can't see them. Always tell people: "Click a region to see its stores."</p>
+
+<h3 id="tooltips">Tooltips: details on demand</h3>
+<p>A <strong>tooltip</strong> is the box that appears when you hover over a mark. Tableau fills it with
+field names and raw numbers by default: "Region: Northwest, SUM(Signups): 4,812." That's a database
+talking. Rewrite it as a sentence a person would say:</p>
+<div class="prompt">Portland Pearl: 31% of shoppers signed up in month 6, up from 15% in month 1. 1st of 8 in Northwest.</div>
+<p>Good tooltips answer the next question the reader would ask: compared to what, and how does this
+rank? Remember Chapter 3: a number alone means little.</p>
+<div class="callout"><strong>Tooltips don't work on paper or projectors</strong>
+<p>Nobody can hover over a printed page or a slide on a screen. If something is important enough that
+everyone must see it, it belongs on the dashboard itself, not in a tooltip.</p></div>
+
+<h2 id="noclick"><span class="num">5</span>Design for the person who never clicks</h2>
+<p>Some of your audience will never touch a single control. Assume your most important reader is one of
+them. Your dashboard has to work for that person first.</p>
+<ul>
+<li><strong>Pick the default on purpose.</strong> When the dashboard opens, what shows? "All regions"
+is a lazy default if Sarah's question is about the chain. If most readers are regional managers, open on
+the chain view with a clear line telling them to pick their region.</li>
+<li><strong>Make the title change with the filter.</strong> If the title says "Northwest: sign-ups nearly
+doubled" and someone switches to Southeast, a fixed title now lies. Tableau can insert the selected value
+into the title, so it always matches what's showing.</li>
+<li><strong>Say what to click.</strong> One short line near the top: "Pick your region. Hover over a
+store for details." It costs ten words and saves a lot of confusion.</li>
+<li><strong>Never leave an empty view.</strong> Try every combination of your filters. If one shows a
+blank chart, either remove that option or add a note explaining why it's empty.</li>
+<li><strong>Make it easy to start over.</strong> Readers get lost. A "Show all" option, or a note that
+clicking a selected bar again clears it, helps them find their way back.</li>
+</ul>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">The default view</span>
+<p>The view a dashboard shows before anyone clicks. For many readers it's the only view they'll ever see,
+so it must tell your story on its own. Interaction is extra.</p></div>
+
+<h2 id="groups"><span class="num">6</span>Averages hide groups</h2>
+<p>Here's a strong argument for letting people filter by group. Sarah's chain-wide report says 18% of
+shoppers signed up for the app, month after month. Flat. Nothing to see. Then someone splits it by region:</p>
+<figure class="wide">
+<img src="img/ch4-segments.png" alt="Two line charts of the share of shoppers who signed up for the app over six months. On the left, the chain average is flat at about 18 percent. On the right, the same data by region: Northwest rises from 14 to 26 percent, Southeast falls from 22 to 11 percent, and Midwest and Northeast stay near 18 percent.">
+<figcaption>The flat line on the left is real. So are the two big moves on the right. The average hides
+them by adding them together. Fictional data.</figcaption>
+</figure>
+<p>Northwest is surging. Southeast is collapsing. The two cancel out, so the average looks calm. If
+Sarah only saw the average, she'd miss both the region to learn from and the region in trouble. The
+Southeast story might be the most important thing on the dashboard, and the overall number hides it
+completely.</p>
+<p>The habit to build: <strong>before you report an average, split it by the groups that matter.</strong>
+Region, store type, customer type, time of day, whatever your business runs on. If the groups move
+together, the average is fine. If they don't, the average is hiding the story.</p>
+<div class="callout"><strong>The extreme case: Simpson's paradox</strong>
+<p>Sometimes splitting by group doesn't just add detail. It flips the answer. Suppose NorthStar compares
+how often app members come back within a month:</p>
+<table class="sumtable">
+<tr><th></th><th>Members who came back</th><th>Non-members who came back</th></tr>
+<tr><td>City stores</td><td>80 of 100 (80%)</td><td>700 of 1,000 (70%)</td></tr>
+<tr><td>Rural stores</td><td>300 of 1,000 (30%)</td><td>20 of 100 (20%)</td></tr>
+<tr><td><strong>All stores</strong></td><td><strong>380 of 1,100 (35%)</strong></td><td><strong>720 of 1,100 (65%)</strong></td></tr>
+</table>
+<p>In city stores, members come back more. In rural stores, members come back more. But add them up and
+members come back <em>less</em>. How? Most members shop at rural stores, where everyone comes back less
+often. The overall number is really comparing rural shoppers to city shoppers, not members to
+non-members. This is called <strong>Simpson's paradox</strong>. It's rare, but when it happens, the
+average points you the wrong way.</p></div>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Segmenting</span>
+<p>Splitting data into meaningful groups and comparing them. An average across groups can hide groups
+moving in opposite directions, and in rare cases (Simpson's paradox) it can reverse the true pattern.
+Segment before you conclude.</p></div>
+
+<h2 id="tryit"><span class="num">7</span>Try it: which interaction?</h2>
+<div class="tryit" id="quiz">
+<div class="tryit-head">Try it &middot; Pick the interaction</div>
+<p class="tryit-intro">Each request comes from someone using a dashboard. What would you give them?</p>
+<div id="quizbox"></div>
+<p class="tryit-note">Sometimes the best answer is no interaction at all.</p>
+<noscript><p class="tryit-intro">This quiz needs JavaScript. Sections 2 and 4 cover the same ideas.</p></noscript>
+</div>
+<script>
+(function(){
+  var Q=[
+    ["Each of 12 sales reps wants to see only their own customers.","Filter",["Filter","Highlight","Tooltip"],"Each reader needs a different slice, and the rest is noise to them. That's a filter."],
+    ["A manager wants to see how her store compares to all the others, not just her store alone.","Highlight",["Filter","Highlight","Tooltip"],"The comparison is the point, so keep everything visible and make her store stand out."],
+    ["Some readers want the exact sales number and last year's number for each month on a line chart.","Tooltip",["Filter","Highlight","Tooltip"],"Details only some people need: put them on demand, so the line stays clean for everyone else."],
+    ["The CFO will see this once, on a projector, in Friday's budget meeting.","No interaction",["Filter","Tooltip","No interaction"],"Nobody will click anything on a projector. Build one clear view that answers the question."],
+    ["Your key finding only appears after someone picks 'Southeast' in a dropdown.","No interaction",["Add a tooltip","Add a second filter","No interaction"],"Your point can't depend on a click. Show the Southeast finding in the default view, then let people explore."],
+    ["Readers want to click a region on one chart and have the other two charts show only that region.","Dashboard action",["Dashboard action","Tooltip","No interaction"],"A click on one chart that changes the others is a dashboard action. Readers can't see it, so tell them they can click."]
+  ];
+  var box=document.getElementById('quizbox'); if(!box) return;
+  var right=0, done=0;
+  var score=document.createElement('p'); score.className='score';
+  Q.forEach(function(q){
+    var d=document.createElement('div'); d.className='q';
+    var p=document.createElement('p'); p.textContent=q[0]; d.appendChild(p);
+    var o=document.createElement('div'); o.className='opts'; d.appendChild(o);
+    var fb=document.createElement('div'); fb.className='fb'; fb.setAttribute('aria-live','polite');
+    q[2].forEach(function(opt){
+      var b=document.createElement('button'); b.type='button'; b.textContent=opt;
+      b.addEventListener('click',function(){
+        if(d.dataset.done) return; d.dataset.done='1'; done++;
+        var ok=opt===q[1]; if(ok) right++;
+        b.className=ok?'right':'wrong';
+        [].forEach.call(o.children,function(x){ if(x.textContent===q[1]) x.className='right'; x.disabled=true; });
+        fb.textContent=(ok?'Yes. ':'Not quite. ')+q[3];
+        score.textContent=done===Q.length?('You got '+right+' of '+Q.length+'.'):'';
+      });
+      o.appendChild(b);
+    });
+    d.appendChild(fb); box.appendChild(d);
+  });
+  box.appendChild(score);
+})();
+</script>
+
+<h2 id="ai"><span class="num">8</span>Using AI well: a first-time user test</h2>
+<p>You know your dashboard too well to see it fresh. You know what every control does because you built
+it. A first-time reader doesn't. The best test is to watch a real person use it without helping them.
+AI can give you a quick first round before you bother a person.</p>
+<p>Take a screenshot of your dashboard's default view and upload it to Claude with this:</p>
+<div class="prompt">This is a dashboard for [who], to help them decide [what]. Pretend you're that person, seeing it for the first time, with two minutes before a meeting. Tell me, in order: what you look at first, what you think the main point is, what you'd click and why, and anything that confuses you. Don't suggest fixes yet. Just tell me what you experience.</div>
+<p>Compare its answer to what you intended. If it names a different main point than yours, your default
+view isn't doing its job. If it wouldn't click your filter, maybe nobody will.</p>
+<p>Then do the same test with a real person: a teammate, a roommate, anyone who hasn't seen it. Say
+nothing while they look. Write down where they get stuck.</p>
+<ul>
+<li><strong>AI reads a screenshot, not a live dashboard.</strong> It can't click, so it can't find a
+filter that breaks or a tooltip that says "SUM(Sales)." You have to test those yourself.</li>
+<li><strong>AI is polite.</strong> A real busy reader would give up faster than AI pretends to. Treat
+anything it calls "slightly unclear" as a real problem.</li>
+</ul>
+<div class="callout callout-ai"><strong>Using AI well &middot; Week 4</strong>
+<p>This week's AI skill: <strong>simulating a first-time user</strong>. Use AI for a fast first test,
+then test with a real person, and trust the person more. In the case competition, your team decides how
+to use AI. Keep one shared AI decision log. See the <a href="primer.html">student AI primer</a> for more.</p></div>
+
+<div class="takeaways"><span class="obj-tag">Key takeaways</span>
+<ul>
+<li>Add interaction when many readers need different slices of the same data. Skip it for one reader with one question.</li>
+<li>Overview first, then filter, then details on demand.</li>
+<li>Filters show less. Highlights show what's connected. Tooltips add detail for people who ask.</li>
+<li>The default view must tell the story without a single click. Your point can never depend on a click.</li>
+<li>Label controls in plain words, tell people what to click, and make titles change with filters.</li>
+<li>An average can hide groups moving in opposite directions. Segment before you conclude.</li>
+</ul></div>
+
+<h2 id="vocab"><span class="num">9</span>Vocabulary</h2>
+<dl class="vocab">
+<div><dt>Interactive dashboard</dt><dd>A dashboard readers can change by filtering, selecting, or hovering.</dd></div>
+<div><dt>Filter</dt><dd>A control that removes data from the view so only the chosen part shows.</dd></div>
+<div><dt>Highlight</dt><dd>Making selected data stand out while keeping the rest visible but faded.</dd></div>
+<div><dt>Dashboard action</dt><dd>A click on one chart that filters or highlights the other charts on the dashboard.</dd></div>
+<div><dt>Tooltip</dt><dd>The box of details that appears when a reader hovers over a mark.</dd></div>
+<div><dt>Default view</dt><dd>What the dashboard shows before anyone clicks anything.</dd></div>
+<div><dt>Details on demand</dt><dd>Extra information shown only when a reader asks for it, usually by hovering or clicking.</dd></div>
+<div><dt>Dynamic title</dt><dd>A title that changes to match the current filter selection.</dd></div>
+<div><dt>Segmenting</dt><dd>Splitting data into groups and comparing them, rather than looking only at the total.</dd></div>
+<div><dt>Simpson's paradox</dt><dd>When a pattern that holds within every group reverses once the groups are combined.</dd></div>
+</dl>
+
+<h2 id="discussion"><span class="num">10</span>Discussion questions</h2>
+<ol class="dq">
+<li>Think of an app or website with filters you use often, like shopping or streaming. Which filters do you actually use? Which do you ignore? Why?</li>
+<li>Why might an analyst add five filters to a dashboard that only needed one? Who are they really designing for?</li>
+<li>A dashboard opens on "All regions." Who does that default serve, and who does it fail?</li>
+<li>Find a news story that reports one overall number, like average rent or a national test score. What groups might be moving differently underneath it?</li>
+<li>When would a tooltip be the wrong place for an important number?</li>
+</ol>
+
+<h2 id="practice"><span class="num">11</span>Skill practice: make Superstore interactive</h2>
+<p>Do this before Wednesday, on Monday if there's time after the case kickoff. Your team will need
+these clicks for the case. Start from the Superstore dashboard you built in Lab 3, or build three quick
+sheets: <em>Sales by Region</em> (bar), <em>Sales over Time</em> (line by month), and <em>Profit by
+Sub-Category</em> (sorted bar). Put them on one dashboard.</p>
+<table class="sumtable">
+<tr><th>Skill</th><th>Steps in Tableau</th></tr>
+<tr><td><strong>A filter for everything</strong></td><td>On the dashboard, click the line chart, then the small arrow at its top right. Choose <em>Filters</em>, then <em>Category</em>. A filter card appears. Click its arrow, choose <em>Apply to Worksheets</em>, then <em>All Using This Data Source</em>. Click the arrow again and change it to <em>Single Value (dropdown)</em>.</td></tr>
+<tr><td><strong>Plain-language label</strong></td><td>Click the filter card's arrow, choose <em>Edit Title</em>, and type "Pick a category."</td></tr>
+<tr><td><strong>Click to filter</strong></td><td>Click the region bar chart on the dashboard, then the funnel icon (<em>Use as Filter</em>) at its top right. Click a region and watch the other charts change. Click it again to clear.</td></tr>
+<tr><td><strong>A tooltip that talks</strong></td><td>Go to the <em>Profit by Sub-Category</em> sheet. On the Marks card, click <em>Tooltip</em>. Delete what's there and write a sentence, using <em>Insert</em> to add fields: "&lt;Sub-Category&gt; made &lt;SUM(Profit)&gt; in profit."</td></tr>
+<tr><td><strong>A title that keeps up</strong></td><td>Back on the dashboard, double-click the line chart's title. Type "Sales over time: " and use <em>Insert</em> to add &lt;Category&gt;. Change the dropdown and check that the title changes too.</td></tr>
+<tr><td><strong>Say what to click</strong></td><td>Drag a <em>Text</em> object to the top and write one line telling readers what they can click.</td></tr>
+</table>
+<p>Then try every option in your dropdown. Does any view look empty or confusing? Fix it or remove it.</p>
+
+<h2 id="case"><span class="num">12</span>Case competition 1: Harbor Lane Coffee</h2>
+<p><strong>This week there's no lab.</strong> Monday: lecture, then your team gets the case. Wednesday:
+finish, then every team presents. The case is this week's assignment. Teams of about five, mixing EV and
+ER students, so nobody has seen this data before.</p>
+
+<h3 id="case-brief">The case</h3>
+<p>Harbor Lane Coffee runs six stores: two downtown, two near a university campus, and two in the
+suburbs. In March 2024 it launched a mobile ordering app. The owner, Theo Marsh, sees app sales climbing
+almost every month, and he's ready to spend real money on a big app marketing push.</p>
+<p><strong>Theo's question:</strong> "Is the app growing the business, or just moving our sales around?
+Should I spend more on it?"</p>
+<p><strong>Data:</strong> <a href="data/harbor-lane-coffee.csv">harbor-lane-coffee.csv</a>. Weekly orders
+and sales by store and channel (in-store or app), 2023 to 2025. One row per store, per channel, per week.
+Harbor Lane and its data are made up for this course.</p>
+<p><strong>Your deliverable:</strong> an interactive dashboard Theo could keep using after your pitch,
+with a default view that answers his question on its own, plus a five-minute presentation.</p>
+
+<h3 id="case-think">Things to think about</h3>
+<ul>
+<li><strong>Seasons.</strong> Coffee sales move with the weather and the school calendar. Compare like
+with like.</li>
+<li><strong>Before and after.</strong> What was the trend before the app launched? Is the trend after it
+any different?</li>
+<li><strong>Not all stores are the same.</strong> Look at store types separately before you add them up.
+Section 6 explains why.</li>
+<li><strong>Who else will use this?</strong> Theo has a manager at each store. What would they want to
+filter by?</li>
+</ul>
+
+<h3 id="case-run">How the two days run</h3>
+<table class="sumtable">
+<tr><th>When</th><th>Time</th><th>What happens</th></tr>
+<tr><td>Monday</td><td>About 35 min, after the lecture</td><td>Meet your team. Read the case. Open the data and explore. Agree on who does what. Split the exploring if you like: one person per store type.</td></tr>
+<tr><td>Between classes</td><td>As your team decides</td><td>Find your aha. Storyboard it (Chapter 3). Start building.</td></tr>
+<tr><td>Wednesday</td><td>70 min</td><td>Finish the dashboard, test it on someone from another team, rehearse once.</td></tr>
+<tr><td>Wednesday</td><td>40 min</td><td>Five minutes per team, then quick judging and a class vote.</td></tr>
+</table>
+
+<h3 id="case-judging">How you're judged</h3>
+<table class="sumtable">
+<tr><th>Criterion</th><th>What strong looks like</th></tr>
+<tr><td><strong>The insight</strong></td><td>Tells real growth apart from sales moving between channels, and shows where each is happening</td></tr>
+<tr><td><strong>Viz for the job</strong></td><td>Before and after, and the seasons, compared fairly. The default view answers Theo's question without a click.</td></tr>
+<tr><td><strong>Interaction</strong></td><td>One or two controls that a store manager would actually use, labeled in plain words, with tooltips that talk</td></tr>
+<tr><td><strong>Story</strong></td><td>Plot, twist, and ending, in five minutes</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>A clear answer to Theo's spending question, including what it costs him if you're wrong</td></tr>
+<tr><td><strong>Delivery</strong></td><td>Clear, confident, on time, and every teammate has a role</td></tr>
+</table>
+
+<div class="callout"><strong>What to submit in Canvas (one per team, except the last item)</strong>
+<ol>
+<li>Your team's Tableau Public link</li>
+<li>Your slides, if you used any</li>
+<li>Your team's AI decision log: what you asked, what you kept, what you rejected, and why</li>
+<li>Each teammate: one resume bullet for this project, and two sentences on what you contributed</li>
+</ol>
+<p><strong>Due:</strong> Wednesday of Week 4, before presentations start.</p></div>
+
+<details class="srcbox">
+<summary><h3 id="sources">Sources and further reading</h3></summary>
+<ul>
+<li>Ben Shneiderman, "The Eyes Have It: A Task by Data Type Taxonomy for Information Visualizations," <em>Proceedings of the IEEE Symposium on Visual Languages</em> (1996), source of "overview first, zoom and filter, then details on demand."</li>
+<li>Cole Nussbaumer Knaflic, <em>Storytelling with Data: A Data Visualization Guide for Business Professionals</em> (Wiley, 2015), on explanatory vs. exploratory work and designing for your audience.</li>
+<li>Joshua N. Milligan, <em>Learning Tableau 2025</em> (Packt, 2025), chapter 8, on dashboard actions, filters, and tooltips in Tableau.</li>
+<li>On Simpson's paradox, a classic real example: P. J. Bickel, E. A. Hammel, and J. W. O'Connell, "Sex Bias in Graduate Admissions: Data from Berkeley," <em>Science</em> 187 (1975).</li>
+<li>NorthStar Retail and Harbor Lane Coffee are fictional, and their data is made up for teaching.</li>
+</ul>
+</details>
+
+<nav class="pn" aria-label="Chapters"><a href="chapter3-building-dashboards-that-tell-a-story.html"><span class="pn-k">&larr; Chapter 3</span><span class="pn-t">Building Dashboards That Tell a Story</span></a><a class="pn-next" href="#" aria-disabled="true"><span class="pn-k">Chapter 5 &rarr;</span><span class="pn-t">Seeing Change Over Time (coming soon)</span></a></nav>
+
+</main>
+<a href="#toc" class="tocbtn" id="tocbtn" hidden>Contents &uarr;</a>
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>
+</body></html>

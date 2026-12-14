@@ -409,6 +409,83 @@ def ch3_layout():
     save(fig, "ch3-layout.png")
 
 
+# ---------------------------------------------------------------- Chapter 4
+NS_REGIONS = {
+    "Northwest": [14, 15, 17, 19, 22, 26], "Southeast": [22, 20, 18, 15, 13, 11],
+    "Midwest": [18, 18, 19, 18, 18, 19], "Northeast": [18, 19, 18, 18, 19, 18],
+}
+NS_MON6 = ["Month 1", "2", "3", "4", "5", "6"]
+
+
+def ch4_segments():
+    import numpy as np
+    fig, axs = plt.subplots(1, 2, figsize=(11, 4.2), sharey=True)
+    avg = np.mean(list(NS_REGIONS.values()), axis=0)
+    ax = axs[0]
+    ax.plot(range(6), avg, color=INK, linewidth=3)
+    ax.text(5.15, avg[-1], f"All stores\n{avg[-1]:.0f}%", fontsize=10, va="center", color=INK)
+    ax.set_title("Chain average: nothing to see here", fontsize=12, fontweight="bold", color=INK)
+    ax = axs[1]
+    for r, v in NS_REGIONS.items():
+        col = ACCENT if r == "Northwest" else ("#c0392b" if r == "Southeast" else LIGHT)
+        ax.plot(range(6), v, color=col, linewidth=3 if col != LIGHT else 2)
+        if col != LIGHT:
+            ax.text(5.15, v[-1], f"{r}\n{v[-1]}%", fontsize=10, va="center", color=col,
+                    fontweight="bold")
+    ax.text(5.15, 18.5, "Midwest,\nNortheast", fontsize=9, va="center", color=GRAY)
+    ax.set_title("By region: two big moves that cancel out", fontsize=12, fontweight="bold", color=INK)
+    for ax in axs:
+        ax.set_xticks(range(6))
+        ax.set_xticklabels(NS_MON6)
+        ax.set_xlim(-0.2, 6.3)
+        ax.set_ylim(0, 30)
+    axs[0].set_ylabel("Shoppers who signed up for the app (%)", fontsize=9.5)
+    fig.text(0.125, -0.04, "NorthStar Retail, first six months after the chain-wide app launch. Fictional data.", fontsize=8.5,
+             color=MUTED)
+    fig.subplots_adjust(wspace=0.35)
+    save(fig, "ch4-segments.png")
+
+
+def ch4_interactive():
+    fig = plt.figure(figsize=(11, 6.4))
+    fig.text(0.06, 0.95, "Northwest: app sign-ups nearly doubled in six months", fontsize=15,
+             fontweight="bold", color=INK)
+    fig.text(0.06, 0.915, "Share of shoppers who signed up, by store, in the sixth month after launch  |  Fictional data",
+             fontsize=9, color=MUTED)
+    # the dropdown
+    ax = fig.add_axes([0.06, 0.80, 0.25, 0.07])
+    ax.axis("off")
+    ax.add_patch(plt.Rectangle((0, 0), 1, 1, transform=ax.transAxes, facecolor="white",
+                               edgecolor="#888888"))
+    ax.text(0.05, 0.5, "Pick your region:  Northwest", transform=ax.transAxes, va="center", fontsize=10.5)
+    ax.text(0.93, 0.5, "\u25be", transform=ax.transAxes, va="center", fontsize=12)
+    # bar chart
+    ax = fig.add_axes([0.2, 0.08, 0.5, 0.66])
+    stores = ["Portland Pearl", "Seattle Ballard", "Tacoma Mall", "Spokane North", "Bellevue",
+              "Eugene", "Boise", "Salem"][::-1]
+    vals = [31, 29, 27, 26, 25, 24, 22, 21][::-1]
+    cols = [ACCENT if s == "Portland Pearl" else LIGHT for s in stores]
+    ax.barh(stores, vals, color=cols)
+    for i, v in enumerate(vals):
+        ax.text(v + 0.4, i, f"{v}%", va="center", fontsize=9, color=MUTED)
+    ax.set_xlim(0, 36)
+    ax.set_xlabel("Shoppers who signed up (%)", fontsize=9)
+    ax.tick_params(labelsize=9.5)
+    # tooltip
+    ax2 = fig.add_axes([0.58, 0.62, 0.36, 0.2])
+    ax2.axis("off")
+    ax2.add_patch(plt.Rectangle((0, 0), 1, 1, transform=ax2.transAxes, facecolor="white",
+                                edgecolor="#555555", linewidth=1))
+    ax2.text(0.05, 0.75, "Portland Pearl", transform=ax2.transAxes, fontsize=11, fontweight="bold")
+    ax2.text(0.05, 0.38, "31% of shoppers signed up in month 6,\nup from 15% in month 1. 1st of 8 in Northwest.",
+             transform=ax2.transAxes, fontsize=9.5, color=INK, va="center")
+    # callouts
+    for x, y, t in [(0.33, 0.835, "1  Filter: everyone starts\n   with their own region"),
+                    (0.73, 0.55, "2  Tooltip: details only for\n   the people who ask")]:
+        fig.text(x, y, t, fontsize=9.5, color="#d35400", va="center", fontweight="bold")
+    save(fig, "ch4-interactive.png")
+
+
 if __name__ == "__main__":
     os.makedirs(IMG, exist_ok=True)
     ch1_northstar()
@@ -422,4 +499,6 @@ if __name__ == "__main__":
     ch3_mountain()
     ch3_context()
     ch3_layout()
+    ch4_segments()
+    ch4_interactive()
     print("figures written to", IMG)
