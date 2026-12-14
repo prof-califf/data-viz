@@ -30,6 +30,7 @@ COURSE = [
     ("about.html", "Start here", "About this book"),
     ("first-day.html", "Week 1 &middot; Wed Jan 6", "First day: self-guided"),
     ("schedule.html", "Winter 2027", "Schedule"),
+    ("project.html", "Weeks 2 to 10", "The Client Project (team)"),
     ("speaking.html", "Every week", "Talking data: standups and spotlights"),
 ]
 
@@ -49,6 +50,7 @@ PAGES = [
     ("index.html", BOOK, "home"),
     ("about.html", "About this book", "page"),
     ("schedule.html", "Schedule", "page"),
+    ("project.html", "The Client Project", "page"),
     ("first-day.html", "First day", "page"),
     ("speaking.html", "Talking data", "page"),
     ("primer.html", "Student AI primer", "page"),
