@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Building Dashboards That Tell a Story | Data Viz &amp; Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: standups and spotlights</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
+      <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
+      <a class="current" href="chapter3-building-dashboards-that-tell-a-story.html"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 4 &middot; Week 4</span>Designing Interactive Dashboards (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 5 &middot; Week 5</span>Seeing Change Over Time (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 6 &middot; Week 7</span>Showing How Parts Make Up the Whole (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 7 &middot; Week 8</span>Cut the Noise, Then Direct Attention (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 8 &middot; Week 9</span>AI and the Data Storyteller (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
+      <a class="soon" href="#"><span class="lbl">Week 2 on</span>AI Client: meet your boss (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="chapwrap" id="main">
+<header class="chaphead">
+<p class="eyebrow">Chapter 3 &middot; Week 3</p>
+<h1>Building Dashboards That Tell a Story</h1>
+<p class="anchor">Running example: <strong>NorthStar Retail</strong>, three months after the loyalty app pilot</p>
+<div class="concepts"><span class="clabel">Key concepts</span><span>Data dump vs. data story</span><span>Plot, twist, ending</span><span>Storyboarding</span><span>Layout and reading order</span><span>Compared to what?</span><span>Percent vs. percentage points</span></div>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#dump"><span class="tnum">1.</span> Twelve charts and no answer</a>
+<a href="#story"><span class="tnum">2.</span> What makes a dashboard a story</a>
+<a href="#shape"><span class="tnum">3.</span> Plot, twist, ending</a>
+<a href="#storyboard"><span class="tnum">4.</span> Storyboard before you build</a>
+<a href="#layout"><span class="tnum">5.</span> Layout: put the point where eyes land</a>
+<a href="#compare"><span class="tnum">6.</span> Compared to what?</a>
+<a href="#tryit"><span class="tnum">7.</span> Try it: plot, twist, or ending?</a>
+<a href="#ai"><span class="tnum">8.</span> Using AI well: a critic for your storyboard</a>
+<a href="#vocab"><span class="tnum">9.</span> Vocabulary</a>
+<a href="#discussion"><span class="tnum">10.</span> Discussion questions</a>
+<a href="#lab"><span class="tnum">11.</span> Lab 3: your first story dashboard</a>
+</div>
+<p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
+
+<p class="lede">One good chart answers one question. A dashboard puts several charts on one screen, and
+that's where most analysts get into trouble. More charts feel like more help. Usually they're more work
+for the reader. This chapter is about building a dashboard that leads someone to an answer.</p>
+
+<div class="objectives"><span class="obj-tag">Learning objectives</span>
+<p>By the end of this chapter you should be able to:</p>
+<ol>
+<li>Tell a data dump from a data story, and explain why the difference matters to a busy reader.</li>
+<li>Plan a story with three parts: plot, twist, and ending.</li>
+<li>Storyboard a dashboard on paper before you open Tableau.</li>
+<li>Lay out a dashboard so the most important thing sits where people look first.</li>
+<li>Give every key number something to be compared to, and tell percent change from percentage points.</li>
+<li>Use AI to find the gaps in your storyboard, then decide which critiques to act on.</li>
+</ol>
+</div>
+
+<h2 id="dump"><span class="num">1</span>Twelve charts and no answer</h2>
+<p>In Chapter 2 you told Sarah Chen that NorthStar couldn't tell whether the loyalty app worked. The
+pilot stores were big-city stores, the data covered the holidays, and there was no "before." She agreed,
+and asked a new analyst on her team to look again.</p>
+<p>A week later the analyst sent this:</p>
+<figure class="wide">
+<img src="img/ch3-dump.png" alt="A dashboard titled NorthStar Loyalty App Dashboard with twelve small charts in a grid: bar charts of sales by store and app opens, line charts of sign-ups and returns, four pie charts, and horizontal bars of basket size, members by age, and ratings. Every chart uses many bright colors, none has axis titles, and nothing says what any of it means.">
+<figcaption>Every number NorthStar had, on one screen. Which chart answers Sarah's question?</figcaption>
+</figure>
+<p>Nothing on it is wrong. Every chart shows real data. But Sarah asked one question: did the app grow
+sales enough to roll it out to every store? This dashboard makes her answer it herself. She has to pick
+which of twelve charts matter, figure out how to read each one, and do the comparison in her head. Most
+executives won't. They'll glance, say "looks busy," and decide on gut feel. Remember Maya's dashboard in
+Chapter 1, the one nobody opened twice. This is how that happens.</p>
+<p>Here's what the analyst could have sent instead:</p>
+<figure class="wide">
+<img src="img/ch3-story.png" alt="A dashboard titled Did the loyalty app grow sales? A little, and only where staff signed people up. Three number tiles: pilot stores up 6.1 percent over last year, similar stores without the app up 4.8 percent, and a gap of 1.3 percentage points. A line chart shows both groups growing about 4.5 percent a year until the app launched in October, then the pilot stores rising to about 6 percent. A bar chart of the 12 pilot stores shows four stores, highlighted in blue as having sign-up staff, with about 4 points of extra growth while the rest are near zero. A box at the bottom recommends not rolling out to all 98 stores yet, and instead testing sign-up staff in 20 randomly chosen stores.">
+<figcaption>Same question, three charts, one answer. NorthStar's data is fictional.</figcaption>
+</figure>
+<p>This one uses fewer charts and gets more done. The title answers the question. The three numbers
+give the result and what to compare it to. The line chart shows the "before" that was missing last time.
+The bar chart shows where the gain came from. The box at the bottom says what to do next. Sarah could
+read it in under a minute and walk into her meeting with a decision.</p>
+
+<h2 id="story"><span class="num">2</span>What makes a dashboard a story</h2>
+<p>In Chapter 1 you learned the difference between <strong>exploring</strong> (looking around to find
+something) and <strong>explaining</strong> (showing someone what you found). Dashboards come in the same
+two kinds:</p>
+<table class="sumtable">
+<tr><th></th><th>Monitoring dashboard</th><th>Story dashboard</th></tr>
+<tr><td><strong>Job</strong></td><td>Lets people check on things regularly</td><td>Answers one question, once, for one audience</td></tr>
+<tr><td><strong>Example</strong></td><td>A daily sales screen a store manager opens every morning</td><td>"Should we roll out the app?" for Sarah's Friday meeting</td></tr>
+<tr><td><strong>Title</strong></td><td>What it tracks: "Daily store sales"</td><td>The answer: "A little, and only where staff signed people up"</td></tr>
+<tr><td><strong>Ends with</strong></td><td>Nothing in particular. The reader decides what to look at.</td><td>A recommendation or next step</td></tr>
+</table>
+<p>Both are useful. The mistake is building a monitoring dashboard when someone asked a question. The
+twelve-chart version above is a monitoring dashboard sent to a person who needed a story. In this course,
+unless your client says otherwise, you're building story dashboards.</p>
+<p>Brent Dykes, who writes about data storytelling, describes a data story as three things working
+together: <strong>data</strong>, <strong>narrative</strong>, and <strong>visuals</strong>. Data alone is a
+spreadsheet. Data plus visuals is a chart, which can still leave the reader asking "so what?" Add a
+narrative, the words and order that carry the reader from question to answer, and you have something
+that can change a decision.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Data dump vs. data story</span>
+<p>A <strong>data dump</strong> shows everything you have and leaves the reader to find the point. A
+<strong>data story</strong> picks the few pieces that answer the question, puts them in an order, and says
+what they mean. The test: could your audience say your point back to you after one look?</p></div>
+
+<h2 id="shape"><span class="num">3</span>Plot, twist, ending</h2>
+<p>Stories have a shape. You've known this since childhood: something is normal, then something goes
+wrong or surprises you, then it gets resolved. Cole Nussbaumer Knaflic's team calls the simplest data
+version a <strong>story mountain</strong>, with three parts:</p>
+<ul>
+<li><strong>Plot:</strong> the context. What your audience needs to know to care. Usually the question
+and why it matters.</li>
+<li><strong>Twist:</strong> the tension. The surprise, the complication, the thing that doesn't match
+what people expected.</li>
+<li><strong>Ending:</strong> what to do about it. The action that resolves the tension.</li>
+</ul>
+<figure>
+<img src="img/ch3-story-mountain.png" alt="A curve that starts low, rises to a peak, and falls again, labeled Tension on the vertical axis and Time through the story on the horizontal. Three points are marked. Plot, at the low start: Sarah wants to know if the app should go to every store. Twist, at the peak: similar stores grew almost as fast, and the lift came from 4 stores. Ending, on the way down: test sign-up staff in 20 random stores before rollout.">
+<figcaption>The NorthStar story as a story mountain. Tension builds to the twist, then the ending
+resolves it.</figcaption>
+</figure>
+<p>The twist is the part beginners leave out. Without it, you have a report: "Sales went up 6%. The end."
+That's true and forgettable. The twist is what makes people lean in: "Sales went up 6%. But stores
+without the app went up almost 5%. And most of the gain came from just four stores." Now Sarah wants to
+know why those four, and what to do. That's your ending.</p>
+<p>Where does tension come from? Ask what's at stake for your audience. For Sarah, rolling the app out to
+98 stores costs real money. If the app doesn't work, that money is wasted. If it only works with sign-up
+staff, rolling it out without them wastes it too. The tension was already there in her decision. Your
+job is to find it and put it in front of her.</p>
+<div class="callout"><strong>Other story shapes</strong>
+<p>Plot, twist, ending is the simplest shape, not the only one. Dykes uses a longer arc that builds
+through several "rising insights" to one "aha moment." Knaflic's books use the classic narrative arc
+from fiction, with rising action, a climax, and falling action. They all share the same core: context,
+tension, resolution. Start with the simple one. You can add steps when a story needs them.</p></div>
+
+<h2 id="storyboard"><span class="num">4</span>Storyboard before you build</h2>
+<p>The biggest time-waster in dashboard work is building charts before you know your story. You make
+fifteen charts, fall in love with six of them, and then try to cram all six onto one screen.</p>
+<p>The fix is low-tech. Before you open Tableau, grab some sticky notes or a blank page and
+<strong>storyboard</strong>: write one idea per note, then arrange the notes into plot, twist, and
+ending. Knaflic calls storyboarding her favorite planning tool, because paper is cheap to throw away and
+Tableau work is not.</p>
+<p>Here's what the NorthStar storyboard might have looked like:</p>
+<table class="sumtable">
+<tr><th>Part</th><th>Sticky note</th><th>What will show it</th></tr>
+<tr><td><strong>Plot</strong></td><td>Sarah needs to decide whether the app goes to all 98 stores</td><td>The title, phrased as her question</td></tr>
+<tr><td><strong>Plot</strong></td><td>Pilot stores grew 6.1% over last year</td><td>Number tile</td></tr>
+<tr><td><strong>Twist</strong></td><td>Similar stores without the app grew 4.8%, so the app adds about 1.3 points</td><td>Two more number tiles, plus a line chart showing the groups split at launch</td></tr>
+<tr><td><strong>Twist</strong></td><td>Four stores with sign-up staff produced nearly all of it</td><td>Sorted bar chart, those four highlighted</td></tr>
+<tr><td><strong>Ending</strong></td><td>Test sign-up staff in 20 random stores before a full rollout</td><td>Text box at the bottom</td></tr>
+<tr><td><em>Cut</em></td><td>Members by age, push notification opens, coupon use</td><td>Interesting, but they don't answer Sarah's question</td></tr>
+</table>
+<p>Look at the last row. Storyboarding is as much about what you leave out as what you put in. Each
+cut chart might be worth its own story some other day. On this dashboard it's noise.</p>
+<p>A good check on your storyboard comes from Knaflic's work too: read only the notes, in order. If they
+tell the whole story without any charts, your storyboard works. If you need a chart to explain what a note
+means, rewrite the note.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Storyboard</span>
+<p>A plan for your story, made before you build anything: one idea per note, arranged into plot, twist,
+and ending, with each note matched to the chart or number that will show it. Anything that doesn't fit
+the story gets cut.</p></div>
+
+<h2 id="layout"><span class="num">5</span>Layout: put the point where eyes land</h2>
+<p>Once you know your story, you have to arrange it on a screen. People who read left to right tend to
+start at the top left of a page and scan across, then down and across again, in a rough Z. So the top
+left is your most valuable space. Don't spend it on a logo or a filter.</p>
+<figure>
+<img src="img/ch3-layout.png" alt="A wireframe of a dashboard with five numbered areas. 1: a full-width title across the top, your point in a sentence. 2: three key number tiles in a row. 3: a large main chart on the left, the evidence. 4: a smaller supporting chart on the right, the why. 5: a full-width box at the bottom, the so what, a recommendation or next step.">
+<figcaption>A layout that works for most story dashboards. Readers move top to bottom, left to right, in
+the order the story needs.</figcaption>
+</figure>
+<p>This layout is a starting point, not a rule. What matters is the reasoning behind it:</p>
+<ul>
+<li><strong>Answer first.</strong> In a story you tell out loud, you can build up to the twist. On a
+dashboard, many people will read only the top. So the title gives the answer, and everything below
+backs it up. Your plot, twist, and ending still run top to bottom; the title just gives away the
+ending early. Busy readers thank you for it.</li>
+<li><strong>Big numbers near the top.</strong> They're fast to read and they set up the charts.</li>
+<li><strong>One main chart, larger than the others.</strong> Size tells people what matters. If every
+chart is the same size, you've told them nothing.</li>
+<li><strong>Three or four views, not twelve.</strong> If you need more, you probably have two stories.
+Make two dashboards.</li>
+<li><strong>The "so what" in words.</strong> Don't make people guess what you want them to do. Write it.</li>
+</ul>
+<p>Every chart on a dashboard still needs everything from Chapter 2: a title, labeled axes with units,
+direct labels, and a source. On a dashboard, a good habit is to give each chart a title that says what it
+shows in plain words, like "4 stores did the work," so the reader knows why it's there. Chapter 7 will
+go further into writing titles that make your point.</p>
+<div class="callout callout-warn"><strong>Watch the white space</strong>
+<p>Tableau tries to fill every pixel. Charts get stretched, text gets cramped, and nothing has room to
+breathe. Leave some space between sections. Empty space isn't wasted. It shows where one idea ends and
+the next one starts.</p></div>
+
+<h2 id="compare"><span class="num">6</span>Compared to what?</h2>
+<p>Here's a number from NorthStar: <strong>$468K</strong>. Is that good?</p>
+<p>You can't tell. A number on its own means almost nothing. It only gains meaning when you compare it to
+something: last year, a target, a similar group, an industry average. Edward Tufte, one of the founders
+of this field, put the question in three words: "Compared to what?"</p>
+<figure>
+<img src="img/ch3-context.png" alt="Two number tiles. Before: 468 thousand dollars, average monthly sales for pilot stores, with nothing else. After: the same 468 thousand dollars, with plus 6.1 percent versus last year in blue, and a note that similar stores without the app grew 4.8 percent.">
+<figcaption>The same number, with and without something to compare it to.</figcaption>
+</figure>
+<p>Common comparisons, and what each one tells you:</p>
+<table class="sumtable">
+<tr><th>Compare to</th><th>It answers</th><th>Watch out for</th></tr>
+<tr><td>The same period last year</td><td>Are we growing?</td><td>One unusual year, like a pandemic or a strike</td></tr>
+<tr><td>The previous period (last month, last quarter)</td><td>Which way is it moving right now?</td><td>Seasons. December beats November in retail almost every year.</td></tr>
+<tr><td>A target or budget</td><td>Are we on plan?</td><td>Targets that were unrealistic to start with</td></tr>
+<tr><td>A similar group that didn't get the change</td><td>Did the change cause it?</td><td>Groups that weren't really similar (Chapter 1's "who got picked?")</td></tr>
+</table>
+<p>The NorthStar dashboard uses two of these. "Last year" tells Sarah the pilot stores grew. "Similar
+stores" tells her how much of that growth the app might deserve. You need both. Growth alone would have
+oversold the app by a lot.</p>
+
+<h3 id="points">Percent vs. percentage points</h3>
+<p>One more trap hides in those tiles. The pilot stores grew 6.1%. Similar stores grew 4.8%. How much
+better did the pilot stores do?</p>
+<p>It's tempting to say "1.3% better." That's wrong, and the mistake is common enough in news stories
+that it's worth getting right. The gap between two percentages is measured in <strong>percentage
+points</strong>: 6.1% minus 4.8% is <strong>1.3 percentage points</strong>.</p>
+<p>"Percent" describes a relative change. If you said the pilot stores grew 27% faster, you'd also be
+right, because 1.3 is about 27% of 4.8. Both are true. They sound very different. "1.3 points" sounds
+modest; "27% faster" sounds like a big win. An honest analyst picks the one that fits the decision and
+labels it clearly. For Sarah, who's deciding whether to spend money, the dollar gap per store is even
+better: about $6K a month.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Percent change vs. percentage points</span>
+<p><strong>Percent change</strong> compares a new value to an old one: (new minus old) divided by old.
+<strong>Percentage points</strong> are the simple difference between two percentages. If a rate goes
+from 4% to 6%, that's 2 percentage points, or a 50% increase. Say which one you mean.</p></div>
+<div class="stats">
+<div class="stat"><b>6.1%</b><span>pilot store growth vs. last year</span></div>
+<div class="stat"><b>4.8%</b><span>similar stores, no app</span></div>
+<div class="stat"><b>1.3 pts</b><span>the gap, in percentage points</span></div>
+</div>
+
+<h2 id="tryit"><span class="num">7</span>Try it: plot, twist, or ending?</h2>
+<div class="tryit" id="quiz">
+<div class="tryit-head">Try it &middot; Sort the story</div>
+<p class="tryit-intro">The head of a campus IT help desk asked why student complaints rose last year.
+An analyst storyboarded six notes. Where does each one belong?</p>
+<div id="quizbox"></div>
+<p class="tryit-note">This help desk and its numbers are made up.</p>
+<noscript><p class="tryit-intro">This quiz needs JavaScript. Section 3 explains the three parts.</p></noscript>
+</div>
+<script>
+(function(){
+  var Q=[
+    ["Complaints rose 18% last year, and the dean wants to know why before approving next year\'s budget.","Plot",["Plot","Twist","Ending"],"This is the context: the question and why it matters. It sets up the story."],
+    ["Most of the rise came from tickets that took more than three days to close.","Twist",["Plot","Twist","Ending"],"A surprise that narrows the problem. That's tension."],
+    ["Move two student workers to the first two weeks of each term, and track complaints for one term.","Ending",["Plot","Twist","Ending"],"An action that resolves the tension: the ending."],
+    ["The help desk handled about 9,000 tickets last year.","Plot",["Plot","Twist","Ending"],"Background the audience needs. Useful, but no surprise in it. If it doesn't help the story, it might even get cut."],
+    ["Slow tickets pile up in the first two weeks of each term, when staffing is lowest.","Twist",["Plot","Twist","Ending"],"It explains the why behind the first surprise. More tension, building toward the ending."],
+    ["If complaints fall, make it the standard schedule.","Ending",["Plot","Twist","Ending"],"A next step. Endings often include what to do after the first action."]
+  ];
+  var box=document.getElementById('quizbox'); if(!box) return;
+  var right=0, done=0;
+  var score=document.createElement('p'); score.className='score';
+  Q.forEach(function(q){
+    var d=document.createElement('div'); d.className='q';
+    var p=document.createElement('p'); p.textContent=q[0]; d.appendChild(p);
+    var o=document.createElement('div'); o.className='opts'; d.appendChild(o);
+    var fb=document.createElement('div'); fb.className='fb'; fb.setAttribute('aria-live','polite');
+    q[2].forEach(function(opt){
+      var b=document.createElement('button'); b.type='button'; b.textContent=opt;
+      b.addEventListener('click',function(){
+        if(d.dataset.done) return; d.dataset.done='1'; done++;
+        var ok=opt===q[1]; if(ok) right++;
+        b.className=ok?'right':'wrong';
+        [].forEach.call(o.children,function(x){ if(x.textContent===q[1]) x.className='right'; x.disabled=true; });
+        fb.textContent=(ok?'Yes. ':'Not quite. ')+q[3];
+        score.textContent=done===Q.length?('You sorted '+right+' of '+Q.length+'.'):'';
+      });
+      o.appendChild(b);
+    });
+    d.appendChild(fb); box.appendChild(d);
+  });
+  box.appendChild(score);
+})();
+</script>
+
+<h2 id="ai"><span class="num">8</span>Using AI well: a critic for your storyboard</h2>
+<p>Last week you used AI to list chart options. This week it gets a harder job: poking holes in your
+story. You'll do this <em>after</em> you storyboard, never before. If AI writes your storyboard, you'll
+end up telling its story, and it hasn't seen your data or met your client.</p>
+<p>Once your storyboard is done, paste it in and ask for criticism:</p>
+<div class="prompt">I'm building a dashboard for [who] to help them decide [what decision]. Here is my storyboard, in order: [paste your notes, marked plot, twist, ending]. Act as a skeptical version of my audience. Where is the story weak? What would you ask that I haven't answered? Is the twist actually surprising, or just a fact? Does the ending follow from the evidence?</div>
+<p>Then decide what to do with each critique. Some will be good. Some will be generic ("consider adding
+more context"). Some will be wrong because AI doesn't know your data. For each one you act on, change your
+storyboard. For each one you reject, write one line on why. Both go in your AI decision log.</p>
+<p>Two things to watch for:</p>
+<ul>
+<li><strong>AI likes to add.</strong> Ask it what's missing and it will find six more things to put on
+your dashboard. Every addition fights with your point. The question isn't "is this interesting?" It's
+"does Sarah need this to decide?"</li>
+<li><strong>AI may suggest a twist your data doesn't support.</strong> It can invent a plausible
+explanation in a confident tone. If it suggests a reason, check it in Tableau before it goes anywhere
+near your dashboard.</li>
+</ul>
+<div class="callout callout-ai"><strong>Using AI well &middot; Week 3</strong>
+<p>This week's AI skill: <strong>red-teaming your own story</strong>. Think first and storyboard on
+paper. Then have AI argue against you. Then decide, in writing, what you changed and what you didn't.
+See the <a href="primer.html">student AI primer</a> for more conversation starters.</p></div>
+
+<div class="takeaways"><span class="obj-tag">Key takeaways</span>
+<ul>
+<li>More charts is not more help. A story dashboard answers one question for one audience.</li>
+<li>Every data story needs a plot, a twist, and an ending. The twist is where the tension lives.</li>
+<li>Storyboard on paper first. Decide what to cut before you build it.</li>
+<li>Put the answer at the top left. Make the main chart the biggest. Write the "so what" in words.</li>
+<li>Never show a number alone. Ask "compared to what?" and show the comparison.</li>
+<li>The gap between two percentages is in percentage points. Say which one you mean.</li>
+<li>AI is a useful critic of a finished storyboard and a poor author of one.</li>
+</ul></div>
+
+<h2 id="vocab"><span class="num">9</span>Vocabulary</h2>
+<dl class="vocab">
+<div><dt>Dashboard</dt><dd>Several charts and numbers arranged on one screen to be read together.</dd></div>
+<div><dt>Monitoring dashboard</dt><dd>A dashboard people check regularly to keep track of things. No single point.</dd></div>
+<div><dt>Story dashboard</dt><dd>A dashboard built to answer one question for one audience, ending in a recommendation.</dd></div>
+<div><dt>Data dump</dt><dd>Showing all the data you have and leaving the reader to find the point.</dd></div>
+<div><dt>Story mountain</dt><dd>A three-part story shape: plot, twist, ending.</dd></div>
+<div><dt>Tension</dt><dd>What's at stake for the audience, and the surprise that makes them care.</dd></div>
+<div><dt>Storyboard</dt><dd>A plan for a story, one idea per note, arranged in order before building.</dd></div>
+<div><dt>Z pattern</dt><dd>The common way left-to-right readers scan a page: across the top, then down and across again.</dd></div>
+<div><dt>Baseline</dt><dd>The value you compare against: last year, a target, or a similar group.</dd></div>
+<div><dt>Percentage point</dt><dd>The unit for the simple difference between two percentages.</dd></div>
+</dl>
+
+<h2 id="discussion"><span class="num">10</span>Discussion questions</h2>
+<ol class="dq">
+<li>Think of a dashboard or report you've seen at a job, internship, or club. Was it a monitoring dashboard or a story? Did it work for the people who used it?</li>
+<li>Why might an analyst build a data dump even when they know better? What pressures push them toward it?</li>
+<li>The NorthStar dashboard gives away the answer in the title. When might you hold the answer back instead?</li>
+<li>Find a news story that reports a change in a percentage, like an interest rate or unemployment. Does it use percent or percentage points? Is it clear?</li>
+<li>Your storyboard has a strong twist, but your client's boss won't like it. Do you soften the twist? Why or why not?</li>
+</ol>
+
+<h2 id="lab"><span class="num">11</span>Lab 3: your first story dashboard</h2>
+<p><strong>No class Monday (Martin Luther King Jr. Day).</strong> This week everything happens on
+Wednesday, starting with your pod's <a href="speaking.html">story standup</a>. Present last week's chart
+in 90 seconds: your point first, your recommendation last.</p>
+
+<h3 id="superstore">Warm-up: a three-view dashboard on Superstore</h3>
+<p>Practice the clicks on Sample Superstore first. Your question: <em>Which region is falling behind on
+profit, and why?</em> Build each piece on its own sheet, then put them together.</p>
+<table class="sumtable">
+<tr><th>Piece</th><th>Steps in Tableau</th></tr>
+<tr><td><strong>Number tile</strong></td><td>New sheet. Drag <em>Profit Ratio</em> to Text. Make the font large. Name the sheet "Profit ratio."</td></tr>
+<tr><td><strong>Main chart</strong></td><td>New sheet. Drag <em>Region</em> to Rows and <em>Profit Ratio</em> to Columns. Sort descending. Name it "Profit ratio by region."</td></tr>
+<tr><td><strong>Supporting chart</strong></td><td>New sheet. Drag <em>Sub-Category</em> to Rows and <em>Profit</em> to Columns. Drag <em>Region</em> to Filters and keep only the weakest region from the main chart. Sort it. Name it for what it shows.</td></tr>
+<tr><td><strong>Dashboard</strong></td><td>Click the <em>New Dashboard</em> button at the bottom of the window. Under Size, choose <em>Automatic</em>. Drag the number tile to the top, the main chart below it on the left, and the supporting chart on the right. Leave <em>Tiled</em> selected so pieces snap into place.</td></tr>
+<tr><td><strong>Words</strong></td><td>Check <em>Show dashboard title</em> at the bottom of the left pane, then double-click the title and write your answer as a sentence. Drag a <em>Text</em> object to the bottom and write one sentence on what the company should look at next.</td></tr>
+<tr><td><strong>Clean up</strong></td><td>Remove any legends you don't need (select them, click the X). For each chart, click the small arrow at its top right and choose <em>Fit</em>, then <em>Entire View</em>.</td></tr>
+</table>
+<p>Finished early? Read your dashboard top to bottom. Does it tell a plot, twist, and ending? Fix the titles until it does.</p>
+
+<h3 id="track">Then: your track</h3>
+<ol class="deliver">
+<li><strong>Interview your AI Client.</strong> Your client has a new question this week, and it needs
+more than one chart. Use Who, What, Why, How, and What if. Ask what decision they're facing and what
+they'd compare your numbers to. Save the transcript.</li>
+<li><strong>Explore, no AI.</strong> Make rough exploring charts in Tableau until you find something
+surprising. That's your twist candidate.</li>
+<li><strong>Storyboard on paper.</strong> Five to seven notes, each marked plot, twist, or ending, each
+matched to a chart or number. List at least one thing you cut. Take a photo.</li>
+<li><strong>Red-team it.</strong> Use the prompt in section 8. Change your storyboard where the critique
+is right. Write down what you rejected and why.</li>
+<li><strong>Build and publish.</strong> Three or four views, laid out so the point sits at the top.
+Every key number has a comparison. Every chart has a title, labels, and a source. Publish to Tableau
+Public.</li>
+<li><strong>Write the client email.</strong> About 150 words: your answer first, the link, the one or
+two numbers that matter (with what they're compared to), and your recommendation.</li>
+</ol>
+
+<div class="callout"><strong>What to submit in Canvas</strong>
+<ol>
+<li>Your Tableau Public link</li>
+<li>Your client email</li>
+<li>Your AI Client transcript</li>
+<li>A photo of your storyboard</li>
+<li>Your <strong>AI decision log</strong>: 3 to 5 lines on what the AI critic said, what you changed, what you rejected, and why</li>
+<li>One resume bullet for this project</li>
+<li>Your standup log from Wednesday: your pod, the question you got, and one thing you'd do differently</li>
+</ol>
+<p><strong>Due:</strong> Sunday of Week 3 at 11:59 pm.</p></div>
+
+<div class="callout callout-warn"><strong>Data notes</strong>
+<ul>
+<li><strong>EV track:</strong> growth rates from tiny starting numbers look huge. A country that went from 100 EVs to 1,000 grew 900%, but it still sold 1,000 cars. Show the size next to the growth.</li>
+<li><strong>ER track:</strong> the data covers three full years. When you compare to "last year," compare the same months, not a partial year to a full one.</li>
+</ul></div>
+
+<details class="srcbox">
+<summary><h3 id="sources">Sources and further reading</h3></summary>
+<ul>
+<li>Cole Nussbaumer Knaflic, Mike Cisneros, and Alex Velez, <em>storytelling with data: before &amp; after</em> (Wiley, 2025), on the story mountain, storyboarding, tension, and how readers scan a page in a Z.</li>
+<li>Cole Nussbaumer Knaflic, <em>Storytelling with Data: A Data Visualization Guide for Business Professionals</em> (Wiley, 2015), on storyboarding and on checking that your headlines tell the story when read alone.</li>
+<li>Brent Dykes, <em>Effective Data Storytelling: How to Drive Change with Data, Narrative, and Visuals</em> (Wiley, 2019), on the three elements of a data story and the Data Storytelling Arc.</li>
+<li>Edward Tufte, <em>Envisioning Information</em> (Graphics Press, 1990), source of the question "Compared to what?"</li>
+<li>Joshua N. Milligan, <em>Learning Tableau 2025</em> (Packt, 2025), chapter 8, on building dashboards in Tableau.</li>
+<li>NorthStar Retail and its numbers are fictional, made up for teaching. So is the help desk in section 7.</li>
+</ul>
+</details>
+
+<nav class="pn" aria-label="Chapters"><a href="chapter2-choosing-the-right-visual.html"><span class="pn-k">&larr; Chapter 2</span><span class="pn-t">Choosing the Right Visual</span></a><a class="pn-next" href="#" aria-disabled="true"><span class="pn-k">Chapter 4 &rarr;</span><span class="pn-t">Designing Interactive Dashboards (coming soon)</span></a></nav>
+
+</main>
+<a href="#toc" class="tocbtn" id="tocbtn" hidden>Contents &uarr;</a>
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>
+</body></html>

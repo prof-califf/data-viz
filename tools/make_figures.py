@@ -248,6 +248,167 @@ def ch2_labels():
     save(fig, "ch2-labels.png")
 
 
+# ---------------------------------------------------------------- Chapter 3
+# NorthStar is fictional. These numbers are made up for teaching, and chosen so
+# the pilot's lift comes almost entirely from 4 stores with sign-up staff.
+NS_STORES = [f"Store {n}" for n in (4, 9, 11, 17, 22, 26, 31, 38, 40, 45, 52, 57)]
+NS_LIFT = [4.4, 0.6, 3.8, -0.4, 0.2, 4.1, -0.3, 0.5, 3.7, -0.2, 0.1, -0.5]  # pct pts vs comparison
+NS_STAFF = {"Store 4", "Store 11", "Store 26", "Store 40"}
+NS_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+NS_PILOT = [4.6, 4.3, 4.9, 4.5, 4.2, 4.8, 4.6, 4.4, 4.7, 5.8, 6.2, 6.3]   # YoY growth, %
+NS_COMP = [4.5, 4.4, 4.7, 4.6, 4.3, 4.6, 4.7, 4.5, 4.6, 4.7, 4.8, 4.9]
+
+
+def tile(ax, big, small, color=INK):
+    ax.axis("off")
+    ax.add_patch(plt.Rectangle((0, 0), 1, 1, transform=ax.transAxes, facecolor="#f6f7f8",
+                               edgecolor="none"))
+    ax.text(0.06, 0.58, big, transform=ax.transAxes, fontsize=22, fontweight="bold", color=color,
+            va="center")
+    ax.text(0.06, 0.22, small, transform=ax.transAxes, fontsize=9, color=MUTED, va="center")
+
+
+def ch3_dump():
+    import numpy as np
+    rng = np.random.default_rng(3)
+    fig = plt.figure(figsize=(12, 7))
+    fig.suptitle("NorthStar Loyalty App Dashboard", x=0.02, ha="left", fontsize=13, color=INK)
+    gs = fig.add_gridspec(3, 4, hspace=0.75, wspace=0.45)
+    titles = ["Sales by store", "Sign-ups by week", "Visits by day", "Basket size",
+              "App opens", "Sales by category", "Coupons used", "Members by age",
+              "Sales by region", "Returns", "Push opens", "Ratings"]
+    pal = ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#ff9da7"]
+    for i, t in enumerate(titles):
+        ax = fig.add_subplot(gs[i // 4, i % 4])
+        kind = i % 4
+        if kind == 0:
+            ax.bar(range(8), rng.integers(20, 60, 8), color=pal)
+        elif kind == 1:
+            for k in range(4):
+                ax.plot(rng.integers(5, 30, 10).cumsum(), color=pal[k], linewidth=1)
+        elif kind == 2:
+            ax.pie(rng.integers(5, 20, 7), colors=pal, textprops={"fontsize": 6})
+        else:
+            ax.barh(range(5), rng.integers(1, 9, 5), color=pal[:5])
+        ax.set_title(t, fontsize=8.5, color=MUTED)
+        ax.tick_params(labelsize=6)
+        ax.grid(True, color="#eeeeee")
+    save(fig, "ch3-dump.png")
+
+
+def ch3_story():
+    fig = plt.figure(figsize=(12, 7.6))
+    gs = fig.add_gridspec(3, 3, height_ratios=[0.55, 1.6, 0.42], hspace=0.55, wspace=0.32)
+    fig.text(0.125, 0.965, "Did the loyalty app grow sales? A little, and only where staff signed people up",
+             fontsize=15, fontweight="bold", color=INK)
+    fig.text(0.125, 0.935, "NorthStar Retail  |  12 pilot stores vs. 12 similar metro stores without the app, "
+             "Oct to Dec 2026 vs. same months 2025  |  Fictional data", fontsize=9, color=MUTED)
+    tile(fig.add_subplot(gs[0, 0]), "+6.1%", "Pilot stores, sales vs. last year", ACCENT)
+    tile(fig.add_subplot(gs[0, 1]), "+4.8%", "Similar stores without the app")
+    tile(fig.add_subplot(gs[0, 2]), "+1.3 pts", "The app's likely effect: the gap")
+
+    ax = fig.add_subplot(gs[1, :2])
+    x = range(12)
+    ax.plot(x, NS_COMP, color=GRAY, linewidth=2.2)
+    ax.plot(x, NS_PILOT, color=ACCENT, linewidth=3)
+    ax.axvline(8.5, color="#bbbbbb", linestyle=":", linewidth=1)
+    ax.text(8.6, 7.1, "App launches", fontsize=8.5, color=MUTED)
+    ax.text(11.2, NS_PILOT[-1], "Pilot", color=ACCENT, fontsize=10, fontweight="bold", va="center")
+    ax.text(11.2, NS_COMP[-1] - 0.15, "Similar\nstores", color=MUTED, fontsize=9.5, va="center")
+    ax.set_xticks(list(x))
+    ax.set_xticklabels(NS_MONTHS, fontsize=8.5)
+    ax.set_xlim(-0.3, 12.6)
+    ax.set_ylim(0, 7.5)
+    ax.set_ylabel("Sales growth vs. same month last year (%)", fontsize=9)
+    ax.set_title("The two groups grew alike until the app launched", fontsize=11, color=INK,
+                 fontweight="bold")
+
+    ax = fig.add_subplot(gs[1, 2])
+    order = sorted(zip(NS_LIFT, NS_STORES))
+    vals = [v for v, _ in order]
+    names = [n for _, n in order]
+    ax.barh(names, vals, color=[ACCENT if n in NS_STAFF else LIGHT for n in names])
+    ax.axvline(0, color="#888888", linewidth=0.8)
+    ax.tick_params(labelsize=8)
+    ax.set_xlabel("Extra growth vs. similar stores (pts)", fontsize=8.5)
+    ax.set_title("4 stores did the work", fontsize=11, color=INK, fontweight="bold")
+    ax.text(0.98, 0.02, "Blue: stores with\nsign-up staff", transform=ax.transAxes, ha="right",
+            fontsize=8, color=ACCENT)
+
+    ax = fig.add_subplot(gs[2, :])
+    ax.axis("off")
+    ax.add_patch(plt.Rectangle((0, 0), 1, 1, transform=ax.transAxes, facecolor="#eef3fa",
+                               edgecolor="none"))
+    ax.text(0.015, 0.5, "Recommendation: don't roll out to all 98 stores yet. Next quarter, put sign-up staff in 20\n"
+            "randomly chosen stores and compare them to 20 that don't get them.",
+            transform=ax.transAxes, fontsize=10.5, color=INK, va="center")
+    save(fig, "ch3-story.png")
+
+
+def ch3_mountain():
+    import numpy as np
+    fig, ax = plt.subplots(figsize=(10, 4.4))
+    x = np.linspace(0, 10, 300)
+    y = 0.6 + 2.6 * np.exp(-((x - 6.2) ** 2) / 4.5)
+    ax.plot(x, y, color=ACCENT, linewidth=3)
+    beats = [(1.0, "Plot", "Sarah wants to know if the\napp should go to every store."),
+             (6.2, "Twist", "Similar stores grew almost as fast.\nThe lift came from 4 stores."),
+             (9.4, "Ending", "Test sign-up staff in 20\nrandom stores before rollout.")]
+    for bx, name, txt in beats:
+        by = 0.6 + 2.6 * np.exp(-((bx - 6.2) ** 2) / 4.5)
+        ax.plot(bx, by, "o", color=ACCENT, markersize=10)
+        ax.text(bx, by + 0.35, name, ha="center", fontsize=12, fontweight="bold", color=INK)
+        if name == "Twist":
+            ax.text(bx + 0.75, by + 0.15, txt, ha="left", va="center", fontsize=9, color=MUTED)
+        else:
+            ax.text(bx, by - 0.5, txt, ha="center", va="top", fontsize=9, color=MUTED)
+    ax.set_xlim(-0.6, 10.8)
+    ax.set_ylim(-0.9, 4.2)
+    ax.set_yticks([])
+    ax.set_xticks([])
+    ax.set_ylabel("Tension", fontsize=10)
+    ax.set_xlabel("Time through the story", fontsize=10)
+    save(fig, "ch3-story-mountain.png")
+
+
+def ch3_context():
+    fig, axs = plt.subplots(1, 2, figsize=(10, 2.6))
+    tile(axs[0], "$468K", "Avg. monthly sales, pilot stores")
+    axs[0].set_title("Before: a number with nothing to compare", fontsize=10, color=MUTED, loc="left")
+    axs[1].axis("off")
+    axs[1].add_patch(plt.Rectangle((0, 0), 1, 1, transform=axs[1].transAxes, facecolor="#f6f7f8",
+                                   edgecolor="none"))
+    axs[1].text(0.06, 0.62, "$468K", transform=axs[1].transAxes, fontsize=22, fontweight="bold",
+                color=INK, va="center")
+    axs[1].text(0.45, 0.62, "+6.1% vs. last year", transform=axs[1].transAxes, fontsize=12,
+                fontweight="bold", color=ACCENT, va="center")
+    axs[1].text(0.06, 0.2, "Avg. monthly sales, pilot stores\nSimilar stores without the app: +4.8%",
+                transform=axs[1].transAxes, fontsize=9, color=MUTED, va="center")
+    axs[1].set_title("After: compared to last year and to similar stores", fontsize=10, color=INK,
+                     loc="left", fontweight="bold")
+    fig.subplots_adjust(wspace=0.08)
+    save(fig, "ch3-context.png")
+
+
+def ch3_layout():
+    fig, ax = plt.subplots(figsize=(9, 5.4))
+    ax.set_xlim(0, 100)
+    ax.set_ylim(0, 60)
+    ax.axis("off")
+    ax.add_patch(plt.Rectangle((0, 0), 100, 60, facecolor="white", edgecolor="#888888"))
+    boxes = [((3, 52), 94, 6, "1  Title: your point, in a sentence", ACCENT),
+             ((3, 41), 29, 9, "2  Key number", INK), ((35.5, 41), 29, 9, "Key number", INK),
+             ((68, 41), 29, 9, "Key number", INK),
+             ((3, 11), 60, 28, "3  Main chart: the evidence", INK),
+             ((66, 11), 31, 28, "4  Supporting chart:\nthe why", INK),
+             ((3, 2), 94, 7, "5  So what: recommendation or next step", ACCENT)]
+    for (x, y), w, h, label, col in boxes:
+        ax.add_patch(plt.Rectangle((x, y), w, h, facecolor="#f3f5f7", edgecolor="#c9ced3"))
+        ax.text(x + 1.5, y + h / 2, label, fontsize=10.5, color=col, va="center",
+                fontweight="bold" if col == ACCENT else "normal")
+    save(fig, "ch3-layout.png")
+
+
 if __name__ == "__main__":
     os.makedirs(IMG, exist_ok=True)
     ch1_northstar()
@@ -256,4 +417,9 @@ if __name__ == "__main__":
     ch2_mean_median()
     ch2_trap_fixed()
     ch2_labels()
+    ch3_dump()
+    ch3_story()
+    ch3_mountain()
+    ch3_context()
+    ch3_layout()
     print("figures written to", IMG)
