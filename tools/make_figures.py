@@ -675,6 +675,105 @@ def ch6_percapita():
     save(fig, "ch6-percapita.png")
 
 
+# ---------------------------------------------------------------- Chapter 7
+NS_REG_RET = [("Northwest", 5.8), ("Mountain", 6.1), ("Midwest", 6.0), ("Northeast", 5.7),
+              ("Southeast", 9.4), ("Southwest", 6.3), ("Texas", 5.9), ("California", 6.2)]
+
+
+def ch7_before_after():
+    fig, axs = plt.subplots(1, 2, figsize=(12, 4.6))
+    pal = ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#ff9da7"]
+    names = [n for n, _ in NS_REG_RET]
+    vals = [v for _, v in NS_REG_RET]
+    ax = axs[0]
+    ax.bar(names, vals, color=pal, edgecolor="black", linewidth=0.8)
+    ax.grid(True, axis="both", color="#999999", linewidth=0.8)
+    ax.set_axisbelow(True)
+    for sp in ax.spines.values():
+        sp.set_visible(True)
+        sp.set_color("black")
+    ax.set_xticks(range(len(names)))
+    ax.set_xticklabels(names, rotation=45, ha="right", fontsize=8.5)
+    for i, v in enumerate(vals):
+        ax.text(i, v + 0.15, f"{v:.2f}%", ha="center", fontsize=7.5)
+    ax.set_ylim(0, 11)
+    ax.set_title("Return Rate by Region (FY2026)", fontsize=12, color=INK)
+    ax.set_ylabel("RETURN_RATE_PCT", fontsize=8.5)
+    ax.legend(handles=[plt.Rectangle((0, 0), 1, 1, color=c) for c in pal], labels=names, fontsize=7,
+              loc="upper left", ncol=2, frameon=True)
+    ax = axs[1]
+    order = sorted(NS_REG_RET, key=lambda t: -t[1])
+    n2 = [n for n, _ in order][::-1]
+    v2 = [v for _, v in order][::-1]
+    ax.barh(n2, v2, color=["#c0392b" if n == "Southeast" else LIGHT for n in n2])
+    for i, v in enumerate(v2):
+        ax.text(v + 0.12, i, f"{v:.1f}%", va="center", fontsize=9.5,
+                color="#c0392b" if n2[i] == "Southeast" else MUTED,
+                fontweight="bold" if n2[i] == "Southeast" else "normal")
+    ax.set_xlim(0, 11)
+    ax.set_xticks([])
+    ax.spines["bottom"].set_visible(False)
+    ax.set_title("Southeast returns are 50% above every other region", fontsize=12, color=INK,
+                 fontweight="bold", loc="left")
+    fig.text(0.53, -0.03, "NorthStar Retail, share of items returned, 2026. Fictional data.", fontsize=8.5, color=MUTED)
+    fig.subplots_adjust(wspace=0.35)
+    save(fig, "ch7-before-after.png")
+
+
+def ch7_preattentive():
+    import numpy as np
+    rng = np.random.default_rng(7)
+    digits = rng.integers(1, 10, size=(6, 14))
+    digits[digits == 7] = 5
+    spots = [(0, 3), (1, 10), (2, 6), (3, 1), (4, 12), (5, 8)]
+    for r, c in spots:
+        digits[r, c] = 7
+    fig, axs = plt.subplots(1, 2, figsize=(12, 2.8))
+    for k, ax in enumerate(axs):
+        ax.axis("off")
+        ax.set_xlim(-0.5, 13.5)
+        ax.set_ylim(5.8, -0.8)
+        for r in range(6):
+            for c in range(14):
+                d = digits[r, c]
+                hot = k == 1 and d == 7
+                ax.text(c, r, str(d), ha="center", va="center", fontsize=13,
+                        color="#c0392b" if hot else INK, fontweight="bold" if hot else "normal")
+    axs[0].set_title("How many 7s?", fontsize=12, color=INK, fontweight="bold", loc="left")
+    axs[1].set_title("Now how many?", fontsize=12, color=INK, fontweight="bold", loc="left")
+    save(fig, "ch7-preattentive.png")
+
+
+def ch7_outliers():
+    import numpy as np
+    rng = np.random.default_rng(11)
+    waits = list(np.clip(rng.normal(31, 4, 23), 20, 42).round(1)) + [52.0]
+    names = [f"Store {i}" for i in range(1, 25)]
+    mean = float(np.mean(waits))
+    sd = float(np.std(waits, ddof=1))
+    fig, ax = plt.subplots(figsize=(11, 3.0))
+    ax.axvspan(mean - sd, mean + sd, color="#eef3fa")
+    ax.axvline(mean, color=GRAY, linewidth=1)
+    ys = rng.uniform(-0.25, 0.25, len(waits))
+    for w, y, n in zip(waits, ys, names):
+        out = w > mean + 2 * sd
+        ax.plot(w, y, "o", color="#c0392b" if out else GRAY, markersize=10 if out else 7, alpha=1 if out else 0.8)
+        if out:
+            ax.text(w, y + 0.12, f"Store 24: {w:.0f} min,\nover 3 SDs above average", ha="center", va="bottom",
+                    fontsize=9.5, color="#c0392b", fontweight="bold")
+    ax.text(mean, -0.55, f"Average {mean:.0f} min", ha="center", fontsize=9, color=MUTED)
+    ax.text(mean + sd, 0.48, "+1 SD", ha="center", fontsize=8.5, color=ACCENT)
+    ax.text(mean - sd, 0.48, "-1 SD", ha="center", fontsize=8.5, color=ACCENT)
+    ax.set_ylim(-0.7, 0.85)
+    ax.set_yticks([])
+    ax.spines["left"].set_visible(False)
+    ax.set_xlabel("Average checkout wait at peak hours (minutes)", fontsize=9)
+    fig.text(0.125, -0.14, "NorthStar Retail, 24 stores. Shaded band: within one standard deviation of the average. Fictional data.",
+             fontsize=8.5, color=MUTED)
+    save(fig, "ch7-outliers.png")
+    return mean, sd, waits[-1]
+
+
 if __name__ == "__main__":
     os.makedirs(IMG, exist_ok=True)
     ch1_northstar()
@@ -697,4 +796,7 @@ if __name__ == "__main__":
     ch6_mix()
     ch6_waterfall()
     ch6_percapita()
+    ch7_before_after()
+    ch7_preattentive()
+    ch7_outliers()
     print("figures written to", IMG)

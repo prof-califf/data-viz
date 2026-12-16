@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Showing How Parts Make Up the Whole | Data Viz &amp; Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a href="portfolio.html"><span class="lbl">All quarter</span>Your Data Viz Portfolio</a>
+      <a href="recipe.html"><span class="lbl">Every week</span>The Data Story Recipe</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="project.html"><span class="lbl">Weeks 2 to 10</span>The Client Project (team)</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: standups and spotlights</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
+      <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
+      <a href="chapter3-building-dashboards-that-tell-a-story.html"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story</a>
+      <a href="chapter4-designing-interactive-dashboards.html"><span class="lbl">Chapter 4 &middot; Week 4</span>Designing Interactive Dashboards</a>
+      <a href="chapter5-seeing-change-over-time.html"><span class="lbl">Chapter 5 &middot; Week 5</span>Seeing Change Over Time</a>
+      <a class="current" href="chapter6-showing-how-parts-make-up-the-whole.html"><span class="lbl">Chapter 6 &middot; Week 7</span>Showing How Parts Make Up the Whole</a>
+      <a href="chapter7-cut-the-noise-then-direct-attention.html"><span class="lbl">Chapter 7 &middot; Week 8</span>Cut the Noise, Then Direct Attention</a>
+      <a href="chapter8-ai-and-the-data-storyteller.html"><span class="lbl">Chapter 8 &middot; Week 9</span>AI and the Data Storyteller</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
+      <a class="soon" href="#"><span class="lbl">Week 2 on</span>AI Client: meet your boss (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/harbor-lane-coffee.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee weekly sales, 2023 to 2025 (.csv)</a>
+      <a href="data/cedar-ridge-outfitters.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters monthly sales and returns, 2023 to 2025 (.csv)</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="chapwrap" id="main">
+<header class="chaphead">
+<p class="eyebrow">Chapter 6 &middot; Week 7</p>
+<h1>Showing How Parts Make Up the Whole</h1>
+<p class="anchor">Running example: <strong>NorthStar Retail</strong>, where the total looked calm and the mix didn't</p>
+<div class="concepts"><span class="clabel">Key concepts</span><span>Totals hide the mix</span><span>Pies, bars, and treemaps</span><span>100% stacked bars</span><span>Waterfalls</span><span>Maps and per-capita rates</span><span>Mutually exclusive categories</span></div>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#mix"><span class="tnum">1.</span> The total hides the mix</a>
+<a href="#charts"><span class="tnum">2.</span> Charts for parts of a whole</a>
+<a href="#pies"><span class="tnum">3.</span> When a pie is fine</a>
+<a href="#waterfall"><span class="tnum">4.</span> Waterfalls: what changed the total</a>
+<a href="#maps"><span class="tnum">5.</span> Parts on a map: count or rate?</a>
+<a href="#addup"><span class="tnum">6.</span> Make sure the parts add up</a>
+<a href="#tryit"><span class="tnum">7.</span> Try it: pick the part-to-whole chart</a>
+<a href="#ai"><span class="tnum">8.</span> Using AI well: an auditor for your categories</a>
+<a href="#vocab"><span class="tnum">9.</span> Vocabulary</a>
+<a href="#discussion"><span class="tnum">10.</span> Discussion questions</a>
+<a href="#minicase"><span class="tnum">11.</span> Mini-case: where does the money come from?</a>
+<a href="#lab"><span class="tnum">12.</span> Lab 6: what's the mix, and where is it moving?</a>
+</div>
+<p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
+
+<p class="lede">Some of the biggest stories in business hide inside a total that barely moves. Sales are
+steady, but who's buying, what they're buying, and how they're buying it has changed completely. This
+chapter is about showing the parts, so the shift inside the whole doesn't stay hidden.</p>
+
+<div class="callout callout-ai"><strong>The Data Story Recipe &middot; This week: D and C</strong><p>Design with purpose for part-to-whole questions, and the guardrails that keep them honest: rates instead of raw counts, and parts that actually add up. See the full <a href="recipe.html">recipe, A to E</a>.</p></div>
+<div class="objectives"><span class="obj-tag">Learning objectives</span>
+<p>By the end of this chapter you should be able to:</p>
+<ol>
+<li>Explain how a steady total can hide a big change in its parts.</li>
+<li>Choose between a pie, sorted bar, 100% stacked bar, treemap, and waterfall for a part-to-whole question.</li>
+<li>Use a waterfall chart to explain what drove a change in a total.</li>
+<li>Decide when a map helps, and use rates (like per 1,000 people) instead of raw counts.</li>
+<li>Check that categories don't overlap and that the parts add up to the whole.</li>
+<li>Use AI to audit your categories and math, then decide what to change.</li>
+</ol>
+</div>
+
+<h2 id="mix"><span class="num">1</span>The total hides the mix</h2>
+<p>NorthStar's annual review is coming up. The CFO's slide says sales grew about 3% a year for four
+years. Steady, boring, fine. Sarah asks you to look underneath. You split sales by how customers shop:</p>
+<figure class="wide">
+<img src="img/ch6-mix.png" alt="Four horizontal 100 percent stacked bars, one per year from 2023 to 2026, showing NorthStar's share of sales by channel. In-store, in gray, falls from 88 percent to 79 percent. Curbside pickup, in light blue, stays near 7 to 8 percent. Delivery, in dark blue, grows from 5 percent to 13 percent. The title says total sales grew 3 percent a year while delivery's share nearly tripled.">
+<figcaption>Same total, very different business. NorthStar's data is fictional.</figcaption>
+</figure>
+<p>Delivery went from 5% of sales to 13%. That matters a lot more than the 3%: delivery orders cost more
+to fill, need different staff, and come from different customers. A total-only report would never show
+it. This is the <strong>mix</strong>: how the parts of a whole split, and how that split moves.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Mix shift</span>
+<p>A change in how a total splits into its parts, even when the total itself barely moves. Mix shifts
+often matter more than the total, because each part has different costs, customers, or risks. Whenever
+you report a total, ask: what's it made of, and is that changing?</p></div>
+
+<h2 id="charts"><span class="num">2</span>Charts for parts of a whole</h2>
+<table class="sumtable">
+<tr><th>Chart</th><th>Best when</th><th>Watch out for</th></tr>
+<tr><td><strong>Sorted bar</strong></td><td>Comparing the size of many parts. Usually your best choice.</td><td>Readers can't see that the bars add to 100% unless you say so. Label the shares.</td></tr>
+<tr><td><strong>Pie or donut</strong></td><td>Two or three parts, and one is clearly big ("about half")</td><td>More than three slices; slices that are close in size</td></tr>
+<tr><td><strong>100% stacked bar</strong></td><td>Comparing the mix across a few groups or years</td><td>Only the first and last segments are easy to compare. Put the part you care about at an edge.</td></tr>
+<tr><td><strong>Stacked bar (not 100%)</strong></td><td>Showing the total and its parts at once</td><td>Middle segments are hard to compare because they don't share a baseline</td></tr>
+<tr><td><strong>Treemap</strong></td><td>Many parts, often in groups (categories and sub-categories)</td><td>Hard to read exact values. Good for "where's the money?", bad for close comparisons.</td></tr>
+<tr><td><strong>Waterfall</strong></td><td>Explaining how a total changed from one number to another</td><td>Too many steps. Group small ones.</td></tr>
+</table>
+<p>Look at this pie and try to answer the question in its title:</p>
+<figure class="wide">
+<img src="img/ch6-pie-bar.png" alt="Left: a pie chart of NorthStar sales by seven categories in seven colors, titled Which is bigger: Apparel or Electronics? The slices for Apparel and Electronics look similar. Right: the same data as a sorted bar chart with labels: Grocery 31 percent highlighted, Home 19, Apparel 15, Electronics 12, Beauty 9, Toys 8, Garden 6.">
+<figcaption>Our eyes compare lengths much better than angles. Fictional data.</figcaption>
+</figure>
+<p>On the pie it's a guess. On the bars it takes half a second: Apparel, 15% to 12%. People judge length
+on a shared baseline much more accurately than angle or area. That's why the sorted bar is the default.</p>
+
+<h2 id="pies"><span class="num">3</span>When a pie is fine</h2>
+<p>Pies aren't evil. They have one real strength: everyone instantly reads them as "parts of a whole." So
+they work when the message is a simple share:</p>
+<ul>
+<li><strong>Two or three slices.</strong> "Delivery is now 1 in 8 sales" or "About half of ER visits come
+with no referral."</li>
+<li><strong>One slice is the point.</strong> Color it, gray the rest, and label it directly.</li>
+<li><strong>Start the biggest slice at 12 o'clock</strong> and go clockwise.</li>
+<li><strong>Never 3D, never exploded, never side by side</strong> to compare two pies. Comparing slices
+across pies is the hardest job you can give a reader. Use a 100% stacked bar instead.</li>
+</ul>
+
+<h2 id="waterfall"><span class="num">4</span>Waterfalls: what changed the total</h2>
+<p>NorthStar's profit went from $52 million to $53 million. Up 2%, nothing to see? Here's what happened
+underneath:</p>
+<figure class="wide">
+<img src="img/ch6-waterfall.png" alt="A waterfall chart from Profit 2025, 52 million dollars, to Profit 2026, 53 million dollars. In between, floating bars show each change: more delivery orders plus 6.5 million in blue, higher wages minus 4.0 million in red, delivery fees minus 3.5 million in red, and fewer markdowns plus 2.0 million in blue.">
+<figcaption>A waterfall breaks a change into its parts. Fictional data.</figcaption>
+</figure>
+<p>Delivery brought in $6.5 million more profit, but wages and delivery fees ate $7.5 million. A "flat"
+year was really two big forces fighting. That's a much better conversation for Sarah's leadership team
+than "up 2%."</p>
+<p>Waterfalls are common in finance (they're often called bridge charts). They work best with five to
+eight steps. Group small changes into "Other," and color ups and downs differently.</p>
+
+<h2 id="maps"><span class="num">5</span>Parts on a map: count or rate?</h2>
+<p>When the parts are places, a map is tempting. Students love maps, and so do executives. Use one when
+<strong>location itself is the point</strong>: where to open a store, which counties need clinics, how a
+trend spreads across regions. If location doesn't matter, a sorted bar is easier to read.</p>
+<p>The biggest map mistake is coloring places by raw counts. Big places almost always have the most of
+everything: the most sales, the most patients, the most app members. So a map of counts is mostly a map
+of where people live.</p>
+<figure class="wide">
+<img src="img/ch6-percapita.png" alt="Two bar charts of NorthStar app members in four states. Left, total app members: Washington 41,000, Oregon 22,000, Idaho 9,500, Montana 6,800. Right, members per 1,000 residents: Washington 5.2, Oregon 5.1, Idaho 4.8, Montana 6.2, with Montana highlighted as the highest.">
+<figcaption>Totals say Washington. Rates say Montana. Fictional data, real populations rounded.</figcaption>
+</figure>
+<p>Divide by population (or stores, or visits) and the story flips: Montana has the most members for its
+size. When you compare places, or any groups of different sizes, use a <strong>rate</strong>: per 1,000
+people, per store, or percent of visits.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Rates, not counts</span>
+<p>When groups differ in size, compare rates (per person, per store, per visit, or a percentage), not
+raw totals. Raw totals mostly measure size. This matters most on maps, where big places also look big.</p></div>
+<div class="callout"><strong>Maps in Tableau</strong>
+<p>Tableau recognizes states, countries, and ZIP codes. Double-click a geographic field and you get a map.
+Then drag a measure to Color. Make it a rate first: create a calculated field like
+<em>SUM([Members]) / SUM([Population]) * 1000</em>, or use a ratio like <em>Profit Ratio</em>.</p></div>
+
+<h2 id="addup"><span class="num">6</span>Make sure the parts add up</h2>
+<p>Part-to-whole charts make a promise: these pieces make up the whole. Check that it's true.</p>
+<ul>
+<li><strong>No overlaps.</strong> Categories must be <strong>mutually exclusive</strong>. If a customer can
+be both "app member" and "online shopper," a pie of those two double counts. Pick categories where each
+item falls in exactly one.</li>
+<li><strong>Nothing missing.</strong> Shares should add to 100%. If they add to 93%, the missing 7% is
+something, maybe "unknown" or "other." Show it, and say what it is.</li>
+<li><strong>Watch for totals hiding in the data.</strong> Many files mix single items with group totals,
+like countries plus "World" and "Europe." Add them together and you'll count things twice.</li>
+<li><strong>Keep "Other" small.</strong> If "Other" is your biggest slice, your categories aren't telling
+the story. Break it up.</li>
+</ul>
+
+<h2 id="tryit"><span class="num">7</span>Try it: pick the part-to-whole chart</h2>
+<div class="tryit" id="quiz">
+<div class="tryit-head">Try it &middot; Pick the chart</div>
+<p class="tryit-intro">Which chart fits each request best?</p>
+<div id="quizbox"></div>
+<noscript><p class="tryit-intro">This quiz needs JavaScript. Section 2 covers the same ideas.</p></noscript>
+</div>
+<script>
+(function(){
+  var Q=[
+    ["\"What share of our sales come from each of our 9 product categories?\"","Sorted bar",["Pie","Sorted bar","Waterfall"],"Nine parts is too many for a pie. A sorted bar with share labels makes every comparison easy."],
+    ["\"Has the mix of customer types changed over the last four years?\"","100% stacked bar",["100% stacked bar","Pie for each year","Treemap"],"One 100% bar per year lets readers see the mix move. Four pies side by side would make them compare angles across charts."],
+    ["\"Revenue was flat. What pushed it up, and what pulled it down?\"","Waterfall",["Stacked bar","Waterfall","Pie"],"A waterfall starts at one total, shows each push and pull, and ends at the other total."],
+    ["\"About how much of our ER traffic comes in with no referral?\"","Pie",["Pie","Treemap","Waterfall"],"One big share and a simple message: a pie (or a donut) with that one slice colored works fine here."],
+    ["\"Which of our 40 sub-categories bring in the most money, by category?\"","Treemap",["Pie","Treemap","100% stacked bar"],"Many parts in groups, and the question is 'where's the money?' A treemap shows it at a glance."],
+    ["\"Which state has the most customers, considering their size?\"","A map or bar of rates",["A map of total customers","A map or bar of rates","A pie of states"],"'Considering their size' means per person. A map of raw totals mostly shows where people live."]
+  ];
+  var box=document.getElementById('quizbox'); if(!box) return;
+  var right=0, done=0;
+  var score=document.createElement('p'); score.className='score';
+  Q.forEach(function(q){
+    var d=document.createElement('div'); d.className='q';
+    var p=document.createElement('p'); p.textContent=q[0]; d.appendChild(p);
+    var o=document.createElement('div'); o.className='opts'; d.appendChild(o);
+    var fb=document.createElement('div'); fb.className='fb'; fb.setAttribute('aria-live','polite');
+    q[2].forEach(function(opt){
+      var b=document.createElement('button'); b.type='button'; b.textContent=opt;
+      b.addEventListener('click',function(){
+        if(d.dataset.done) return; d.dataset.done='1'; done++;
+        var ok=opt===q[1]; if(ok) right++;
+        b.className=ok?'right':'wrong';
+        [].forEach.call(o.children,function(x){ if(x.textContent===q[1]) x.className='right'; x.disabled=true; });
+        fb.textContent=(ok?'Yes. ':'Not quite. ')+q[3];
+        score.textContent=done===Q.length?('You got '+right+' of '+Q.length+'.'):'';
+      });
+      o.appendChild(b);
+    });
+    d.appendChild(fb); box.appendChild(d);
+  });
+  box.appendChild(score);
+})();
+</script>
+
+<h2 id="ai"><span class="num">8</span>Using AI well: an auditor for your categories</h2>
+<p>Part-to-whole mistakes are usually bookkeeping mistakes: overlapping categories, shares that don't add
+up, a total that sneaked in. AI is a good second pair of eyes for these, as long as you give it the actual
+numbers. Make a small summary table in Tableau (right-click your view and choose Copy, then Crosstab), and
+paste it in:</p>
+<div class="prompt">Here is a summary table from my data: [paste the table]. I want to show it as a part-to-whole chart for [who], to answer [question]. Check it: do the parts add up to the whole? Could any categories overlap? Are any rows really totals or groups of other rows? Is anything big enough to break out, or small enough to group into "Other"? Don't redo my analysis. Just list problems.</div>
+<ul>
+<li><strong>Paste a summary, not your whole dataset.</strong> A few rows of totals is enough, and safer.</li>
+<li><strong>Check its arithmetic.</strong> AI can add numbers wrong, confidently. If it says something
+doesn't add up, verify in Tableau before you believe it.</li>
+<li><strong>The category decision is yours.</strong> AI might suggest grouping things that your client
+cares about separately. You know what matters to them; it doesn't.</li>
+</ul>
+<div class="callout callout-ai"><strong>Using AI well &middot; Week 7</strong>
+<p>This week's AI skill: <strong>auditing your bookkeeping</strong>. Paste a small summary table, ask for
+problems only, verify anything it flags, and log what you changed.</p></div>
+
+<div class="takeaways"><span class="obj-tag">Key takeaways</span>
+<ul>
+<li>A steady total can hide a big shift in its parts. Always ask what the total is made of.</li>
+<li>Sorted bars are the default for parts. Pies only for two or three slices with one clear message.</li>
+<li>Use 100% stacked bars to compare mixes across groups or years. Put the important part at an edge.</li>
+<li>Use a waterfall to show what pushed a total up and what pulled it down.</li>
+<li>Map only when location is the point, and color by rates, not raw counts.</li>
+<li>Parts must not overlap, must add up, and must not include hidden totals.</li>
+</ul></div>
+
+<h2 id="vocab"><span class="num">9</span>Vocabulary</h2>
+<dl class="vocab">
+<div><dt>Part-to-whole</dt><dd>A question about how a total splits into its pieces.</dd></div>
+<div><dt>Mix</dt><dd>How a total is split among its parts, usually shown as shares.</dd></div>
+<div><dt>Mix shift</dt><dd>A change in that split over time or between groups.</dd></div>
+<div><dt>100% stacked bar</dt><dd>A bar divided into segments that always add to 100%, used to compare mixes.</dd></div>
+<div><dt>Treemap</dt><dd>Nested rectangles sized by value, used for many parts in groups.</dd></div>
+<div><dt>Waterfall (bridge) chart</dt><dd>A chart that walks from one total to another, showing each increase and decrease.</dd></div>
+<div><dt>Choropleth map</dt><dd>A map where areas are colored by a value. Should use rates, not counts.</dd></div>
+<div><dt>Rate</dt><dd>A value divided by a size, like per 1,000 people or percent of visits.</dd></div>
+<div><dt>Mutually exclusive</dt><dd>Categories where each item belongs to exactly one.</dd></div>
+</dl>
+
+<h2 id="discussion"><span class="num">10</span>Discussion questions</h2>
+<ol class="dq">
+<li>Think of a business you know. What total would look steady while its mix changes underneath? Why would that change matter?</li>
+<li>When might a pie actually beat a bar chart for a busy executive?</li>
+<li>Find a map in the news colored by raw counts. What would change if it showed rates?</li>
+<li>Your client wants a pie with 12 slices because "that's what our board is used to." What do you do?</li>
+<li>Who decides what goes in "Other"? What could go wrong if the analyst decides alone?</li>
+</ol>
+
+<h2 id="minicase"><span class="num">11</span>Mini-case: where does the money come from?</h2>
+<p class="eyebrow">In class &middot; Wednesday Feb 17 &middot; about 40 minutes</p>
+<p><strong>The situation.</strong> Superstore's new CEO asks: "Where does our money actually come from,
+and where are we losing it?" Show her the parts.</p>
+<table class="sumtable">
+<tr><th>Step</th><th>In Tableau (Sample - Superstore)</th></tr>
+<tr><td><strong>1. Treemap</strong></td><td>Click <em>Sub-Category</em>, then Ctrl-click (Cmd on a Mac) <em>Sales</em> and <em>Profit</em>. Open Show Me and pick the treemap. Make sure Sales sets the size and Profit sets the color. Which big boxes are losing money?</td></tr>
+<tr><td><strong>2. Shares</strong></td><td>New sheet. <em>Category</em> to Rows, <em>Sales</em> to Columns, sort. Drag <em>Sales</em> onto Label, then Quick Table Calculation, <em>Percent of Total</em>. Do the shares add to 100%?</td></tr>
+<tr><td><strong>3. Mix by group</strong></td><td>New sheet. <em>Region</em> to Rows, <em>Sales</em> to Columns, <em>Segment</em> to Color. Right-click <em>SUM(Sales)</em>, Quick Table Calculation, <em>Percent of Total</em>, then right-click again, <em>Compute Using</em>, <em>Segment</em>. Now each bar is 100%. Does the mix differ by region?</td></tr>
+<tr><td><strong>4. Map it, fairly</strong></td><td>New sheet. Double-click <em>State/Province</em> (called <em>State</em> in some versions) to make a map. Drag <em>Profit</em> to Color. Then swap it for <em>Profit Ratio</em>. How does the story change when you use a rate?</td></tr>
+</table>
+<div class="callout"><strong>Turn in before you leave (complete/incomplete)</strong>
+<p>A screenshot of the one chart you'd show the CEO, plus three sentences:</p>
+<ul>
+<li><strong>B.</strong> Where the money comes from (and where it leaks), in one sentence.</li>
+<li><strong>C.</strong> One guardrail: what a raw total would have made you get wrong, or what doesn't add up.</li>
+<li><strong>D.</strong> Why that chart type beats the others you made.</li>
+</ul></div>
+
+<h2 id="lab"><span class="num">12</span>Lab 6: what's the mix, and where is it moving?</h2>
+<p><strong>No class Monday (Presidents' Day).</strong> Wednesday runs: your pod's
+<a href="speaking.html">story standup</a>, the lecture, then the mini-case above. The lab is homework,
+and Project Milestone 2 is due the same Sunday, so keep this lab focused: one main chart, done well.</p>
+<ol class="deliver">
+<li><strong>Interview your AI Client.</strong> This week your client asks what their total is made of and
+how that's changing. Use Who, What, Why, How, and What if. Ask which parts they care about most and
+whether they think in counts or rates. Save the transcript.</li>
+<li><strong>Explore, no AI.</strong> Split your total at least three different ways. Look for a mix shift,
+or a part that's bigger or smaller than people would guess.</li>
+<li><strong>Story card.</strong> Write your A to E before you build. Your C must say whether you're using
+counts or rates, and why.</li>
+<li><strong>Build one part-to-whole chart</strong> that tells your story: sorted bar, 100% stacked bar,
+treemap, pie (two or three slices only), or waterfall. Label shares directly. If you compare groups of
+different sizes, use rates.</li>
+<li><strong>Audit it.</strong> Check that categories don't overlap and the parts add up. Use the AI prompt
+in section 8 on a summary table, and verify anything it flags.</li>
+<li><strong>Publish and write.</strong> Publish to Tableau Public, write your client email, and put it all
+in your weekly write-up.</li>
+</ol>
+<div class="callout"><strong>What to submit in Canvas: your weekly write-up</strong>
+<p>One document, organized by the <a href="recipe.html#writeup">recipe</a>:</p>
+<ol>
+<li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. Add 2 or 3 lines on what you learned from your AI Client.</li>
+<li><strong>B. Big Idea:</strong> one sentence. Your chart title should say the same thing.</li>
+<li><strong>C. Context and guardrails:</strong> counts or rates and why, whether the parts add to 100% (and what's in "Other"), and one limit.</li>
+<li><strong>D. Design:</strong> your Tableau Public link, and why that part-to-whole chart fits your question.</li>
+<li><strong>E. The ask:</strong> your client email (about 150 words), ending with the ask.</li>
+<li><strong>Reflection:</strong> your AI decision log (what the audit caught), your standup note, and one resume bullet.</li>
+</ol>
+<p><strong>Attach:</strong> your AI Client transcript.</p>
+<p><strong>Due:</strong> Sunday of Week 7 at 11:59 pm.</p></div>
+<div class="callout callout-warn"><strong>Data notes</strong>
+<ul>
+<li><strong>EV track:</strong> to split the world, use China, Europe, the United States, and Rest of World. Together they cover about 92 to 95% of the World total, depending on the year; the rest isn't broken out. Either show the gap as "Not broken out" or say so in your C. Never add "World," "Europe," or "European Union (27)" to single countries.</li>
+<li><strong>ER track:</strong> visits split cleanly by department referral (including "No Referral"), triage protocol, gender, and age group (you'll need to make age groups yourself). Each visit falls in exactly one category for each field. If you compare groups of different sizes, use percent of visits, not counts.</li>
+</ul></div>
+
+<details class="srcbox">
+<summary><h3 id="sources">Sources and further reading</h3></summary>
+<ul>
+<li>William S. Cleveland and Robert McGill, "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods," <em>Journal of the American Statistical Association</em> 79, no. 387 (1984), on why people judge length more accurately than angle or area.</li>
+<li>Cole Nussbaumer Knaflic, <em>Storytelling with Data</em> (Wiley, 2015), on pies, 100% stacked bars, and putting the important segment at an edge.</li>
+<li>Joshua N. Milligan, <em>Learning Tableau 2025</em> (Packt, 2025), on treemaps, maps, and table calculations.</li>
+<li>Datawrapper's blog, "Datavis Dos and Don'ts," has short, practical posts on pies, stacked bars, and maps.</li>
+<li>NorthStar Retail and all its numbers are fictional, made up for teaching.</li>
+</ul>
+</details>
+
+<nav class="pn" aria-label="Chapters"><a href="chapter5-seeing-change-over-time.html"><span class="pn-k">&larr; Chapter 5</span><span class="pn-t">Seeing Change Over Time</span></a><a class="pn-next" href="chapter7-cut-the-noise-then-direct-attention.html"><span class="pn-k">Chapter 7 &rarr;</span><span class="pn-t">Cut the Noise, Then Direct Attention</span></a></nav>
+
+</main>
+<a href="#toc" class="tocbtn" id="tocbtn" hidden>Contents &uarr;</a>
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>
+</body></html>

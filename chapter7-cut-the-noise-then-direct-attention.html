@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cut the Noise, Then Direct Attention | Data Viz &amp; Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a href="portfolio.html"><span class="lbl">All quarter</span>Your Data Viz Portfolio</a>
+      <a href="recipe.html"><span class="lbl">Every week</span>The Data Story Recipe</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="project.html"><span class="lbl">Weeks 2 to 10</span>The Client Project (team)</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: standups and spotlights</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
+      <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
+      <a href="chapter3-building-dashboards-that-tell-a-story.html"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story</a>
+      <a href="chapter4-designing-interactive-dashboards.html"><span class="lbl">Chapter 4 &middot; Week 4</span>Designing Interactive Dashboards</a>
+      <a href="chapter5-seeing-change-over-time.html"><span class="lbl">Chapter 5 &middot; Week 5</span>Seeing Change Over Time</a>
+      <a href="chapter6-showing-how-parts-make-up-the-whole.html"><span class="lbl">Chapter 6 &middot; Week 7</span>Showing How Parts Make Up the Whole</a>
+      <a class="current" href="chapter7-cut-the-noise-then-direct-attention.html"><span class="lbl">Chapter 7 &middot; Week 8</span>Cut the Noise, Then Direct Attention</a>
+      <a href="chapter8-ai-and-the-data-storyteller.html"><span class="lbl">Chapter 8 &middot; Week 9</span>AI and the Data Storyteller</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
+      <a class="soon" href="#"><span class="lbl">Week 2 on</span>AI Client: meet your boss (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/harbor-lane-coffee.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee weekly sales, 2023 to 2025 (.csv)</a>
+      <a href="data/cedar-ridge-outfitters.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters monthly sales and returns, 2023 to 2025 (.csv)</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="chapwrap" id="main">
+<header class="chaphead">
+<p class="eyebrow">Chapter 7 &middot; Week 8</p>
+<h1>Cut the Noise, Then Direct Attention</h1>
+<p class="anchor">Running example: <strong>NorthStar Retail</strong>, the returns report. Case competition: <strong>Cedar Ridge Outfitters</strong></p>
+<div class="concepts"><span class="clabel">Key concepts</span><span>Clutter</span><span>Data-ink</span><span>Gestalt principles</span><span>Preattentive attributes</span><span>Color with purpose</span><span>Takeaway titles</span><span>Standard deviation and outliers</span></div>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#same"><span class="tnum">1.</span> Same data, different chart</a>
+<a href="#clutter"><span class="tnum">2.</span> Clutter is a cost</a>
+<a href="#gestalt"><span class="tnum">3.</span> How eyes group things</a>
+<a href="#attention"><span class="tnum">4.</span> Where eyes go first</a>
+<a href="#color"><span class="tnum">5.</span> Color with purpose</a>
+<a href="#words"><span class="tnum">6.</span> Words that do work: takeaway titles</a>
+<a href="#outliers"><span class="tnum">7.</span> Outliers: noise, error, or the story?</a>
+<a href="#tryit"><span class="tnum">8.</span> Try it: keep it or cut it?</a>
+<a href="#ai"><span class="tnum">9.</span> Using AI well: a declutter critic</a>
+<a href="#vocab"><span class="tnum">10.</span> Vocabulary</a>
+<a href="#discussion"><span class="tnum">11.</span> Discussion questions</a>
+<a href="#practice"><span class="tnum">12.</span> Skill practice: declutter and highlight</a>
+<a href="#case"><span class="tnum">13.</span> Case competition 2: Cedar Ridge Outfitters</a>
+</div>
+<p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
+
+<p class="lede">Your audience has limited attention, and everything on your chart spends some of it.
+Gridlines, legends, borders, extra colors, and decimal places all cost a little. This chapter is about
+two moves: first cut what doesn't help, then point the reader's eyes at what does.</p>
+
+<div class="callout callout-ai"><strong>The Data Story Recipe &middot; This week: D and B</strong><p>Design with purpose: decluttering and directing attention. And the Big Idea, moved right into your chart's title. See the full <a href="recipe.html">recipe, A to E</a>.</p></div>
+<div class="objectives"><span class="obj-tag">Learning objectives</span>
+<p>By the end of this chapter you should be able to:</p>
+<ol>
+<li>Spot clutter in a chart and remove it without losing meaning.</li>
+<li>Use Gestalt principles (proximity, similarity, enclosure) to group what belongs together.</li>
+<li>Use preattentive attributes, especially color, to point at what matters.</li>
+<li>Write a takeaway title that states your point.</li>
+<li>Use the average and standard deviation to spot outliers, and decide whether an outlier is noise, an error, or the story.</li>
+<li>Use AI to critique a chart for clutter, then decide what to cut.</li>
+</ol>
+</div>
+
+<h2 id="same"><span class="num">1</span>Same data, different chart</h2>
+<p>NorthStar's operations team sends Sarah a monthly returns report. Here's one chart from it, and the
+same data after an analyst spent ten minutes on it:</p>
+<figure class="wide">
+<img src="img/ch7-before-after.png" alt="Left: a vertical bar chart titled Return Rate by Region FY2026, with eight bars in eight different colors, black outlines, heavy gridlines, a boxed legend repeating the region names, rotated labels, values with two decimal places, and a y-axis labeled RETURN_RATE_PCT. Right: the same data as sorted horizontal bars, all gray except Southeast in red at 9.4 percent, with values labeled directly at the end of each bar and the title Southeast returns are 50 percent above every other region.">
+<figcaption>Nothing new was added on the right. Things were taken away, and one thing was colored. Fictional data.</figcaption>
+</figure>
+<p>On the left, your eye bounces around. Eight colors suggest eight different things to notice. The legend
+repeats the labels. The gridlines and borders box everything in. You have to work to find that Southeast
+is the problem.</p>
+<p>On the right, you see it before you read a word. That's the goal of this chapter. The right-hand chart
+didn't need a new tool or more data, just fewer things and one deliberate color.</p>
+
+<h2 id="clutter"><span class="num">2</span>Clutter is a cost</h2>
+<p>Every element on a chart asks the reader's brain to process it. Knaflic calls this <strong>cognitive
+load</strong>. Some load is worth it: the data, the labels you need. The rest is <strong>clutter</strong>,
+and it makes your point harder to see. Edward Tufte had a name for the useful part: <strong>data-ink</strong>,
+the ink that actually shows data. His advice was to erase as much non-data ink as you can.</p>
+<p>Common clutter, and what to do with it:</p>
+<table class="sumtable">
+<tr><th>Clutter</th><th>Fix</th></tr>
+<tr><td>Heavy gridlines</td><td>Remove them, or make them very light gray</td></tr>
+<tr><td>Borders and boxes around the chart</td><td>Remove. White space separates things just fine.</td></tr>
+<tr><td>A legend</td><td>Label the data directly, at the end of the line or bar</td></tr>
+<tr><td>Both an axis and data labels</td><td>Keep one. Usually the labels, then hide the axis.</td></tr>
+<tr><td>Extra decimals (9.40%)</td><td>Round to what matters (9.4%, or even 9%)</td></tr>
+<tr><td>Rotated or diagonal text</td><td>Flip to horizontal bars so labels read normally</td></tr>
+<tr><td>3D, shadows, gradients</td><td>Never. They distort the data and add nothing.</td></tr>
+<tr><td>A different color for every bar</td><td>One gray, plus one color for the point (section 5)</td></tr>
+<tr><td>Database names (RETURN_RATE_PCT)</td><td>Plain words: "Share of items returned"</td></tr>
+</table>
+<p>The test for every element: <strong>if I removed it, would the reader lose anything?</strong> If not,
+remove it. Then look again, because removing one thing often shows you the next.</p>
+
+<h2 id="gestalt"><span class="num">3</span>How eyes group things</h2>
+<p>Our brains group what we see without being asked. Designers call these the <strong>Gestalt
+principles</strong>, after the German psychologists who described them. Three matter most for charts:</p>
+<ul>
+<li><strong>Proximity:</strong> things close together look related. Put a label right next to its line,
+and you don't need a legend. On a dashboard, put the charts that belong together close, and leave space
+between groups.</li>
+<li><strong>Similarity:</strong> things that look alike (same color, shape, or size) look related. Use the
+same color for the same thing on every chart in a dashboard. If "Southeast" is red on one chart, it's red
+on all of them, and nothing else is red.</li>
+<li><strong>Enclosure:</strong> things inside a shared area look like a group. A light shaded box around a
+period ("App launch to now") groups it without a heavy border.</li>
+</ul>
+
+<h2 id="attention"><span class="num">4</span>Where eyes go first</h2>
+<p>Try this. Count the 7s on the left, then on the right:</p>
+<figure class="wide">
+<img src="img/ch7-preattentive.png" alt="Two identical grids of digits, six rows of fourteen. On the left, all digits are black and you have to search for the 7s. On the right, the six 7s are red and bold, and they stand out immediately.">
+<figcaption>Same digits. On the right, color does the searching for you.</figcaption>
+</figure>
+<p>On the left you had to read every digit. On the right you saw six 7s before you started counting.
+Color, size, boldness, and position are <strong>preattentive attributes</strong>: your eyes process them in
+a fraction of a second, before you consciously look. That makes them your most powerful tools for
+directing attention, and the easiest to waste.</p>
+<p>The rule is simple: <strong>use them for the point, and nowhere else</strong>. One red bar in a field
+of gray is impossible to miss. Eight colored bars are impossible to read.</p>
+
+<h2 id="color"><span class="num">5</span>Color with purpose</h2>
+<ul>
+<li><strong>Start gray.</strong> Make everything gray first. Then add color only where you want eyes to
+go. Most good charts have one or two colors, not eight.</li>
+<li><strong>Keep meanings consistent.</strong> If blue means "this year" on one chart, it means "this
+year" everywhere. If red means bad, don't use it for good.</li>
+<li><strong>Match the color scheme to the data.</strong> Categories get distinct colors (but few of them).
+Amounts that go from low to high get one color from light to dark (<strong>sequential</strong>). Values
+above and below a middle point, like profit and loss, get two colors meeting at a neutral middle
+(<strong>diverging</strong>).</li>
+<li><strong>Design for color vision differences.</strong> About 1 in 12 men has some form of color vision
+deficiency, most often red-green. Don't rely on red vs. green alone. Use blue and orange, or add labels,
+so the chart still works.</li>
+<li><strong>Check it in grayscale.</strong> If your point disappears when the color does, lean on
+position, size, or labels too.</li>
+</ul>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Preattentive attributes</span>
+<p>Visual features your eyes notice before you consciously look: color, size, boldness, position,
+enclosure. Use them sparingly and only for the point. If everything is highlighted, nothing is.</p></div>
+
+<h2 id="words"><span class="num">6</span>Words that do work: takeaway titles</h2>
+<p>Compare these titles for the same chart:</p>
+<ul>
+<li><strong>Descriptive:</strong> "Return Rate by Region (FY2026)." Says what the chart shows. The reader
+still has to find the point.</li>
+<li><strong>Takeaway:</strong> "Southeast returns are 50% above every other region." Says what the chart
+<em>means</em>. The chart then proves it.</li>
+</ul>
+<p>A <strong>takeaway title</strong> is your Big Idea (B), or a piece of it, sitting where every reader
+looks first. Many readers will only read titles, so a dashboard whose titles tell the story in order
+works even for someone skimming. Keep a short descriptive subtitle underneath ("Share of items returned,
+2026") so people know what they're looking at.</p>
+<p>Other words that earn their place: a short <strong>annotation</strong> right on the chart ("New
+returns policy starts here"), and units in the labels so nobody has to guess. Words that don't: chart
+junk like "Click for more" or "Data as of," unless your audience needs them.</p>
+
+<h2 id="outliers"><span class="num">7</span>Outliers: noise, error, or the story?</h2>
+<p>Sometimes the most important thing to point at is the point that doesn't fit. To spot it fairly, you
+need a sense of what "normal spread" looks like. That's what the <strong>standard deviation</strong>
+(SD) measures: roughly, how far a typical value sits from the average.</p>
+<figure class="wide">
+<img src="img/ch7-outliers.png" alt="A dot plot of average checkout wait at peak hours for 24 NorthStar stores. Most dots cluster between about 24 and 37 minutes, around an average of 32 minutes, with a shaded band showing one standard deviation either side. One red dot, Store 24, sits far to the right at 52 minutes, labeled over 3 SDs above average.">
+<figcaption>The shaded band covers one standard deviation either side of the average. Store 24 is far
+outside it. Fictional data.</figcaption>
+</figure>
+<p>Here, the average wait is 32 minutes and the SD is about 5. Most stores sit within one SD of the
+average, between about 27 and 37 minutes. A store more than 2 SDs away is unusual. Store 24, at nearly 4
+SDs, is an <strong>outlier</strong>: something different is going on there.</p>
+<p>When you find an outlier, don't just highlight it. Figure out which kind it is:</p>
+<table class="sumtable">
+<tr><th>It might be...</th><th>Check</th><th>Then</th></tr>
+<tr><td><strong>An error</strong></td><td>A typo, a broken sensor, a test record, a unit mix-up (minutes vs. seconds)</td><td>Fix or remove it, and say so in your notes</td></tr>
+<tr><td><strong>Noise</strong></td><td>A one-time event: a storm closed the store, a single huge order</td><td>Mention it, but don't build the story on it</td></tr>
+<tr><td><strong>The story</strong></td><td>It's real and it keeps happening: Store 24 is short-staffed every weekend</td><td>Make it the point, and color it</td></tr>
+</table>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Standard deviation and outliers</span>
+<p>The standard deviation measures how spread out values are around the average. Values more than about
+2 SDs from the average are unusual and worth a look. An outlier can be an error, noise, or the most
+important thing in your data. Find out which before you show it.</p></div>
+<div class="callout callout-warn"><strong>Don't delete outliers to make a chart look nicer</strong>
+<p>Removing a real outlier because it stretches your axis hides the very thing your client might need to
+know. If it squashes the rest of the chart, show it with a broken scale or a callout, but keep it.</p></div>
+
+<h2 id="tryit"><span class="num">8</span>Try it: keep it or cut it?</h2>
+<div class="tryit" id="quiz">
+<div class="tryit-head">Try it &middot; Keep it or cut it?</div>
+<p class="tryit-intro">You're cleaning up a bar chart of sales by region for a VP. What do you do with each element?</p>
+<div id="quizbox"></div>
+<noscript><p class="tryit-intro">This quiz needs JavaScript. Sections 2 to 6 cover the same ideas.</p></noscript>
+</div>
+<script>
+(function(){
+  var Q=[
+    ["A legend listing the 6 regions, each in its own color","Cut it",["Keep it","Cut it"],"Label the bars directly and use one gray plus one highlight color. The legend becomes useless."],
+    ["The data source, in small gray text at the bottom","Keep it",["Keep it","Cut it"],"Sources build trust and cost almost no attention. Keep it small and quiet."],
+    ["Both a y-axis with numbers and a value label on every bar","Cut one",["Keep both","Cut one"],"They say the same thing twice. Keep the labels and hide the axis, or the other way around."],
+    ["A red bar for the one region that missed its target","Keep it",["Keep it","Cut it"],"That's color with a purpose: it points at the story. Make sure nothing else is red."],
+    ["Values shown as $1,284,592.17","Round it",["Keep it","Round it"],"Nobody needs the cents. $1.3M is faster to read and just as useful for the decision."],
+    ["A store with sales 5 times the others, which turns out to be a typo","Fix it",["Highlight it","Fix it"],"An error isn't a story. Fix or remove it, and note what you did. A real outlier you'd keep and explain."]
+  ];
+  var box=document.getElementById('quizbox'); if(!box) return;
+  var right=0, done=0;
+  var score=document.createElement('p'); score.className='score';
+  Q.forEach(function(q){
+    var d=document.createElement('div'); d.className='q';
+    var p=document.createElement('p'); p.textContent=q[0]; d.appendChild(p);
+    var o=document.createElement('div'); o.className='opts'; d.appendChild(o);
+    var fb=document.createElement('div'); fb.className='fb'; fb.setAttribute('aria-live','polite');
+    q[2].forEach(function(opt){
+      var b=document.createElement('button'); b.type='button'; b.textContent=opt;
+      b.addEventListener('click',function(){
+        if(d.dataset.done) return; d.dataset.done='1'; done++;
+        var ok=opt===q[1]; if(ok) right++;
+        b.className=ok?'right':'wrong';
+        [].forEach.call(o.children,function(x){ if(x.textContent===q[1]) x.className='right'; x.disabled=true; });
+        fb.textContent=(ok?'Yes. ':'Not quite. ')+q[3];
+        score.textContent=done===Q.length?('You got '+right+' of '+Q.length+'.'):'';
+      });
+      o.appendChild(b);
+    });
+    d.appendChild(fb); box.appendChild(d);
+  });
+  box.appendChild(score);
+})();
+</script>
+
+<h2 id="ai"><span class="num">9</span>Using AI well: a declutter critic</h2>
+<p>You've looked at your chart so long you can't see the clutter anymore. A fresh pair of eyes helps.
+Upload a screenshot to Claude:</p>
+<div class="prompt">This chart is for [who], and its point is: "[your Big Idea]." Look at the screenshot. First, tell me where your eyes go first, second, and third. Then list every element I could remove or soften without losing meaning, most important first. Don't redesign it. Just list.</div>
+<p>If its "eyes go first" answer doesn't match your point, your highlight isn't working. Then work down its
+list, and for each item ask the test from section 2: would the reader lose anything?</p>
+<ul>
+<li><strong>AI charts are often cluttered.</strong> If you ask AI to make a chart, it tends to use many
+colors, legends, and gridlines by default. Declutter anything AI makes before it goes near a client.</li>
+<li><strong>AI may suggest removing something your audience needs,</strong> like a benchmark line or a
+source. You know your audience. Keep what they need.</li>
+</ul>
+<div class="callout callout-ai"><strong>Using AI well &middot; Week 8</strong>
+<p>This week's AI skill: <strong>a fresh-eyes critique</strong>. Ask where eyes go first and what could go.
+In the case competition, your team decides how to use AI. Keep one shared AI decision log.</p></div>
+
+<div class="takeaways"><span class="obj-tag">Key takeaways</span>
+<ul>
+<li>Every element costs attention. If removing it loses nothing, remove it.</li>
+<li>Label directly instead of using legends. Round numbers. Drop gridlines, borders, and 3D.</li>
+<li>Use proximity and similarity to group what belongs together.</li>
+<li>Start gray. Add color only for the point, and keep its meaning consistent.</li>
+<li>Put your Big Idea in the title. Keep a small descriptive subtitle.</li>
+<li>Use the average and SD to spot outliers, then decide: error, noise, or the story.</li>
+</ul></div>
+
+<h2 id="vocab"><span class="num">10</span>Vocabulary</h2>
+<dl class="vocab">
+<div><dt>Clutter</dt><dd>Anything on a chart that takes attention without adding meaning.</dd></div>
+<div><dt>Cognitive load</dt><dd>The mental effort a reader spends processing what they see.</dd></div>
+<div><dt>Data-ink</dt><dd>Tufte's term for the ink that actually shows data, as opposed to decoration.</dd></div>
+<div><dt>Gestalt principles</dt><dd>How people naturally group what they see: by proximity, similarity, enclosure, and connection.</dd></div>
+<div><dt>Preattentive attributes</dt><dd>Visual features noticed before conscious attention, like color, size, and position.</dd></div>
+<div><dt>Sequential color</dt><dd>One color from light to dark, for amounts from low to high.</dd></div>
+<div><dt>Diverging color</dt><dd>Two colors meeting at a neutral middle, for values above and below a midpoint.</dd></div>
+<div><dt>Takeaway title</dt><dd>A chart title that states the point, not just the topic.</dd></div>
+<div><dt>Standard deviation (SD)</dt><dd>A measure of how spread out values are around the average.</dd></div>
+<div><dt>Outlier</dt><dd>A value far from the rest, often more than 2 SDs from the average. Could be an error, noise, or the story.</dd></div>
+</dl>
+
+<h2 id="discussion"><span class="num">11</span>Discussion questions</h2>
+<ol class="dq">
+<li>Find a chart at work, in class, or in the news with at least three kinds of clutter. What would you cut first?</li>
+<li>When might a descriptive title be better than a takeaway title?</li>
+<li>Your client's brand colors are red and green. How do you handle color in their dashboard?</li>
+<li>You find an outlier that makes your client look bad. What do you do?</li>
+<li>Is there such a thing as too clean? When might removing elements hurt?</li>
+</ol>
+
+<h2 id="practice"><span class="num">12</span>Skill practice: declutter and highlight</h2>
+<p class="eyebrow">This week the case is your mini-case and your lab. Do this practice on your own before Wednesday.</p>
+<p>Start with a default chart in Sample Superstore: <em>Sub-Category</em> on Rows, <em>Profit</em> on
+Columns, <em>Category</em> on Color. Then make it client-ready.</p>
+<table class="sumtable">
+<tr><th>Skill</th><th>Steps in Tableau</th></tr>
+<tr><td><strong>Sort and simplify</strong></td><td>Sort descending. Drag <em>Category</em> off Color. Everything goes one color.</td></tr>
+<tr><td><strong>Gray plus one color</strong></td><td>Create a calculated field: <em>IF SUM([Profit]) &lt; 0 THEN "Losing money" ELSE "Making money" END</em>. Drag it to Color. Click the color legend, Edit Colors: gray for "Making money," a strong color for "Losing money." Then remove the legend from view.</td></tr>
+<tr><td><strong>Lose the lines</strong></td><td>Format menu, <em>Lines</em>. Set Grid Lines to None. Format menu, <em>Borders</em>, and set Row Divider to None.</td></tr>
+<tr><td><strong>Label directly</strong></td><td>Click <em>Show Mark Labels</em> in the toolbar. Right-click the Profit axis and uncheck <em>Show Header</em>. Right-click a label, Format, and set the number to currency with no decimals.</td></tr>
+<tr><td><strong>Takeaway title</strong></td><td>Double-click the title and write your point as a sentence. Add a smaller second line describing the data.</td></tr>
+<tr><td><strong>Spot outliers</strong></td><td>On a new sheet, put <em>Order Date</em> (Month, continuous) on Columns and <em>Profit</em> on Rows. From the Analytics pane, drag <em>Distribution Band</em> onto the view, choose <em>Table</em>, and set the value to <em>Standard Deviation</em> with factors -2 and 2. Which months fall outside? Error, noise, or story?</td></tr>
+</table>
+
+<h2 id="case"><span class="num">13</span>Case competition 2: Cedar Ridge Outfitters</h2>
+<p><strong>This week there's no lab.</strong> Monday: standup, lecture, then your team gets the case.
+Wednesday: finish, then every team presents, with guests from industry helping judge. The case is this
+week's assignment. New teams of about five, mixing EV and ER students, and different from your Case 1
+team.</p>
+
+<h3 id="case-brief">The case</h3>
+<p>Cedar Ridge Outfitters sells outdoor gear in ten stores across Washington, Oregon, and Idaho: city
+stores, suburban stores, and mountain-town stores. The CEO, Maren Holt, is about to set next season's
+buying budget and decide where to send her two regional managers.</p>
+<p><strong>Maren's request:</strong> "Every month I get a forty-page report, and I can't tell what
+matters. Total sales look fine. Show me the two or three things that actually need my attention, and
+what I should do about each."</p>
+<p><strong>Data:</strong> <a href="data/cedar-ridge-outfitters.csv">cedar-ridge-outfitters.csv</a>. Monthly
+units sold, sales, and units returned by store and product category, 2023 to 2025. One row per store, per
+category, per month. Cedar Ridge and its data are made up for this course.</p>
+<p><strong>Your deliverable:</strong> one decluttered dashboard (no more than four views) that directs
+Maren's attention to what matters, plus a five-minute pitch.</p>
+
+<h3 id="case-think">Things to think about</h3>
+<ul>
+<li><strong>Most of this data is noise, on purpose.</strong> Your job is to find the few real signals and
+ignore the rest. More charts won't win.</li>
+<li><strong>Seasons.</strong> Ski gear and bikes sell at opposite times of year. Compare like with like
+(Chapter 5).</li>
+<li><strong>Rates, not counts.</strong> Stores are different sizes. A return rate means more than a
+return count (Chapter 6).</li>
+<li><strong>Outliers.</strong> If something sticks out, is it an error, noise, or the story? (Section 7.)</li>
+<li><strong>Prioritize.</strong> Maren wants two or three things, in order. Tell her which matters most and why.</li>
+</ul>
+
+<h3 id="case-run">How the two days run</h3>
+<table class="sumtable">
+<tr><th>When</th><th>Time</th><th>What happens</th></tr>
+<tr><td>Monday</td><td>About 35 min, after the lecture</td><td>Meet your team. Read the case. Split the exploring: by store type, by category, by returns. Share what you find in the last 10 minutes.</td></tr>
+<tr><td>Between classes</td><td>As your team decides</td><td>Pick your two or three signals. Write your team's story card. Build and declutter.</td></tr>
+<tr><td>Wednesday</td><td>70 min</td><td>Finish, test your dashboard on someone from another team (where do their eyes go first?), and rehearse once.</td></tr>
+<tr><td>Wednesday</td><td>40 min</td><td>Five minutes per team, then judging and a class vote.</td></tr>
+</table>
+
+<h3 id="case-judging">How you're judged</h3>
+<table class="sumtable">
+<tr><th>Criterion</th><th>What strong looks like</th></tr>
+<tr><td><strong>The insight</strong></td><td>Finds the real signals, compares fairly (seasons, rates), and explains what each outlier is</td></tr>
+<tr><td><strong>Cut the noise</strong></td><td>Four views or fewer, no clutter, takeaway titles, and nothing that doesn't help Maren decide</td></tr>
+<tr><td><strong>Direct attention</strong></td><td>Color and position point at what matters, and eyes land on the most important thing first</td></tr>
+<tr><td><strong>Story</strong></td><td>All five <a href="recipe.html">ingredients</a>, A to E, told as plot, twist, and ending in five minutes</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Two or three specific actions, in priority order, each tied to evidence</td></tr>
+<tr><td><strong>Delivery</strong></td><td>Clear, confident, on time, and every teammate has a role</td></tr>
+</table>
+
+<div class="callout"><strong>What to submit in Canvas: your team write-up</strong>
+<p>One document per team, organized by the <a href="recipe.html#writeup">recipe</a>:</p>
+<ol>
+<li><strong>A. Audience:</strong> Maren's decisions, and what she cares about most.</li>
+<li><strong>B. Big Idea:</strong> one sentence. Your dashboard title should match it.</li>
+<li><strong>C. Context and guardrails:</strong> how you compared fairly (seasons, rates), what each outlier turned out to be, and the main limit.</li>
+<li><strong>D. Design:</strong> your Tableau Public link, what you cut and what you highlighted, and one line each for plot, twist, and ending.</li>
+<li><strong>E. The ask:</strong> your two or three recommendations, in priority order.</li>
+<li><strong>Reflection:</strong> your team's AI decision log, and from each teammate a resume bullet and two sentences on what they contributed.</li>
+</ol>
+<p><strong>Attach:</strong> your slides, if you used any.</p>
+<p><strong>Due:</strong> Wednesday of Week 8, before presentations start.</p></div>
+
+<details class="srcbox">
+<summary><h3 id="sources">Sources and further reading</h3></summary>
+<ul>
+<li>Cole Nussbaumer Knaflic, <em>Storytelling with Data</em> (Wiley, 2015), on cognitive load, clutter, Gestalt principles, preattentive attributes, and decluttering step by step.</li>
+<li>Cole Nussbaumer Knaflic, Mike Cisneros, and Alex Velez, <em>storytelling with data: before &amp; after</em> (Wiley, 2025), on takeaway titles and makeovers.</li>
+<li>Edward Tufte, <em>The Visual Display of Quantitative Information</em> (Graphics Press, 1983), on data-ink.</li>
+<li>Colin Ware, <em>Information Visualization: Perception for Design</em> (Morgan Kaufmann), on preattentive processing.</li>
+<li>Datawrapper's blog, "Datavis Dos and Don'ts," has many short posts on color, including color vision deficiency.</li>
+<li>NorthStar Retail and Cedar Ridge Outfitters are fictional, and their data is made up for teaching.</li>
+</ul>
+</details>
+
+<nav class="pn" aria-label="Chapters"><a href="chapter6-showing-how-parts-make-up-the-whole.html"><span class="pn-k">&larr; Chapter 6</span><span class="pn-t">Showing How Parts Make Up the Whole</span></a><a class="pn-next" href="chapter8-ai-and-the-data-storyteller.html"><span class="pn-k">Chapter 8 &rarr;</span><span class="pn-t">AI and the Data Storyteller</span></a></nav>
+
+</main>
+<a href="#toc" class="tocbtn" id="tocbtn" hidden>Contents &uarr;</a>
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>
+</body></html>

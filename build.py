@@ -20,10 +20,10 @@ CHAPTERS = [
     ("chapter2-choosing-the-right-visual.html", "Chapter 2 &middot; Week 2", "Choosing the Right Visual"),
     ("chapter3-building-dashboards-that-tell-a-story.html", "Chapter 3 &middot; Week 3", "Building Dashboards That Tell a Story"),
     ("chapter4-designing-interactive-dashboards.html", "Chapter 4 &middot; Week 4", "Designing Interactive Dashboards"),
-    (None, "Chapter 5 &middot; Week 5", "Seeing Change Over Time"),
-    (None, "Chapter 6 &middot; Week 7", "Showing How Parts Make Up the Whole"),
-    (None, "Chapter 7 &middot; Week 8", "Cut the Noise, Then Direct Attention"),
-    (None, "Chapter 8 &middot; Week 9", "AI and the Data Storyteller"),
+    ("chapter5-seeing-change-over-time.html", "Chapter 5 &middot; Week 5", "Seeing Change Over Time"),
+    ("chapter6-showing-how-parts-make-up-the-whole.html", "Chapter 6 &middot; Week 7", "Showing How Parts Make Up the Whole"),
+    ("chapter7-cut-the-noise-then-direct-attention.html", "Chapter 7 &middot; Week 8", "Cut the Noise, Then Direct Attention"),
+    ("chapter8-ai-and-the-data-storyteller.html", "Chapter 8 &middot; Week 9", "AI and the Data Storyteller"),
 ]
 
 COURSE = [
@@ -45,6 +45,7 @@ DATA = [
     ("data/electric-car-sales.csv", "EV track", "Electric car sales by country, 2010 to 2025 (.csv)"),
     ("data/cascade-valley-er.csv", "ER track", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
     ("data/harbor-lane-coffee.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee weekly sales, 2023 to 2025 (.csv)"),
+    ("data/cedar-ridge-outfitters.csv", "Case 2 &middot; Week 8", "Cedar Ridge Outfitters monthly sales and returns, 2023 to 2025 (.csv)"),
 ]
 
 # (src file, page title, kind)

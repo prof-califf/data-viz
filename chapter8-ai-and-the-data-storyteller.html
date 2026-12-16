@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI and the Data Storyteller | Data Viz &amp; Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a href="portfolio.html"><span class="lbl">All quarter</span>Your Data Viz Portfolio</a>
+      <a href="recipe.html"><span class="lbl">Every week</span>The Data Story Recipe</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="project.html"><span class="lbl">Weeks 2 to 10</span>The Client Project (team)</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: standups and spotlights</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
+      <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
+      <a href="chapter3-building-dashboards-that-tell-a-story.html"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story</a>
+      <a href="chapter4-designing-interactive-dashboards.html"><span class="lbl">Chapter 4 &middot; Week 4</span>Designing Interactive Dashboards</a>
+      <a href="chapter5-seeing-change-over-time.html"><span class="lbl">Chapter 5 &middot; Week 5</span>Seeing Change Over Time</a>
+      <a href="chapter6-showing-how-parts-make-up-the-whole.html"><span class="lbl">Chapter 6 &middot; Week 7</span>Showing How Parts Make Up the Whole</a>
+      <a href="chapter7-cut-the-noise-then-direct-attention.html"><span class="lbl">Chapter 7 &middot; Week 8</span>Cut the Noise, Then Direct Attention</a>
+      <a class="current" href="chapter8-ai-and-the-data-storyteller.html"><span class="lbl">Chapter 8 &middot; Week 9</span>AI and the Data Storyteller</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
+      <a class="soon" href="#"><span class="lbl">Week 2 on</span>AI Client: meet your boss (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/harbor-lane-coffee.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee weekly sales, 2023 to 2025 (.csv)</a>
+      <a href="data/cedar-ridge-outfitters.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters monthly sales and returns, 2023 to 2025 (.csv)</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="chapwrap" id="main">
+<header class="chaphead">
+<p class="eyebrow">Chapter 8 &middot; Week 9</p>
+<h1>AI and the Data Storyteller</h1>
+<p class="anchor">Running example: <strong>NorthStar Retail</strong>, the AI summary that got it wrong</p>
+<div class="concepts"><span class="clabel">Key concepts</span><span>What AI does well</span><span>What you own</span><span>Auto-generated insights</span><span>A/B testing</span><span>Honesty and privacy</span><span>Your AI toolkit</span></div>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#summary"><span class="tnum">1.</span> The summary that sounded right</a>
+<a href="#split"><span class="tnum">2.</span> What AI does well, and what you own</a>
+<a href="#tools"><span class="tnum">3.</span> AI inside analytics tools</a>
+<a href="#ab"><span class="tnum">4.</span> A/B testing: how you earn the word "because"</a>
+<a href="#ethics"><span class="tnum">5.</span> Honesty, privacy, and credit</a>
+<a href="#toolkit"><span class="tnum">6.</span> Your AI toolkit from this quarter</a>
+<a href="#tryit"><span class="tnum">7.</span> Try it: AI or you?</a>
+<a href="#vocab"><span class="tnum">8.</span> Vocabulary</a>
+<a href="#discussion"><span class="tnum">9.</span> Discussion questions</a>
+<a href="#minicase"><span class="tnum">10.</span> Mini-case: fact-check the AI</a>
+<a href="#project"><span class="tnum">11.</span> This week: your project</a>
+</div>
+<p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
+
+<p class="lede">You've used AI every week this quarter: to list options, critique your story, test your
+dashboard, check your statistics, and audit your categories. This chapter steps back. What can AI do in
+a data story, what can't it do, and what does that mean for the analyst you're becoming?</p>
+
+<div class="callout callout-ai"><strong>The Data Story Recipe &middot; This week: all five, A to E</strong><p>AI can help with every ingredient, but it can't own any of them. This chapter sorts out which parts are yours. See the full <a href="recipe.html">recipe, A to E</a>.</p></div>
+<div class="objectives"><span class="obj-tag">Learning objectives</span>
+<p>By the end of this chapter you should be able to:</p>
+<ol>
+<li>Describe what AI does well in data storytelling, and which parts the analyst must own.</li>
+<li>Evaluate an AI-generated insight: check its claims against the data, and spot overclaiming.</li>
+<li>Explain how an A/B test works, and why it's the strongest way to show cause.</li>
+<li>Use AI honestly: disclose it, protect private data, and never fabricate.</li>
+<li>Choose the right AI move for each stage of building a data story.</li>
+</ol>
+</div>
+
+<h2 id="summary"><span class="num">1</span>The summary that sounded right</h2>
+<p>NorthStar just turned on a new feature in its analytics tool: an AI assistant that writes a summary
+of any dashboard. Sarah tries it on the original app pilot data from Chapter 1. In two seconds it writes:</p>
+<div class="callout"><p><em>"Stores with the loyalty app generated 6% higher average monthly sales ($468K vs.
+$441K), indicating the app is driving significant revenue growth. Recommendation: expand the app to all
+stores to capture this uplift."</em></p></div>
+<p>It's clear, confident, well written, and wrong in exactly the way you learned to spot in week 1. The
+app stores were big-city stores. The data was holiday months. There was no "before." It turned "higher
+in" into "driving," and a comparison into a recommendation.</p>
+<p>The AI didn't make up any numbers. It read the chart correctly. What it couldn't do was ask the
+questions you asked: who got picked, compared to what, what else could explain it. That's the line this
+chapter is about.</p>
+
+<h2 id="split"><span class="num">2</span>What AI does well, and what you own</h2>
+<p>Here's how the work splits, ingredient by ingredient:</p>
+<table class="sumtable">
+<tr><th>Ingredient</th><th>AI is good at</th><th>You own</th></tr>
+<tr><td><strong>A. Audience</strong></td><td>Role-playing a client so you can practice asking questions</td><td>Knowing the real person, their politics, their deadline, and what they're afraid of</td></tr>
+<tr><td><strong>B. Big Idea</strong></td><td>Suggesting ways to say it shorter or clearer</td><td>Deciding what the point is, and taking a position</td></tr>
+<tr><td><strong>C. Context and guardrails</strong></td><td>Listing other explanations to check; explaining a statistic</td><td>Checking those explanations in the data; knowing the business context; deciding what's real</td></tr>
+<tr><td><strong>D. Design</strong></td><td>Listing chart options; spotting clutter; writing Tableau calculations</td><td>Choosing what the reader sees first, and what to cut</td></tr>
+<tr><td><strong>E. The ask</strong></td><td>Drafting the email</td><td>Making the recommendation and standing behind it</td></tr>
+</table>
+<p>Notice the pattern. AI is a strong <strong>generator</strong> (options, drafts, lists) and a decent
+<strong>critic</strong> (what's missing, what's unclear). It's a weak <strong>judge</strong>. It doesn't
+know your client, can't tell which explanation is true without checking, and has nothing at stake if
+the recommendation is wrong. You do.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Generator, critic, judge</span>
+<p>Use AI to <strong>generate</strong> options and drafts and to <strong>critique</strong> your work. Keep
+the <strong>judge</strong> role for yourself: what's true, what matters, and what to recommend. The order
+you've practiced all quarter still holds: think first, then let AI help, then let it argue with you,
+then decide.</p></div>
+<p>Cole Nussbaumer Knaflic has made a related point about AI and data storytelling: AI can raise the
+floor, making it easy for anyone to produce a decent-looking chart. It can also make it easy to produce a
+lot of fast, mediocre work. What separates you from the floor is everything in the "You own" column.</p>
+
+<h2 id="tools"><span class="num">3</span>AI inside analytics tools</h2>
+<p>AI isn't just a chat window anymore. It's built into the tools analysts use. Tableau has features that
+let people ask questions in plain English, build charts from a sentence, and get automatic summaries of
+what changed in their metrics. Platforms like Databricks let business users ask questions of company data
+in plain language and get back a table or a chart. More tools add these features every year.</p>
+<p>These are useful, especially for monitoring dashboards (Chapter 3) and for people who don't build
+charts themselves. But they come with predictable problems:</p>
+<ul>
+<li><strong>Every change looks like news.</strong> Automatic insights flag what moved. They often can't
+tell seasonality from a real shift, or noise from signal (Chapter 5).</li>
+<li><strong>No audience.</strong> The summary is the same whether the reader is the CFO or a store
+manager. It answers "what happened?" not "what should <em>you</em> do?"</li>
+<li><strong>Confident cause.</strong> Like NorthStar's summary, they slide from "went up with" to "drove."</li>
+<li><strong>The question is still yours.</strong> A tool that answers any question instantly makes the
+right question more valuable, not less.</li>
+</ul>
+<p>The analyst's job is shifting from making every chart by hand toward framing the question, checking
+the answer, and telling the story. That's what this course has been training.</p>
+
+<h2 id="ab"><span class="num">4</span>A/B testing: how you earn the word "because"</h2>
+<p>All quarter you've been careful not to say "because." Correlation isn't cause (Chapter 1). Timing isn't
+proof (Chapter 5). So how does anyone ever know that something caused something?</p>
+<p>The strongest everyday answer is an <strong>A/B test</strong>, and you've already seen one. In Chapter
+3, you recommended putting sign-up staff in 20 randomly chosen stores and comparing them to 20 that didn't
+get them. That's an A/B test. Group A gets the change; group B doesn't; everything else is left to chance.</p>
+<table class="sumtable">
+<tr><th>Step</th><th>What it means</th><th>NorthStar's test</th></tr>
+<tr><td><strong>1. One change</strong></td><td>Test one thing at a time, so you know what caused the difference</td><td>Sign-up staff, nothing else</td></tr>
+<tr><td><strong>2. Random split</strong></td><td>Let chance decide who gets it, so the groups are alike in every other way</td><td>40 stores, 20 picked at random</td></tr>
+<tr><td><strong>3. Decide the measure first</strong></td><td>Pick what counts as success before you look, so you can't cherry-pick</td><td>Sales growth vs. last year</td></tr>
+<tr><td><strong>4. Run it long enough</strong></td><td>Cover a full cycle so seasons and one-off events even out</td><td>One full quarter</td></tr>
+<tr><td><strong>5. Read the range</strong></td><td>Report the difference with its confidence interval (Chapter 5)</td><td>+1.8 points, range +0.4 to +3.2</td></tr>
+</table>
+<p>Why does random matter so much? In the original pilot, NorthStar picked big-city stores, so "app
+stores" and "big-city stores" were tangled together. Randomizing untangles them. If the groups are alike
+in every way except the change, then a difference you can't blame on noise is most likely caused by the
+change.</p>
+<p>Online companies run thousands of A/B tests a year: button colors, prices, emails, store layouts. As AI
+makes it cheaper to generate ideas, testing which ideas actually work becomes a bigger part of an
+analyst's job.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">A/B test</span>
+<p>An experiment that randomly splits people, stores, or anything else into two groups, gives one group a
+change, and compares the results. Random assignment makes the groups alike in everything but the change,
+so a clear difference points to cause. It's how you earn the word "because."</p></div>
+<div class="callout callout-warn"><strong>When you can't run a test</strong>
+<p>Sometimes randomizing isn't possible or fair. You can't randomly assign patients to longer ER waits.
+Then you're back to careful comparison: similar groups, before and after, and honest guardrails. Say
+"is linked to," not "caused," and say what a test would need.</p></div>
+
+<h2 id="ethics"><span class="num">5</span>Honesty, privacy, and credit</h2>
+<ul>
+<li><strong>Disclose.</strong> Say when AI helped, the way you've done in every AI decision log this
+quarter. On the job, some companies require it; all of them will trust you more for it.</li>
+<li><strong>Never fabricate.</strong> Don't let AI invent data, statistics, quotes, or sources. If you
+can't trace a number to real data, it doesn't go in your story.</li>
+<li><strong>Protect private data.</strong> Don't paste names, IDs, or personal details into an AI tool
+unless your organization has approved that tool for that data. The ER track file has (fictional) patient
+names for a reason: notice them, and leave them out of any AI chat. Paste summaries, not raw records.</li>
+<li><strong>Watch for bias.</strong> AI learned from the internet, and it can repeat its stereotypes,
+for example in how it describes groups of customers or patients. Read its wording carefully.</li>
+<li><strong>Own the result.</strong> "The AI said so" is never an answer to a client. If it's in your
+story, it's yours.</li>
+</ul>
+
+<h2 id="toolkit"><span class="num">6</span>Your AI toolkit from this quarter</h2>
+<p>Each week added one AI move. Together they cover the whole process of building a data story:</p>
+<table class="sumtable">
+<tr><th>Stage</th><th>AI move</th><th>Week</th></tr>
+<tr><td>Before you start</td><td>Practice the client interview with an AI Client</td><td>2 on</td></tr>
+<tr><td>Choosing a chart</td><td>Ask for two or three options and their tradeoffs</td><td>2</td></tr>
+<tr><td>Planning the story</td><td>Have AI red-team your storyboard</td><td>3</td></tr>
+<tr><td>Testing a dashboard</td><td>Have AI play a first-time user from a screenshot</td><td>4</td></tr>
+<tr><td>Interpreting numbers</td><td>Check your sentence about a statistic for overclaiming</td><td>5</td></tr>
+<tr><td>Checking the math</td><td>Audit categories and totals from a pasted summary</td><td>7</td></tr>
+<tr><td>Polishing</td><td>Ask where eyes go first and what could be cut</td><td>8</td></tr>
+<tr><td>Before you present</td><td>Have AI play your toughest audience member (this week)</td><td>9</td></tr>
+</table>
+<p>In every row, AI goes <em>after</em> your own thinking, and you make the final call. That's the habit
+to take into your first job.</p>
+
+<h2 id="tryit"><span class="num">7</span>Try it: AI or you?</h2>
+<div class="tryit" id="quiz">
+<div class="tryit-head">Try it &middot; Who should do this?</div>
+<p class="tryit-intro">For each task, who should own it: AI, you, or AI drafts and you decide?</p>
+<div id="quizbox"></div>
+<noscript><p class="tryit-intro">This quiz needs JavaScript. Section 2 covers the same ideas.</p></noscript>
+</div>
+<script>
+(function(){
+  var Q=[
+    ["Write the Tableau calculated field for profit per order","AI drafts, you check",["AI","You","AI drafts, you check"],"AI is good at calculations, but check the result against numbers you know before you trust it."],
+    ["Decide whether the app caused the sales increase","You",["AI","You","AI drafts, you check"],"Judging cause means knowing how the data was collected and what else changed. That's your call, ideally backed by an A/B test."],
+    ["List five other explanations for a spike in ER wait times","AI drafts, you check",["AI","You","AI drafts, you check"],"A great job for AI as a generator. Then you check each explanation in the data."],
+    ["Choose which of three findings Sarah hears first","You",["AI","You","AI drafts, you check"],"Prioritizing for a specific audience is judgment. AI doesn't know what keeps Sarah up at night."],
+    ["Paste the full ER file, with patient names, into a free AI chat to save time","Nobody",["AI","You","Nobody"],"Don't paste personal records into an unapproved tool. Paste a summary table instead."],
+    ["Turn your story card into a first draft of the client email","AI drafts, you check",["AI","You","AI drafts, you check"],"Drafting from your own content is a good use of AI. Then edit until it sounds like you and asks for what your E says."]
+  ];
+  var box=document.getElementById('quizbox'); if(!box) return;
+  var right=0, done=0;
+  var score=document.createElement('p'); score.className='score';
+  Q.forEach(function(q){
+    var d=document.createElement('div'); d.className='q';
+    var p=document.createElement('p'); p.textContent=q[0]; d.appendChild(p);
+    var o=document.createElement('div'); o.className='opts'; d.appendChild(o);
+    var fb=document.createElement('div'); fb.className='fb'; fb.setAttribute('aria-live','polite');
+    q[2].forEach(function(opt){
+      var b=document.createElement('button'); b.type='button'; b.textContent=opt;
+      b.addEventListener('click',function(){
+        if(d.dataset.done) return; d.dataset.done='1'; done++;
+        var ok=opt===q[1]; if(ok) right++;
+        b.className=ok?'right':'wrong';
+        [].forEach.call(o.children,function(x){ if(x.textContent===q[1]) x.className='right'; x.disabled=true; });
+        fb.textContent=(ok?'Yes. ':'Not quite. ')+q[3];
+        score.textContent=done===Q.length?('You got '+right+' of '+Q.length+'.'):'';
+      });
+      o.appendChild(b);
+    });
+    d.appendChild(fb); box.appendChild(d);
+  });
+  box.appendChild(score);
+})();
+</script>
+
+<div class="takeaways"><span class="obj-tag">Key takeaways</span>
+<ul>
+<li>AI generates and critiques well. Judging what's true, what matters, and what to recommend is yours.</li>
+<li>AI summaries often read a chart correctly and still overclaim cause. Check every claim.</li>
+<li>Built-in AI features flag every change as news. Your job is to separate signal from noise for a specific audience.</li>
+<li>A/B tests (one change, random split, measure decided up front) are how you earn the word "because."</li>
+<li>Disclose AI use, never fabricate, and keep private data out of unapproved tools.</li>
+<li>Think first, let AI help, let it argue with you, then decide.</li>
+</ul></div>
+
+<h2 id="vocab"><span class="num">8</span>Vocabulary</h2>
+<dl class="vocab">
+<div><dt>Generator, critic, judge</dt><dd>Three roles in analysis. AI is a strong generator and a decent critic. The analyst stays the judge.</dd></div>
+<div><dt>Auto-generated insight</dt><dd>A summary or alert that an analytics tool writes automatically about what changed in the data.</dd></div>
+<div><dt>Overclaiming</dt><dd>Saying more than the evidence supports, most often turning a link into a cause.</dd></div>
+<div><dt>A/B test</dt><dd>An experiment that randomly splits a group in two, changes one thing for one group, and compares results.</dd></div>
+<div><dt>Random assignment</dt><dd>Letting chance decide who gets a change, so the groups are alike in everything else.</dd></div>
+<div><dt>Control group</dt><dd>The group in a test that doesn't get the change, used as the comparison.</dd></div>
+<div><dt>Disclosure</dt><dd>Saying clearly when and how AI helped with your work.</dd></div>
+</dl>
+
+<h2 id="discussion"><span class="num">9</span>Discussion questions</h2>
+<ol class="dq">
+<li>Look back at your AI decision logs from this quarter. When did AI help most? When did you reject what it said, and were you right?</li>
+<li>If AI tools can make charts from a sentence, what will entry-level analysts spend their time on in five years?</li>
+<li>Your manager wants to paste customer records into a free AI tool to "get insights fast." What do you say?</li>
+<li>Think of a decision at a job or club that could have been an A/B test. How would you have set it up?</li>
+<li>Is it ever fine not to disclose that AI helped? Where would you draw the line?</li>
+</ol>
+
+<h2 id="minicase"><span class="num">10</span>Mini-case: fact-check the AI</h2>
+<p class="eyebrow">In class &middot; Monday Mar 1, after the standup and lecture &middot; about 40 minutes</p>
+<p><strong>The situation.</strong> Superstore's VP of sales turned on an AI summary feature and forwarded
+you what it wrote about the business. She's about to send it to the leadership team. Before she does,
+check every claim against the data in Sample Superstore.</p>
+<div class="callout"><p><em>"Superstore had a strong year across the board. (1) Technology leads all categories in
+sales. (2) Furniture is our most profitable category, with Tables as a star performer thanks to strong
+sales. (3) Heavy discounting is clearly driving profit by bringing in more volume. (4) The Central region
+is our biggest profit center. Recommendation: increase discounts on Furniture to grow profit further."</em></p></div>
+<table class="sumtable">
+<tr><th>Claim</th><th>How to check in Tableau</th></tr>
+<tr><td>(1) Technology leads in sales</td><td><em>Category</em> to Rows, <em>Sales</em> to Columns, sort.</td></tr>
+<tr><td>(2) Furniture most profitable; Tables a star</td><td>Swap <em>Sales</em> for <em>Profit</em>. Then <em>Sub-Category</em> to Rows with both <em>Sales</em> and <em>Profit</em> on Columns.</td></tr>
+<tr><td>(3) Discounts drive profit</td><td><em>Discount</em> to Columns (as a dimension: right-click, Dimension), <em>Profit</em> to Rows. What happens to profit as discounts grow? And remember Chapter 1: is this cause?</td></tr>
+<tr><td>(4) Central is the biggest profit center</td><td><em>Region</em> to Rows, <em>Profit</em> to Columns, sort.</td></tr>
+</table>
+<div class="callout"><strong>Turn in before you leave (complete/incomplete)</strong>
+<ul>
+<li>For each claim: <strong>true, false, or misleading</strong>, with one sentence of evidence.</li>
+<li>A screenshot of the one chart that most changes the story.</li>
+<li>Your rewrite of the summary as <strong>B</strong> (one sentence) and <strong>E</strong> (what the VP
+should actually recommend).</li>
+</ul></div>
+
+<h2 id="project"><span class="num">11</span>This week: your project</h2>
+<p>There's no separate lab this week. Your <a href="project.html">Client Project</a> is the assignment.</p>
+<ul>
+<li><strong>Wednesday, first 30 minutes:</strong> the rough-cut swap. Each team critiques another team's
+dashboard cold: main point, where eyes go first, what you'd click, and the one change that would help
+most (see the <a href="project.html#m2">project page</a>).</li>
+<li><strong>Wednesday, the rest:</strong> work time. Finish, then rehearse your pitch once, out loud, with
+a timer.</li>
+<li><strong>This week's AI move: face your toughest audience.</strong> Before you rehearse, have AI play
+the hardest person who'll be in the room:</li>
+</ul>
+<div class="prompt">You're [the client's role], and you're skeptical. Here is our team's story card and recommendation: [paste]. Ask us the five toughest questions you'd ask in a meeting, one at a time. After each of our answers, tell us whether it would convince you and why. Don't be nice.</div>
+<p>Add what you learned, and how it changed your pitch, to your team's AI decision log. It goes in your
+Milestone 3 team notes.</p>
+
+<details class="srcbox">
+<summary><h3 id="sources">Sources and further reading</h3></summary>
+<ul>
+<li>Cole Nussbaumer Knaflic, Mike Cisneros, and Alex Velez, <em>storytelling with data: before &amp; after</em> (Wiley, 2025), and its SWD + AI Primer; and Knaflic's conversation about AI on the Analytics Power Hour podcast.</li>
+<li>Joshua N. Milligan, <em>Learning Tableau 2025</em> (Packt, 2025), chapter 17, on AI-assisted analysis in Tableau.</li>
+<li>Ron Kohavi, Diane Tang, and Ya Xu, <em>Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing</em> (Cambridge University Press, 2020).</li>
+<li>Brent Dykes, <em>Effective Data Storytelling</em> (Wiley, 2019), on why insights need a storyteller to drive change.</li>
+<li>NorthStar Retail and all its numbers are fictional, made up for teaching.</li>
+</ul>
+</details>
+
+<nav class="pn" aria-label="Chapters"><a href="chapter7-cut-the-noise-then-direct-attention.html"><span class="pn-k">&larr; Chapter 7</span><span class="pn-t">Cut the Noise, Then Direct Attention</span></a><a class="pn-next" href="project.html"><span class="pn-k">Week 10 &rarr;</span><span class="pn-t">The Client Project: final pitches</span></a></nav>
+
+</main>
+<a href="#toc" class="tocbtn" id="tocbtn" hidden>Contents &uarr;</a>
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>
+</body></html>
