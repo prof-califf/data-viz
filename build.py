@@ -43,11 +43,14 @@ AI_PAGES = [
 
 DATA = [
     ("data.html", "Read first", "Data dictionary: what every column and category means"),
+    ("cleaning.html", "Every dataset", "Cleaning your data: extract, transform, load"),
     ("data/electric-car-sales.csv", "EV track", "Electric car sales by country, 2010 to 2025 (.csv)"),
     ("data/cascade-valley-er.csv", "ER track", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
     ("data/fernway-running.csv", "Ch. 1 mini-case", "Fernway Running Co. monthly shoe sales, 2026 (.csv)"),
-    ("data/harbor-lane-coffee.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee weekly sales, 2023 to 2025 (.csv)"),
-    ("data/cedar-ridge-outfitters.csv", "Case 2 &middot; Week 8", "Cedar Ridge Outfitters monthly sales and returns, 2023 to 2025 (.csv)"),
+    ("data/harbor-lane-2023-2024.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee, old system, 2023 to 2024 (.csv)"),
+    ("data/harbor-lane-2025.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee, new system, 2025 (.csv)"),
+    ("data/cedar-ridge-sales.csv", "Case 2 &middot; Week 8", "Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)"),
+    ("data/cedar-ridge-returns.csv", "Case 2 &middot; Week 8", "Cedar Ridge Outfitters returns, 2023 to 2025 (.csv)"),
 ]
 
 # (src file, page title, kind)
@@ -58,6 +61,7 @@ PAGES = [
     ("recipe.html", "The Data Story Recipe", "page"),
     ("schedule.html", "Schedule", "page"),
     ("data.html", "Data Dictionary", "page"),
+    ("cleaning.html", "Cleaning Your Data", "page"),
     ("project.html", "The Client Project", "page"),
     ("first-day.html", "First day", "page"),
     ("speaking.html", "Talking data", "page"),

@@ -64,5 +64,5 @@ for store, state, kind, size in STORES:
 
 df = pd.DataFrame(rows, columns=["month", "store", "state", "store_type", "category", "units_sold", "sales",
                                  "units_returned"])
-df.to_csv(os.path.join(ROOT, "data", "cedar-ridge-outfitters.csv"), index=False)
+df.to_csv(os.path.join(ROOT, "tools", "answer-keys", "cedar-ridge-outfitters-clean.csv"), index=False)
 print(len(df), "rows")

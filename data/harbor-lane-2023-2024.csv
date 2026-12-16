@@ -1,0 +1,889 @@
+week_start,store,store_type,channel,orders,sales
+2023-01-06,Pier Street,Downtown,In-store,2312,17014.45
+2023-01-13,Pier Street,Downtown,In-store,2379,17505.6
+2023-01-20,Pier Street,Downtown,In-store,2296,17015.99
+2023-01-27,Pier Street,Downtown,In-store,2495,18708.64
+2023-02-03,Pier Street,Downtown,In-store,2281,17122.14
+2023-02-10,Pier Street,Downtown,In-store,2241,16500.35
+2023-02-17,Pier Street,Downtown,In-store,2462,18364.46
+2023-02-24,Pier Street,Downtown,In-store,2270,16992.79
+2023-03-03,Pier Street,Downtown,In-store,2337,17178.54
+2023-03-10,Pier Street,Downtown,In-store,2199,16377.01
+2023-03-17,Pier Street,Downtown,In-store,2311,17023.63
+2023-03-24,Pier Street,Downtown,In-store,2352,17066.99
+2023-03-31,Pier Street,Downtown,In-store,2384,17914.9
+2023-04-07,Pier Street,Downtown,In-store,2226,16375.99
+2023-04-14,Pier Street,Downtown,In-store,2395,17747.13
+2023-04-21,Pier Street,Downtown,In-store,2254,16846.94
+2023-04-28,Pier Street,Downtown,In-store,2287,17039.22
+2023-05-05,Pier Street,Downtown,In-store,2432,17949.53
+2023-05-12,Pier Street,Downtown,In-store,2403,17872.1
+2023-05-19,Pier Street,Downtown,In-store,2310,16800.12
+2023-05-26,Pier Street,Downtown,In-store,2443,18349.37
+2023-06-02,Pier Street,Downtown,In-store,2221,16546.23
+2023-06-09,Pier Street,Downtown,In-store,2270,16455.71
+2023-06-16,Pier Street,Downtown,In-store,2406,17872.95
+2023-06-23,Pier Street,Downtown,In-store,2176,15966.01
+2023-06-30,Pier Street,Downtown,In-store,2373,17325.32
+2023-07-07,Pier Street,Downtown,In-store,2282,16951.56
+2023-07-14,Pier Street,Downtown,In-store,2244,16376.56
+2023-07-21,Pier Street,Downtown,In-store,2118,15619.28
+2023-07-28,Pier Street,Downtown,In-store,2302,17040.49
+2023-08-04,Pier Street,Downtown,In-store,2226,16560.77
+2023-08-11,Pier Street,Downtown,In-store,2220,16543.92
+2023-08-18,Pier Street,Downtown,In-store,2205,16488.7
+2023-08-25,Pier Street,Downtown,In-store,2225,16119.52
+2023-09-01,Pier Street,Downtown,In-store,2400,17697.84
+2023-09-08,Pier Street,Downtown,In-store,2308,17275.1
+2023-09-15,Pier Street,Downtown,In-store,2377,17719.69
+2023-09-22,Pier Street,Downtown,In-store,2286,17011.26
+2023-09-29,Pier Street,Downtown,In-store,2368,17479.67
+2023-10-06,Pier Street,Downtown,In-store,2383,17701.62
+2023-10-13,Pier Street,Downtown,In-store,2277,16902.1
+2023-10-20,Pier Street,Downtown,In-store,2267,16734.15
+2023-10-27,Pier Street,Downtown,In-store,2289,16981.8
+2023-11-03,Pier Street,Downtown,In-store,2412,17556.03
+2023-11-10,Pier Street,Downtown,In-store,2346,17539.72
+2023-11-17,Pier Street,Downtown,In-store,2303,17137.86
+2023-11-24,Pier Street,Downtown,In-store,2413,18046.72
+2023-12-01,Pier Street,Downtown,In-store,2521,18487.34
+2023-12-08,Pier Street,Downtown,In-store,2325,17368.42
+2023-12-15,Pier Street,Downtown,In-store,2643,19404.45
+2023-12-22,Pier Street,Downtown,In-store,2496,18716.42
+2023-12-29,Pier Street,Downtown,In-store,2527,18682.8
+2024-01-05,Pier Street,Downtown,In-store,2425,18160.55
+2024-01-12,Pier Street,Downtown,In-store,2309,16995.9
+2024-01-19,Pier Street,Downtown,In-store,2413,18051.22
+2024-01-26,Pier Street,Downtown,In-store,2389,17290.56
+2024-02-02,Pier Street,Downtown,In-store,2255,16709.38
+2024-02-09,Pier Street,Downtown,In-store,2488,18393.0
+2024-02-16,Pier Street,Downtown,In-store,2402,17870.64
+2024-02-23,Pier Street,Downtown,In-store,2282,16814.27
+2024-03-01,Pier Street,Downtown,In-store,2455,18320.82
+2024-03-01,Pier Street,Downtown,App,0,0.0
+2024-03-08,Pier Street,Downtown,In-store,2317,17500.89
+2024-03-08,Pier Street,Downtown,App,31,241.03
+2024-03-15,Pier Street,Downtown,In-store,2345,17130.0
+2024-03-15,Pier Street,Downtown,App,66,502.85
+2024-03-22,Pier Street,Downtown,In-store,2253,16447.53
+2024-03-22,Pier Street,Downtown,App,96,751.88
+2024-03-29,Pier Street,Downtown,In-store,2339,17640.27
+2024-03-29,Pier Street,Downtown,App,128,992.91
+2024-04-05,Pier Street,Downtown,In-store,2201,16444.64
+2024-04-05,Pier Street,Downtown,App,154,1189.85
+2024-04-12,Pier Street,Downtown,In-store,2236,16860.31
+2024-04-12,Pier Street,Downtown,App,182,1409.48
+2024-04-19,Pier Street,Downtown,In-store,2009,14809.63
+2024-04-19,Pier Street,Downtown,App,207,1592.34
+2024-04-26,Pier Street,Downtown,In-store,2079,15522.38
+2024-04-26,Pier Street,Downtown,App,237,1821.34
+2024-05-03,Pier Street,Downtown,In-store,2269,16832.91
+2024-05-03,Pier Street,Downtown,App,298,2264.03
+2024-05-10,Pier Street,Downtown,In-store,2083,15389.94
+2024-05-10,Pier Street,Downtown,App,294,2234.9
+2024-05-17,Pier Street,Downtown,In-store,1877,13994.28
+2024-05-17,Pier Street,Downtown,App,282,2157.84
+2024-05-24,Pier Street,Downtown,In-store,1947,14436.99
+2024-05-24,Pier Street,Downtown,App,337,2596.14
+2024-05-31,Pier Street,Downtown,In-store,2066,15769.32
+2024-05-31,Pier Street,Downtown,App,388,2959.44
+2024-06-07,Pier Street,Downtown,In-store,1905,14054.59
+2024-06-07,Pier Street,Downtown,App,363,2786.07
+2024-06-14,Pier Street,Downtown,In-store,2118,15814.38
+2024-06-14,Pier Street,Downtown,App,442,3373.29
+2024-06-21,Pier Street,Downtown,In-store,1934,14359.46
+2024-06-21,Pier Street,Downtown,App,433,3352.17
+2024-06-28,Pier Street,Downtown,In-store,1881,13884.47
+2024-06-28,Pier Street,Downtown,App,475,3606.4
+2024-07-05,Pier Street,Downtown,In-store,1745,12618.13
+2024-07-05,Pier Street,Downtown,App,473,3656.98
+2024-07-12,Pier Street,Downtown,In-store,1639,12304.35
+2024-07-12,Pier Street,Downtown,App,450,3473.81
+2024-07-19,Pier Street,Downtown,In-store,1673,12465.78
+2024-07-19,Pier Street,Downtown,App,480,3666.81
+2024-07-26,Pier Street,Downtown,In-store,1722,12669.06
+2024-07-26,Pier Street,Downtown,App,540,4134.85
+2024-08-02,Pier Street,Downtown,In-store,1667,12344.85
+2024-08-02,Pier Street,Downtown,App,538,4246.62
+2024-08-09,Pier Street,Downtown,In-store,1725,12624.29
+2024-08-09,Pier Street,Downtown,App,575,4366.41
+2024-08-16,Pier Street,Downtown,In-store,1744,13047.68
+2024-08-16,Pier Street,Downtown,App,587,4480.22
+2024-08-23,Pier Street,Downtown,In-store,1655,12222.11
+2024-08-23,Pier Street,Downtown,App,617,4712.53
+2024-08-30,Pier Street,Downtown,In-store,1574,11877.07
+2024-08-30,Pier Street,Downtown,App,590,4519.65
+2024-09-06,Pier Street,Downtown,In-store,1680,12448.9
+2024-09-06,Pier Street,Downtown,App,653,4936.48
+2024-09-13,Pier Street,Downtown,In-store,1793,13162.08
+2024-09-13,Pier Street,Downtown,App,700,5486.82
+2024-09-20,Pier Street,Downtown,In-store,1696,12565.91
+2024-09-20,Pier Street,Downtown,App,664,5216.55
+2024-09-27,Pier Street,Downtown,In-store,1693,12447.13
+2024-09-27,Pier Street,Downtown,App,678,5144.16
+2024-10-04,Pier Street,Downtown,In-store,1778,13219.21
+2024-10-04,Pier Street,Downtown,App,796,6105.77
+2024-10-11,Pier Street,Downtown,In-store,1660,12225.59
+2024-10-11,Pier Street,Downtown,App,697,5401.61
+2024-10-18,Pier Street,Downtown,In-store,1627,11956.43
+2024-10-18,Pier Street,Downtown,App,696,5376.94
+2024-10-25,Pier Street,Downtown,In-store,1692,12595.04
+2024-10-25,Pier Street,Downtown,App,775,5996.38
+2024-11-01,Pier Street,Downtown,In-store,1598,11857.4
+2024-11-01,Pier Street,Downtown,App,758,5874.13
+2024-11-08,Pier Street,Downtown,In-store,1724,12798.17
+2024-11-08,Pier Street,Downtown,App,816,6349.97
+2024-11-15,Pier Street,Downtown,In-store,1670,12492.41
+2024-11-15,Pier Street,Downtown,App,795,6036.79
+2024-11-22,Pier Street,Downtown,In-store,1686,12417.15
+2024-11-22,Pier Street,Downtown,App,871,6845.62
+2024-11-29,Pier Street,Downtown,In-store,1731,12929.84
+2024-11-29,Pier Street,Downtown,App,821,6262.87
+2024-12-06,Pier Street,Downtown,In-store,1726,12754.2
+2024-12-06,Pier Street,Downtown,App,859,6506.96
+2024-12-13,Pier Street,Downtown,In-store,1660,12175.45
+2024-12-13,Pier Street,Downtown,App,899,6877.44
+2024-12-20,Pier Street,Downtown,In-store,1740,12717.08
+2024-12-20,Pier Street,Downtown,App,968,7446.91
+2024-12-27,Pier Street,Downtown,In-store,1821,13646.29
+2024-12-27,Pier Street,Downtown,App,869,6787.46
+2023-01-06,Market Square,Downtown,In-store,2049,15257.15
+2023-01-13,Market Square,Downtown,In-store,2005,14976.11
+2023-01-20,Market Square,Downtown,In-store,2161,15807.59
+2023-01-27,Market Square,Downtown,In-store,2006,14697.38
+2023-02-03,Market Square,Downtown,In-store,1923,14143.9
+2023-02-10,Market Square,Downtown,In-store,1967,14505.57
+2023-02-17,Market Square,Downtown,In-store,2203,16253.43
+2023-02-24,Market Square,Downtown,In-store,2031,15162.03
+2023-03-03,Market Square,Downtown,In-store,1968,14698.45
+2023-03-10,Market Square,Downtown,In-store,2076,15502.56
+2023-03-17,Market Square,Downtown,In-store,1940,14432.63
+2023-03-24,Market Square,Downtown,In-store,2082,15399.17
+2023-03-31,Market Square,Downtown,In-store,2074,15205.7
+2023-04-07,Market Square,Downtown,In-store,2146,15934.98
+2023-04-14,Market Square,Downtown,In-store,2036,14958.9
+2023-04-21,Market Square,Downtown,In-store,1994,14910.01
+2023-04-28,Market Square,Downtown,In-store,2021,15160.75
+2023-05-05,Market Square,Downtown,In-store,1976,14623.84
+2023-05-12,Market Square,Downtown,In-store,2027,14921.76
+2023-05-19,Market Square,Downtown,In-store,2076,15170.15
+2023-05-26,Market Square,Downtown,In-store,2177,15853.96
+2023-06-02,Market Square,Downtown,In-store,2062,15114.17
+2023-06-09,Market Square,Downtown,In-store,2097,15501.08
+2023-06-16,Market Square,Downtown,In-store,2136,15572.85
+2023-06-23,Market Square,Downtown,In-store,2101,15573.8
+2023-06-30,Market Square,Downtown,In-store,2094,15471.35
+2023-07-07,Market Square,Downtown,In-store,1921,14191.92
+2023-07-14,Market Square,Downtown,In-store,1781,13180.31
+2023-07-21,Market Square,Downtown,In-store,1889,14123.2
+2023-07-28,Market Square,Downtown,In-store,1885,13810.6
+2023-08-04,Market Square,Downtown,In-store,1915,14256.14
+2023-08-11,Market Square,Downtown,In-store,1838,13590.67
+2023-08-18,Market Square,Downtown,In-store,1923,14510.71
+2023-08-25,Market Square,Downtown,In-store,2110,15738.95
+2023-09-01,Market Square,Downtown,In-store,2069,15409.07
+2023-09-08,Market Square,Downtown,In-store,2226,16372.67
+2023-09-15,Market Square,Downtown,In-store,2040,15228.27
+2023-09-22,Market Square,Downtown,In-store,2161,15706.93
+2023-09-29,Market Square,Downtown,In-store,2047,15018.19
+2023-10-06,Market Square,Downtown,In-store,2203,16437.2
+2023-10-13,Market Square,Downtown,In-store,2218,16170.29
+2023-10-20,Market Square,Downtown,In-store,2034,14926.49
+2023-10-27,Market Square,Downtown,In-store,2123,15721.63
+2023-11-03,Market Square,Downtown,In-store,2207,16340.46
+2023-11-10,Market Square,Downtown,In-store,2002,14981.98
+2023-11-17,Market Square,Downtown,In-store,2074,15125.45
+2023-11-24,Market Square,Downtown,In-store,2370,17464.3
+2023-12-01,Market Square,Downtown,In-store,2192,16143.93
+2023-12-08,Market Square,Downtown,In-store,2242,16489.89
+2023-12-15,Market Square,Downtown,In-store,2207,16468.31
+2023-12-22,Market Square,Downtown,In-store,2122,15542.76
+2023-12-29,Market Square,Downtown,In-store,2188,16249.98
+2024-01-05,Market Square,Downtown,In-store,2107,15691.15
+2024-01-12,Market Square,Downtown,In-store,2086,15366.15
+2024-01-19,Market Square,Downtown,In-store,2037,15025.82
+2024-01-26,Market Square,Downtown,In-store,2150,15646.05
+2024-02-02,Market Square,Downtown,In-store,2041,15066.81
+2024-02-09,Market Square,Downtown,In-store,2253,16964.38
+2024-02-16,Market Square,Downtown,In-store,2171,15773.61
+2024-02-23,Market Square,Downtown,In-store,2118,15554.93
+2024-03-01,Market Square,Downtown,In-store,2054,15111.15
+2024-03-01,Market Square,Downtown,App,0,0.0
+2024-03-08,Market Square,Downtown,In-store,2139,15842.98
+2024-03-08,Market Square,Downtown,App,30,228.05
+2024-03-15,Market Square,Downtown,In-store,2048,14951.21
+2024-03-15,Market Square,Downtown,App,54,415.82
+2024-03-22,Market Square,Downtown,In-store,2096,15363.84
+2024-03-22,Market Square,Downtown,App,91,703.04
+2024-03-29,Market Square,Downtown,In-store,1948,14237.09
+2024-03-29,Market Square,Downtown,App,116,900.69
+2024-04-05,Market Square,Downtown,In-store,1927,14247.87
+2024-04-05,Market Square,Downtown,App,134,1054.69
+2024-04-12,Market Square,Downtown,In-store,2039,15261.94
+2024-04-12,Market Square,Downtown,App,172,1314.93
+2024-04-19,Market Square,Downtown,In-store,1887,13833.75
+2024-04-19,Market Square,Downtown,App,185,1428.92
+2024-04-26,Market Square,Downtown,In-store,1920,14179.3
+2024-04-26,Market Square,Downtown,App,212,1641.93
+2024-05-03,Market Square,Downtown,In-store,1809,13360.28
+2024-05-03,Market Square,Downtown,App,235,1847.5
+2024-05-10,Market Square,Downtown,In-store,1877,13802.37
+2024-05-10,Market Square,Downtown,App,256,1977.95
+2024-05-17,Market Square,Downtown,In-store,1765,13153.53
+2024-05-17,Market Square,Downtown,App,276,2136.21
+2024-05-24,Market Square,Downtown,In-store,1751,13018.37
+2024-05-24,Market Square,Downtown,App,311,2383.61
+2024-05-31,Market Square,Downtown,In-store,1669,12252.82
+2024-05-31,Market Square,Downtown,App,313,2367.36
+2024-06-07,Market Square,Downtown,In-store,1807,13299.96
+2024-06-07,Market Square,Downtown,App,353,2737.26
+2024-06-14,Market Square,Downtown,In-store,1746,13015.69
+2024-06-14,Market Square,Downtown,App,392,3061.37
+2024-06-21,Market Square,Downtown,In-store,1665,12306.98
+2024-06-21,Market Square,Downtown,App,385,3005.85
+2024-06-28,Market Square,Downtown,In-store,1661,12290.97
+2024-06-28,Market Square,Downtown,App,415,3210.77
+2024-07-05,Market Square,Downtown,In-store,1583,11532.53
+2024-07-05,Market Square,Downtown,App,368,2801.28
+2024-07-12,Market Square,Downtown,In-store,1580,11740.06
+2024-07-12,Market Square,Downtown,App,445,3447.09
+2024-07-19,Market Square,Downtown,In-store,1663,12379.2
+2024-07-19,Market Square,Downtown,App,493,3739.6
+2024-07-26,Market Square,Downtown,In-store,1511,11009.57
+2024-07-26,Market Square,Downtown,App,447,3457.72
+2024-08-02,Market Square,Downtown,In-store,1647,12290.39
+2024-08-02,Market Square,Downtown,App,479,3736.18
+2024-08-09,Market Square,Downtown,In-store,1465,10922.35
+2024-08-09,Market Square,Downtown,App,534,4131.48
+2024-08-16,Market Square,Downtown,In-store,1429,10603.52
+2024-08-16,Market Square,Downtown,App,458,3521.16
+2024-08-23,Market Square,Downtown,In-store,1451,10915.51
+2024-08-23,Market Square,Downtown,App,496,3857.91
+2024-08-30,Market Square,Downtown,In-store,1454,10931.46
+2024-08-30,Market Square,Downtown,App,540,4186.96
+2024-09-06,Market Square,Downtown,In-store,1560,11413.05
+2024-09-06,Market Square,Downtown,App,620,4843.65
+2024-09-13,Market Square,Downtown,In-store,1500,11065.8
+2024-09-13,Market Square,Downtown,App,623,4964.46
+2024-09-20,Market Square,Downtown,In-store,1520,11232.76
+2024-09-20,Market Square,Downtown,App,587,4496.77
+2024-09-27,Market Square,Downtown,In-store,1470,10988.31
+2024-09-27,Market Square,Downtown,App,616,4745.92
+2024-10-04,Market Square,Downtown,In-store,1593,11723.82
+2024-10-04,Market Square,Downtown,App,696,5303.62
+2024-10-11,Market Square,Downtown,In-store,1513,11194.34
+2024-10-11,Market Square,Downtown,App,683,5293.0
+2024-10-18,Market Square,Downtown,In-store,1561,11554.83
+2024-10-18,Market Square,Downtown,App,700,5409.47
+2024-10-25,Market Square,Downtown,In-store,1444,10667.0
+2024-10-25,Market Square,Downtown,App,656,5117.16
+2024-11-01,Market Square,Downtown,In-store,1466,10992.6
+2024-11-01,Market Square,Downtown,App,672,5264.39
+2024-11-08,Market Square,Downtown,In-store,1490,11066.75
+2024-11-08,Market Square,Downtown,App,683,5339.65
+2024-11-15,Market Square,Downtown,In-store,1391,10174.18
+2024-11-15,Market Square,Downtown,App,755,5783.52
+2024-11-22,Market Square,Downtown,In-store,1594,11677.43
+2024-11-22,Market Square,Downtown,App,756,5786.04
+2024-11-29,Market Square,Downtown,In-store,1477,10921.35
+2024-11-29,Market Square,Downtown,App,775,6000.96
+2024-12-06,Market Square,Downtown,In-store,1644,12142.71
+2024-12-06,Market Square,Downtown,App,714,5571.91
+2024-12-13,Market Square,Downtown,In-store,1495,11045.34
+2024-12-13,Market Square,Downtown,App,815,6313.08
+2024-12-20,Market Square,Downtown,In-store,1446,10799.3
+2024-12-20,Market Square,Downtown,App,772,6027.61
+2024-12-27,Market Square,Downtown,In-store,1495,11103.74
+2024-12-27,Market Square,Downtown,App,783,6043.27
+2023-01-06,College Way,Campus,In-store,1985,14795.32
+2023-01-13,College Way,Campus,In-store,1913,14458.75
+2023-01-20,College Way,Campus,In-store,1989,14575.89
+2023-01-27,College Way,Campus,In-store,1798,13289.33
+2023-02-03,College Way,Campus,In-store,1974,14393.13
+2023-02-10,College Way,Campus,In-store,1855,13829.62
+2023-02-17,College Way,Campus,In-store,1806,13514.73
+2023-02-24,College Way,Campus,In-store,1957,14369.54
+2023-03-03,College Way,Campus,In-store,1926,14340.2
+2023-03-10,College Way,Campus,In-store,1773,13470.54
+2023-03-17,College Way,Campus,In-store,1892,13886.07
+2023-03-24,College Way,Campus,In-store,1275,9553.37
+2023-03-31,College Way,Campus,In-store,1401,10207.95
+2023-04-07,College Way,Campus,In-store,1812,13059.81
+2023-04-14,College Way,Campus,In-store,1819,13415.04
+2023-04-21,College Way,Campus,In-store,1787,13244.93
+2023-04-28,College Way,Campus,In-store,1905,13994.5
+2023-05-05,College Way,Campus,In-store,1841,13761.13
+2023-05-12,College Way,Campus,In-store,1808,13188.74
+2023-05-19,College Way,Campus,In-store,1921,14033.83
+2023-05-26,College Way,Campus,In-store,1958,14644.07
+2023-06-02,College Way,Campus,In-store,1852,13764.97
+2023-06-09,College Way,Campus,In-store,1824,13553.11
+2023-06-16,College Way,Campus,In-store,988,7351.55
+2023-06-23,College Way,Campus,In-store,1043,7789.84
+2023-06-30,College Way,Campus,In-store,1050,7663.7
+2023-07-07,College Way,Campus,In-store,1080,7956.12
+2023-07-14,College Way,Campus,In-store,996,7419.03
+2023-07-21,College Way,Campus,In-store,1148,8644.4
+2023-07-28,College Way,Campus,In-store,1151,8525.95
+2023-08-04,College Way,Campus,In-store,1106,8149.15
+2023-08-11,College Way,Campus,In-store,1105,8167.19
+2023-08-18,College Way,Campus,In-store,1067,7753.55
+2023-08-25,College Way,Campus,In-store,1093,7948.16
+2023-09-01,College Way,Campus,In-store,1088,8096.44
+2023-09-08,College Way,Campus,In-store,1089,8034.31
+2023-09-15,College Way,Campus,In-store,1103,8154.64
+2023-09-22,College Way,Campus,In-store,1763,12906.48
+2023-09-29,College Way,Campus,In-store,1858,13919.03
+2023-10-06,College Way,Campus,In-store,1898,14045.04
+2023-10-13,College Way,Campus,In-store,1865,13727.43
+2023-10-20,College Way,Campus,In-store,1906,14260.2
+2023-10-27,College Way,Campus,In-store,1868,14079.74
+2023-11-03,College Way,Campus,In-store,1868,14105.56
+2023-11-10,College Way,Campus,In-store,1881,13687.11
+2023-11-17,College Way,Campus,In-store,1824,13463.8
+2023-11-24,College Way,Campus,In-store,1959,14612.37
+2023-12-01,College Way,Campus,In-store,2063,15179.6
+2023-12-08,College Way,Campus,In-store,2031,15067.82
+2023-12-15,College Way,Campus,In-store,1345,10040.56
+2023-12-22,College Way,Campus,In-store,1408,10358.02
+2023-12-29,College Way,Campus,In-store,1338,9834.4
+2024-01-05,College Way,Campus,In-store,1218,9017.22
+2024-01-12,College Way,Campus,In-store,1866,13838.18
+2024-01-19,College Way,Campus,In-store,1978,14567.26
+2024-01-26,College Way,Campus,In-store,1807,13535.51
+2024-02-02,College Way,Campus,In-store,1873,13806.69
+2024-02-09,College Way,Campus,In-store,1834,13769.02
+2024-02-16,College Way,Campus,In-store,1933,14320.63
+2024-02-23,College Way,Campus,In-store,2019,14861.4
+2024-03-01,College Way,Campus,In-store,1885,14030.57
+2024-03-01,College Way,Campus,App,0,0.0
+2024-03-08,College Way,Campus,In-store,1841,13809.88
+2024-03-08,College Way,Campus,App,34,264.26
+2024-03-15,College Way,Campus,In-store,1802,13239.54
+2024-03-15,College Way,Campus,App,65,492.25
+2024-03-22,College Way,Campus,In-store,1400,10183.73
+2024-03-22,College Way,Campus,App,73,553.76
+2024-03-29,College Way,Campus,In-store,1351,10081.32
+2024-03-29,College Way,Campus,App,101,780.35
+2024-04-05,College Way,Campus,In-store,1802,13388.64
+2024-04-05,College Way,Campus,App,165,1262.95
+2024-04-12,College Way,Campus,In-store,1642,12089.51
+2024-04-12,College Way,Campus,App,184,1384.84
+2024-04-19,College Way,Campus,In-store,1726,12655.17
+2024-04-19,College Way,Campus,App,231,1780.52
+2024-04-26,College Way,Campus,In-store,1653,12231.65
+2024-04-26,College Way,Campus,App,244,1888.61
+2024-05-03,College Way,Campus,In-store,1663,12324.47
+2024-05-03,College Way,Campus,App,275,2128.32
+2024-05-10,College Way,Campus,In-store,1657,12103.73
+2024-05-10,College Way,Campus,App,308,2402.1
+2024-05-17,College Way,Campus,In-store,1648,12196.57
+2024-05-17,College Way,Campus,App,353,2732.57
+2024-05-24,College Way,Campus,In-store,1530,11356.23
+2024-05-24,College Way,Campus,App,360,2760.01
+2024-05-31,College Way,Campus,In-store,1521,11252.27
+2024-05-31,College Way,Campus,App,382,2918.69
+2024-06-07,College Way,Campus,In-store,1534,11261.72
+2024-06-07,College Way,Campus,App,428,3284.2
+2024-06-14,College Way,Campus,In-store,1536,11488.3
+2024-06-14,College Way,Campus,App,449,3471.86
+2024-06-21,College Way,Campus,In-store,929,6927.0
+2024-06-21,College Way,Campus,App,284,2176.29
+2024-06-28,College Way,Campus,In-store,881,6583.91
+2024-06-28,College Way,Campus,App,317,2382.99
+2024-07-05,College Way,Campus,In-store,834,6123.67
+2024-07-05,College Way,Campus,App,322,2480.01
+2024-07-12,College Way,Campus,In-store,835,6183.54
+2024-07-12,College Way,Campus,App,317,2443.28
+2024-07-19,College Way,Campus,In-store,843,6350.32
+2024-07-19,College Way,Campus,App,328,2495.71
+2024-07-26,College Way,Campus,In-store,816,6215.85
+2024-07-26,College Way,Campus,App,358,2733.81
+2024-08-02,College Way,Campus,In-store,800,5939.5
+2024-08-02,College Way,Campus,App,356,2717.05
+2024-08-09,College Way,Campus,In-store,870,6438.3
+2024-08-09,College Way,Campus,App,399,3077.39
+2024-08-16,College Way,Campus,In-store,824,6132.14
+2024-08-16,College Way,Campus,App,386,2977.4
+2024-08-23,College Way,Campus,In-store,770,5722.44
+2024-08-23,College Way,Campus,App,376,2901.21
+2024-08-30,College Way,Campus,In-store,821,6063.22
+2024-08-30,College Way,Campus,App,405,3186.17
+2024-09-06,College Way,Campus,In-store,818,5982.97
+2024-09-06,College Way,Campus,App,441,3416.77
+2024-09-13,College Way,Campus,In-store,760,5647.15
+2024-09-13,College Way,Campus,App,473,3674.48
+2024-09-20,College Way,Campus,In-store,1263,9364.7
+2024-09-20,College Way,Campus,App,822,6355.05
+2024-09-27,College Way,Campus,In-store,1364,10120.76
+2024-09-27,College Way,Campus,App,810,6306.42
+2024-10-04,College Way,Campus,In-store,1284,9448.44
+2024-10-04,College Way,Campus,App,783,6069.97
+2024-10-11,College Way,Campus,In-store,1309,9764.56
+2024-10-11,College Way,Campus,App,759,5906.58
+2024-10-18,College Way,Campus,In-store,1316,9757.72
+2024-10-18,College Way,Campus,App,779,6058.15
+2024-10-25,College Way,Campus,In-store,1280,9422.48
+2024-10-25,College Way,Campus,App,882,6844.04
+2024-11-01,College Way,Campus,In-store,1255,9220.86
+2024-11-01,College Way,Campus,App,873,6749.61
+2024-11-08,College Way,Campus,In-store,1206,8945.15
+2024-11-08,College Way,Campus,App,892,6883.02
+2024-11-15,College Way,Campus,In-store,1183,8657.45
+2024-11-15,College Way,Campus,App,840,6507.27
+2024-11-22,College Way,Campus,In-store,1317,9886.17
+2024-11-22,College Way,Campus,App,981,7528.66
+2024-11-29,College Way,Campus,In-store,1306,9631.14
+2024-11-29,College Way,Campus,App,1002,7779.67
+2024-12-06,College Way,Campus,In-store,1246,9058.71
+2024-12-06,College Way,Campus,App,1057,8292.05
+2024-12-13,College Way,Campus,In-store,1370,9924.13
+2024-12-13,College Way,Campus,App,1067,8307.04
+2024-12-20,College Way,Campus,In-store,851,6311.84
+2024-12-20,College Way,Campus,App,703,5441.89
+2024-12-27,College Way,Campus,In-store,895,6671.48
+2024-12-27,College Way,Campus,App,702,5292.19
+2023-01-06,Garden Street,Campus,In-store,1592,11903.51
+2023-01-13,Garden Street,Campus,In-store,1581,11549.84
+2023-01-20,Garden Street,Campus,In-store,1529,11348.89
+2023-01-27,Garden Street,Campus,In-store,1721,12818.69
+2023-02-03,Garden Street,Campus,In-store,1646,12373.09
+2023-02-10,Garden Street,Campus,In-store,1631,12134.65
+2023-02-17,Garden Street,Campus,In-store,1492,11092.71
+2023-02-24,Garden Street,Campus,In-store,1607,12112.93
+2023-03-03,Garden Street,Campus,In-store,1541,11336.02
+2023-03-10,Garden Street,Campus,In-store,1607,12134.83
+2023-03-17,Garden Street,Campus,In-store,1632,12080.46
+2023-03-24,Garden Street,Campus,In-store,1162,8690.27
+2023-03-31,Garden Street,Campus,In-store,1244,9072.35
+2023-04-07,Garden Street,Campus,In-store,1639,12025.29
+2023-04-14,Garden Street,Campus,In-store,1524,11251.09
+2023-04-21,Garden Street,Campus,In-store,1604,11942.03
+2023-04-28,Garden Street,Campus,In-store,1543,11550.2
+2023-05-05,Garden Street,Campus,In-store,1680,12366.23
+2023-05-12,Garden Street,Campus,In-store,1707,12619.32
+2023-05-19,Garden Street,Campus,In-store,1695,12765.92
+2023-05-26,Garden Street,Campus,In-store,1640,12052.21
+2023-06-02,Garden Street,Campus,In-store,1585,11830.04
+2023-06-09,Garden Street,Campus,In-store,1692,12486.73
+2023-06-16,Garden Street,Campus,In-store,977,7207.28
+2023-06-23,Garden Street,Campus,In-store,913,6762.54
+2023-06-30,Garden Street,Campus,In-store,946,7124.91
+2023-07-07,Garden Street,Campus,In-store,944,7068.03
+2023-07-14,Garden Street,Campus,In-store,947,7073.46
+2023-07-21,Garden Street,Campus,In-store,971,7163.2
+2023-07-28,Garden Street,Campus,In-store,944,7026.26
+2023-08-04,Garden Street,Campus,In-store,955,7086.53
+2023-08-11,Garden Street,Campus,In-store,940,6979.11
+2023-08-18,Garden Street,Campus,In-store,911,6640.31
+2023-08-25,Garden Street,Campus,In-store,853,6370.73
+2023-09-01,Garden Street,Campus,In-store,884,6506.72
+2023-09-08,Garden Street,Campus,In-store,916,6684.27
+2023-09-15,Garden Street,Campus,In-store,893,6608.97
+2023-09-22,Garden Street,Campus,In-store,1577,11942.34
+2023-09-29,Garden Street,Campus,In-store,1651,12375.44
+2023-10-06,Garden Street,Campus,In-store,1656,12288.17
+2023-10-13,Garden Street,Campus,In-store,1640,12183.82
+2023-10-20,Garden Street,Campus,In-store,1644,11963.07
+2023-10-27,Garden Street,Campus,In-store,1614,11753.21
+2023-11-03,Garden Street,Campus,In-store,1626,12043.6
+2023-11-10,Garden Street,Campus,In-store,1659,12353.1
+2023-11-17,Garden Street,Campus,In-store,1656,12203.79
+2023-11-24,Garden Street,Campus,In-store,1728,12870.48
+2023-12-01,Garden Street,Campus,In-store,1796,13374.32
+2023-12-08,Garden Street,Campus,In-store,1819,13558.38
+2023-12-15,Garden Street,Campus,In-store,1179,8650.37
+2023-12-22,Garden Street,Campus,In-store,1204,8909.74
+2023-12-29,Garden Street,Campus,In-store,1251,9182.49
+2024-01-05,Garden Street,Campus,In-store,1091,7971.18
+2024-01-12,Garden Street,Campus,In-store,1638,12163.37
+2024-01-19,Garden Street,Campus,In-store,1663,12174.25
+2024-01-26,Garden Street,Campus,In-store,1689,12663.54
+2024-02-02,Garden Street,Campus,In-store,1609,11566.03
+2024-02-09,Garden Street,Campus,In-store,1647,12103.68
+2024-02-16,Garden Street,Campus,In-store,1646,12120.84
+2024-02-23,Garden Street,Campus,In-store,1714,12584.99
+2024-03-01,Garden Street,Campus,In-store,1594,11878.43
+2024-03-01,Garden Street,Campus,App,0,0.0
+2024-03-08,Garden Street,Campus,In-store,1739,12824.89
+2024-03-08,Garden Street,Campus,App,29,222.15
+2024-03-15,Garden Street,Campus,In-store,1637,12085.71
+2024-03-15,Garden Street,Campus,App,58,443.29
+2024-03-22,Garden Street,Campus,In-store,1087,8158.28
+2024-03-22,Garden Street,Campus,App,60,454.58
+2024-03-29,Garden Street,Campus,In-store,1216,9109.55
+2024-03-29,Garden Street,Campus,App,85,650.27
+2024-04-05,Garden Street,Campus,In-store,1495,11105.61
+2024-04-05,Garden Street,Campus,App,134,1042.85
+2024-04-12,Garden Street,Campus,In-store,1488,10929.28
+2024-04-12,Garden Street,Campus,App,168,1280.78
+2024-04-19,Garden Street,Campus,In-store,1481,11061.16
+2024-04-19,Garden Street,Campus,App,191,1470.03
+2024-04-26,Garden Street,Campus,In-store,1454,10673.07
+2024-04-26,Garden Street,Campus,App,224,1728.18
+2024-05-03,Garden Street,Campus,In-store,1413,10418.11
+2024-05-03,Garden Street,Campus,App,241,1843.74
+2024-05-10,Garden Street,Campus,In-store,1425,10420.57
+2024-05-10,Garden Street,Campus,App,270,2112.53
+2024-05-17,Garden Street,Campus,In-store,1452,10882.37
+2024-05-17,Garden Street,Campus,App,307,2337.48
+2024-05-24,Garden Street,Campus,In-store,1362,10215.21
+2024-05-24,Garden Street,Campus,App,326,2541.22
+2024-05-31,Garden Street,Campus,In-store,1416,10708.77
+2024-05-31,Garden Street,Campus,App,368,2845.39
+2024-06-07,Garden Street,Campus,In-store,1364,10115.82
+2024-06-07,Garden Street,Campus,App,350,2711.57
+2024-06-14,Garden Street,Campus,In-store,1325,9632.52
+2024-06-14,Garden Street,Campus,App,369,2859.2
+2024-06-21,Garden Street,Campus,In-store,726,5313.97
+2024-06-21,Garden Street,Campus,App,213,1656.69
+2024-06-28,Garden Street,Campus,In-store,770,5707.94
+2024-06-28,Garden Street,Campus,App,238,1856.27
+2024-07-05,Garden Street,Campus,In-store,755,5508.81
+2024-07-05,Garden Street,Campus,App,271,2088.24
+2024-07-12,Garden Street,Campus,In-store,744,5486.54
+2024-07-12,Garden Street,Campus,App,282,2164.08
+2024-07-19,Garden Street,Campus,In-store,790,5919.19
+2024-07-19,Garden Street,Campus,App,302,2291.38
+2024-07-26,Garden Street,Campus,In-store,724,5303.88
+2024-07-26,Garden Street,Campus,App,315,2427.61
+2024-08-02,Garden Street,Campus,In-store,767,5714.14
+2024-08-02,Garden Street,Campus,App,309,2346.51
+2024-08-09,Garden Street,Campus,In-store,769,5780.62
+2024-08-09,Garden Street,Campus,App,339,2587.86
+2024-08-16,Garden Street,Campus,In-store,734,5321.65
+2024-08-16,Garden Street,Campus,App,337,2610.8
+2024-08-23,Garden Street,Campus,In-store,679,5005.28
+2024-08-23,Garden Street,Campus,App,340,2629.44
+2024-08-30,Garden Street,Campus,In-store,734,5438.45
+2024-08-30,Garden Street,Campus,App,382,2935.55
+2024-09-06,Garden Street,Campus,In-store,666,4910.2
+2024-09-06,Garden Street,Campus,App,369,2827.76
+2024-09-13,Garden Street,Campus,In-store,662,4924.18
+2024-09-13,Garden Street,Campus,App,380,2956.19
+2024-09-20,Garden Street,Campus,In-store,1126,8254.23
+2024-09-20,Garden Street,Campus,App,627,4786.8
+2024-09-27,Garden Street,Campus,In-store,1125,8185.9
+2024-09-27,Garden Street,Campus,App,701,5323.46
+2024-10-04,Garden Street,Campus,In-store,1087,7971.37
+2024-10-04,Garden Street,Campus,App,653,4980.1
+2024-10-11,Garden Street,Campus,In-store,1042,7704.23
+2024-10-11,Garden Street,Campus,App,691,5289.14
+2024-10-18,Garden Street,Campus,In-store,1119,8262.72
+2024-10-18,Garden Street,Campus,App,730,5635.51
+2024-10-25,Garden Street,Campus,In-store,1142,8426.76
+2024-10-25,Garden Street,Campus,App,734,5539.06
+2024-11-01,Garden Street,Campus,In-store,1084,8043.07
+2024-11-01,Garden Street,Campus,App,793,6122.47
+2024-11-08,Garden Street,Campus,In-store,1064,7782.68
+2024-11-08,Garden Street,Campus,App,721,5585.64
+2024-11-15,Garden Street,Campus,In-store,986,7289.81
+2024-11-15,Garden Street,Campus,App,707,5396.29
+2024-11-22,Garden Street,Campus,In-store,1172,8431.68
+2024-11-22,Garden Street,Campus,App,866,6593.14
+2024-11-29,Garden Street,Campus,In-store,1101,8137.03
+2024-11-29,Garden Street,Campus,App,861,6473.2
+2024-12-06,Garden Street,Campus,In-store,1110,8193.84
+2024-12-06,Garden Street,Campus,App,780,6010.96
+2024-12-13,Garden Street,Campus,In-store,1084,7972.94
+2024-12-13,Garden Street,Campus,App,866,6730.59
+2024-12-20,Garden Street,Campus,In-store,762,5578.66
+2024-12-20,Garden Street,Campus,App,619,4755.01
+2024-12-27,Garden Street,Campus,In-store,742,5438.66
+2024-12-27,Garden Street,Campus,App,611,4723.07
+2023-01-06,Barkley,Suburban,In-store,1433,10466.5
+2023-01-13,Barkley,Suburban,In-store,1471,10736.48
+2023-01-20,Barkley,Suburban,In-store,1501,11132.67
+2023-01-27,Barkley,Suburban,In-store,1453,10959.73
+2023-02-03,Barkley,Suburban,In-store,1406,10345.0
+2023-02-10,Barkley,Suburban,In-store,1441,10819.96
+2023-02-17,Barkley,Suburban,In-store,1406,10366.48
+2023-02-24,Barkley,Suburban,In-store,1412,10345.65
+2023-03-03,Barkley,Suburban,In-store,1431,10627.85
+2023-03-10,Barkley,Suburban,In-store,1478,11026.51
+2023-03-17,Barkley,Suburban,In-store,1322,9742.94
+2023-03-24,Barkley,Suburban,In-store,1443,10713.68
+2023-03-31,Barkley,Suburban,In-store,1426,10652.96
+2023-04-07,Barkley,Suburban,In-store,1470,10930.24
+2023-04-14,Barkley,Suburban,In-store,1507,11136.36
+2023-04-21,Barkley,Suburban,In-store,1564,11693.63
+2023-04-28,Barkley,Suburban,In-store,1440,10777.46
+2023-05-05,Barkley,Suburban,In-store,1437,10624.41
+2023-05-12,Barkley,Suburban,In-store,1512,10905.48
+2023-05-19,Barkley,Suburban,In-store,1526,11232.37
+2023-05-26,Barkley,Suburban,In-store,1481,10790.01
+2023-06-02,Barkley,Suburban,In-store,1550,11314.17
+2023-06-09,Barkley,Suburban,In-store,1507,11318.66
+2023-06-16,Barkley,Suburban,In-store,1584,11827.97
+2023-06-23,Barkley,Suburban,In-store,1559,11673.32
+2023-06-30,Barkley,Suburban,In-store,1537,11255.33
+2023-07-07,Barkley,Suburban,In-store,1544,11494.43
+2023-07-14,Barkley,Suburban,In-store,1520,11360.54
+2023-07-21,Barkley,Suburban,In-store,1541,11433.86
+2023-07-28,Barkley,Suburban,In-store,1521,11305.33
+2023-08-04,Barkley,Suburban,In-store,1577,11807.56
+2023-08-11,Barkley,Suburban,In-store,1502,11313.9
+2023-08-18,Barkley,Suburban,In-store,1538,11347.12
+2023-08-25,Barkley,Suburban,In-store,1527,11199.1
+2023-09-01,Barkley,Suburban,In-store,1540,11471.38
+2023-09-08,Barkley,Suburban,In-store,1333,9707.3
+2023-09-15,Barkley,Suburban,In-store,1401,10468.76
+2023-09-22,Barkley,Suburban,In-store,1468,10782.77
+2023-09-29,Barkley,Suburban,In-store,1390,10241.53
+2023-10-06,Barkley,Suburban,In-store,1500,11209.65
+2023-10-13,Barkley,Suburban,In-store,1483,11105.19
+2023-10-20,Barkley,Suburban,In-store,1441,10671.47
+2023-10-27,Barkley,Suburban,In-store,1500,11130.27
+2023-11-03,Barkley,Suburban,In-store,1426,10580.73
+2023-11-10,Barkley,Suburban,In-store,1472,10848.8
+2023-11-17,Barkley,Suburban,In-store,1478,11140.96
+2023-11-24,Barkley,Suburban,In-store,1539,11291.33
+2023-12-01,Barkley,Suburban,In-store,1647,12119.42
+2023-12-08,Barkley,Suburban,In-store,1600,11860.62
+2023-12-15,Barkley,Suburban,In-store,1535,11462.99
+2023-12-22,Barkley,Suburban,In-store,1626,11942.8
+2023-12-29,Barkley,Suburban,In-store,1583,11718.34
+2024-01-05,Barkley,Suburban,In-store,1425,10320.46
+2024-01-12,Barkley,Suburban,In-store,1540,11204.33
+2024-01-19,Barkley,Suburban,In-store,1455,10751.87
+2024-01-26,Barkley,Suburban,In-store,1435,10682.3
+2024-02-02,Barkley,Suburban,In-store,1420,10353.17
+2024-02-09,Barkley,Suburban,In-store,1441,10567.39
+2024-02-16,Barkley,Suburban,In-store,1562,11683.63
+2024-02-23,Barkley,Suburban,In-store,1561,11505.22
+2024-03-01,Barkley,Suburban,In-store,1465,10863.13
+2024-03-01,Barkley,Suburban,App,0,0.0
+2024-03-08,Barkley,Suburban,In-store,1531,11388.67
+2024-03-08,Barkley,Suburban,App,16,124.9
+2024-03-15,Barkley,Suburban,In-store,1414,10291.47
+2024-03-15,Barkley,Suburban,App,30,229.83
+2024-03-22,Barkley,Suburban,In-store,1357,10224.48
+2024-03-22,Barkley,Suburban,App,42,319.84
+2024-03-29,Barkley,Suburban,In-store,1403,10247.76
+2024-03-29,Barkley,Suburban,App,60,459.8
+2024-04-05,Barkley,Suburban,In-store,1366,9993.05
+2024-04-05,Barkley,Suburban,App,70,537.57
+2024-04-12,Barkley,Suburban,In-store,1529,11183.56
+2024-04-12,Barkley,Suburban,App,91,699.6
+2024-04-19,Barkley,Suburban,In-store,1408,10361.47
+2024-04-19,Barkley,Suburban,App,105,812.52
+2024-04-26,Barkley,Suburban,In-store,1420,10538.6
+2024-04-26,Barkley,Suburban,App,120,937.02
+2024-05-03,Barkley,Suburban,In-store,1348,9958.9
+2024-05-03,Barkley,Suburban,App,129,990.01
+2024-05-10,Barkley,Suburban,In-store,1322,9846.44
+2024-05-10,Barkley,Suburban,App,136,1063.89
+2024-05-17,Barkley,Suburban,In-store,1279,9374.59
+2024-05-17,Barkley,Suburban,App,146,1129.5
+2024-05-24,Barkley,Suburban,In-store,1389,10194.1
+2024-05-24,Barkley,Suburban,App,167,1283.28
+2024-05-31,Barkley,Suburban,In-store,1337,9779.65
+2024-05-31,Barkley,Suburban,App,172,1342.09
+2024-06-07,Barkley,Suburban,In-store,1378,10259.47
+2024-06-07,Barkley,Suburban,App,191,1480.61
+2024-06-14,Barkley,Suburban,In-store,1351,9970.87
+2024-06-14,Barkley,Suburban,App,209,1632.29
+2024-06-21,Barkley,Suburban,In-store,1375,10154.86
+2024-06-21,Barkley,Suburban,App,215,1636.11
+2024-06-28,Barkley,Suburban,In-store,1348,10018.16
+2024-06-28,Barkley,Suburban,App,237,1833.91
+2024-07-05,Barkley,Suburban,In-store,1255,9221.59
+2024-07-05,Barkley,Suburban,App,223,1723.43
+2024-07-12,Barkley,Suburban,In-store,1319,9715.7
+2024-07-12,Barkley,Suburban,App,259,1977.22
+2024-07-19,Barkley,Suburban,In-store,1263,9366.5
+2024-07-19,Barkley,Suburban,App,264,2017.69
+2024-07-26,Barkley,Suburban,In-store,1342,10068.07
+2024-07-26,Barkley,Suburban,App,271,2049.24
+2024-08-02,Barkley,Suburban,In-store,1253,9288.7
+2024-08-02,Barkley,Suburban,App,286,2205.88
+2024-08-09,Barkley,Suburban,In-store,1275,9285.52
+2024-08-09,Barkley,Suburban,App,273,2092.91
+2024-08-16,Barkley,Suburban,In-store,1261,9063.87
+2024-08-16,Barkley,Suburban,App,304,2344.92
+2024-08-23,Barkley,Suburban,In-store,1201,8908.99
+2024-08-23,Barkley,Suburban,App,289,2208.68
+2024-08-30,Barkley,Suburban,In-store,1284,9392.84
+2024-08-30,Barkley,Suburban,App,333,2562.82
+2024-09-06,Barkley,Suburban,In-store,1238,9208.18
+2024-09-06,Barkley,Suburban,App,331,2534.94
+2024-09-13,Barkley,Suburban,In-store,1155,8547.51
+2024-09-13,Barkley,Suburban,App,314,2454.18
+2024-09-20,Barkley,Suburban,In-store,1194,8846.89
+2024-09-20,Barkley,Suburban,App,301,2318.84
+2024-09-27,Barkley,Suburban,In-store,1192,8808.75
+2024-09-27,Barkley,Suburban,App,334,2559.66
+2024-10-04,Barkley,Suburban,In-store,1138,8386.58
+2024-10-04,Barkley,Suburban,App,331,2582.24
+2024-10-11,Barkley,Suburban,In-store,1154,8603.33
+2024-10-11,Barkley,Suburban,App,361,2714.7
+2024-10-18,Barkley,Suburban,In-store,1166,8633.07
+2024-10-18,Barkley,Suburban,App,395,3037.51
+2024-10-25,Barkley,Suburban,In-store,1155,8529.72
+2024-10-25,Barkley,Suburban,App,366,2819.1
+2024-11-01,Barkley,Suburban,In-store,1131,8376.43
+2024-11-01,Barkley,Suburban,App,368,2769.18
+2024-11-08,Barkley,Suburban,In-store,1167,8708.32
+2024-11-08,Barkley,Suburban,App,359,2750.54
+2024-11-15,Barkley,Suburban,In-store,1099,8143.24
+2024-11-15,Barkley,Suburban,App,341,2601.95
+2024-11-22,Barkley,Suburban,In-store,1195,8712.82
+2024-11-22,Barkley,Suburban,App,413,3216.23
+2024-11-29,Barkley,Suburban,In-store,1267,9460.33
+2024-11-29,Barkley,Suburban,App,429,3303.06
+2024-12-06,Barkley,Suburban,In-store,1207,8938.6
+2024-12-06,Barkley,Suburban,App,411,3137.65
+2024-12-13,Barkley,Suburban,In-store,1172,8851.65
+2024-12-13,Barkley,Suburban,App,383,2935.91
+2024-12-20,Barkley,Suburban,In-store,1249,9189.03
+2024-12-20,Barkley,Suburban,App,476,3644.31
+2024-12-27,Barkley,Suburban,In-store,1175,8514.08
+2024-12-27,Barkley,Suburban,App,418,3280.53
+2023-01-06,Fairhaven Hills,Suburban,In-store,1292,9508.42
+2023-01-13,Fairhaven Hills,Suburban,In-store,1328,9648.94
+2023-01-20,Fairhaven Hills,Suburban,In-store,1316,9791.6
+2023-01-27,Fairhaven Hills,Suburban,In-store,1331,9723.73
+2023-02-03,Fairhaven Hills,Suburban,In-store,1333,9892.29
+2023-02-10,Fairhaven Hills,Suburban,In-store,1219,9208.91
+2023-02-17,Fairhaven Hills,Suburban,In-store,1305,9616.45
+2023-02-24,Fairhaven Hills,Suburban,In-store,1291,9509.19
+2023-03-03,Fairhaven Hills,Suburban,In-store,1393,10377.61
+2023-03-10,Fairhaven Hills,Suburban,In-store,1297,9637.87
+2023-03-17,Fairhaven Hills,Suburban,In-store,1343,9981.82
+2023-03-24,Fairhaven Hills,Suburban,In-store,1267,9444.57
+2023-03-31,Fairhaven Hills,Suburban,In-store,1278,9463.69
+2023-04-07,Fairhaven Hills,Suburban,In-store,1349,9798.58
+2023-04-14,Fairhaven Hills,Suburban,In-store,1268,9448.98
+2023-04-21,Fairhaven Hills,Suburban,In-store,1313,9727.75
+2023-04-28,Fairhaven Hills,Suburban,In-store,1316,9822.59
+2023-05-05,Fairhaven Hills,Suburban,In-store,1357,10109.86
+2023-05-12,Fairhaven Hills,Suburban,In-store,1243,9301.61
+2023-05-19,Fairhaven Hills,Suburban,In-store,1358,10161.71
+2023-05-26,Fairhaven Hills,Suburban,In-store,1349,9973.09
+2023-06-02,Fairhaven Hills,Suburban,In-store,1293,9327.93
+2023-06-09,Fairhaven Hills,Suburban,In-store,1356,10127.74
+2023-06-16,Fairhaven Hills,Suburban,In-store,1400,10628.34
+2023-06-23,Fairhaven Hills,Suburban,In-store,1267,9198.58
+2023-06-30,Fairhaven Hills,Suburban,In-store,1402,10312.22
+2023-07-07,Fairhaven Hills,Suburban,In-store,1401,10356.22
+2023-07-14,Fairhaven Hills,Suburban,In-store,1364,9997.63
+2023-07-21,Fairhaven Hills,Suburban,In-store,1352,10207.67
+2023-07-28,Fairhaven Hills,Suburban,In-store,1333,9950.59
+2023-08-04,Fairhaven Hills,Suburban,In-store,1252,9343.79
+2023-08-11,Fairhaven Hills,Suburban,In-store,1361,10048.69
+2023-08-18,Fairhaven Hills,Suburban,In-store,1317,9811.2
+2023-08-25,Fairhaven Hills,Suburban,In-store,1325,9654.08
+2023-09-01,Fairhaven Hills,Suburban,In-store,1302,9549.7
+2023-09-08,Fairhaven Hills,Suburban,In-store,1362,10050.83
+2023-09-15,Fairhaven Hills,Suburban,In-store,1330,9772.21
+2023-09-22,Fairhaven Hills,Suburban,In-store,1395,10305.16
+2023-09-29,Fairhaven Hills,Suburban,In-store,1238,9236.88
+2023-10-06,Fairhaven Hills,Suburban,In-store,1323,9863.51
+2023-10-13,Fairhaven Hills,Suburban,In-store,1318,9831.57
+2023-10-20,Fairhaven Hills,Suburban,In-store,1316,9774.14
+2023-10-27,Fairhaven Hills,Suburban,In-store,1243,9329.13
+2023-11-03,Fairhaven Hills,Suburban,In-store,1409,10521.35
+2023-11-10,Fairhaven Hills,Suburban,In-store,1334,9905.13
+2023-11-17,Fairhaven Hills,Suburban,In-store,1358,10244.22
+2023-11-24,Fairhaven Hills,Suburban,In-store,1409,10413.93
+2023-12-01,Fairhaven Hills,Suburban,In-store,1473,10874.59
+2023-12-08,Fairhaven Hills,Suburban,In-store,1352,10048.76
+2023-12-15,Fairhaven Hills,Suburban,In-store,1513,11245.08
+2023-12-22,Fairhaven Hills,Suburban,In-store,1434,10614.22
+2023-12-29,Fairhaven Hills,Suburban,In-store,1452,10726.14
+2024-01-05,Fairhaven Hills,Suburban,In-store,1223,9078.28
+2024-01-12,Fairhaven Hills,Suburban,In-store,1398,10395.05
+2024-01-19,Fairhaven Hills,Suburban,In-store,1373,9998.41
+2024-01-26,Fairhaven Hills,Suburban,In-store,1335,9881.5
+2024-02-02,Fairhaven Hills,Suburban,In-store,1314,9729.66
+2024-02-09,Fairhaven Hills,Suburban,In-store,1359,9949.1
+2024-02-16,Fairhaven Hills,Suburban,In-store,1246,9277.42
+2024-02-23,Fairhaven Hills,Suburban,In-store,1348,9968.47
+2024-03-01,Fairhaven Hills,Suburban,In-store,1298,9650.63
+2024-03-01,Fairhaven Hills,Suburban,App,0,0.0
+2024-03-08,Fairhaven Hills,Suburban,In-store,1306,9429.22
+2024-03-08,Fairhaven Hills,Suburban,App,13,101.96
+2024-03-15,Fairhaven Hills,Suburban,In-store,1331,9779.7
+2024-03-15,Fairhaven Hills,Suburban,App,28,217.46
+2024-03-22,Fairhaven Hills,Suburban,In-store,1217,8922.18
+2024-03-22,Fairhaven Hills,Suburban,App,39,299.83
+2024-03-29,Fairhaven Hills,Suburban,In-store,1296,9627.66
+2024-03-29,Fairhaven Hills,Suburban,App,55,421.88
+2024-04-05,Fairhaven Hills,Suburban,In-store,1281,9412.61
+2024-04-05,Fairhaven Hills,Suburban,App,67,516.05
+2024-04-12,Fairhaven Hills,Suburban,In-store,1275,9456.23
+2024-04-12,Fairhaven Hills,Suburban,App,78,602.0
+2024-04-19,Fairhaven Hills,Suburban,In-store,1239,9175.91
+2024-04-19,Fairhaven Hills,Suburban,App,88,680.81
+2024-04-26,Fairhaven Hills,Suburban,In-store,1244,9139.96
+2024-04-26,Fairhaven Hills,Suburban,App,100,772.92
+2024-05-03,Fairhaven Hills,Suburban,In-store,1146,8395.61
+2024-05-03,Fairhaven Hills,Suburban,App,107,828.74
+2024-05-10,Fairhaven Hills,Suburban,In-store,1255,9202.17
+2024-05-10,Fairhaven Hills,Suburban,App,121,936.14
+2024-05-17,Fairhaven Hills,Suburban,In-store,1195,8869.62
+2024-05-17,Fairhaven Hills,Suburban,App,133,1014.24
+2024-05-24,Fairhaven Hills,Suburban,In-store,1139,8508.63
+2024-05-24,Fairhaven Hills,Suburban,App,153,1164.88
+2024-05-31,Fairhaven Hills,Suburban,In-store,1189,8830.83
+2024-05-31,Fairhaven Hills,Suburban,App,160,1228.98
+2024-06-07,Fairhaven Hills,Suburban,In-store,1257,9201.47
+2024-06-07,Fairhaven Hills,Suburban,App,176,1370.47
+2024-06-14,Fairhaven Hills,Suburban,In-store,1179,8689.73
+2024-06-14,Fairhaven Hills,Suburban,App,174,1329.72
+2024-06-21,Fairhaven Hills,Suburban,In-store,1175,8593.87
+2024-06-21,Fairhaven Hills,Suburban,App,199,1529.24
+2024-06-28,Fairhaven Hills,Suburban,In-store,1206,8856.37
+2024-06-28,Fairhaven Hills,Suburban,App,202,1551.0
+2024-07-05,Fairhaven Hills,Suburban,In-store,1223,9071.84
+2024-07-05,Fairhaven Hills,Suburban,App,218,1655.2
+2024-07-12,Fairhaven Hills,Suburban,In-store,1106,8256.17
+2024-07-12,Fairhaven Hills,Suburban,App,218,1663.22
+2024-07-19,Fairhaven Hills,Suburban,In-store,1161,8497.91
+2024-07-19,Fairhaven Hills,Suburban,App,226,1752.08
+2024-07-26,Fairhaven Hills,Suburban,In-store,1233,9019.08
+2024-07-26,Fairhaven Hills,Suburban,App,253,1943.02
+2024-08-02,Fairhaven Hills,Suburban,In-store,1118,8169.27
+2024-08-02,Fairhaven Hills,Suburban,App,255,1969.83
+2024-08-09,Fairhaven Hills,Suburban,In-store,1175,8715.75
+2024-08-09,Fairhaven Hills,Suburban,App,274,2121.79
+2024-08-16,Fairhaven Hills,Suburban,In-store,1197,8815.21
+2024-08-16,Fairhaven Hills,Suburban,App,289,2222.52
+2024-08-23,Fairhaven Hills,Suburban,In-store,1072,8019.92
+2024-08-23,Fairhaven Hills,Suburban,App,266,2056.48
+2024-08-30,Fairhaven Hills,Suburban,In-store,1162,8430.0
+2024-08-30,Fairhaven Hills,Suburban,App,289,2235.36
+2024-09-06,Fairhaven Hills,Suburban,In-store,1104,8158.76
+2024-09-06,Fairhaven Hills,Suburban,App,290,2249.28
+2024-09-13,Fairhaven Hills,Suburban,In-store,1070,7816.03
+2024-09-13,Fairhaven Hills,Suburban,App,292,2221.58
+2024-09-20,Fairhaven Hills,Suburban,In-store,1062,7930.33
+2024-09-20,Fairhaven Hills,Suburban,App,317,2428.92
+2024-09-27,Fairhaven Hills,Suburban,In-store,1086,8181.01
+2024-09-27,Fairhaven Hills,Suburban,App,292,2261.81
+2024-10-04,Fairhaven Hills,Suburban,In-store,1064,7801.95
+2024-10-04,Fairhaven Hills,Suburban,App,303,2334.74
+2024-10-11,Fairhaven Hills,Suburban,In-store,1080,7976.13
+2024-10-11,Fairhaven Hills,Suburban,App,341,2634.14
+2024-10-18,Fairhaven Hills,Suburban,In-store,1057,7893.33
+2024-10-18,Fairhaven Hills,Suburban,App,317,2467.39
+2024-10-25,Fairhaven Hills,Suburban,In-store,1069,7963.14
+2024-10-25,Fairhaven Hills,Suburban,App,319,2448.68
+2024-11-01,Fairhaven Hills,Suburban,In-store,994,7402.07
+2024-11-01,Fairhaven Hills,Suburban,App,310,2414.81
+2024-11-08,Fairhaven Hills,Suburban,In-store,1027,7706.67
+2024-11-08,Fairhaven Hills,Suburban,App,334,2546.85
+2024-11-15,Fairhaven Hills,Suburban,In-store,1036,7535.12
+2024-11-15,Fairhaven Hills,Suburban,App,346,2659.51
+2024-11-22,Fairhaven Hills,Suburban,In-store,1118,8277.57
+2024-11-22,Fairhaven Hills,Suburban,App,361,2818.74
+2024-11-29,Fairhaven Hills,Suburban,In-store,1076,7937.82
+2024-11-29,Fairhaven Hills,Suburban,App,348,2695.23
+2024-12-06,Fairhaven Hills,Suburban,In-store,1157,8435.77
+2024-12-06,Fairhaven Hills,Suburban,App,409,3143.95
+2024-12-13,Fairhaven Hills,Suburban,In-store,1096,8127.1
+2024-12-13,Fairhaven Hills,Suburban,App,386,2959.11
+2024-12-20,Fairhaven Hills,Suburban,In-store,1106,8173.02
+2024-12-20,Fairhaven Hills,Suburban,App,391,3042.52
+2024-12-27,Fairhaven Hills,Suburban,In-store,1108,8193.01
+2024-12-27,Fairhaven Hills,Suburban,App,377,2910.53

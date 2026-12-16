@@ -1,0 +1,2173 @@
+month,store,state,store_type,category,units_sold,sales
+2023-01-01,Seattle,WA,Urban,Camping,445,37761.64
+2023-01-01,Seattle,WA,Urban,Climbing,452,26858.58
+2023-01-01,Seattle,WA,Urban,Ski & Snow,1036,142007.13
+2023-01-01,Seattle,WA,Urban,Apparel,1812,96813.47
+2023-01-01,Seattle,WA,Urban,Footwear,426,46363.1
+2023-01-01,Seattle,WA,Urban,Bikes,31,19738.1
+2023-02-01,Seattle,WA,Urban,Camping,483,41192.22
+2023-02-01,Seattle,WA,Urban,Climbing,424,25687.89
+2023-02-01,Seattle,WA,Urban,Ski & Snow,915,124864.54
+2023-02-01,Seattle,WA,Urban,Apparel,1700,95790.66
+2023-02-01,Seattle,WA,Urban,Footwear,447,49290.16
+2023-02-01,Seattle,WA,Urban,Bikes,33,21151.67
+2023-03-01,Seattle,WA,Urban,Camping,627,50777.01
+2023-03-01,Seattle,WA,Urban,Climbing,478,27794.87
+2023-03-01,Seattle,WA,Urban,Ski & Snow,624,88798.12
+2023-03-01,Seattle,WA,Urban,Apparel,1868,102009.71
+2023-03-01,Seattle,WA,Urban,Footwear,592,65324.43
+2023-03-01,Seattle,WA,Urban,Bikes,61,40863.67
+2023-04-01,Seattle,WA,Urban,Camping,782,65089.48
+2023-04-01,Seattle,WA,Urban,Climbing,513,29875.02
+2023-04-01,Seattle,WA,Urban,Ski & Snow,250,35055.55
+2023-04-01,Seattle,WA,Urban,Apparel,2091,115497.14
+2023-04-01,Seattle,WA,Urban,Footwear,642,72186.47
+2023-04-01,Seattle,WA,Urban,Bikes,92,59833.63
+2023-05-01,Seattle,WA,Urban,Camping,1065,90366.65
+2023-05-01,Seattle,WA,Urban,Climbing,699,41803.78
+2023-05-01,Seattle,WA,Urban,Ski & Snow,80,11502.26
+2023-05-01,Seattle,WA,Urban,Apparel,1965,110505.33
+2023-05-01,Seattle,WA,Urban,Footwear,661,73556.89
+2023-05-01,Seattle,WA,Urban,Bikes,120,79358.29
+2023-06-01,Seattle,WA,Urban,Camping,1457,122829.78
+2023-06-01,Seattle,WA,Urban,Climbing,651,39276.16
+2023-06-01,Seattle,WA,Urban,Ski & Snow,50,7110.31
+2023-06-01,Seattle,WA,Urban,Apparel,2062,115321.96
+2023-06-01,Seattle,WA,Urban,Footwear,672,70445.62
+2023-06-01,Seattle,WA,Urban,Bikes,133,85382.75
+2023-07-01,Seattle,WA,Urban,Camping,1467,123077.59
+2023-07-01,Seattle,WA,Urban,Climbing,616,37388.2
+2023-07-01,Seattle,WA,Urban,Ski & Snow,49,6857.62
+2023-07-01,Seattle,WA,Urban,Apparel,2177,119133.06
+2023-07-01,Seattle,WA,Urban,Footwear,604,67234.31
+2023-07-01,Seattle,WA,Urban,Bikes,115,76247.04
+2023-08-01,Seattle,WA,Urban,Camping,1405,121675.69
+2023-08-01,Seattle,WA,Urban,Climbing,603,36829.29
+2023-08-01,Seattle,WA,Urban,Ski & Snow,75,10590.69
+2023-08-01,Seattle,WA,Urban,Apparel,2196,121824.41
+2023-08-01,Seattle,WA,Urban,Footwear,598,65153.16
+2023-08-01,Seattle,WA,Urban,Bikes,116,74755.72
+2023-09-01,Seattle,WA,Urban,Camping,1120,97051.53
+2023-09-01,Seattle,WA,Urban,Climbing,548,31650.61
+2023-09-01,Seattle,WA,Urban,Ski & Snow,163,22778.16
+2023-09-01,Seattle,WA,Urban,Apparel,2410,130976.87
+2023-09-01,Seattle,WA,Urban,Footwear,508,57509.38
+2023-09-01,Seattle,WA,Urban,Bikes,82,52893.3
+2023-10-01,Seattle,WA,Urban,Camping,643,54330.66
+2023-10-01,Seattle,WA,Urban,Climbing,509,29346.7
+2023-10-01,Seattle,WA,Urban,Ski & Snow,545,74898.75
+2023-10-01,Seattle,WA,Urban,Apparel,2314,131004.72
+2023-10-01,Seattle,WA,Urban,Footwear,484,50845.73
+2023-10-01,Seattle,WA,Urban,Bikes,58,37599.78
+2023-11-01,Seattle,WA,Urban,Camping,490,40636.55
+2023-11-01,Seattle,WA,Urban,Climbing,448,27741.0
+2023-11-01,Seattle,WA,Urban,Ski & Snow,967,130056.75
+2023-11-01,Seattle,WA,Urban,Apparel,2578,139577.38
+2023-11-01,Seattle,WA,Urban,Footwear,542,58460.46
+2023-11-01,Seattle,WA,Urban,Bikes,37,23565.08
+2023-12-01,Seattle,WA,Urban,Camping,713,59512.41
+2023-12-01,Seattle,WA,Urban,Climbing,442,26290.36
+2023-12-01,Seattle,WA,Urban,Ski & Snow,1238,173647.9
+2023-12-01,Seattle,WA,Urban,Apparel,3535,196292.73
+2023-12-01,Seattle,WA,Urban,Footwear,608,63409.17
+2023-12-01,Seattle,WA,Urban,Bikes,47,31691.1
+2024-01-01,Seattle,WA,Urban,Camping,484,41660.94
+2024-01-01,Seattle,WA,Urban,Climbing,463,27599.51
+2024-01-01,Seattle,WA,Urban,Ski & Snow,1139,155597.95
+2024-01-01,Seattle,WA,Urban,Apparel,1733,97234.03
+2024-01-01,Seattle,WA,Urban,Footwear,490,54750.91
+2024-01-01,Seattle,WA,Urban,Bikes,28,18462.97
+2024-02-01,Seattle,WA,Urban,Camping,498,42522.8
+2024-02-01,Seattle,WA,Urban,Climbing,405,23242.47
+2024-02-01,Seattle,WA,Urban,Ski & Snow,1011,139051.77
+2024-02-01,Seattle,WA,Urban,Apparel,1576,87008.43
+2024-02-01,Seattle,WA,Urban,Footwear,489,53018.65
+2024-02-01,Seattle,WA,Urban,Bikes,38,24448.09
+2024-03-01,Seattle,WA,Urban,Camping,685,59082.0
+2024-03-01,Seattle,WA,Urban,Climbing,493,30544.59
+2024-03-01,Seattle,WA,Urban,Ski & Snow,670,94640.97
+2024-03-01,Seattle,WA,Urban,Apparel,1561,82766.64
+2024-03-01,Seattle,WA,Urban,Footwear,482,52225.73
+2024-03-01,Seattle,WA,Urban,Bikes,67,42874.21
+2024-04-01,Seattle,WA,Urban,Camping,944,76375.07
+2024-04-01,Seattle,WA,Urban,Climbing,592,35021.58
+2024-04-01,Seattle,WA,Urban,Ski & Snow,250,35277.97
+2024-04-01,Seattle,WA,Urban,Apparel,1776,97566.34
+2024-04-01,Seattle,WA,Urban,Footwear,595,66417.19
+2024-04-01,Seattle,WA,Urban,Bikes,94,61166.85
+2024-05-01,Seattle,WA,Urban,Camping,1201,101260.98
+2024-05-01,Seattle,WA,Urban,Climbing,638,38235.24
+2024-05-01,Seattle,WA,Urban,Ski & Snow,72,10193.22
+2024-05-01,Seattle,WA,Urban,Apparel,1962,111611.5
+2024-05-01,Seattle,WA,Urban,Footwear,657,75018.29
+2024-05-01,Seattle,WA,Urban,Bikes,115,74335.18
+2024-06-01,Seattle,WA,Urban,Camping,1197,103857.88
+2024-06-01,Seattle,WA,Urban,Climbing,628,37190.65
+2024-06-01,Seattle,WA,Urban,Ski & Snow,46,6550.74
+2024-06-01,Seattle,WA,Urban,Apparel,2052,115880.59
+2024-06-01,Seattle,WA,Urban,Footwear,620,65487.73
+2024-06-01,Seattle,WA,Urban,Bikes,130,82461.57
+2024-07-01,Seattle,WA,Urban,Camping,1394,118623.11
+2024-07-01,Seattle,WA,Urban,Climbing,674,40074.3
+2024-07-01,Seattle,WA,Urban,Ski & Snow,50,7053.93
+2024-07-01,Seattle,WA,Urban,Apparel,2071,115368.69
+2024-07-01,Seattle,WA,Urban,Footwear,579,63419.85
+2024-07-01,Seattle,WA,Urban,Bikes,145,98467.32
+2024-08-01,Seattle,WA,Urban,Camping,1525,131253.54
+2024-08-01,Seattle,WA,Urban,Climbing,639,37724.08
+2024-08-01,Seattle,WA,Urban,Ski & Snow,76,10762.89
+2024-08-01,Seattle,WA,Urban,Apparel,2415,131511.98
+2024-08-01,Seattle,WA,Urban,Footwear,635,69848.99
+2024-08-01,Seattle,WA,Urban,Bikes,129,81492.33
+2024-09-01,Seattle,WA,Urban,Camping,1059,89741.88
+2024-09-01,Seattle,WA,Urban,Climbing,570,33838.93
+2024-09-01,Seattle,WA,Urban,Ski & Snow,178,24459.72
+2024-09-01,Seattle,WA,Urban,Apparel,2196,119433.33
+2024-09-01,Seattle,WA,Urban,Footwear,518,56661.83
+2024-09-01,Seattle,WA,Urban,Bikes,82,50857.58
+2024-10-01,Seattle,WA,Urban,Camping,672,57010.4
+2024-10-01,Seattle,WA,Urban,Climbing,542,32921.23
+2024-10-01,Seattle,WA,Urban,Ski & Snow,528,71831.54
+2024-10-01,Seattle,WA,Urban,Apparel,2230,124282.44
+2024-10-01,Seattle,WA,Urban,Footwear,577,65525.41
+2024-10-01,Seattle,WA,Urban,Bikes,53,34733.34
+2024-11-01,Seattle,WA,Urban,Camping,576,50380.92
+2024-11-01,Seattle,WA,Urban,Climbing,480,28705.87
+2024-11-01,Seattle,WA,Urban,Ski & Snow,581,80132.03
+2024-11-01,Seattle,WA,Urban,Apparel,2563,141594.57
+2024-11-01,Seattle,WA,Urban,Footwear,584,66355.87
+2024-11-01,Seattle,WA,Urban,Bikes,37,24071.09
+2024-12-01,Seattle,WA,Urban,Camping,906,76488.06
+2024-12-01,Seattle,WA,Urban,Climbing,461,26982.14
+2024-12-01,Seattle,WA,Urban,Ski & Snow,885,124432.57
+2024-12-01,Seattle,WA,Urban,Apparel,3246,170628.94
+2024-12-01,Seattle,WA,Urban,Footwear,578,65028.18
+2024-12-01,Seattle,WA,Urban,Bikes,45,29458.82
+2025-01-01,Seattle,WA,Urban,Camping,503,42006.54
+2025-01-01,Seattle,WA,Urban,Climbing,458,27126.02
+2025-01-01,Seattle,WA,Urban,Ski & Snow,802,113469.89
+2025-01-01,Seattle,WA,Urban,Apparel,1689,91824.96
+2025-01-01,Seattle,WA,Urban,Footwear,442,46072.07
+2025-01-01,Seattle,WA,Urban,Bikes,27,17428.89
+2025-02-01,Seattle,WA,Urban,Camping,547,45984.41
+2025-02-01,Seattle,WA,Urban,Climbing,482,29251.59
+2025-02-01,Seattle,WA,Urban,Ski & Snow,635,87485.7
+2025-02-01,Seattle,WA,Urban,Apparel,1561,84796.89
+2025-02-01,Seattle,WA,Urban,Footwear,525,57075.77
+2025-02-01,Seattle,WA,Urban,Bikes,39,25250.82
+2025-03-01,Seattle,WA,Urban,Camping,719,60541.54
+2025-03-01,Seattle,WA,Urban,Climbing,461,27578.65
+2025-03-01,Seattle,WA,Urban,Ski & Snow,404,56767.01
+2025-03-01,Seattle,WA,Urban,Apparel,1804,99509.83
+2025-03-01,Seattle,WA,Urban,Footwear,555,60335.84
+2025-03-01,Seattle,WA,Urban,Bikes,67,43914.6
+2025-04-01,Seattle,WA,Urban,Camping,832,70486.96
+2025-04-01,Seattle,WA,Urban,Climbing,588,34604.71
+2025-04-01,Seattle,WA,Urban,Ski & Snow,226,31966.15
+2025-04-01,Seattle,WA,Urban,Apparel,1987,114881.55
+2025-04-01,Seattle,WA,Urban,Footwear,661,71126.71
+2025-04-01,Seattle,WA,Urban,Bikes,106,70304.62
+2025-05-01,Seattle,WA,Urban,Camping,1272,112663.8
+2025-05-01,Seattle,WA,Urban,Climbing,643,36864.96
+2025-05-01,Seattle,WA,Urban,Ski & Snow,74,10450.91
+2025-05-01,Seattle,WA,Urban,Apparel,1944,103664.49
+2025-05-01,Seattle,WA,Urban,Footwear,686,77417.76
+2025-05-01,Seattle,WA,Urban,Bikes,131,86325.28
+2025-06-01,Seattle,WA,Urban,Camping,1283,110592.01
+2025-06-01,Seattle,WA,Urban,Climbing,628,37790.67
+2025-06-01,Seattle,WA,Urban,Ski & Snow,54,7539.23
+2025-06-01,Seattle,WA,Urban,Apparel,2036,111121.24
+2025-06-01,Seattle,WA,Urban,Footwear,719,80724.71
+2025-06-01,Seattle,WA,Urban,Bikes,148,97251.34
+2025-07-01,Seattle,WA,Urban,Camping,1805,152240.19
+2025-07-01,Seattle,WA,Urban,Climbing,681,41271.75
+2025-07-01,Seattle,WA,Urban,Ski & Snow,53,7250.95
+2025-07-01,Seattle,WA,Urban,Apparel,1740,95685.9
+2025-07-01,Seattle,WA,Urban,Footwear,546,58961.54
+2025-07-01,Seattle,WA,Urban,Bikes,112,74510.3
+2025-08-01,Seattle,WA,Urban,Camping,1444,122974.72
+2025-08-01,Seattle,WA,Urban,Climbing,612,37184.89
+2025-08-01,Seattle,WA,Urban,Ski & Snow,83,11701.65
+2025-08-01,Seattle,WA,Urban,Apparel,2430,131048.6
+2025-08-01,Seattle,WA,Urban,Footwear,673,72121.75
+2025-08-01,Seattle,WA,Urban,Bikes,123,79339.71
+2025-09-01,Seattle,WA,Urban,Camping,1145,95316.52
+2025-09-01,Seattle,WA,Urban,Climbing,625,37246.98
+2025-09-01,Seattle,WA,Urban,Ski & Snow,184,25516.05
+2025-09-01,Seattle,WA,Urban,Apparel,2383,136032.88
+2025-09-01,Seattle,WA,Urban,Footwear,652,70427.87
+2025-09-01,Seattle,WA,Urban,Bikes,96,63419.78
+2025-10-01,Seattle,WA,Urban,Camping,737,60982.17
+2025-10-01,Seattle,WA,Urban,Climbing,518,30103.18
+2025-10-01,Seattle,WA,Urban,Ski & Snow,480,69440.51
+2025-10-01,Seattle,WA,Urban,Apparel,2363,128767.81
+2025-10-01,Seattle,WA,Urban,Footwear,607,68916.36
+2025-10-01,Seattle,WA,Urban,Bikes,58,38276.1
+2025-11-01,Seattle,WA,Urban,Camping,562,49559.02
+2025-11-01,Seattle,WA,Urban,Climbing,458,26859.41
+2025-11-01,Seattle,WA,Urban,Ski & Snow,1082,152592.3
+2025-11-01,Seattle,WA,Urban,Apparel,2558,139974.59
+2025-11-01,Seattle,WA,Urban,Footwear,627,69302.04
+2025-11-01,Seattle,WA,Urban,Bikes,33,21970.7
+2025-12-01,Seattle,WA,Urban,Camping,856,71537.07
+2025-12-01,Seattle,WA,Urban,Climbing,526,31027.8
+2025-12-01,Seattle,WA,Urban,Ski & Snow,1428,206027.21
+2025-12-01,Seattle,WA,Urban,Apparel,3165,169667.51
+2025-12-01,Seattle,WA,Urban,Footwear,631,70903.02
+2025-12-01,Seattle,WA,Urban,Bikes,40,25663.79
+2023-01-01,Tacoma,WA,Suburban,Camping,281,24080.53
+2023-01-01,Tacoma,WA,Suburban,Climbing,285,16762.44
+2023-01-01,Tacoma,WA,Suburban,Ski & Snow,692,98663.02
+2023-01-01,Tacoma,WA,Suburban,Apparel,1071,58739.67
+2023-01-01,Tacoma,WA,Suburban,Footwear,290,31307.46
+2023-01-01,Tacoma,WA,Suburban,Bikes,18,11626.71
+2023-02-01,Tacoma,WA,Suburban,Camping,342,29020.82
+2023-02-01,Tacoma,WA,Suburban,Climbing,303,18383.66
+2023-02-01,Tacoma,WA,Suburban,Ski & Snow,616,87459.83
+2023-02-01,Tacoma,WA,Suburban,Apparel,1024,55990.34
+2023-02-01,Tacoma,WA,Suburban,Footwear,337,35660.68
+2023-02-01,Tacoma,WA,Suburban,Bikes,24,15623.75
+2023-03-01,Tacoma,WA,Suburban,Camping,394,34686.12
+2023-03-01,Tacoma,WA,Suburban,Climbing,302,18514.61
+2023-03-01,Tacoma,WA,Suburban,Ski & Snow,461,65196.57
+2023-03-01,Tacoma,WA,Suburban,Apparel,1067,58257.32
+2023-03-01,Tacoma,WA,Suburban,Footwear,380,43695.48
+2023-03-01,Tacoma,WA,Suburban,Bikes,46,30294.64
+2023-04-01,Tacoma,WA,Suburban,Camping,539,46902.8
+2023-04-01,Tacoma,WA,Suburban,Climbing,378,22807.21
+2023-04-01,Tacoma,WA,Suburban,Ski & Snow,157,21444.1
+2023-04-01,Tacoma,WA,Suburban,Apparel,1418,77383.8
+2023-04-01,Tacoma,WA,Suburban,Footwear,423,45302.67
+2023-04-01,Tacoma,WA,Suburban,Bikes,71,46301.71
+2023-05-01,Tacoma,WA,Suburban,Camping,746,62261.5
+2023-05-01,Tacoma,WA,Suburban,Climbing,450,27037.19
+2023-05-01,Tacoma,WA,Suburban,Ski & Snow,53,7361.36
+2023-05-01,Tacoma,WA,Suburban,Apparel,1282,68863.79
+2023-05-01,Tacoma,WA,Suburban,Footwear,402,43467.11
+2023-05-01,Tacoma,WA,Suburban,Bikes,81,53331.11
+2023-06-01,Tacoma,WA,Suburban,Camping,959,82899.55
+2023-06-01,Tacoma,WA,Suburban,Climbing,459,27616.85
+2023-06-01,Tacoma,WA,Suburban,Ski & Snow,32,4499.98
+2023-06-01,Tacoma,WA,Suburban,Apparel,1427,78986.87
+2023-06-01,Tacoma,WA,Suburban,Footwear,376,42117.99
+2023-06-01,Tacoma,WA,Suburban,Bikes,93,59670.77
+2023-07-01,Tacoma,WA,Suburban,Camping,1053,89696.67
+2023-07-01,Tacoma,WA,Suburban,Climbing,460,27474.13
+2023-07-01,Tacoma,WA,Suburban,Ski & Snow,35,4901.72
+2023-07-01,Tacoma,WA,Suburban,Apparel,1293,71447.74
+2023-07-01,Tacoma,WA,Suburban,Footwear,398,44465.38
+2023-07-01,Tacoma,WA,Suburban,Bikes,84,54387.89
+2023-08-01,Tacoma,WA,Suburban,Camping,851,71730.35
+2023-08-01,Tacoma,WA,Suburban,Climbing,394,24402.45
+2023-08-01,Tacoma,WA,Suburban,Ski & Snow,54,7389.74
+2023-08-01,Tacoma,WA,Suburban,Apparel,1553,85512.96
+2023-08-01,Tacoma,WA,Suburban,Footwear,428,47505.92
+2023-08-01,Tacoma,WA,Suburban,Bikes,76,49564.18
+2023-09-01,Tacoma,WA,Suburban,Camping,662,58279.99
+2023-09-01,Tacoma,WA,Suburban,Climbing,362,21813.16
+2023-09-01,Tacoma,WA,Suburban,Ski & Snow,124,17005.85
+2023-09-01,Tacoma,WA,Suburban,Apparel,1373,76104.91
+2023-09-01,Tacoma,WA,Suburban,Footwear,440,48832.71
+2023-09-01,Tacoma,WA,Suburban,Bikes,51,33293.83
+2023-10-01,Tacoma,WA,Suburban,Camping,423,35560.44
+2023-10-01,Tacoma,WA,Suburban,Climbing,371,22582.86
+2023-10-01,Tacoma,WA,Suburban,Ski & Snow,317,45227.99
+2023-10-01,Tacoma,WA,Suburban,Apparel,1251,65811.81
+2023-10-01,Tacoma,WA,Suburban,Footwear,306,33813.55
+2023-10-01,Tacoma,WA,Suburban,Bikes,37,24043.72
+2023-11-01,Tacoma,WA,Suburban,Camping,343,29424.02
+2023-11-01,Tacoma,WA,Suburban,Climbing,311,18689.24
+2023-11-01,Tacoma,WA,Suburban,Ski & Snow,676,97444.47
+2023-11-01,Tacoma,WA,Suburban,Apparel,1596,87641.98
+2023-11-01,Tacoma,WA,Suburban,Footwear,391,42347.04
+2023-11-01,Tacoma,WA,Suburban,Bikes,24,15701.51
+2023-12-01,Tacoma,WA,Suburban,Camping,612,52691.94
+2023-12-01,Tacoma,WA,Suburban,Climbing,352,20310.93
+2023-12-01,Tacoma,WA,Suburban,Ski & Snow,914,129979.83
+2023-12-01,Tacoma,WA,Suburban,Apparel,2275,121034.88
+2023-12-01,Tacoma,WA,Suburban,Footwear,511,58882.43
+2023-12-01,Tacoma,WA,Suburban,Bikes,29,18178.11
+2024-01-01,Tacoma,WA,Suburban,Camping,299,25267.73
+2024-01-01,Tacoma,WA,Suburban,Climbing,281,17035.1
+2024-01-01,Tacoma,WA,Suburban,Ski & Snow,681,96243.83
+2024-01-01,Tacoma,WA,Suburban,Apparel,1328,73443.47
+2024-01-01,Tacoma,WA,Suburban,Footwear,288,31990.1
+2024-01-01,Tacoma,WA,Suburban,Bikes,17,11234.48
+2024-02-01,Tacoma,WA,Suburban,Camping,365,30376.31
+2024-02-01,Tacoma,WA,Suburban,Climbing,265,15309.63
+2024-02-01,Tacoma,WA,Suburban,Ski & Snow,638,92314.52
+2024-02-01,Tacoma,WA,Suburban,Apparel,1074,58435.1
+2024-02-01,Tacoma,WA,Suburban,Footwear,312,34838.37
+2024-02-01,Tacoma,WA,Suburban,Bikes,22,14614.5
+2024-03-01,Tacoma,WA,Suburban,Camping,484,42500.47
+2024-03-01,Tacoma,WA,Suburban,Climbing,363,22903.75
+2024-03-01,Tacoma,WA,Suburban,Ski & Snow,493,68585.9
+2024-03-01,Tacoma,WA,Suburban,Apparel,1210,66685.7
+2024-03-01,Tacoma,WA,Suburban,Footwear,381,40510.62
+2024-03-01,Tacoma,WA,Suburban,Bikes,44,28540.68
+2024-04-01,Tacoma,WA,Suburban,Camping,563,46768.7
+2024-04-01,Tacoma,WA,Suburban,Climbing,399,23865.55
+2024-04-01,Tacoma,WA,Suburban,Ski & Snow,174,23969.31
+2024-04-01,Tacoma,WA,Suburban,Apparel,1185,66105.33
+2024-04-01,Tacoma,WA,Suburban,Footwear,466,50623.01
+2024-04-01,Tacoma,WA,Suburban,Bikes,68,44682.2
+2024-05-01,Tacoma,WA,Suburban,Camping,735,60914.47
+2024-05-01,Tacoma,WA,Suburban,Climbing,405,24531.81
+2024-05-01,Tacoma,WA,Suburban,Ski & Snow,55,7692.32
+2024-05-01,Tacoma,WA,Suburban,Apparel,1293,71457.99
+2024-05-01,Tacoma,WA,Suburban,Footwear,457,49501.23
+2024-05-01,Tacoma,WA,Suburban,Bikes,95,61449.11
+2024-06-01,Tacoma,WA,Suburban,Camping,930,79526.08
+2024-06-01,Tacoma,WA,Suburban,Climbing,473,29227.07
+2024-06-01,Tacoma,WA,Suburban,Ski & Snow,37,5292.57
+2024-06-01,Tacoma,WA,Suburban,Apparel,1242,70155.57
+2024-06-01,Tacoma,WA,Suburban,Footwear,474,51898.8
+2024-06-01,Tacoma,WA,Suburban,Bikes,82,53362.09
+2024-07-01,Tacoma,WA,Suburban,Camping,1079,92095.27
+2024-07-01,Tacoma,WA,Suburban,Climbing,417,24862.05
+2024-07-01,Tacoma,WA,Suburban,Ski & Snow,33,4530.05
+2024-07-01,Tacoma,WA,Suburban,Apparel,1421,77820.61
+2024-07-01,Tacoma,WA,Suburban,Footwear,442,47000.58
+2024-07-01,Tacoma,WA,Suburban,Bikes,92,59834.36
+2024-08-01,Tacoma,WA,Suburban,Camping,1086,91674.37
+2024-08-01,Tacoma,WA,Suburban,Climbing,478,29215.86
+2024-08-01,Tacoma,WA,Suburban,Ski & Snow,46,6388.17
+2024-08-01,Tacoma,WA,Suburban,Apparel,1328,71694.32
+2024-08-01,Tacoma,WA,Suburban,Footwear,410,43607.41
+2024-08-01,Tacoma,WA,Suburban,Bikes,81,52699.17
+2024-09-01,Tacoma,WA,Suburban,Camping,631,53939.72
+2024-09-01,Tacoma,WA,Suburban,Climbing,358,20882.6
+2024-09-01,Tacoma,WA,Suburban,Ski & Snow,118,16713.2
+2024-09-01,Tacoma,WA,Suburban,Apparel,1391,73494.95
+2024-09-01,Tacoma,WA,Suburban,Footwear,389,42567.84
+2024-09-01,Tacoma,WA,Suburban,Bikes,57,36781.27
+2024-10-01,Tacoma,WA,Suburban,Camping,499,41462.07
+2024-10-01,Tacoma,WA,Suburban,Climbing,373,22653.08
+2024-10-01,Tacoma,WA,Suburban,Ski & Snow,344,47826.77
+2024-10-01,Tacoma,WA,Suburban,Apparel,1349,74537.46
+2024-10-01,Tacoma,WA,Suburban,Footwear,371,41472.75
+2024-10-01,Tacoma,WA,Suburban,Bikes,33,21691.34
+2024-11-01,Tacoma,WA,Suburban,Camping,385,32409.69
+2024-11-01,Tacoma,WA,Suburban,Climbing,339,20261.75
+2024-11-01,Tacoma,WA,Suburban,Ski & Snow,419,57033.56
+2024-11-01,Tacoma,WA,Suburban,Apparel,1847,99715.16
+2024-11-01,Tacoma,WA,Suburban,Footwear,390,43293.19
+2024-11-01,Tacoma,WA,Suburban,Bikes,24,15187.52
+2024-12-01,Tacoma,WA,Suburban,Camping,537,46958.84
+2024-12-01,Tacoma,WA,Suburban,Climbing,298,17971.52
+2024-12-01,Tacoma,WA,Suburban,Ski & Snow,596,84704.0
+2024-12-01,Tacoma,WA,Suburban,Apparel,2463,135150.0
+2024-12-01,Tacoma,WA,Suburban,Footwear,458,50886.66
+2024-12-01,Tacoma,WA,Suburban,Bikes,30,19392.9
+2025-01-01,Tacoma,WA,Suburban,Camping,330,27951.65
+2025-01-01,Tacoma,WA,Suburban,Climbing,295,17457.97
+2025-01-01,Tacoma,WA,Suburban,Ski & Snow,509,69731.09
+2025-01-01,Tacoma,WA,Suburban,Apparel,1166,63787.49
+2025-01-01,Tacoma,WA,Suburban,Footwear,343,38246.32
+2025-01-01,Tacoma,WA,Suburban,Bikes,18,11668.6
+2025-02-01,Tacoma,WA,Suburban,Camping,382,31515.25
+2025-02-01,Tacoma,WA,Suburban,Climbing,286,17168.3
+2025-02-01,Tacoma,WA,Suburban,Ski & Snow,399,57706.27
+2025-02-01,Tacoma,WA,Suburban,Apparel,1018,54796.81
+2025-02-01,Tacoma,WA,Suburban,Footwear,331,35161.87
+2025-02-01,Tacoma,WA,Suburban,Bikes,24,15828.33
+2025-03-01,Tacoma,WA,Suburban,Camping,508,42756.46
+2025-03-01,Tacoma,WA,Suburban,Climbing,348,20556.57
+2025-03-01,Tacoma,WA,Suburban,Ski & Snow,319,45843.84
+2025-03-01,Tacoma,WA,Suburban,Apparel,1258,68634.53
+2025-03-01,Tacoma,WA,Suburban,Footwear,421,46361.79
+2025-03-01,Tacoma,WA,Suburban,Bikes,43,28461.42
+2025-04-01,Tacoma,WA,Suburban,Camping,523,45016.33
+2025-04-01,Tacoma,WA,Suburban,Climbing,374,22198.58
+2025-04-01,Tacoma,WA,Suburban,Ski & Snow,133,18212.82
+2025-04-01,Tacoma,WA,Suburban,Apparel,1385,75920.8
+2025-04-01,Tacoma,WA,Suburban,Footwear,475,50671.79
+2025-04-01,Tacoma,WA,Suburban,Bikes,70,45001.89
+2025-05-01,Tacoma,WA,Suburban,Camping,874,73007.46
+2025-05-01,Tacoma,WA,Suburban,Climbing,419,25468.67
+2025-05-01,Tacoma,WA,Suburban,Ski & Snow,61,8443.92
+2025-05-01,Tacoma,WA,Suburban,Apparel,1348,74011.35
+2025-05-01,Tacoma,WA,Suburban,Footwear,508,55241.59
+2025-05-01,Tacoma,WA,Suburban,Bikes,88,57131.03
+2025-06-01,Tacoma,WA,Suburban,Camping,951,81551.75
+2025-06-01,Tacoma,WA,Suburban,Climbing,492,29874.11
+2025-06-01,Tacoma,WA,Suburban,Ski & Snow,36,5088.17
+2025-06-01,Tacoma,WA,Suburban,Apparel,1476,80332.18
+2025-06-01,Tacoma,WA,Suburban,Footwear,454,49916.08
+2025-06-01,Tacoma,WA,Suburban,Bikes,93,60656.23
+2025-07-01,Tacoma,WA,Suburban,Camping,1057,88895.81
+2025-07-01,Tacoma,WA,Suburban,Climbing,410,24200.49
+2025-07-01,Tacoma,WA,Suburban,Ski & Snow,34,4675.05
+2025-07-01,Tacoma,WA,Suburban,Apparel,1411,80259.96
+2025-07-01,Tacoma,WA,Suburban,Footwear,472,51834.88
+2025-07-01,Tacoma,WA,Suburban,Bikes,95,58873.32
+2025-08-01,Tacoma,WA,Suburban,Camping,1022,84955.71
+2025-08-01,Tacoma,WA,Suburban,Climbing,460,27310.98
+2025-08-01,Tacoma,WA,Suburban,Ski & Snow,56,7786.02
+2025-08-01,Tacoma,WA,Suburban,Apparel,1445,81560.19
+2025-08-01,Tacoma,WA,Suburban,Footwear,449,47993.09
+2025-08-01,Tacoma,WA,Suburban,Bikes,90,56938.58
+2025-09-01,Tacoma,WA,Suburban,Camping,780,67336.57
+2025-09-01,Tacoma,WA,Suburban,Climbing,352,21013.62
+2025-09-01,Tacoma,WA,Suburban,Ski & Snow,119,16857.83
+2025-09-01,Tacoma,WA,Suburban,Apparel,1539,83732.25
+2025-09-01,Tacoma,WA,Suburban,Footwear,439,48546.02
+2025-09-01,Tacoma,WA,Suburban,Bikes,61,39929.24
+2025-10-01,Tacoma,WA,Suburban,Camping,554,47038.26
+2025-10-01,Tacoma,WA,Suburban,Climbing,383,23180.98
+2025-10-01,Tacoma,WA,Suburban,Ski & Snow,414,57399.22
+2025-10-01,Tacoma,WA,Suburban,Apparel,1610,89505.98
+2025-10-01,Tacoma,WA,Suburban,Footwear,346,38060.18
+2025-10-01,Tacoma,WA,Suburban,Bikes,40,26671.29
+2025-11-01,Tacoma,WA,Suburban,Camping,346,28814.83
+2025-11-01,Tacoma,WA,Suburban,Climbing,333,20138.19
+2025-11-01,Tacoma,WA,Suburban,Ski & Snow,722,102426.62
+2025-11-01,Tacoma,WA,Suburban,Apparel,1902,103830.62
+2025-11-01,Tacoma,WA,Suburban,Footwear,-367,38976.49
+2025-11-01,Tacoma,WA,Suburban,Bikes,23,15033.29
+2025-12-01,Tacoma,WA,Suburban,Camping,646,53990.91
+2025-12-01,Tacoma,WA,Suburban,Climbing,341,20178.41
+2025-12-01,Tacoma,WA,Suburban,Ski & Snow,866,124533.16
+2025-12-01,Tacoma,WA,Suburban,Apparel,2720,148945.78
+2025-12-01,Tacoma,WA,Suburban,Footwear,457,49223.98
+2025-12-01,Tacoma,WA,Suburban,Bikes,32,20525.04
+2023-01-01,Bellingham,WA,Suburban,Camping,238,19696.42
+2023-01-01,Bellingham,WA,Suburban,Climbing,260,15666.72
+2023-01-01,Bellingham,WA,Suburban,Ski & Snow,565,79001.94
+2023-01-01,Bellingham,WA,Suburban,Apparel,1124,62740.98
+2023-01-01,Bellingham,WA,Suburban,Footwear,264,29272.13
+2023-01-01,Bellingham,WA,Suburban,Bikes,17,10689.05
+2023-02-01,Bellingham,WA,Suburban,Camping,294,24520.4
+2023-02-01,Bellingham,WA,Suburban,Climbing,270,16045.25
+2023-02-01,Bellingham,WA,Suburban,Ski & Snow,601,82843.53
+2023-02-01,Bellingham,WA,Suburban,Apparel,887,48021.5
+2023-02-01,Bellingham,WA,Suburban,Footwear,254,29153.23
+2023-02-01,Bellingham,WA,Suburban,Bikes,18,11882.08
+2023-03-01,Bellingham,WA,Suburban,Camping,380,32579.15
+2023-03-01,Bellingham,WA,Suburban,Climbing,273,16697.26
+2023-03-01,Bellingham,WA,Suburban,Ski & Snow,376,52794.56
+2023-03-01,Bellingham,WA,Suburban,Apparel,1108,59780.98
+2023-03-01,Bellingham,WA,Suburban,Footwear,326,35421.87
+2023-03-01,Bellingham,WA,Suburban,Bikes,40,24919.27
+2023-04-01,Bellingham,WA,Suburban,Camping,503,43164.62
+2023-04-01,Bellingham,WA,Suburban,Climbing,309,18502.66
+2023-04-01,Bellingham,WA,Suburban,Ski & Snow,135,18642.9
+2023-04-01,Bellingham,WA,Suburban,Apparel,1020,56931.76
+2023-04-01,Bellingham,WA,Suburban,Footwear,390,43821.91
+2023-04-01,Bellingham,WA,Suburban,Bikes,57,38526.66
+2023-05-01,Bellingham,WA,Suburban,Camping,655,54881.85
+2023-05-01,Bellingham,WA,Suburban,Climbing,356,21164.59
+2023-05-01,Bellingham,WA,Suburban,Ski & Snow,45,6127.12
+2023-05-01,Bellingham,WA,Suburban,Apparel,1201,65999.72
+2023-05-01,Bellingham,WA,Suburban,Footwear,366,39688.57
+2023-05-01,Bellingham,WA,Suburban,Bikes,79,52860.08
+2023-06-01,Bellingham,WA,Suburban,Camping,877,76539.66
+2023-06-01,Bellingham,WA,Suburban,Climbing,390,23524.68
+2023-06-01,Bellingham,WA,Suburban,Ski & Snow,27,3798.14
+2023-06-01,Bellingham,WA,Suburban,Apparel,1174,61975.68
+2023-06-01,Bellingham,WA,Suburban,Footwear,342,38601.68
+2023-06-01,Bellingham,WA,Suburban,Bikes,76,49894.09
+2023-07-01,Bellingham,WA,Suburban,Camping,978,82180.64
+2023-07-01,Bellingham,WA,Suburban,Climbing,390,23672.5
+2023-07-01,Bellingham,WA,Suburban,Ski & Snow,34,4659.28
+2023-07-01,Bellingham,WA,Suburban,Apparel,1193,67227.23
+2023-07-01,Bellingham,WA,Suburban,Footwear,393,43115.43
+2023-07-01,Bellingham,WA,Suburban,Bikes,70,45201.63
+2023-08-01,Bellingham,WA,Suburban,Camping,851,71249.63
+2023-08-01,Bellingham,WA,Suburban,Climbing,378,22583.86
+2023-08-01,Bellingham,WA,Suburban,Ski & Snow,47,6480.24
+2023-08-01,Bellingham,WA,Suburban,Apparel,1164,63566.41
+2023-08-01,Bellingham,WA,Suburban,Footwear,392,42853.06
+2023-08-01,Bellingham,WA,Suburban,Bikes,63,40178.33
+2023-09-01,Bellingham,WA,Suburban,Camping,593,50014.06
+2023-09-01,Bellingham,WA,Suburban,Climbing,337,20318.56
+2023-09-01,Bellingham,WA,Suburban,Ski & Snow,111,15958.86
+2023-09-01,Bellingham,WA,Suburban,Apparel,1269,69378.19
+2023-09-01,Bellingham,WA,Suburban,Footwear,327,36092.08
+2023-09-01,Bellingham,WA,Suburban,Bikes,52,32947.98
+2023-10-01,Bellingham,WA,Suburban,Camping,414,35670.5
+2023-10-01,Bellingham,WA,Suburban,Climbing,325,19460.07
+2023-10-01,Bellingham,WA,Suburban,Ski & Snow,290,40302.21
+2023-10-01,Bellingham,WA,Suburban,Apparel,1323,72522.71
+2023-10-01,Bellingham,WA,Suburban,Footwear,289,30547.94
+2023-10-01,Bellingham,WA,Suburban,Bikes,40,26672.79
+2023-11-01,Bellingham,WA,Suburban,Camping,306,26307.13
+2023-11-01,Bellingham,WA,Suburban,Climbing,253,15156.16
+2023-11-01,Bellingham,WA,Suburban,Ski & Snow,599,84388.21
+2023-11-01,Bellingham,WA,Suburban,Apparel,1540,83467.88
+2023-11-01,Bellingham,WA,Suburban,Footwear,327,36299.21
+2023-11-01,Bellingham,WA,Suburban,Bikes,19,12852.86
+2023-12-01,Bellingham,WA,Suburban,Camping,496,42304.0
+2023-12-01,Bellingham,WA,Suburban,Climbing,286,17070.98
+2023-12-01,Bellingham,WA,Suburban,Ski & Snow,806,112094.18
+2023-12-01,Bellingham,WA,Suburban,Apparel,2038,114170.57
+2023-12-01,Bellingham,WA,Suburban,Footwear,363,39313.39
+2023-12-01,Bellingham,WA,Suburban,Bikes,29,18800.44
+2024-01-01,Bellingham,WA,Suburban,Camping,263,22439.61
+2024-01-01,Bellingham,WA,Suburban,Climbing,259,15308.1
+2024-01-01,Bellingham,WA,Suburban,Ski & Snow,682,95143.31
+2024-01-01,Bellingham,WA,Suburban,Apparel,939,51086.48
+2024-01-01,Bellingham,WA,Suburban,Footwear,277,30555.98
+2024-01-01,Bellingham,WA,Suburban,Bikes,15,9971.69
+2024-02-01,Bellingham,WA,Suburban,Camping,310,27194.03
+2024-02-01,Bellingham,WA,Suburban,Climbing,231,14194.13
+2024-02-01,Bellingham,WA,Suburban,Ski & Snow,559,79261.76
+2024-02-01,Bellingham,WA,Suburban,Apparel,936,52760.38
+2024-02-01,Bellingham,WA,Suburban,Footwear,265,28828.85
+2024-02-01,Bellingham,WA,Suburban,Bikes,21,13496.43
+2024-03-01,Bellingham,WA,Suburban,Camping,403,34534.15
+2024-03-01,Bellingham,WA,Suburban,Climbing,269,15913.9
+2024-03-01,Bellingham,WA,Suburban,Ski & Snow,311,43862.87
+2024-03-01,Bellingham,WA,Suburban,Apparel,1108,65044.24
+2024-03-01,Bellingham,WA,Suburban,Footwear,324,35970.81
+2024-03-01,Bellingham,WA,Suburban,Bikes,35,22168.23
+2024-04-01,Bellingham,WA,Suburban,Camping,493,40485.55
+2024-04-01,Bellingham,WA,Suburban,Climbing,378,22838.46
+2024-04-01,Bellingham,WA,Suburban,Ski & Snow,142,20307.81
+2024-04-01,Bellingham,WA,Suburban,Apparel,1122,62844.05
+2024-04-01,Bellingham,WA,Suburban,Footwear,429,46071.34
+2024-04-01,Bellingham,WA,Suburban,Bikes,56,36661.94
+2024-05-01,Bellingham,WA,Suburban,Camping,672,57481.94
+2024-05-01,Bellingham,WA,Suburban,Climbing,347,21521.4
+2024-05-01,Bellingham,WA,Suburban,Ski & Snow,51,7090.2
+2024-05-01,Bellingham,WA,Suburban,Apparel,1263,70083.56
+2024-05-01,Bellingham,WA,Suburban,Footwear,367,40915.38
+2024-05-01,Bellingham,WA,Suburban,Bikes,87,57246.09
+2024-06-01,Bellingham,WA,Suburban,Camping,873,73524.56
+2024-06-01,Bellingham,WA,Suburban,Climbing,352,21413.89
+2024-06-01,Bellingham,WA,Suburban,Ski & Snow,33,4642.92
+2024-06-01,Bellingham,WA,Suburban,Apparel,1253,68326.48
+2024-06-01,Bellingham,WA,Suburban,Footwear,382,40835.03
+2024-06-01,Bellingham,WA,Suburban,Bikes,79,52296.35
+2024-07-01,Bellingham,WA,Suburban,Camping,945,80557.9
+2024-07-01,Bellingham,WA,Suburban,Climbing,391,23244.02
+2024-07-01,Bellingham,WA,Suburban,Ski & Snow,32,4414.44
+2024-07-01,Bellingham,WA,Suburban,Apparel,1231,67913.06
+2024-07-01,Bellingham,WA,Suburban,Footwear,352,38756.01
+2024-07-01,Bellingham,WA,Suburban,Bikes,72,47792.57
+2024-08-01,Bellingham,WA,Suburban,Camping,865,71940.57
+2024-08-01,Bellingham,WA,Suburban,Climbing,333,20215.5
+2024-08-01,Bellingham,WA,Suburban,Ski & Snow,47,6548.87
+2024-08-01,Bellingham,WA,Suburban,Apparel,1278,70907.72
+2024-08-01,Bellingham,WA,Suburban,Footwear,363,39569.17
+2024-08-01,Bellingham,WA,Suburban,Bikes,71,45153.81
+2024-09-01,Bellingham,WA,Suburban,Camping,629,52947.49
+2024-09-01,Bellingham,WA,Suburban,Climbing,399,24042.38
+2024-09-01,Bellingham,WA,Suburban,Ski & Snow,104,14220.58
+2024-09-01,Bellingham,WA,Suburban,Apparel,1272,70197.38
+2024-09-01,Bellingham,WA,Suburban,Footwear,352,39242.68
+2024-09-01,Bellingham,WA,Suburban,Bikes,55,37325.66
+2024-10-01,Bellingham,WA,Suburban,Camping,381,32661.91
+2024-10-01,Bellingham,WA,Suburban,Climbing,305,18524.2
+2024-10-01,Bellingham,WA,Suburban,Ski & Snow,335,47171.36
+2024-10-01,Bellingham,WA,Suburban,Apparel,1482,84351.24
+2024-10-01,Bellingham,WA,Suburban,Footwear,351,37438.73
+2024-10-01,Bellingham,WA,Suburban,Bikes,37,22974.47
+2024-11-01,Bellingham,WA,Suburban,Camping,300,25735.12
+2024-11-01,Bellingham,WA,Suburban,Climbing,291,16849.04
+2024-11-01,Bellingham,WA,Suburban,Ski & Snow,363,50094.53
+2024-11-01,Bellingham,WA,Suburban,Apparel,1575,86057.54
+2024-11-01,Bellingham,WA,Suburban,Footwear,353,39229.54
+2024-11-01,Bellingham,WA,Suburban,Bikes,24,15459.97
+2024-12-01,Bellingham,WA,Suburban,Camping,504,42216.18
+2024-12-01,Bellingham,WA,Suburban,Climbing,290,17064.65
+2024-12-01,Bellingham,WA,Suburban,Ski & Snow,511,70699.32
+2024-12-01,Bellingham,WA,Suburban,Apparel,2272,126186.38
+2024-12-01,Bellingham,WA,Suburban,Footwear,439,49312.02
+2024-12-01,Bellingham,WA,Suburban,Bikes,28,18633.09
+2025-01-01,Bellingham,WA,Suburban,Camping,232,19933.99
+2025-01-01,Bellingham,WA,Suburban,Climbing,209,12802.38
+2025-01-01,Bellingham,WA,Suburban,Ski & Snow,369,51214.61
+2025-01-01,Bellingham,WA,Suburban,Apparel,1164,64877.23
+2025-01-01,Bellingham,WA,Suburban,Footwear,285,30447.39
+2025-01-01,Bellingham,WA,Suburban,Bikes,19,12387.31
+2025-02-01,Bellingham,WA,Suburban,Camping,286,24170.12
+2025-02-01,Bellingham,WA,Suburban,Climbing,290,17410.36
+2025-02-01,Bellingham,WA,Suburban,Ski & Snow,348,48601.1
+2025-02-01,Bellingham,WA,Suburban,Apparel,960,52676.98
+2025-02-01,Bellingham,WA,Suburban,Footwear,300,33058.6
+2025-02-01,Bellingham,WA,Suburban,Bikes,25,15756.08
+2025-03-01,Bellingham,WA,Suburban,Camping,469,41692.44
+2025-03-01,Bellingham,WA,Suburban,Climbing,300,18028.86
+2025-03-01,Bellingham,WA,Suburban,Ski & Snow,268,36366.75
+2025-03-01,Bellingham,WA,Suburban,Apparel,1028,58425.45
+2025-03-01,Bellingham,WA,Suburban,Footwear,350,38415.27
+2025-03-01,Bellingham,WA,Suburban,Bikes,37,24304.02
+2025-04-01,Bellingham,WA,Suburban,Camping,624,52399.46
+2025-04-01,Bellingham,WA,Suburban,Climbing,342,21074.13
+2025-04-01,Bellingham,WA,Suburban,Ski & Snow,151,20453.81
+2025-04-01,Bellingham,WA,Suburban,Apparel,1235,66835.32
+2025-04-01,Bellingham,WA,Suburban,Footwear,368,41231.17
+2025-04-01,Bellingham,WA,Suburban,Bikes,61,38852.29
+2025-05-01,Bellingham,WA,Suburban,Camping,702,59876.62
+2025-05-01,Bellingham,WA,Suburban,Climbing,420,25013.28
+2025-05-01,Bellingham,WA,Suburban,Ski & Snow,51,7062.2
+2025-05-01,Bellingham,WA,Suburban,Apparel,1303,72124.23
+2025-05-01,Bellingham,WA,Suburban,Footwear,450,48836.97
+2025-05-01,Bellingham,WA,Suburban,Bikes,85,54652.4
+2025-06-01,Bellingham,WA,Suburban,Camping,839,70120.72
+2025-06-01,Bellingham,WA,Suburban,Climbing,365,21705.8
+2025-06-01,Bellingham,WA,Suburban,Ski & Snow,35,4807.3
+2025-06-01,Bellingham,WA,Suburban,Apparel,1281,70959.87
+2025-06-01,Bellingham,WA,Suburban,Footwear,395,43942.65
+2025-06-01,Bellingham,WA,Suburban,Bikes,87,56001.07
+2025-07-01,Bellingham,WA,Suburban,Camping,968,83722.69
+2025-07-01,Bellingham,WA,Suburban,Climbing,362,21261.23
+2025-07-01,Bellingham,WA,Suburban,Ski & Snow,34,4557.84
+2025-07-01,Bellingham,WA,Suburban,Apparel,1308,71872.77
+2025-07-01,Bellingham,WA,Suburban,Footwear,374,41923.03
+2025-07-01,Bellingham,WA,Suburban,Bikes,93,58831.25
+2025-08-01,Bellingham,WA,Suburban,Camping,754,64998.38
+2025-08-01,Bellingham,WA,Suburban,Climbing,365,21922.47
+2025-08-01,Bellingham,WA,Suburban,Ski & Snow,45,6331.89
+2025-08-01,Bellingham,WA,Suburban,Apparel,1409,75016.77
+2025-08-01,Bellingham,WA,Suburban,Footwear,388,41286.51
+2025-08-01,Bellingham,WA,Suburban,Bikes,74,48532.09
+2025-09-01,Bellingham,WA,Suburban,Camping,585,48676.03
+2025-09-01,Bellingham,WA,Suburban,Climbing,353,20731.06
+2025-09-01,Bellingham,WA,Suburban,Ski & Snow,113,16130.64
+2025-09-01,Bellingham,WA,Suburban,Apparel,1362,75519.4
+2025-09-01,Bellingham,WA,Suburban,Footwear,324,35569.61
+2025-09-01,Bellingham,WA,Suburban,Bikes,54,34998.75
+2025-10-01,Bellingham,WA,Suburban,Camping,457,37600.17
+2025-10-01,Bellingham,WA,Suburban,Climbing,318,18965.74
+2025-10-01,Bellingham,WA,Suburban,Ski & Snow,310,43569.56
+2025-10-01,Bellingham,WA,Suburban,Apparel,1531,87374.29
+2025-10-01,Bellingham,WA,Suburban,Footwear,328,35994.76
+2025-10-01,Bellingham,WA,Suburban,Bikes,30,19328.59
+2025-11-01,Bellingham,WA,Suburban,Camping,395,33780.33
+2025-11-01,Bellingham,WA,Suburban,Climbing,299,18514.71
+2025-11-01,Bellingham,WA,Suburban,Ski & Snow,606,86447.94
+2025-11-01,Bellingham,WA,Suburban,Apparel,1598,88807.36
+2025-11-01,Bellingham,WA,Suburban,Footwear,329,37365.78
+2025-11-01,Bellingham,WA,Suburban,Bikes,20,13708.1
+2025-12-01,Bellingham,WA,Suburban,Camping,523,44033.37
+2025-12-01,Bellingham,WA,Suburban,Climbing,310,18265.46
+2025-12-01,Bellingham,WA,Suburban,Ski & Snow,871,121277.41
+2025-12-01,Bellingham,WA,Suburban,Apparel,2362,130947.62
+2025-12-01,Bellingham,WA,Suburban,Footwear,431,48188.87
+2025-12-01,Bellingham,WA,Suburban,Bikes,25,15803.32
+2023-01-01,Spokane,WA,Urban,Camping,282,24178.06
+2023-01-01,Spokane,WA,Urban,Climbing,272,16200.62
+2023-01-01,Spokane,WA,Urban,Ski & Snow,757,105905.78
+2023-01-01,Spokane,WA,Urban,Apparel,1201,67283.66
+2023-01-01,Spokane,WA,Urban,Footwear,337,35992.57
+2023-01-01,Spokane,WA,Urban,Bikes,20,13101.44
+2023-02-01,Spokane,WA,Urban,Camping,356,30452.75
+2023-02-01,Spokane,WA,Urban,Climbing,304,18513.89
+2023-02-01,Spokane,WA,Urban,Ski & Snow,698,97480.79
+2023-02-01,Spokane,WA,Urban,Apparel,1139,60669.64
+2023-02-01,Spokane,WA,Urban,Footwear,337,36917.24
+2023-02-01,Spokane,WA,Urban,Bikes,29,19137.78
+2023-03-01,Spokane,WA,Urban,Camping,489,41556.42
+2023-03-01,Spokane,WA,Urban,Climbing,311,17878.92
+2023-03-01,Spokane,WA,Urban,Ski & Snow,490,69722.64
+2023-03-01,Spokane,WA,Urban,Apparel,1226,67547.94
+2023-03-01,Spokane,WA,Urban,Footwear,394,44576.47
+2023-03-01,Spokane,WA,Urban,Bikes,47,30861.63
+2023-04-01,Spokane,WA,Urban,Camping,536,46009.46
+2023-04-01,Spokane,WA,Urban,Climbing,386,23114.99
+2023-04-01,Spokane,WA,Urban,Ski & Snow,166,23653.14
+2023-04-01,Spokane,WA,Urban,Apparel,1268,70113.21
+2023-04-01,Spokane,WA,Urban,Footwear,434,47682.13
+2023-04-01,Spokane,WA,Urban,Bikes,70,46162.6
+2023-05-01,Spokane,WA,Urban,Camping,804,67654.09
+2023-05-01,Spokane,WA,Urban,Climbing,440,26520.4
+2023-05-01,Spokane,WA,Urban,Ski & Snow,53,7399.13
+2023-05-01,Spokane,WA,Urban,Apparel,1207,68175.7
+2023-05-01,Spokane,WA,Urban,Footwear,476,53288.07
+2023-05-01,Spokane,WA,Urban,Bikes,80,51254.65
+2023-06-01,Spokane,WA,Urban,Camping,1030,86312.88
+2023-06-01,Spokane,WA,Urban,Climbing,425,26045.02
+2023-06-01,Spokane,WA,Urban,Ski & Snow,33,4649.91
+2023-06-01,Spokane,WA,Urban,Apparel,1140,62159.1
+2023-06-01,Spokane,WA,Urban,Footwear,478,53435.04
+2023-06-01,Spokane,WA,Urban,Bikes,100,64223.07
+2023-07-01,Spokane,WA,Urban,Camping,1125,94860.32
+2023-07-01,Spokane,WA,Urban,Climbing,493,30917.46
+2023-07-01,Spokane,WA,Urban,Ski & Snow,42,5795.25
+2023-07-01,Spokane,WA,Urban,Apparel,1376,75869.7
+2023-07-01,Spokane,WA,Urban,Footwear,409,45383.03
+2023-07-01,Spokane,WA,Urban,Bikes,78,52400.25
+2023-08-01,Spokane,WA,Urban,Camping,1109,93812.43
+2023-08-01,Spokane,WA,Urban,Climbing,371,22711.73
+2023-08-01,Spokane,WA,Urban,Ski & Snow,54,7501.15
+2023-08-01,Spokane,WA,Urban,Apparel,1443,80398.31
+2023-08-01,Spokane,WA,Urban,Footwear,396,42938.28
+2023-08-01,Spokane,WA,Urban,Bikes,76,48995.43
+2023-09-01,Spokane,WA,Urban,Camping,739,61193.49
+2023-09-01,Spokane,WA,Urban,Climbing,458,27829.09
+2023-09-01,Spokane,WA,Urban,Ski & Snow,118,16623.99
+2023-09-01,Spokane,WA,Urban,Apparel,1572,82564.04
+2023-09-01,Spokane,WA,Urban,Footwear,520,55798.64
+2023-09-01,Spokane,WA,Urban,Bikes,59,38110.3
+2023-10-01,Spokane,WA,Urban,Camping,498,40336.69
+2023-10-01,Spokane,WA,Urban,Climbing,385,22903.44
+2023-10-01,Spokane,WA,Urban,Ski & Snow,368,52333.22
+2023-10-01,Spokane,WA,Urban,Apparel,1722,96821.65
+2023-10-01,Spokane,WA,Urban,Footwear,406,44545.77
+2023-10-01,Spokane,WA,Urban,Bikes,38,24758.33
+2023-11-01,Spokane,WA,Urban,Camping,362,30094.49
+2023-11-01,Spokane,WA,Urban,Climbing,349,21087.89
+2023-11-01,Spokane,WA,Urban,Ski & Snow,701,98160.5
+2023-11-01,Spokane,WA,Urban,Apparel,2030,110571.03
+2023-11-01,Spokane,WA,Urban,Footwear,393,41807.33
+2023-11-01,Spokane,WA,Urban,Bikes,26,16838.81
+2023-12-01,Spokane,WA,Urban,Camping,530,45289.1
+2023-12-01,Spokane,WA,Urban,Climbing,375,22014.05
+2023-12-01,Spokane,WA,Urban,Ski & Snow,945,133220.71
+2023-12-01,Spokane,WA,Urban,Apparel,2233,123166.43
+2023-12-01,Spokane,WA,Urban,Footwear,417,43532.59
+2023-12-01,Spokane,WA,Urban,Bikes,28,18848.93
+2024-01-01,Spokane,WA,Urban,Camping,326,27786.35
+2024-01-01,Spokane,WA,Urban,Climbing,296,17505.23
+2024-01-01,Spokane,WA,Urban,Ski & Snow,776,110876.85
+2024-01-01,Spokane,WA,Urban,Apparel,1376,76003.35
+2024-01-01,Spokane,WA,Urban,Footwear,319,35469.94
+2024-01-01,Spokane,WA,Urban,Bikes,20,12906.31
+2024-02-01,Spokane,WA,Urban,Camping,371,31242.9
+2024-02-01,Spokane,WA,Urban,Climbing,312,18702.23
+2024-02-01,Spokane,WA,Urban,Ski & Snow,731,101859.88
+2024-02-01,Spokane,WA,Urban,Apparel,1051,57049.9
+2024-02-01,Spokane,WA,Urban,Footwear,328,36266.22
+2024-02-01,Spokane,WA,Urban,Bikes,30,19515.93
+2024-03-01,Spokane,WA,Urban,Camping,531,46632.31
+2024-03-01,Spokane,WA,Urban,Climbing,339,20337.2
+2024-03-01,Spokane,WA,Urban,Ski & Snow,524,73009.49
+2024-03-01,Spokane,WA,Urban,Apparel,1261,67888.32
+2024-03-01,Spokane,WA,Urban,Footwear,370,40068.96
+2024-03-01,Spokane,WA,Urban,Bikes,42,26342.98
+2024-04-01,Spokane,WA,Urban,Camping,617,52273.33
+2024-04-01,Spokane,WA,Urban,Climbing,420,24690.21
+2024-04-01,Spokane,WA,Urban,Ski & Snow,149,20951.59
+2024-04-01,Spokane,WA,Urban,Apparel,1245,68478.06
+2024-04-01,Spokane,WA,Urban,Footwear,417,47271.47
+2024-04-01,Spokane,WA,Urban,Bikes,82,51868.9
+2024-05-01,Spokane,WA,Urban,Camping,794,70523.61
+2024-05-01,Spokane,WA,Urban,Climbing,453,27176.24
+2024-05-01,Spokane,WA,Urban,Ski & Snow,52,7423.81
+2024-05-01,Spokane,WA,Urban,Apparel,1508,83595.5
+2024-05-01,Spokane,WA,Urban,Footwear,534,56693.05
+2024-05-01,Spokane,WA,Urban,Bikes,85,54497.45
+2024-06-01,Spokane,WA,Urban,Camping,969,85205.77
+2024-06-01,Spokane,WA,Urban,Climbing,471,29009.25
+2024-06-01,Spokane,WA,Urban,Ski & Snow,40,5693.12
+2024-06-01,Spokane,WA,Urban,Apparel,1420,81745.41
+2024-06-01,Spokane,WA,Urban,Footwear,499,55049.29
+2024-06-01,Spokane,WA,Urban,Bikes,81,51652.35
+2024-07-01,Spokane,WA,Urban,Camping,1036,90993.33
+2024-07-01,Spokane,WA,Urban,Climbing,490,28931.39
+2024-07-01,Spokane,WA,Urban,Ski & Snow,36,4914.89
+2024-07-01,Spokane,WA,Urban,Apparel,1412,78515.35
+2024-07-01,Spokane,WA,Urban,Footwear,465,50414.33
+2024-07-01,Spokane,WA,Urban,Bikes,86,53195.64
+2024-08-01,Spokane,WA,Urban,Camping,992,80291.66
+2024-08-01,Spokane,WA,Urban,Climbing,416,24885.2
+2024-08-01,Spokane,WA,Urban,Ski & Snow,56,8152.86
+2024-08-01,Spokane,WA,Urban,Apparel,1505,85440.16
+2024-08-01,Spokane,WA,Urban,Footwear,506,57882.02
+2024-08-01,Spokane,WA,Urban,Bikes,80,51143.19
+2024-09-01,Spokane,WA,Urban,Camping,693,59610.33
+2024-09-01,Spokane,WA,Urban,Climbing,392,23098.87
+2024-09-01,Spokane,WA,Urban,Ski & Snow,129,18244.33
+2024-09-01,Spokane,WA,Urban,Apparel,1623,92266.07
+2024-09-01,Spokane,WA,Urban,Footwear,415,44509.98
+2024-09-01,Spokane,WA,Urban,Bikes,62,40622.08
+2024-10-01,Spokane,WA,Urban,Camping,464,39619.18
+2024-10-01,Spokane,WA,Urban,Climbing,369,21788.07
+2024-10-01,Spokane,WA,Urban,Ski & Snow,357,49665.57
+2024-10-01,Spokane,WA,Urban,Apparel,1468,78962.71
+2024-10-01,Spokane,WA,Urban,Footwear,418,46268.24
+2024-10-01,Spokane,WA,Urban,Bikes,45,30249.92
+2024-11-01,Spokane,WA,Urban,Camping,358,30238.36
+2024-11-01,Spokane,WA,Urban,Climbing,326,19599.85
+2024-11-01,Spokane,WA,Urban,Ski & Snow,456,65378.67
+2024-11-01,Spokane,WA,Urban,Apparel,2519,139248.63
+2024-11-01,Spokane,WA,Urban,Footwear,347,37790.67
+2024-11-01,Spokane,WA,Urban,Bikes,27,17541.33
+2024-12-01,Spokane,WA,Urban,Camping,594,49724.17
+2024-12-01,Spokane,WA,Urban,Climbing,340,20644.27
+2024-12-01,Spokane,WA,Urban,Ski & Snow,523,71886.75
+2024-12-01,Spokane,WA,Urban,Apparel,2417,128693.43
+2024-12-01,Spokane,WA,Urban,Footwear,461,50378.28
+2024-12-01,Spokane,WA,Urban,Bikes,31,20369.44
+2025-01-01,Spokane,WA,Urban,Camping,359,30266.78
+2025-01-01,Spokane,WA,Urban,Climbing,341,19942.34
+2025-01-01,Spokane,WA,Urban,Ski & Snow,532,76652.03
+2025-01-01,Spokane,WA,Urban,Apparel,1358,75381.71
+2025-01-01,Spokane,WA,Urban,Footwear,392,42997.98
+2025-01-01,Spokane,WA,Urban,Bikes,22,14010.69
+2025-02-01,Spokane,WA,Urban,Camping,391,33401.28
+2025-02-01,Spokane,WA,Urban,Climbing,314,19275.46
+2025-02-01,Spokane,WA,Urban,Ski & Snow,411,58344.32
+2025-02-01,Spokane,WA,Urban,Apparel,1041,57700.68
+2025-02-01,Spokane,WA,Urban,Footwear,314,34155.27
+2025-02-01,Spokane,WA,Urban,Bikes,27,18019.57
+2025-03-01,Spokane,WA,Urban,Camping,536,45175.5
+2025-03-01,Spokane,WA,Urban,Climbing,368,22312.01
+2025-03-01,Spokane,WA,Urban,Ski & Snow,339,47496.91
+2025-03-01,Spokane,WA,Urban,Apparel,1387,75202.94
+2025-03-01,Spokane,WA,Urban,Footwear,477,52119.33
+2025-03-01,Spokane,WA,Urban,Bikes,55,36317.77
+2025-04-01,Spokane,WA,Urban,Camping,620,50957.77
+2025-04-01,Spokane,WA,Urban,Climbing,468,28642.71
+2025-04-01,Spokane,WA,Urban,Ski & Snow,166,23650.58
+2025-04-01,Spokane,WA,Urban,Apparel,1293,69563.98
+2025-04-01,Spokane,WA,Urban,Footwear,500,55910.26
+2025-04-01,Spokane,WA,Urban,Bikes,68,43313.82
+2025-05-01,Spokane,WA,Urban,Camping,797,67487.78
+2025-05-01,Spokane,WA,Urban,Climbing,493,29492.12
+2025-05-01,Spokane,WA,Urban,Ski & Snow,53,7346.43
+2025-05-01,Spokane,WA,Urban,Apparel,1441,78199.13
+2025-05-01,Spokane,WA,Urban,Footwear,465,50527.98
+2025-05-01,Spokane,WA,Urban,Bikes,99,64849.32
+2025-06-01,Spokane,WA,Urban,Camping,1047,90480.9
+2025-06-01,Spokane,WA,Urban,Climbing,480,28442.53
+2025-06-01,Spokane,WA,Urban,Ski & Snow,39,5252.8
+2025-06-01,Spokane,WA,Urban,Apparel,1589,88278.26
+2025-06-01,Spokane,WA,Urban,Footwear,468,53067.29
+2025-06-01,Spokane,WA,Urban,Bikes,92,59388.58
+2025-07-01,Spokane,WA,Urban,Camping,1068,91275.09
+2025-07-01,Spokane,WA,Urban,Climbing,459,28326.29
+2025-07-01,Spokane,WA,Urban,Ski & Snow,42,5853.49
+2025-07-01,Spokane,WA,Urban,Apparel,1486,82524.1
+2025-07-01,Spokane,WA,Urban,Footwear,442,46949.41
+2025-07-01,Spokane,WA,Urban,Bikes,112,73542.55
+2025-08-01,Spokane,WA,Urban,Camping,996,83731.63
+2025-08-01,Spokane,WA,Urban,Climbing,480,28548.73
+2025-08-01,Spokane,WA,Urban,Ski & Snow,60,8414.23
+2025-08-01,Spokane,WA,Urban,Apparel,1549,85389.01
+2025-08-01,Spokane,WA,Urban,Footwear,443,49441.09
+2025-08-01,Spokane,WA,Urban,Bikes,89,55498.66
+2025-09-01,Spokane,WA,Urban,Camping,755,64110.26
+2025-09-01,Spokane,WA,Urban,Climbing,400,24575.43
+2025-09-01,Spokane,WA,Urban,Ski & Snow,131,17627.53
+2025-09-01,Spokane,WA,Urban,Apparel,1679,91315.47
+2025-09-01,Spokane,WA,Urban,Footwear,456,48925.44
+2025-09-01,Spokane,WA,Urban,Bikes,63,40010.47
+2025-10-01,Spokane,WA,Urban,Camping,504,42342.58
+2025-10-01,Spokane,WA,Urban,Climbing,406,24683.4
+2025-10-01,Spokane,WA,Urban,Ski & Snow,357,52494.83
+2025-10-01,Spokane,WA,Urban,Apparel,1727,95779.07
+2025-10-01,Spokane,WA,Urban,Footwear,406,44568.75
+2025-10-01,Spokane,WA,Urban,Bikes,40,26786.25
+2025-11-01,Spokane,WA,Urban,Camping,467,39930.71
+2025-11-01,Spokane,WA,Urban,Climbing,327,19460.33
+2025-11-01,Spokane,WA,Urban,Ski & Snow,798,111989.47
+2025-11-01,Spokane,WA,Urban,Apparel,2036,109229.58
+2025-11-01,Spokane,WA,Urban,Footwear,414,47659.35
+2025-11-01,Spokane,WA,Urban,Bikes,25,16208.81
+2025-12-01,Spokane,WA,Urban,Camping,622,54171.86
+2025-12-01,Spokane,WA,Urban,Climbing,360,22548.47
+2025-12-01,Spokane,WA,Urban,Ski & Snow,1117,163344.28
+2025-12-01,Spokane,WA,Urban,Apparel,2462,137380.22
+2025-12-01,Spokane,WA,Urban,Footwear,514,58201.23
+2025-12-01,Spokane,WA,Urban,Bikes,35,22439.43
+2023-01-01,Portland,OR,Urban,Camping,425,35500.05
+2023-01-01,Portland,OR,Urban,Climbing,404,23774.16
+2023-01-01,Portland,OR,Urban,Ski & Snow,963,139716.84
+2023-01-01,Portland,OR,Urban,Apparel,1710,94880.92
+2023-01-01,Portland,OR,Urban,Footwear,461,50984.72
+2023-01-01,Portland,OR,Urban,Bikes,26,16819.77
+2023-02-01,Portland,OR,Urban,Camping,482,41864.85
+2023-02-01,Portland,OR,Urban,Climbing,374,22326.81
+2023-02-01,Portland,OR,Urban,Ski & Snow,848,116793.3
+2023-02-01,Portland,OR,Urban,Apparel,1445,79369.99
+2023-02-01,Portland,OR,Urban,Footwear,498,52539.84
+2023-02-01,Portland,OR,Urban,Bikes,33,21163.11
+2023-03-01,Portland,OR,Urban,Camping,626,54058.79
+2023-03-01,Portland,OR,Urban,Climbing,471,28552.9
+2023-03-01,Portland,OR,Urban,Ski & Snow,687,98936.65
+2023-03-01,Portland,OR,Urban,Apparel,1613,87207.16
+2023-03-01,Portland,OR,Urban,Footwear,536,59416.3
+2023-03-01,Portland,OR,Urban,Bikes,64,41452.64
+2023-04-01,Portland,OR,Urban,Camping,770,66470.29
+2023-04-01,Portland,OR,Urban,Climbing,539,32171.61
+2023-04-01,Portland,OR,Urban,Ski & Snow,202,28287.44
+2023-04-01,Portland,OR,Urban,Apparel,1757,94561.12
+2023-04-01,Portland,OR,Urban,Footwear,558,60703.13
+2023-04-01,Portland,OR,Urban,Bikes,105,66778.79
+2023-05-01,Portland,OR,Urban,Camping,1043,91398.26
+2023-05-01,Portland,OR,Urban,Climbing,640,38772.6
+2023-05-01,Portland,OR,Urban,Ski & Snow,72,10294.54
+2023-05-01,Portland,OR,Urban,Apparel,1659,90925.38
+2023-05-01,Portland,OR,Urban,Footwear,635,71201.68
+2023-05-01,Portland,OR,Urban,Bikes,120,79162.89
+2023-06-01,Portland,OR,Urban,Camping,1447,123023.5
+2023-06-01,Portland,OR,Urban,Climbing,666,41370.15
+2023-06-01,Portland,OR,Urban,Ski & Snow,49,6887.73
+2023-06-01,Portland,OR,Urban,Apparel,2029,113954.4
+2023-06-01,Portland,OR,Urban,Footwear,550,62114.33
+2023-06-01,Portland,OR,Urban,Bikes,124,79476.34
+2023-07-01,Portland,OR,Urban,Camping,1354,111941.0
+2023-07-01,Portland,OR,Urban,Climbing,597,35696.27
+2023-07-01,Portland,OR,Urban,Ski & Snow,52,7254.79
+2023-07-01,Portland,OR,Urban,Apparel,1835,101746.29
+2023-07-01,Portland,OR,Urban,Footwear,644,73179.2
+2023-07-01,Portland,OR,Urban,Bikes,124,79822.97
+2023-08-01,Portland,OR,Urban,Camping,1400,117712.52
+2023-08-01,Portland,OR,Urban,Climbing,565,34376.94
+2023-08-01,Portland,OR,Urban,Ski & Snow,72,10013.53
+2023-08-01,Portland,OR,Urban,Apparel,2021,112758.02
+2023-08-01,Portland,OR,Urban,Footwear,516,57537.43
+2023-08-01,Portland,OR,Urban,Bikes,107,69448.37
+2023-09-01,Portland,OR,Urban,Camping,910,78215.04
+2023-09-01,Portland,OR,Urban,Climbing,534,31674.36
+2023-09-01,Portland,OR,Urban,Ski & Snow,143,19931.22
+2023-09-01,Portland,OR,Urban,Apparel,1781,99403.56
+2023-09-01,Portland,OR,Urban,Footwear,563,60543.86
+2023-09-01,Portland,OR,Urban,Bikes,77,50939.3
+2023-10-01,Portland,OR,Urban,Camping,661,56619.59
+2023-10-01,Portland,OR,Urban,Climbing,467,27696.6
+2023-10-01,Portland,OR,Urban,Ski & Snow,516,72695.07
+2023-10-01,Portland,OR,Urban,Apparel,1846,102729.56
+2023-10-01,Portland,OR,Urban,Footwear,530,57609.34
+2023-10-01,Portland,OR,Urban,Bikes,56,37431.2
+2023-11-01,Portland,OR,Urban,Camping,561,48026.34
+2023-11-01,Portland,OR,Urban,Climbing,449,26588.19
+2023-11-01,Portland,OR,Urban,Ski & Snow,978,134383.97
+2023-11-01,Portland,OR,Urban,Apparel,2547,141609.04
+2023-11-01,Portland,OR,Urban,Footwear,539,59754.72
+2023-11-01,Portland,OR,Urban,Bikes,35,22672.32
+2023-12-01,Portland,OR,Urban,Camping,683,57499.71
+2023-12-01,Portland,OR,Urban,Climbing,507,30900.98
+2023-12-01,Portland,OR,Urban,Ski & Snow,1117,160317.11
+2023-12-01,Portland,OR,Urban,Apparel,2809,158273.67
+2023-12-01,Portland,OR,Urban,Footwear,631,70835.22
+2023-12-01,Portland,OR,Urban,Bikes,40,25208.73
+2024-01-01,Portland,OR,Urban,Camping,448,38813.78
+2024-01-01,Portland,OR,Urban,Climbing,413,24885.05
+2024-01-01,Portland,OR,Urban,Ski & Snow,1069,152027.74
+2024-01-01,Portland,OR,Urban,Apparel,1627,91358.61
+2024-01-01,Portland,OR,Urban,Footwear,455,49525.92
+2024-01-01,Portland,OR,Urban,Bikes,26,16598.45
+2024-02-01,Portland,OR,Urban,Camping,475,39534.66
+2024-02-01,Portland,OR,Urban,Climbing,406,24383.25
+2024-02-01,Portland,OR,Urban,Ski & Snow,1003,140712.89
+2024-02-01,Portland,OR,Urban,Apparel,-1662,91759.33
+2024-02-01,Portland,OR,Urban,Footwear,474,52379.54
+2024-02-01,Portland,OR,Urban,Bikes,31,20508.72
+2024-03-01,Portland,OR,Urban,Camping,696,58504.84
+2024-03-01,Portland,OR,Urban,Climbing,447,26667.21
+2024-03-01,Portland,OR,Urban,Ski & Snow,609,83493.33
+2024-03-01,Portland,OR,Urban,Apparel,1743,95579.18
+2024-03-01,Portland,OR,Urban,Footwear,523,58630.1
+2024-03-01,Portland,OR,Urban,Bikes,62,40521.81
+2024-04-01,Portland,OR,Urban,Camping,739,61559.13
+2024-04-01,Portland,OR,Urban,Climbing,543,33441.29
+2024-04-01,Portland,OR,Urban,Ski & Snow,200,27630.48
+2024-04-01,Portland,OR,Urban,Apparel,1885,104711.73
+2024-04-01,Portland,OR,Urban,Footwear,619,66927.8
+2024-04-01,Portland,OR,Urban,Bikes,95,61436.06
+2024-05-01,Portland,OR,Urban,Camping,1064,90549.09
+2024-05-01,Portland,OR,Urban,Climbing,619,36182.6
+2024-05-01,Portland,OR,Urban,Ski & Snow,67,9334.67
+2024-05-01,Portland,OR,Urban,Apparel,1759,98440.6
+2024-05-01,Portland,OR,Urban,Footwear,731,79874.6
+2024-05-01,Portland,OR,Urban,Bikes,107,68572.94
+2024-06-01,Portland,OR,Urban,Camping,1336,113859.63
+2024-06-01,Portland,OR,Urban,Climbing,536,31668.99
+2024-06-01,Portland,OR,Urban,Ski & Snow,48,6928.51
+2024-06-01,Portland,OR,Urban,Apparel,2167,122838.81
+2024-06-01,Portland,OR,Urban,Footwear,700,77353.85
+2024-06-01,Portland,OR,Urban,Bikes,131,83354.09
+2024-07-01,Portland,OR,Urban,Camping,1538,134392.64
+2024-07-01,Portland,OR,Urban,Climbing,672,39145.36
+2024-07-01,Portland,OR,Urban,Ski & Snow,45,6369.76
+2024-07-01,Portland,OR,Urban,Apparel,2242,120103.17
+2024-07-01,Portland,OR,Urban,Footwear,626,69194.26
+2024-07-01,Portland,OR,Urban,Bikes,113,72786.52
+2024-08-01,Portland,OR,Urban,Camping,1500,127565.89
+2024-08-01,Portland,OR,Urban,Climbing,633,37878.21
+2024-08-01,Portland,OR,Urban,Ski & Snow,72,10027.42
+2024-08-01,Portland,OR,Urban,Apparel,1959,104204.2
+2024-08-01,Portland,OR,Urban,Footwear,564,62641.77
+2024-08-01,Portland,OR,Urban,Bikes,102,67498.28
+2024-09-01,Portland,OR,Urban,Camping,895,76235.41
+2024-09-01,Portland,OR,Urban,Climbing,587,34892.12
+2024-09-01,Portland,OR,Urban,Ski & Snow,178,25070.54
+2024-09-01,Portland,OR,Urban,Apparel,1800,99306.16
+2024-09-01,Portland,OR,Urban,Footwear,575,62033.49
+2024-09-01,Portland,OR,Urban,Bikes,89,58675.18
+2024-10-01,Portland,OR,Urban,Camping,676,56377.24
+2024-10-01,Portland,OR,Urban,Climbing,547,32585.18
+2024-10-01,Portland,OR,Urban,Ski & Snow,502,69228.0
+2024-10-01,Portland,OR,Urban,Apparel,2038,114128.43
+2024-10-01,Portland,OR,Urban,Footwear,558,61231.77
+2024-10-01,Portland,OR,Urban,Bikes,58,36807.23
+2024-11-01,Portland,OR,Urban,Camping,535,45559.93
+2024-11-01,Portland,OR,Urban,Climbing,498,29168.57
+2024-11-01,Portland,OR,Urban,Ski & Snow,604,87532.0
+2024-11-01,Portland,OR,Urban,Apparel,2815,155084.7
+2024-11-01,Portland,OR,Urban,Footwear,479,52164.89
+2024-11-01,Portland,OR,Urban,Bikes,34,21788.23
+2024-12-01,Portland,OR,Urban,Camping,729,63334.45
+2024-12-01,Portland,OR,Urban,Climbing,509,31189.44
+2024-12-01,Portland,OR,Urban,Ski & Snow,824,114060.33
+2024-12-01,Portland,OR,Urban,Apparel,3615,203062.99
+2024-12-01,Portland,OR,Urban,Footwear,741,82392.74
+2024-12-01,Portland,OR,Urban,Bikes,37,24033.37
+2025-01-01,Portland,OR,Urban,Camping,399,33678.35
+2025-01-01,Portland,OR,Urban,Climbing,412,25243.83
+2025-01-01,Portland,OR,Urban,Ski & Snow,731,106180.26
+2025-01-01,Portland,OR,Urban,Apparel,1712,92019.4
+2025-01-01,Portland,OR,Urban,Footwear,457,51793.43
+2025-01-01,Portland,OR,Urban,Bikes,26,17310.51
+2025-02-01,Portland,OR,Urban,Camping,535,46401.96
+2025-02-01,Portland,OR,Urban,Climbing,403,24090.17
+2025-02-01,Portland,OR,Urban,Ski & Snow,596,87327.12
+2025-02-01,Portland,OR,Urban,Apparel,1751,97602.48
+2025-02-01,Portland,OR,Urban,Footwear,450,50830.89
+2025-02-01,Portland,OR,Urban,Bikes,36,24106.57
+2025-03-01,Portland,OR,Urban,Camping,742,63037.06
+2025-03-01,Portland,OR,Urban,Climbing,472,28253.72
+2025-03-01,Portland,OR,Urban,Ski & Snow,405,57117.7
+2025-03-01,Portland,OR,Urban,Apparel,1850,103100.84
+2025-03-01,Portland,OR,Urban,Footwear,616,68888.99
+2025-03-01,Portland,OR,Urban,Bikes,67,44796.34
+2025-04-01,Portland,OR,Urban,Camping,883,75549.75
+2025-04-01,Portland,OR,Urban,Climbing,527,32763.8
+2025-04-01,Portland,OR,Urban,Ski & Snow,246,34403.31
+2025-04-01,Portland,OR,Urban,Apparel,1980,106666.34
+2025-04-01,Portland,OR,Urban,Footwear,745,84820.24
+2025-04-01,Portland,OR,Urban,Bikes,108,71926.8
+2025-05-01,Portland,OR,Urban,Camping,1208,102376.4
+2025-05-01,Portland,OR,Urban,Climbing,660,41087.34
+2025-05-01,Portland,OR,Urban,Ski & Snow,84,11530.55
+2025-05-01,Portland,OR,Urban,Apparel,2000,112354.74
+2025-05-01,Portland,OR,Urban,Footwear,638,68997.97
+2025-05-01,Portland,OR,Urban,Bikes,129,85518.6
+2025-06-01,Portland,OR,Urban,Camping,1300,111034.41
+2025-06-01,Portland,OR,Urban,Climbing,666,39382.08
+2025-06-01,Portland,OR,Urban,Ski & Snow,57,8048.0
+2025-06-01,Portland,OR,Urban,Apparel,1964,105800.15
+2025-06-01,Portland,OR,Urban,Footwear,736,79768.35
+2025-06-01,Portland,OR,Urban,Bikes,153,100057.34
+2025-07-01,Portland,OR,Urban,Camping,1678,146334.01
+2025-07-01,Portland,OR,Urban,Climbing,618,36237.12
+2025-07-01,Portland,OR,Urban,Ski & Snow,52,7314.59
+2025-07-01,Portland,OR,Urban,Apparel,1869,106246.61
+2025-07-01,Portland,OR,Urban,Footwear,675,73392.85
+2025-07-01,Portland,OR,Urban,Bikes,132,85127.97
+2025-08-01,Portland,OR,Urban,Camping,1352,114157.15
+2025-08-01,Portland,OR,Urban,Climbing,550,33717.57
+2025-08-01,Portland,OR,Urban,Ski & Snow,80,10971.0
+2025-08-01,Portland,OR,Urban,Apparel,2180,120397.55
+2025-08-01,Portland,OR,Urban,Footwear,620,68514.74
+2025-08-01,Portland,OR,Urban,Bikes,109,71295.72
+2025-09-01,Portland,OR,Urban,Camping,1017,87239.27
+2025-09-01,Portland,OR,Urban,Climbing,611,36063.48
+2025-09-01,Portland,OR,Urban,Ski & Snow,188,26367.06
+2025-09-01,Portland,OR,Urban,Apparel,2238,124503.39
+2025-09-01,Portland,OR,Urban,Footwear,589,64957.79
+2025-09-01,Portland,OR,Urban,Bikes,90,56273.93
+2025-10-01,Portland,OR,Urban,Camping,651,55784.38
+2025-10-01,Portland,OR,Urban,Climbing,523,30391.69
+2025-10-01,Portland,OR,Urban,Ski & Snow,480,66929.62
+2025-10-01,Portland,OR,Urban,Apparel,2191,120549.7
+2025-10-01,Portland,OR,Urban,Footwear,514,55421.08
+2025-10-01,Portland,OR,Urban,Bikes,54,35666.64
+2025-11-01,Portland,OR,Urban,Camping,576,49308.29
+2025-11-01,Portland,OR,Urban,Climbing,500,30847.89
+2025-11-01,Portland,OR,Urban,Ski & Snow,991,135866.6
+2025-11-01,Portland,OR,Urban,Apparel,2582,140948.0
+2025-11-01,Portland,OR,Urban,Footwear,545,60764.32
+2025-11-01,Portland,OR,Urban,Bikes,40,25558.78
+2025-12-01,Portland,OR,Urban,Camping,902,75649.82
+2025-12-01,Portland,OR,Urban,Climbing,502,29800.04
+2025-12-01,Portland,OR,Urban,Ski & Snow,1202,164589.67
+2025-12-01,Portland,OR,Urban,Apparel,3284,171660.07
+2025-12-01,Portland,OR,Urban,Footwear,719,77456.48
+2025-12-01,Portland,OR,Urban,Bikes,50,32297.8
+2023-01-01,Eugene,OR,Suburban,Camping,291,24488.85
+2023-01-01,Eugene,OR,Suburban,Climbing,291,17336.11
+2023-01-01,Eugene,OR,Suburban,Ski & Snow,641,92627.94
+2023-01-01,Eugene,OR,Suburban,Apparel,1046,56385.32
+2023-01-01,Eugene,OR,Suburban,Footwear,298,32988.1
+2023-01-01,Eugene,OR,Suburban,Bikes,15,9549.09
+2023-02-01,Eugene,OR,Suburban,Camping,315,25861.68
+2023-02-01,Eugene,OR,Suburban,Climbing,254,15490.24
+2023-02-01,Eugene,OR,Suburban,Ski & Snow,609,82735.29
+2023-02-01,Eugene,OR,Suburban,Apparel,915,50896.97
+2023-02-01,Eugene,OR,Suburban,Footwear,281,29563.96
+2023-02-01,Eugene,OR,Suburban,Bikes,25,16226.13
+2023-03-01,Eugene,OR,Suburban,Camping,433,35390.32
+2023-03-01,Eugene,OR,Suburban,Climbing,299,17646.37
+2023-03-01,Eugene,OR,Suburban,Ski & Snow,415,59479.26
+2023-03-01,Eugene,OR,Suburban,Apparel,1049,58928.13
+2023-03-01,Eugene,OR,Suburban,Footwear,364,39734.9
+2023-03-01,Eugene,OR,Suburban,Bikes,40,26039.1
+2023-04-01,Eugene,OR,Suburban,Camping,621,53181.64
+2023-04-01,Eugene,OR,Suburban,Climbing,345,20366.36
+2023-04-01,Eugene,OR,Suburban,Ski & Snow,143,20375.39
+2023-04-01,Eugene,OR,Suburban,Apparel,1182,64703.27
+2023-04-01,Eugene,OR,Suburban,Footwear,417,47692.9
+2023-04-01,Eugene,OR,Suburban,Bikes,73,46432.29
+2023-05-01,Eugene,OR,Suburban,Camping,722,62730.81
+2023-05-01,Eugene,OR,Suburban,Climbing,367,21786.51
+2023-05-01,Eugene,OR,Suburban,Ski & Snow,43,6118.53
+2023-05-01,Eugene,OR,Suburban,Apparel,1229,67820.56
+2023-05-01,Eugene,OR,Suburban,Footwear,396,42968.53
+2023-05-01,Eugene,OR,Suburban,Bikes,72,45138.69
+2023-06-01,Eugene,OR,Suburban,Camping,817,68931.81
+2023-06-01,Eugene,OR,Suburban,Climbing,407,24018.66
+2023-06-01,Eugene,OR,Suburban,Ski & Snow,29,3897.97
+2023-06-01,Eugene,OR,Suburban,Apparel,1342,70070.21
+2023-06-01,Eugene,OR,Suburban,Footwear,389,42668.29
+2023-06-01,Eugene,OR,Suburban,Bikes,80,51120.32
+2023-07-01,Eugene,OR,Suburban,Camping,924,79757.16
+2023-07-01,Eugene,OR,Suburban,Climbing,410,24628.27
+2023-07-01,Eugene,OR,Suburban,Ski & Snow,31,4366.28
+2023-07-01,Eugene,OR,Suburban,Apparel,1337,71718.16
+2023-07-01,Eugene,OR,Suburban,Footwear,399,43593.94
+2023-07-01,Eugene,OR,Suburban,Bikes,85,55801.24
+2023-08-01,Eugene,OR,Suburban,Camping,901,78325.2
+2023-08-01,Eugene,OR,Suburban,Climbing,369,22163.07
+2023-08-01,Eugene,OR,Suburban,Ski & Snow,51,7185.09
+2023-08-01,Eugene,OR,Suburban,Apparel,1348,74836.46
+2023-08-01,Eugene,OR,Suburban,Footwear,458,49064.78
+2023-08-01,Eugene,OR,Suburban,Bikes,78,51231.16
+2023-09-01,Eugene,OR,Suburban,Camping,678,58464.48
+2023-09-01,Eugene,OR,Suburban,Climbing,385,22912.56
+2023-09-01,Eugene,OR,Suburban,Ski & Snow,121,17126.67
+2023-09-01,Eugene,OR,Suburban,Apparel,1424,78447.11
+2023-09-01,Eugene,OR,Suburban,Footwear,371,40964.88
+2023-09-01,Eugene,OR,Suburban,Bikes,50,32632.87
+2023-10-01,Eugene,OR,Suburban,Camping,404,34285.53
+2023-10-01,Eugene,OR,Suburban,Climbing,304,18433.7
+2023-10-01,Eugene,OR,Suburban,Ski & Snow,319,44362.68
+2023-10-01,Eugene,OR,Suburban,Apparel,1251,67808.49
+2023-10-01,Eugene,OR,Suburban,Footwear,360,38934.5
+2023-10-01,Eugene,OR,Suburban,Bikes,34,22427.57
+2023-11-01,Eugene,OR,Suburban,Camping,368,31041.65
+2023-11-01,Eugene,OR,Suburban,Climbing,273,16053.53
+2023-11-01,Eugene,OR,Suburban,Ski & Snow,692,96753.96
+2023-11-01,Eugene,OR,Suburban,Apparel,1524,84136.25
+2023-11-01,Eugene,OR,Suburban,Footwear,356,38314.52
+2023-11-01,Eugene,OR,Suburban,Bikes,21,13626.36
+2023-12-01,Eugene,OR,Suburban,Camping,575,48504.03
+2023-12-01,Eugene,OR,Suburban,Climbing,333,20221.37
+2023-12-01,Eugene,OR,Suburban,Ski & Snow,831,119159.32
+2023-12-01,Eugene,OR,Suburban,Apparel,2227,120837.49
+2023-12-01,Eugene,OR,Suburban,Footwear,450,50549.54
+2023-12-01,Eugene,OR,Suburban,Bikes,29,19022.57
+2024-01-01,Eugene,OR,Suburban,Camping,303,24304.5
+2024-01-01,Eugene,OR,Suburban,Climbing,271,16564.84
+2024-01-01,Eugene,OR,Suburban,Ski & Snow,738,99695.46
+2024-01-01,Eugene,OR,Suburban,Apparel,1203,66505.74
+2024-01-01,Eugene,OR,Suburban,Footwear,299,32668.29
+2024-01-01,Eugene,OR,Suburban,Bikes,20,12581.47
+2024-02-01,Eugene,OR,Suburban,Camping,303,26236.74
+2024-02-01,Eugene,OR,Suburban,Climbing,263,15896.36
+2024-02-01,Eugene,OR,Suburban,Ski & Snow,598,81839.79
+2024-02-01,Eugene,OR,Suburban,Apparel,1120,64286.63
+2024-02-01,Eugene,OR,Suburban,Footwear,306,33957.09
+2024-02-01,Eugene,OR,Suburban,Bikes,25,16079.46
+2024-03-01,Eugene,OR,Suburban,Camping,398,33799.01
+2024-03-01,Eugene,OR,Suburban,Climbing,297,17918.44
+2024-03-01,Eugene,OR,Suburban,Ski & Snow,402,56790.36
+2024-03-01,Eugene,OR,Suburban,Apparel,1112,61183.84
+2024-03-01,Eugene,OR,Suburban,Footwear,363,39529.15
+2024-03-01,Eugene,OR,Suburban,Bikes,35,22153.32
+2024-04-01,Eugene,OR,Suburban,Camping,555,47326.56
+2024-04-01,Eugene,OR,Suburban,Climbing,310,18558.88
+2024-04-01,Eugene,OR,Suburban,Ski & Snow,158,21538.81
+2024-04-01,Eugene,OR,Suburban,Apparel,1290,69900.47
+2024-04-01,Eugene,OR,Suburban,Footwear,427,46432.97
+2024-04-01,Eugene,OR,Suburban,Bikes,60,39115.66
+2024-05-01,Eugene,OR,Suburban,Camping,710,60853.91
+2024-05-01,Eugene,OR,Suburban,Climbing,407,24087.57
+2024-05-01,Eugene,OR,Suburban,Ski & Snow,55,7703.77
+2024-05-01,Eugene,OR,Suburban,Apparel,1228,67307.64
+2024-05-01,Eugene,OR,Suburban,Footwear,480,53662.28
+2024-05-01,Eugene,OR,Suburban,Bikes,86,54419.71
+2024-06-01,Eugene,OR,Suburban,Camping,907,74694.28
+2024-06-01,Eugene,OR,Suburban,Climbing,387,23419.47
+2024-06-01,Eugene,OR,Suburban,Ski & Snow,32,4354.06
+2024-06-01,Eugene,OR,Suburban,Apparel,1250,68227.12
+2024-06-01,Eugene,OR,Suburban,Footwear,436,47125.7
+2024-06-01,Eugene,OR,Suburban,Bikes,85,54183.64
+2024-07-01,Eugene,OR,Suburban,Camping,1030,92188.26
+2024-07-01,Eugene,OR,Suburban,Climbing,346,20413.39
+2024-07-01,Eugene,OR,Suburban,Ski & Snow,31,4153.83
+2024-07-01,Eugene,OR,Suburban,Apparel,1362,74059.11
+2024-07-01,Eugene,OR,Suburban,Footwear,362,39626.07
+2024-07-01,Eugene,OR,Suburban,Bikes,85,53782.91
+2024-08-01,Eugene,OR,Suburban,Camping,906,77142.34
+2024-08-01,Eugene,OR,Suburban,Climbing,437,27222.3
+2024-08-01,Eugene,OR,Suburban,Ski & Snow,46,6523.19
+2024-08-01,Eugene,OR,Suburban,Apparel,1460,80372.86
+2024-08-01,Eugene,OR,Suburban,Footwear,431,47255.7
+2024-08-01,Eugene,OR,Suburban,Bikes,78,51218.56
+2024-09-01,Eugene,OR,Suburban,Camping,667,57211.84
+2024-09-01,Eugene,OR,Suburban,Climbing,359,20952.45
+2024-09-01,Eugene,OR,Suburban,Ski & Snow,113,16230.56
+2024-09-01,Eugene,OR,Suburban,Apparel,1265,69370.25
+2024-09-01,Eugene,OR,Suburban,Footwear,339,35909.31
+2024-09-01,Eugene,OR,Suburban,Bikes,63,42545.47
+2024-10-01,Eugene,OR,Suburban,Camping,416,35494.92
+2024-10-01,Eugene,OR,Suburban,Climbing,366,22353.33
+2024-10-01,Eugene,OR,Suburban,Ski & Snow,324,45523.61
+2024-10-01,Eugene,OR,Suburban,Apparel,1580,87521.62
+2024-10-01,Eugene,OR,Suburban,Footwear,380,41900.21
+2024-10-01,Eugene,OR,Suburban,Bikes,37,23857.81
+2024-11-01,Eugene,OR,Suburban,Camping,336,29131.09
+2024-11-01,Eugene,OR,Suburban,Climbing,298,18085.21
+2024-11-01,Eugene,OR,Suburban,Ski & Snow,399,55812.34
+2024-11-01,Eugene,OR,Suburban,Apparel,1698,93402.06
+2024-11-01,Eugene,OR,Suburban,Footwear,393,42396.03
+2024-11-01,Eugene,OR,Suburban,Bikes,28,18677.45
+2024-12-01,Eugene,OR,Suburban,Camping,599,51764.37
+2024-12-01,Eugene,OR,Suburban,Climbing,301,18167.82
+2024-12-01,Eugene,OR,Suburban,Ski & Snow,593,82360.99
+2024-12-01,Eugene,OR,Suburban,Apparel,2262,124525.38
+2024-12-01,Eugene,OR,Suburban,Footwear,421,47725.24
+2024-12-01,Eugene,OR,Suburban,Bikes,31,20014.63
+2025-01-01,Eugene,OR,Suburban,Camping,265,22045.62
+2025-01-01,Eugene,OR,Suburban,Climbing,251,15119.69
+2025-01-01,Eugene,OR,Suburban,Ski & Snow,468,66397.57
+2025-01-01,Eugene,OR,Suburban,Apparel,1160,64076.11
+2025-01-01,Eugene,OR,Suburban,Footwear,305,34420.62
+2025-01-01,Eugene,OR,Suburban,Bikes,17,11194.17
+2025-02-01,Eugene,OR,Suburban,Camping,325,27620.58
+2025-02-01,Eugene,OR,Suburban,Climbing,262,15716.2
+2025-02-01,Eugene,OR,Suburban,Ski & Snow,384,53809.0
+2025-02-01,Eugene,OR,Suburban,Apparel,988,56544.11
+2025-02-01,Eugene,OR,Suburban,Footwear,301,32733.41
+2025-02-01,Eugene,OR,Suburban,Bikes,22,14167.08
+2025-03-01,Eugene,OR,Suburban,Camping,483,41349.45
+2025-03-01,Eugene,OR,Suburban,Climbing,359,21765.09
+2025-03-01,Eugene,OR,Suburban,Ski & Snow,261,35988.56
+2025-03-01,Eugene,OR,Suburban,Apparel,1230,66846.38
+2025-03-01,Eugene,OR,Suburban,Footwear,379,42192.65
+2025-03-01,Eugene,OR,Suburban,Bikes,46,28929.31
+2025-04-01,Eugene,OR,Suburban,Camping,506,42338.8
+2025-04-01,Eugene,OR,Suburban,Climbing,421,25558.14
+2025-04-01,Eugene,OR,Suburban,Ski & Snow,155,21778.84
+2025-04-01,Eugene,OR,Suburban,Apparel,1219,67350.12
+2025-04-01,Eugene,OR,Suburban,Footwear,499,55006.78
+2025-04-01,Eugene,OR,Suburban,Bikes,68,44779.69
+2025-05-01,Eugene,OR,Suburban,Camping,794,64932.57
+2025-05-01,Eugene,OR,Suburban,Climbing,397,23621.66
+2025-05-01,Eugene,OR,Suburban,Ski & Snow,49,6803.5
+2025-05-01,Eugene,OR,Suburban,Apparel,1182,65475.68
+2025-05-01,Eugene,OR,Suburban,Footwear,496,52976.71
+2025-05-01,Eugene,OR,Suburban,Bikes,72,48502.75
+2025-06-01,Eugene,OR,Suburban,Camping,787,65640.93
+2025-06-01,Eugene,OR,Suburban,Climbing,409,24948.95
+2025-06-01,Eugene,OR,Suburban,Ski & Snow,34,4680.19
+2025-06-01,Eugene,OR,Suburban,Apparel,1291,71525.8
+2025-06-01,Eugene,OR,Suburban,Footwear,408,45080.47
+2025-06-01,Eugene,OR,Suburban,Bikes,91,58203.34
+2025-07-01,Eugene,OR,Suburban,Camping,931,79766.26
+2025-07-01,Eugene,OR,Suburban,Climbing,443,27114.21
+2025-07-01,Eugene,OR,Suburban,Ski & Snow,29,4036.59
+2025-07-01,Eugene,OR,Suburban,Apparel,1451,79643.91
+2025-07-01,Eugene,OR,Suburban,Footwear,413,47096.36
+2025-07-01,Eugene,OR,Suburban,Bikes,76,49548.25
+2025-08-01,Eugene,OR,Suburban,Camping,918,78417.43
+2025-08-01,Eugene,OR,Suburban,Climbing,394,24064.95
+2025-08-01,Eugene,OR,Suburban,Ski & Snow,46,6553.99
+2025-08-01,Eugene,OR,Suburban,Apparel,1234,67682.49
+2025-08-01,Eugene,OR,Suburban,Footwear,407,44685.58
+2025-08-01,Eugene,OR,Suburban,Bikes,78,49700.62
+2025-09-01,Eugene,OR,Suburban,Camping,712,61041.25
+2025-09-01,Eugene,OR,Suburban,Climbing,411,24677.56
+2025-09-01,Eugene,OR,Suburban,Ski & Snow,117,15955.12
+2025-09-01,Eugene,OR,Suburban,Apparel,1560,82993.28
+2025-09-01,Eugene,OR,Suburban,Footwear,387,42035.75
+2025-09-01,Eugene,OR,Suburban,Bikes,67,42980.18
+2025-10-01,Eugene,OR,Suburban,Camping,497,40757.53
+2025-10-01,Eugene,OR,Suburban,Climbing,348,20102.1
+2025-10-01,Eugene,OR,Suburban,Ski & Snow,323,44978.77
+2025-10-01,Eugene,OR,Suburban,Apparel,1585,87357.41
+2025-10-01,Eugene,OR,Suburban,Footwear,429,46603.22
+2025-10-01,Eugene,OR,Suburban,Bikes,37,24546.9
+2025-11-01,Eugene,OR,Suburban,Camping,382,31857.4
+2025-11-01,Eugene,OR,Suburban,Climbing,305,18049.74
+2025-11-01,Eugene,OR,Suburban,Ski & Snow,672,94666.19
+2025-11-01,Eugene,OR,Suburban,Apparel,1899,105819.4
+2025-11-01,Eugene,OR,Suburban,Footwear,386,42250.47
+2025-11-01,Eugene,OR,Suburban,Bikes,23,15552.2
+2025-12-01,Eugene,OR,Suburban,Camping,571,48678.78
+2025-12-01,Eugene,OR,Suburban,Climbing,338,20226.6
+2025-12-01,Eugene,OR,Suburban,Ski & Snow,691,96289.67
+2025-12-01,Eugene,OR,Suburban,Apparel,2255,121576.09
+2025-12-01,Eugene,OR,Suburban,Footwear,429,46085.7
+2025-12-01,Eugene,OR,Suburban,Bikes,25,16374.3
+2023-01-01,Bend,OR,Mountain town,Camping,281,23850.13
+2023-01-01,Bend,OR,Mountain town,Climbing,331,19724.3
+2023-01-01,Bend,OR,Mountain town,Ski & Snow,1067,154425.27
+2023-01-01,Bend,OR,Mountain town,Apparel,1190,63183.14
+2023-01-01,Bend,OR,Mountain town,Footwear,335,36457.42
+2023-01-01,Bend,OR,Mountain town,Bikes,23,15069.83
+2023-02-01,Bend,OR,Mountain town,Camping,318,27027.17
+2023-02-01,Bend,OR,Mountain town,Climbing,388,23182.58
+2023-02-01,Bend,OR,Mountain town,Ski & Snow,1105,152885.25
+2023-02-01,Bend,OR,Mountain town,Apparel,987,55257.81
+2023-02-01,Bend,OR,Mountain town,Footwear,351,38664.39
+2023-02-01,Bend,OR,Mountain town,Bikes,33,20982.96
+2023-03-01,Bend,OR,Mountain town,Camping,406,34010.98
+2023-03-01,Bend,OR,Mountain town,Climbing,387,23518.43
+2023-03-01,Bend,OR,Mountain town,Ski & Snow,681,95097.19
+2023-03-01,Bend,OR,Mountain town,Apparel,1163,61742.51
+2023-03-01,Bend,OR,Mountain town,Footwear,357,40704.05
+2023-03-01,Bend,OR,Mountain town,Bikes,56,35679.36
+2023-04-01,Bend,OR,Mountain town,Camping,567,49737.26
+2023-04-01,Bend,OR,Mountain town,Climbing,442,26420.57
+2023-04-01,Bend,OR,Mountain town,Ski & Snow,263,35181.75
+2023-04-01,Bend,OR,Mountain town,Apparel,1415,78447.2
+2023-04-01,Bend,OR,Mountain town,Footwear,431,46861.26
+2023-04-01,Bend,OR,Mountain town,Bikes,91,59180.45
+2023-05-01,Bend,OR,Mountain town,Camping,694,58693.88
+2023-05-01,Bend,OR,Mountain town,Climbing,502,29368.35
+2023-05-01,Bend,OR,Mountain town,Ski & Snow,86,12246.17
+2023-05-01,Bend,OR,Mountain town,Apparel,1318,73432.58
+2023-05-01,Bend,OR,Mountain town,Footwear,460,49185.16
+2023-05-01,Bend,OR,Mountain town,Bikes,105,67105.41
+2023-06-01,Bend,OR,Mountain town,Camping,821,66697.8
+2023-06-01,Bend,OR,Mountain town,Climbing,518,31115.24
+2023-06-01,Bend,OR,Mountain town,Ski & Snow,56,7733.96
+2023-06-01,Bend,OR,Mountain town,Apparel,1226,67480.77
+2023-06-01,Bend,OR,Mountain town,Footwear,430,47584.0
+2023-06-01,Bend,OR,Mountain town,Bikes,111,70873.47
+2023-07-01,Bend,OR,Mountain town,Camping,1076,92071.83
+2023-07-01,Bend,OR,Mountain town,Climbing,546,33521.44
+2023-07-01,Bend,OR,Mountain town,Ski & Snow,54,7551.79
+2023-07-01,Bend,OR,Mountain town,Apparel,1184,66327.56
+2023-07-01,Bend,OR,Mountain town,Footwear,442,49175.28
+2023-07-01,Bend,OR,Mountain town,Bikes,126,80401.54
+2023-08-01,Bend,OR,Mountain town,Camping,1024,86281.67
+2023-08-01,Bend,OR,Mountain town,Climbing,476,29302.99
+2023-08-01,Bend,OR,Mountain town,Ski & Snow,80,11232.42
+2023-08-01,Bend,OR,Mountain town,Apparel,1357,74355.0
+2023-08-01,Bend,OR,Mountain town,Footwear,387,42366.71
+2023-08-01,Bend,OR,Mountain town,Bikes,97,63357.06
+2023-09-01,Bend,OR,Mountain town,Camping,723,62037.38
+2023-09-01,Bend,OR,Mountain town,Climbing,497,29362.13
+2023-09-01,Bend,OR,Mountain town,Ski & Snow,189,26259.46
+2023-09-01,Bend,OR,Mountain town,Apparel,1500,82100.69
+2023-09-01,Bend,OR,Mountain town,Footwear,381,42365.9
+2023-09-01,Bend,OR,Mountain town,Bikes,73,46782.86
+2023-10-01,Bend,OR,Mountain town,Camping,475,38878.28
+2023-10-01,Bend,OR,Mountain town,Climbing,403,24176.39
+2023-10-01,Bend,OR,Mountain town,Ski & Snow,538,74754.83
+2023-10-01,Bend,OR,Mountain town,Apparel,1619,89682.71
+2023-10-01,Bend,OR,Mountain town,Footwear,372,40482.79
+2023-10-01,Bend,OR,Mountain town,Bikes,45,29253.54
+2023-11-01,Bend,OR,Mountain town,Camping,390,34734.87
+2023-11-01,Bend,OR,Mountain town,Climbing,344,20702.45
+2023-11-01,Bend,OR,Mountain town,Ski & Snow,1203,169259.56
+2023-11-01,Bend,OR,Mountain town,Apparel,2089,114057.32
+2023-11-01,Bend,OR,Mountain town,Footwear,370,41076.46
+2023-11-01,Bend,OR,Mountain town,Bikes,31,20804.56
+2023-12-01,Bend,OR,Mountain town,Camping,554,46765.94
+2023-12-01,Bend,OR,Mountain town,Climbing,433,25246.04
+2023-12-01,Bend,OR,Mountain town,Ski & Snow,1337,185318.38
+2023-12-01,Bend,OR,Mountain town,Apparel,2046,113055.53
+2023-12-01,Bend,OR,Mountain town,Footwear,453,49774.43
+2023-12-01,Bend,OR,Mountain town,Bikes,38,24966.55
+2024-01-01,Bend,OR,Mountain town,Camping,313,26993.42
+2024-01-01,Bend,OR,Mountain town,Climbing,351,20146.24
+2024-01-01,Bend,OR,Mountain town,Ski & Snow,1179,164895.73
+2024-01-01,Bend,OR,Mountain town,Apparel,1241,68408.47
+2024-01-01,Bend,OR,Mountain town,Footwear,302,33485.04
+2024-01-01,Bend,OR,Mountain town,Bikes,20,13257.47
+2024-02-01,Bend,OR,Mountain town,Camping,359,30962.29
+2024-02-01,Bend,OR,Mountain town,Climbing,314,18954.97
+2024-02-01,Bend,OR,Mountain town,Ski & Snow,990,135270.85
+2024-02-01,Bend,OR,Mountain town,Apparel,1140,62362.05
+2024-02-01,Bend,OR,Mountain town,Footwear,316,34218.98
+2024-02-01,Bend,OR,Mountain town,Bikes,32,20973.5
+2024-03-01,Bend,OR,Mountain town,Camping,466,40810.67
+2024-03-01,Bend,OR,Mountain town,Climbing,367,21702.16
+2024-03-01,Bend,OR,Mountain town,Ski & Snow,745,110540.81
+2024-03-01,Bend,OR,Mountain town,Apparel,1236,70198.04
+2024-03-01,Bend,OR,Mountain town,Footwear,341,37119.06
+2024-03-01,Bend,OR,Mountain town,Bikes,63,40439.35
+2024-04-01,Bend,OR,Mountain town,Camping,550,47851.8
+2024-04-01,Bend,OR,Mountain town,Climbing,427,25614.11
+2024-04-01,Bend,OR,Mountain town,Ski & Snow,227,31626.11
+2024-04-01,Bend,OR,Mountain town,Apparel,1408,77790.03
+2024-04-01,Bend,OR,Mountain town,Footwear,435,46942.62
+2024-04-01,Bend,OR,Mountain town,Bikes,82,54077.88
+2024-05-01,Bend,OR,Mountain town,Camping,770,63692.02
+2024-05-01,Bend,OR,Mountain town,Climbing,554,34386.51
+2024-05-01,Bend,OR,Mountain town,Ski & Snow,95,13122.81
+2024-05-01,Bend,OR,Mountain town,Apparel,1395,77409.88
+2024-05-01,Bend,OR,Mountain town,Footwear,461,48673.81
+2024-05-01,Bend,OR,Mountain town,Bikes,125,83850.94
+2024-06-01,Bend,OR,Mountain town,Camping,924,80905.23
+2024-06-01,Bend,OR,Mountain town,Climbing,541,33444.04
+2024-06-01,Bend,OR,Mountain town,Ski & Snow,58,8469.58
+2024-06-01,Bend,OR,Mountain town,Apparel,1418,76698.73
+2024-06-01,Bend,OR,Mountain town,Footwear,494,56579.35
+2024-06-01,Bend,OR,Mountain town,Bikes,119,76449.66
+2024-07-01,Bend,OR,Mountain town,Camping,1063,84881.78
+2024-07-01,Bend,OR,Mountain town,Climbing,484,29308.48
+2024-07-01,Bend,OR,Mountain town,Ski & Snow,59,8397.0
+2024-07-01,Bend,OR,Mountain town,Apparel,1242,68771.92
+2024-07-01,Bend,OR,Mountain town,Footwear,425,46227.27
+2024-07-01,Bend,OR,Mountain town,Bikes,122,77463.58
+2024-08-01,Bend,OR,Mountain town,Camping,948,81552.76
+2024-08-01,Bend,OR,Mountain town,Climbing,451,26943.07
+2024-08-01,Bend,OR,Mountain town,Ski & Snow,94,13221.85
+2024-08-01,Bend,OR,Mountain town,Apparel,1517,84302.03
+2024-08-01,Bend,OR,Mountain town,Footwear,494,57449.62
+2024-08-01,Bend,OR,Mountain town,Bikes,105,67409.33
+2024-09-01,Bend,OR,Mountain town,Camping,598,49784.24
+2024-09-01,Bend,OR,Mountain town,Climbing,434,26741.12
+2024-09-01,Bend,OR,Mountain town,Ski & Snow,178,24858.56
+2024-09-01,Bend,OR,Mountain town,Apparel,1467,81068.55
+2024-09-01,Bend,OR,Mountain town,Footwear,398,42607.87
+2024-09-01,Bend,OR,Mountain town,Bikes,66,41364.82
+2024-10-01,Bend,OR,Mountain town,Camping,482,42303.14
+2024-10-01,Bend,OR,Mountain town,Climbing,403,24085.3
+2024-10-01,Bend,OR,Mountain town,Ski & Snow,553,77297.64
+2024-10-01,Bend,OR,Mountain town,Apparel,1498,79061.77
+2024-10-01,Bend,OR,Mountain town,Footwear,401,43337.58
+2024-10-01,Bend,OR,Mountain town,Bikes,51,33013.86
+2024-11-01,Bend,OR,Mountain town,Camping,409,35510.3
+2024-11-01,Bend,OR,Mountain town,Climbing,418,24634.05
+2024-11-01,Bend,OR,Mountain town,Ski & Snow,1052,147524.7
+2024-11-01,Bend,OR,Mountain town,Apparel,1839,101176.14
+2024-11-01,Bend,OR,Mountain town,Footwear,378,42023.67
+2024-11-01,Bend,OR,Mountain town,Bikes,31,19709.42
+2024-12-01,Bend,OR,Mountain town,Camping,622,53193.42
+2024-12-01,Bend,OR,Mountain town,Climbing,402,24907.89
+2024-12-01,Bend,OR,Mountain town,Ski & Snow,1291,182617.96
+2024-12-01,Bend,OR,Mountain town,Apparel,2321,125723.26
+2024-12-01,Bend,OR,Mountain town,Footwear,458,49377.36
+2024-12-01,Bend,OR,Mountain town,Bikes,38,23510.03
+2025-01-01,Bend,OR,Mountain town,Camping,303,25915.65
+2025-01-01,Bend,OR,Mountain town,Climbing,358,20969.18
+2025-01-01,Bend,OR,Mountain town,Ski & Snow,1134,156941.01
+2025-01-01,Bend,OR,Mountain town,Apparel,1238,67502.46
+2025-01-01,Bend,OR,Mountain town,Footwear,311,35213.89
+2025-01-01,Bend,OR,Mountain town,Bikes,43,27752.28
+2025-02-01,Bend,OR,Mountain town,Camping,326,27259.56
+2025-02-01,Bend,OR,Mountain town,Climbing,353,21317.49
+2025-02-01,Bend,OR,Mountain town,Ski & Snow,1050,145795.04
+2025-02-01,Bend,OR,Mountain town,Apparel,1269,69028.25
+2025-02-01,Bend,OR,Mountain town,Footwear,323,36287.52
+2025-02-01,Bend,OR,Mountain town,Bikes,56,36042.89
+2025-03-01,Bend,OR,Mountain town,Camping,409,35157.3
+2025-03-01,Bend,OR,Mountain town,Climbing,400,23885.87
+2025-03-01,Bend,OR,Mountain town,Ski & Snow,690,94202.82
+2025-03-01,Bend,OR,Mountain town,Apparel,1170,63572.25
+2025-03-01,Bend,OR,Mountain town,Footwear,389,43129.85
+2025-03-01,Bend,OR,Mountain town,Bikes,99,65120.07
+2025-04-01,Bend,OR,Mountain town,Camping,621,51442.56
+2025-04-01,Bend,OR,Mountain town,Climbing,434,25974.89
+2025-04-01,Bend,OR,Mountain town,Ski & Snow,243,33377.39
+2025-04-01,Bend,OR,Mountain town,Apparel,1355,74922.5
+2025-04-01,Bend,OR,Mountain town,Footwear,405,45033.83
+2025-04-01,Bend,OR,Mountain town,Bikes,149,98586.86
+2025-05-01,Bend,OR,Mountain town,Camping,867,74155.34
+2025-05-01,Bend,OR,Mountain town,Climbing,475,28422.77
+2025-05-01,Bend,OR,Mountain town,Ski & Snow,90,11990.84
+2025-05-01,Bend,OR,Mountain town,Apparel,1434,76110.11
+2025-05-01,Bend,OR,Mountain town,Footwear,530,58838.93
+2025-05-01,Bend,OR,Mountain town,Bikes,193,123888.11
+2025-06-01,Bend,OR,Mountain town,Camping,977,85985.62
+2025-06-01,Bend,OR,Mountain town,Climbing,537,31252.59
+2025-06-01,Bend,OR,Mountain town,Ski & Snow,68,9482.94
+2025-06-01,Bend,OR,Mountain town,Apparel,1530,83207.49
+2025-06-01,Bend,OR,Mountain town,Footwear,493,53918.17
+2025-06-01,Bend,OR,Mountain town,Bikes,207,134814.42
+2025-07-01,Bend,OR,Mountain town,Camping,1158,99392.55
+2025-07-01,Bend,OR,Mountain town,Climbing,585,34831.53
+2025-07-01,Bend,OR,Mountain town,Ski & Snow,62,8813.9
+2025-07-01,Bend,OR,Mountain town,Apparel,1447,77393.44
+2025-07-01,Bend,OR,Mountain town,Footwear,438,46847.4
+2025-07-01,Bend,OR,Mountain town,Bikes,186,119300.85
+2025-08-01,Bend,OR,Mountain town,Camping,1034,87196.98
+2025-08-01,Bend,OR,Mountain town,Climbing,546,32633.0
+2025-08-01,Bend,OR,Mountain town,Ski & Snow,90,12527.41
+2025-08-01,Bend,OR,Mountain town,Apparel,1508,80862.98
+2025-08-01,Bend,OR,Mountain town,Footwear,450,49278.5
+2025-08-01,Bend,OR,Mountain town,Bikes,190,120554.03
+2025-09-01,Bend,OR,Mountain town,Camping,743,64717.07
+2025-09-01,Bend,OR,Mountain town,Climbing,463,29170.51
+2025-09-01,Bend,OR,Mountain town,Ski & Snow,198,27135.81
+2025-09-01,Bend,OR,Mountain town,Apparel,1630,89823.83
+2025-09-01,Bend,OR,Mountain town,Footwear,393,43115.17
+2025-09-01,Bend,OR,Mountain town,Bikes,128,83648.57
+2025-10-01,Bend,OR,Mountain town,Camping,514,44482.82
+2025-10-01,Bend,OR,Mountain town,Climbing,423,25052.46
+2025-10-01,Bend,OR,Mountain town,Ski & Snow,549,75824.59
+2025-10-01,Bend,OR,Mountain town,Apparel,1664,95160.09
+2025-10-01,Bend,OR,Mountain town,Footwear,436,47152.36
+2025-10-01,Bend,OR,Mountain town,Bikes,82,55218.1
+2025-11-01,Bend,OR,Mountain town,Camping,409,35539.82
+2025-11-01,Bend,OR,Mountain town,Climbing,371,22509.33
+2025-11-01,Bend,OR,Mountain town,Ski & Snow,1257,174999.08
+2025-11-01,Bend,OR,Mountain town,Apparel,1916,104240.19
+2025-11-01,Bend,OR,Mountain town,Footwear,421,45982.55
+2025-11-01,Bend,OR,Mountain town,Bikes,53,34424.77
+2025-12-01,Bend,OR,Mountain town,Camping,617,51396.3
+2025-12-01,Bend,OR,Mountain town,Climbing,437,27464.89
+2025-12-01,Bend,OR,Mountain town,Ski & Snow,1440,201419.75
+2025-12-01,Bend,OR,Mountain town,Apparel,2305,128420.4
+2025-12-01,Bend,OR,Mountain town,Footwear,452,48361.96
+2025-12-01,Bend,OR,Mountain town,Bikes,70,45902.52
+2023-01-01,Hood River,OR,Mountain town,Camping,186,16016.38
+2023-01-01,Hood River,OR,Mountain town,Climbing,251,14524.97
+2023-01-01,Hood River,OR,Mountain town,Ski & Snow,778,109904.7
+2023-01-01,Hood River,OR,Mountain town,Apparel,790,42229.28
+2023-01-01,Hood River,OR,Mountain town,Footwear,187,20136.38
+2023-01-01,Hood River,OR,Mountain town,Bikes,18,11661.19
+2023-02-01,Hood River,OR,Mountain town,Camping,240,20464.55
+2023-02-01,Hood River,OR,Mountain town,Climbing,215,12870.23
+2023-02-01,Hood River,OR,Mountain town,Ski & Snow,791,110543.61
+2023-02-01,Hood River,OR,Mountain town,Apparel,796,44987.93
+2023-02-01,Hood River,OR,Mountain town,Footwear,209,22858.29
+2023-02-01,Hood River,OR,Mountain town,Bikes,21,14129.46
+2023-03-01,Hood River,OR,Mountain town,Camping,320,27370.81
+2023-03-01,Hood River,OR,Mountain town,Climbing,245,15008.57
+2023-03-01,Hood River,OR,Mountain town,Ski & Snow,517,69839.76
+2023-03-01,Hood River,OR,Mountain town,Apparel,893,49916.3
+2023-03-01,Hood River,OR,Mountain town,Footwear,246,27873.31
+2023-03-01,Hood River,OR,Mountain town,Bikes,36,24173.79
+2023-04-01,Hood River,OR,Mountain town,Camping,424,34863.77
+2023-04-01,Hood River,OR,Mountain town,Climbing,323,19167.86
+2023-04-01,Hood River,OR,Mountain town,Ski & Snow,153,21081.28
+2023-04-01,Hood River,OR,Mountain town,Apparel,813,43493.04
+2023-04-01,Hood River,OR,Mountain town,Footwear,285,31309.27
+2023-04-01,Hood River,OR,Mountain town,Bikes,60,39764.22
+2023-05-01,Hood River,OR,Mountain town,Camping,541,45614.02
+2023-05-01,Hood River,OR,Mountain town,Climbing,354,20778.83
+2023-05-01,Hood River,OR,Mountain town,Ski & Snow,62,8755.29
+2023-05-01,Hood River,OR,Mountain town,Apparel,937,51382.63
+2023-05-01,Hood River,OR,Mountain town,Footwear,315,33386.96
+2023-05-01,Hood River,OR,Mountain town,Bikes,77,50507.7
+2023-06-01,Hood River,OR,Mountain town,Camping,678,57517.17
+2023-06-01,Hood River,OR,Mountain town,Climbing,374,22975.63
+2023-06-01,Hood River,OR,Mountain town,Ski & Snow,40,5683.9
+2023-06-01,Hood River,OR,Mountain town,Apparel,807,43987.5
+2023-06-01,Hood River,OR,Mountain town,Footwear,308,34505.68
+2023-06-01,Hood River,OR,Mountain town,Bikes,87,56761.63
+2023-07-01,Hood River,OR,Mountain town,Camping,775,66293.63
+2023-07-01,Hood River,OR,Mountain town,Climbing,335,20842.17
+2023-07-01,Hood River,OR,Mountain town,Ski & Snow,41,5651.61
+2023-07-01,Hood River,OR,Mountain town,Apparel,874,49254.64
+2023-07-01,Hood River,OR,Mountain town,Footwear,333,38706.41
+2023-07-01,Hood River,OR,Mountain town,Bikes,88,58275.54
+2023-08-01,Hood River,OR,Mountain town,Camping,618,51800.84
+2023-08-01,Hood River,OR,Mountain town,Climbing,361,21446.27
+2023-08-01,Hood River,OR,Mountain town,Ski & Snow,59,8483.24
+2023-08-01,Hood River,OR,Mountain town,Apparel,917,49169.3
+2023-08-01,Hood River,OR,Mountain town,Footwear,271,29914.88
+2023-08-01,Hood River,OR,Mountain town,Bikes,66,43113.97
+2023-09-01,Hood River,OR,Mountain town,Camping,469,39769.84
+2023-09-01,Hood River,OR,Mountain town,Climbing,345,20891.33
+2023-09-01,Hood River,OR,Mountain town,Ski & Snow,134,19022.08
+2023-09-01,Hood River,OR,Mountain town,Apparel,913,49846.57
+2023-09-01,Hood River,OR,Mountain town,Footwear,292,32388.86
+2023-09-01,Hood River,OR,Mountain town,Bikes,56,36870.11
+2023-10-01,Hood River,OR,Mountain town,Camping,338,28772.53
+2023-10-01,Hood River,OR,Mountain town,Climbing,298,17733.11
+2023-10-01,Hood River,OR,Mountain town,Ski & Snow,409,58292.44
+2023-10-01,Hood River,OR,Mountain town,Apparel,983,54663.52
+2023-10-01,Hood River,OR,Mountain town,Footwear,269,29755.42
+2023-10-01,Hood River,OR,Mountain town,Bikes,38,24844.01
+2023-11-01,Hood River,OR,Mountain town,Camping,276,23979.07
+2023-11-01,Hood River,OR,Mountain town,Climbing,278,16697.5
+2023-11-01,Hood River,OR,Mountain town,Ski & Snow,742,105907.52
+2023-11-01,Hood River,OR,Mountain town,Apparel,1188,64057.5
+2023-11-01,Hood River,OR,Mountain town,Footwear,270,29052.08
+2023-11-01,Hood River,OR,Mountain town,Bikes,23,14855.63
+2023-12-01,Hood River,OR,Mountain town,Camping,448,39520.38
+2023-12-01,Hood River,OR,Mountain town,Climbing,309,18804.62
+2023-12-01,Hood River,OR,Mountain town,Ski & Snow,970,136959.9
+2023-12-01,Hood River,OR,Mountain town,Apparel,1719,94134.59
+2023-12-01,Hood River,OR,Mountain town,Footwear,319,35070.19
+2023-12-01,Hood River,OR,Mountain town,Bikes,28,18295.65
+2024-01-01,Hood River,OR,Mountain town,Camping,222,18944.72
+2024-01-01,Hood River,OR,Mountain town,Climbing,255,14916.7
+2024-01-01,Hood River,OR,Mountain town,Ski & Snow,905,127655.98
+2024-01-01,Hood River,OR,Mountain town,Apparel,820,46016.7
+2024-01-01,Hood River,OR,Mountain town,Footwear,221,24967.11
+2024-01-01,Hood River,OR,Mountain town,Bikes,17,11188.86
+2024-02-01,Hood River,OR,Mountain town,Camping,244,20145.64
+2024-02-01,Hood River,OR,Mountain town,Climbing,284,17039.34
+2024-02-01,Hood River,OR,Mountain town,Ski & Snow,789,108253.64
+2024-02-01,Hood River,OR,Mountain town,Apparel,740,38296.27
+2024-02-01,Hood River,OR,Mountain town,Footwear,235,25883.88
+2024-02-01,Hood River,OR,Mountain town,Bikes,21,13781.17
+2024-03-01,Hood River,OR,Mountain town,Camping,331,28413.14
+2024-03-01,Hood River,OR,Mountain town,Climbing,284,16760.27
+2024-03-01,Hood River,OR,Mountain town,Ski & Snow,603,81995.58
+2024-03-01,Hood River,OR,Mountain town,Apparel,791,42503.62
+2024-03-01,Hood River,OR,Mountain town,Footwear,228,25710.78
+2024-03-01,Hood River,OR,Mountain town,Bikes,39,25428.81
+2024-04-01,Hood River,OR,Mountain town,Camping,482,40569.79
+2024-04-01,Hood River,OR,Mountain town,Climbing,331,20120.26
+2024-04-01,Hood River,OR,Mountain town,Ski & Snow,174,24795.3
+2024-04-01,Hood River,OR,Mountain town,Apparel,841,45906.65
+2024-04-01,Hood River,OR,Mountain town,Footwear,312,35581.58
+2024-04-01,Hood River,OR,Mountain town,Bikes,56,38907.14
+2024-05-01,Hood River,OR,Mountain town,Camping,468,40655.93
+2024-05-01,Hood River,OR,Mountain town,Climbing,382,23635.18
+2024-05-01,Hood River,OR,Mountain town,Ski & Snow,59,8414.23
+2024-05-01,Hood River,OR,Mountain town,Apparel,1017,54982.83
+2024-05-01,Hood River,OR,Mountain town,Footwear,291,32060.77
+2024-05-01,Hood River,OR,Mountain town,Bikes,79,48942.82
+2024-06-01,Hood River,OR,Mountain town,Camping,603,51624.0
+2024-06-01,Hood River,OR,Mountain town,Climbing,389,23879.83
+2024-06-01,Hood River,OR,Mountain town,Ski & Snow,44,6105.59
+2024-06-01,Hood River,OR,Mountain town,Apparel,885,48847.98
+2024-06-01,Hood River,OR,Mountain town,Footwear,344,37481.45
+2024-06-01,Hood River,OR,Mountain town,Bikes,87,55302.94
+2024-07-01,Hood River,OR,Mountain town,Camping,817,67937.43
+2024-07-01,Hood River,OR,Mountain town,Climbing,373,22925.69
+2024-07-01,Hood River,OR,Mountain town,Ski & Snow,39,5485.98
+2024-07-01,Hood River,OR,Mountain town,Apparel,1032,54678.31
+2024-07-01,Hood River,OR,Mountain town,Footwear,265,28928.52
+2024-07-01,Hood River,OR,Mountain town,Bikes,80,50214.25
+2024-08-01,Hood River,OR,Mountain town,Camping,670,55821.52
+2024-08-01,Hood River,OR,Mountain town,Climbing,365,22490.13
+2024-08-01,Hood River,OR,Mountain town,Ski & Snow,56,7670.41
+2024-08-01,Hood River,OR,Mountain town,Apparel,975,53342.49
+2024-08-01,Hood River,OR,Mountain town,Footwear,304,32329.23
+2024-08-01,Hood River,OR,Mountain town,Bikes,72,46775.81
+2024-09-01,Hood River,OR,Mountain town,Camping,536,46017.42
+2024-09-01,Hood River,OR,Mountain town,Climbing,338,19866.47
+2024-09-01,Hood River,OR,Mountain town,Ski & Snow,151,21127.08
+2024-09-01,Hood River,OR,Mountain town,Apparel,1081,58197.67
+2024-09-01,Hood River,OR,Mountain town,Footwear,298,31368.43
+2024-09-01,Hood River,OR,Mountain town,Bikes,54,34667.67
+2024-10-01,Hood River,OR,Mountain town,Camping,318,27256.79
+2024-10-01,Hood River,OR,Mountain town,Climbing,263,16242.93
+2024-10-01,Hood River,OR,Mountain town,Ski & Snow,388,54086.08
+2024-10-01,Hood River,OR,Mountain town,Apparel,1090,57423.19
+2024-10-01,Hood River,OR,Mountain town,Footwear,324,35824.94
+2024-10-01,Hood River,OR,Mountain town,Bikes,37,23883.43
+2024-11-01,Hood River,OR,Mountain town,Camping,285,24421.42
+2024-11-01,Hood River,OR,Mountain town,Climbing,269,16387.76
+2024-11-01,Hood River,OR,Mountain town,Ski & Snow,795,111158.93
+2024-11-01,Hood River,OR,Mountain town,Apparel,1466,81686.03
+2024-11-01,Hood River,OR,Mountain town,Footwear,278,29268.51
+2024-11-01,Hood River,OR,Mountain town,Bikes,21,13933.45
+2024-12-01,Hood River,OR,Mountain town,Camping,411,34059.9
+2024-12-01,Hood River,OR,Mountain town,Climbing,282,16554.28
+2024-12-01,Hood River,OR,Mountain town,Ski & Snow,991,139008.81
+2024-12-01,Hood River,OR,Mountain town,Apparel,1683,91978.55
+2024-12-01,Hood River,OR,Mountain town,Footwear,309,33980.35
+2024-12-01,Hood River,OR,Mountain town,Bikes,29,18970.37
+2025-01-01,Hood River,OR,Mountain town,Camping,231,19014.5
+2025-01-01,Hood River,OR,Mountain town,Climbing,251,14745.8
+2025-01-01,Hood River,OR,Mountain town,Ski & Snow,779,110568.85
+2025-01-01,Hood River,OR,Mountain town,Apparel,883,46376.88
+2025-01-01,Hood River,OR,Mountain town,Footwear,230,25215.81
+2025-01-01,Hood River,OR,Mountain town,Bikes,19,12351.61
+2025-02-01,Hood River,OR,Mountain town,Camping,224,19410.15
+2025-02-01,Hood River,OR,Mountain town,Climbing,256,15546.07
+2025-02-01,Hood River,OR,Mountain town,Ski & Snow,716,103279.82
+2025-02-01,Hood River,OR,Mountain town,Apparel,761,41595.43
+2025-02-01,Hood River,OR,Mountain town,Footwear,233,24869.92
+2025-02-01,Hood River,OR,Mountain town,Bikes,23,15183.78
+2025-03-01,Hood River,OR,Mountain town,Camping,352,30090.96
+2025-03-01,Hood River,OR,Mountain town,Climbing,265,15964.83
+2025-03-01,Hood River,OR,Mountain town,Ski & Snow,456,64049.07
+2025-03-01,Hood River,OR,Mountain town,Apparel,774,43472.98
+2025-03-01,Hood River,OR,Mountain town,Footwear,293,32539.51
+2025-03-01,Hood River,OR,Mountain town,Bikes,43,27593.48
+2025-04-01,Hood River,OR,Mountain town,Camping,454,39218.71
+2025-04-01,Hood River,OR,Mountain town,Climbing,341,20621.81
+2025-04-01,Hood River,OR,Mountain town,Ski & Snow,174,24361.95
+2025-04-01,Hood River,OR,Mountain town,Apparel,724,40953.12
+2025-04-01,Hood River,OR,Mountain town,Footwear,295,32550.55
+2025-04-01,Hood River,OR,Mountain town,Bikes,61,38370.76
+2025-05-01,Hood River,OR,Mountain town,Camping,533,44330.73
+2025-05-01,Hood River,OR,Mountain town,Climbing,326,19073.55
+2025-05-01,Hood River,OR,Mountain town,Ski & Snow,58,7863.08
+2025-05-01,Hood River,OR,Mountain town,Apparel,1065,59020.16
+2025-05-01,Hood River,OR,Mountain town,Footwear,353,39200.17
+2025-05-01,Hood River,OR,Mountain town,Bikes,79,49712.45
+2025-06-01,Hood River,OR,Mountain town,Camping,670,54979.55
+2025-06-01,Hood River,OR,Mountain town,Climbing,361,21976.52
+2025-06-01,Hood River,OR,Mountain town,Ski & Snow,38,5389.71
+2025-06-01,Hood River,OR,Mountain town,Apparel,1035,55770.17
+2025-06-01,Hood River,OR,Mountain town,Footwear,328,35981.08
+2025-06-01,Hood River,OR,Mountain town,Bikes,96,62390.47
+2025-07-01,Hood River,OR,Mountain town,Camping,819,71202.42
+2025-07-01,Hood River,OR,Mountain town,Climbing,374,22676.68
+2025-07-01,Hood River,OR,Mountain town,Ski & Snow,44,6379.71
+2025-07-01,Hood River,OR,Mountain town,Apparel,905,50204.91
+2025-07-01,Hood River,OR,Mountain town,Footwear,327,35736.14
+2025-07-01,Hood River,OR,Mountain town,Bikes,81,52874.63
+2025-08-01,Hood River,OR,Mountain town,Camping,616,53517.28
+2025-08-01,Hood River,OR,Mountain town,Climbing,366,21440.85
+2025-08-01,Hood River,OR,Mountain town,Ski & Snow,62,8754.42
+2025-08-01,Hood River,OR,Mountain town,Apparel,1149,65087.14
+2025-08-01,Hood River,OR,Mountain town,Footwear,294,33178.21
+2025-08-01,Hood River,OR,Mountain town,Bikes,62,40374.71
+2025-09-01,Hood River,OR,Mountain town,Camping,542,46368.36
+2025-09-01,Hood River,OR,Mountain town,Climbing,344,20140.96
+2025-09-01,Hood River,OR,Mountain town,Ski & Snow,130,17738.5
+2025-09-01,Hood River,OR,Mountain town,Apparel,1042,55209.26
+2025-09-01,Hood River,OR,Mountain town,Footwear,309,33796.34
+2025-09-01,Hood River,OR,Mountain town,Bikes,58,37125.02
+2025-10-01,Hood River,OR,Mountain town,Camping,316,26607.76
+2025-10-01,Hood River,OR,Mountain town,Climbing,303,18298.43
+2025-10-01,Hood River,OR,Mountain town,Ski & Snow,421,59611.8
+2025-10-01,Hood River,OR,Mountain town,Apparel,1203,66631.87
+2025-10-01,Hood River,OR,Mountain town,Footwear,278,30806.1
+2025-10-01,Hood River,OR,Mountain town,Bikes,34,22085.18
+2025-11-01,Hood River,OR,Mountain town,Camping,252,21385.08
+2025-11-01,Hood River,OR,Mountain town,Climbing,286,16849.45
+2025-11-01,Hood River,OR,Mountain town,Ski & Snow,752,105717.85
+2025-11-01,Hood River,OR,Mountain town,Apparel,1188,67287.18
+2025-11-01,Hood River,OR,Mountain town,Footwear,274,30211.01
+2025-11-01,Hood River,OR,Mountain town,Bikes,20,13495.03
+2025-12-01,Hood River,OR,Mountain town,Camping,412,34224.09
+2025-12-01,Hood River,OR,Mountain town,Climbing,283,17268.52
+2025-12-01,Hood River,OR,Mountain town,Ski & Snow,1121,167218.29
+2025-12-01,Hood River,OR,Mountain town,Apparel,1623,90785.53
+2025-12-01,Hood River,OR,Mountain town,Footwear,307,34070.25
+2025-12-01,Hood River,OR,Mountain town,Bikes,31,19808.96
+2023-01-01,Boise,ID,Urban,Camping,348,30192.08
+2023-01-01,Boise,ID,Urban,Climbing,311,18171.7
+2023-01-01,Boise,ID,Urban,Ski & Snow,686,98388.2
+2023-01-01,Boise,ID,Urban,Apparel,1258,69722.6
+2023-01-01,Boise,ID,Urban,Footwear,378,41962.61
+2023-01-01,Boise,ID,Urban,Bikes,20,12719.75
+2023-02-01,Boise,ID,Urban,Camping,385,33889.5
+2023-02-01,Boise,ID,Urban,Climbing,337,20131.56
+2023-02-01,Boise,ID,Urban,Ski & Snow,676,93952.86
+2023-02-01,Boise,ID,Urban,Apparel,931,51140.28
+2023-02-01,Boise,ID,Urban,Footwear,331,37292.19
+2023-02-01,Boise,ID,Urban,Bikes,27,17658.73
+2023-03-01,Boise,ID,Urban,Camping,487,40259.71
+2023-03-01,Boise,ID,Urban,Climbing,317,18571.21
+2023-03-01,Boise,ID,Urban,Ski & Snow,457,65537.14
+2023-03-01,Boise,ID,Urban,Apparel,1243,66921.69
+2023-03-01,Boise,ID,Urban,Footwear,410,44522.19
+2023-03-01,Boise,ID,Urban,Bikes,43,27744.49
+2023-04-01,Boise,ID,Urban,Camping,515,43802.84
+2023-04-01,Boise,ID,Urban,Climbing,362,21648.25
+2023-04-01,Boise,ID,Urban,Ski & Snow,150,20380.43
+2023-04-01,Boise,ID,Urban,Apparel,1275,69361.19
+2023-04-01,Boise,ID,Urban,Footwear,502,55508.74
+2023-04-01,Boise,ID,Urban,Bikes,69,44906.68
+2023-05-01,Boise,ID,Urban,Camping,816,69296.76
+2023-05-01,Boise,ID,Urban,Climbing,418,25291.37
+2023-05-01,Boise,ID,Urban,Ski & Snow,63,8547.31
+2023-05-01,Boise,ID,Urban,Apparel,1360,73292.0
+2023-05-01,Boise,ID,Urban,Footwear,487,54926.55
+2023-05-01,Boise,ID,Urban,Bikes,87,56772.59
+2023-06-01,Boise,ID,Urban,Camping,942,81172.28
+2023-06-01,Boise,ID,Urban,Climbing,445,27056.85
+2023-06-01,Boise,ID,Urban,Ski & Snow,32,4479.46
+2023-06-01,Boise,ID,Urban,Apparel,1322,74256.31
+2023-06-01,Boise,ID,Urban,Footwear,464,51098.29
+2023-06-01,Boise,ID,Urban,Bikes,94,59728.19
+2023-07-01,Boise,ID,Urban,Camping,1230,110345.06
+2023-07-01,Boise,ID,Urban,Climbing,411,24862.4
+2023-07-01,Boise,ID,Urban,Ski & Snow,32,4474.33
+2023-07-01,Boise,ID,Urban,Apparel,1460,80057.69
+2023-07-01,Boise,ID,Urban,Footwear,463,52582.06
+2023-07-01,Boise,ID,Urban,Bikes,89,61035.73
+2023-08-01,Boise,ID,Urban,Camping,1047,90520.43
+2023-08-01,Boise,ID,Urban,Climbing,390,23543.82
+2023-08-01,Boise,ID,Urban,Ski & Snow,55,7711.13
+2023-08-01,Boise,ID,Urban,Apparel,1555,87231.93
+2023-08-01,Boise,ID,Urban,Footwear,449,50137.17
+2023-08-01,Boise,ID,Urban,Bikes,82,52825.88
+2023-09-01,Boise,ID,Urban,Camping,610,51721.51
+2023-09-01,Boise,ID,Urban,Climbing,399,23922.92
+2023-09-01,Boise,ID,Urban,Ski & Snow,137,18818.55
+2023-09-01,Boise,ID,Urban,Apparel,1548,82957.69
+2023-09-01,Boise,ID,Urban,Footwear,417,45111.98
+2023-09-01,Boise,ID,Urban,Bikes,62,41268.65
+2023-10-01,Boise,ID,Urban,Camping,479,40280.66
+2023-10-01,Boise,ID,Urban,Climbing,343,20104.43
+2023-10-01,Boise,ID,Urban,Ski & Snow,408,57338.3
+2023-10-01,Boise,ID,Urban,Apparel,1617,86631.75
+2023-10-01,Boise,ID,Urban,Footwear,371,42385.55
+2023-10-01,Boise,ID,Urban,Bikes,41,26182.59
+2023-11-01,Boise,ID,Urban,Camping,366,31606.02
+2023-11-01,Boise,ID,Urban,Climbing,303,18557.72
+2023-11-01,Boise,ID,Urban,Ski & Snow,783,113352.67
+2023-11-01,Boise,ID,Urban,Apparel,2237,122872.91
+2023-11-01,Boise,ID,Urban,Footwear,443,47779.76
+2023-11-01,Boise,ID,Urban,Bikes,27,17558.46
+2023-12-01,Boise,ID,Urban,Camping,652,56746.38
+2023-12-01,Boise,ID,Urban,Climbing,329,19237.97
+2023-12-01,Boise,ID,Urban,Ski & Snow,918,127270.83
+2023-12-01,Boise,ID,Urban,Apparel,2189,118946.92
+2023-12-01,Boise,ID,Urban,Footwear,494,54328.85
+2023-12-01,Boise,ID,Urban,Bikes,30,19769.89
+2024-01-01,Boise,ID,Urban,Camping,313,26523.94
+2024-01-01,Boise,ID,Urban,Climbing,281,17071.13
+2024-01-01,Boise,ID,Urban,Ski & Snow,872,120271.68
+2024-01-01,Boise,ID,Urban,Apparel,1256,69311.29
+2024-01-01,Boise,ID,Urban,Footwear,319,34178.65
+2024-01-01,Boise,ID,Urban,Bikes,19,12672.94
+2024-02-01,Boise,ID,Urban,Camping,356,30154.19
+2024-02-01,Boise,ID,Urban,Climbing,275,16989.64
+2024-02-01,Boise,ID,Urban,Ski & Snow,735,101116.8
+2024-02-01,Boise,ID,Urban,Apparel,1233,68415.68
+2024-02-01,Boise,ID,Urban,Footwear,322,36287.04
+2024-02-01,Boise,ID,Urban,Bikes,27,17498.94
+2024-03-01,Boise,ID,Urban,Camping,492,42841.35
+2024-03-01,Boise,ID,Urban,Climbing,334,20109.36
+2024-03-01,Boise,ID,Urban,Ski & Snow,522,71745.18
+2024-03-01,Boise,ID,Urban,Apparel,1245,71065.77
+2024-03-01,Boise,ID,Urban,Footwear,387,42893.29
+2024-03-01,Boise,ID,Urban,Bikes,47,30558.91
+2024-04-01,Boise,ID,Urban,Camping,623,53284.22
+2024-04-01,Boise,ID,Urban,Climbing,391,23973.05
+2024-04-01,Boise,ID,Urban,Ski & Snow,177,25082.44
+2024-04-01,Boise,ID,Urban,Apparel,1237,66713.79
+2024-04-01,Boise,ID,Urban,Footwear,457,50049.04
+2024-04-01,Boise,ID,Urban,Bikes,79,50878.33
+2024-05-01,Boise,ID,Urban,Camping,810,67057.02
+2024-05-01,Boise,ID,Urban,Climbing,450,26012.12
+2024-05-01,Boise,ID,Urban,Ski & Snow,54,7463.1
+2024-05-01,Boise,ID,Urban,Apparel,1491,81165.62
+2024-05-01,Boise,ID,Urban,Footwear,492,54351.83
+2024-05-01,Boise,ID,Urban,Bikes,82,53733.55
+2024-06-01,Boise,ID,Urban,Camping,894,75189.68
+2024-06-01,Boise,ID,Urban,Climbing,462,28868.52
+2024-06-01,Boise,ID,Urban,Ski & Snow,37,5152.7
+2024-06-01,Boise,ID,Urban,Apparel,1540,85112.62
+2024-06-01,Boise,ID,Urban,Footwear,450,49050.32
+2024-06-01,Boise,ID,Urban,Bikes,93,57447.78
+2024-07-01,Boise,ID,Urban,Camping,1151,97753.93
+2024-07-01,Boise,ID,Urban,Climbing,521,30470.16
+2024-07-01,Boise,ID,Urban,Ski & Snow,34,4646.38
+2024-07-01,Boise,ID,Urban,Apparel,1377,73126.52
+2024-07-01,Boise,ID,Urban,Footwear,428,46369.8
+2024-07-01,Boise,ID,Urban,Bikes,95,60318.66
+2024-08-01,Boise,ID,Urban,Camping,1008,87763.28
+2024-08-01,Boise,ID,Urban,Climbing,436,25773.56
+2024-08-01,Boise,ID,Urban,Ski & Snow,58,8058.43
+2024-08-01,Boise,ID,Urban,Apparel,1409,77054.45
+2024-08-01,Boise,ID,Urban,Footwear,456,49548.09
+2024-08-01,Boise,ID,Urban,Bikes,80,52110.44
+2024-09-01,Boise,ID,Urban,Camping,698,58794.77
+2024-09-01,Boise,ID,Urban,Climbing,474,28281.54
+2024-09-01,Boise,ID,Urban,Ski & Snow,135,19141.07
+2024-09-01,Boise,ID,Urban,Apparel,1606,90206.33
+2024-09-01,Boise,ID,Urban,Footwear,461,51202.85
+2024-09-01,Boise,ID,Urban,Bikes,58,37171.7
+2024-10-01,Boise,ID,Urban,Camping,496,42701.66
+2024-10-01,Boise,ID,Urban,Climbing,342,20382.41
+2024-10-01,Boise,ID,Urban,Ski & Snow,369,53317.84
+2024-10-01,Boise,ID,Urban,Apparel,1637,90277.5
+2024-10-01,Boise,ID,Urban,Footwear,366,40668.49
+2024-10-01,Boise,ID,Urban,Bikes,37,24541.36
+2024-11-01,Boise,ID,Urban,Camping,386,34247.49
+2024-11-01,Boise,ID,Urban,Climbing,344,20583.41
+2024-11-01,Boise,ID,Urban,Ski & Snow,459,65778.14
+2024-11-01,Boise,ID,Urban,Apparel,2092,116523.17
+2024-11-01,Boise,ID,Urban,Footwear,429,46261.14
+2024-11-01,Boise,ID,Urban,Bikes,26,16949.4
+2024-12-01,Boise,ID,Urban,Camping,599,52885.85
+2024-12-01,Boise,ID,Urban,Climbing,353,20976.39
+2024-12-01,Boise,ID,Urban,Ski & Snow,635,91515.86
+2024-12-01,Boise,ID,Urban,Apparel,2575,142965.71
+2024-12-01,Boise,ID,Urban,Footwear,455,49099.98
+2024-12-01,Boise,ID,Urban,Bikes,30,19224.22
+2025-01-01,Boise,ID,Urban,Camping,362,31037.29
+2025-01-01,Boise,ID,Urban,Climbing,371,22660.39
+2025-01-01,Boise,ID,Urban,Ski & Snow,495,69228.42
+2025-01-01,Boise,ID,Urban,Apparel,1428,82295.87
+2025-01-01,Boise,ID,Urban,Footwear,352,40654.3
+2025-01-01,Boise,ID,Urban,Bikes,23,14442.02
+2025-02-01,Boise,ID,Urban,Camping,329,27721.7
+2025-02-01,Boise,ID,Urban,Climbing,377,22638.42
+2025-02-01,Boise,ID,Urban,Ski & Snow,430,62754.59
+2025-02-01,Boise,ID,Urban,Apparel,1088,59169.0
+2025-02-01,Boise,ID,Urban,Footwear,334,37199.16
+2025-02-01,Boise,ID,Urban,Bikes,26,17542.83
+2025-03-01,Boise,ID,Urban,Camping,448,36683.59
+2025-03-01,Boise,ID,Urban,Climbing,379,22883.76
+2025-03-01,Boise,ID,Urban,Ski & Snow,318,44597.17
+2025-03-01,Boise,ID,Urban,Apparel,1164,64979.92
+2025-03-01,Boise,ID,Urban,Footwear,376,42332.85
+2025-03-01,Boise,ID,Urban,Bikes,49,31779.07
+2025-04-01,Boise,ID,Urban,Camping,624,52851.25
+2025-04-01,Boise,ID,Urban,Climbing,401,23760.75
+2025-04-01,Boise,ID,Urban,Ski & Snow,173,24111.54
+2025-04-01,Boise,ID,Urban,Apparel,1214,65171.97
+2025-04-01,Boise,ID,Urban,Footwear,475,52670.71
+2025-04-01,Boise,ID,Urban,Bikes,83,53339.63
+2025-05-01,Boise,ID,Urban,Camping,850,72971.34
+2025-05-01,Boise,ID,Urban,Climbing,515,30769.42
+2025-05-01,Boise,ID,Urban,Ski & Snow,58,8115.97
+2025-05-01,Boise,ID,Urban,Apparel,1562,83806.42
+2025-05-01,Boise,ID,Urban,Footwear,525,56724.3
+2025-05-01,Boise,ID,Urban,Bikes,99,63691.03
+2025-06-01,Boise,ID,Urban,Camping,1108,91630.39
+2025-06-01,Boise,ID,Urban,Climbing,465,28439.81
+2025-06-01,Boise,ID,Urban,Ski & Snow,33,4690.92
+2025-06-01,Boise,ID,Urban,Apparel,1368,73586.18
+2025-06-01,Boise,ID,Urban,Footwear,524,55699.17
+2025-06-01,Boise,ID,Urban,Bikes,104,67163.48
+2025-07-01,Boise,ID,Urban,Camping,1178,96771.01
+2025-07-01,Boise,ID,Urban,Climbing,466,27399.99
+2025-07-01,Boise,ID,Urban,Ski & Snow,36,5194.46
+2025-07-01,Boise,ID,Urban,Apparel,1542,83544.36
+2025-07-01,Boise,ID,Urban,Footwear,475,50689.53
+2025-07-01,Boise,ID,Urban,Bikes,107,68564.26
+2025-08-01,Boise,ID,Urban,Camping,1165,97101.0
+2025-08-01,Boise,ID,Urban,Climbing,515,29721.82
+2025-08-01,Boise,ID,Urban,Ski & Snow,65,9139.02
+2025-08-01,Boise,ID,Urban,Apparel,1721,96475.53
+2025-08-01,Boise,ID,Urban,Footwear,469,50671.54
+2025-08-01,Boise,ID,Urban,Bikes,92,61002.42
+2025-09-01,Boise,ID,Urban,Camping,660,56674.65
+2025-09-01,Boise,ID,Urban,Climbing,391,23097.18
+2025-09-01,Boise,ID,Urban,Ski & Snow,133,18154.4
+2025-09-01,Boise,ID,Urban,Apparel,1596,86578.31
+2025-09-01,Boise,ID,Urban,Footwear,486,52881.53
+2025-09-01,Boise,ID,Urban,Bikes,64,42685.22
+2025-10-01,Boise,ID,Urban,Camping,521,43628.48
+2025-10-01,Boise,ID,Urban,Climbing,386,23444.55
+2025-10-01,Boise,ID,Urban,Ski & Snow,352,49015.17
+2025-10-01,Boise,ID,Urban,Apparel,1537,87296.86
+2025-10-01,Boise,ID,Urban,Footwear,427,46240.37
+2025-10-01,Boise,ID,Urban,Bikes,39,24872.26
+2025-11-01,Boise,ID,Urban,Camping,407,34988.99
+2025-11-01,Boise,ID,Urban,Climbing,354,21724.61
+2025-11-01,Boise,ID,Urban,Ski & Snow,836,114614.16
+2025-11-01,Boise,ID,Urban,Apparel,2123,113050.01
+2025-11-01,Boise,ID,Urban,Footwear,377,39662.47
+2025-11-01,Boise,ID,Urban,Bikes,25,15865.24
+2025-12-01,Boise,ID,Urban,Camping,632,52448.84
+2025-12-01,Boise,ID,Urban,Climbing,351,21267.09
+2025-12-01,Boise,ID,Urban,Ski & Snow,1018,140762.57
+2025-12-01,Boise,ID,Urban,Apparel,2661,147456.68
+2025-12-01,Boise,ID,Urban,Footwear,516,55460.91
+2025-12-01,Boise,ID,Urban,Bikes,33,21035.74
+2023-01-01,Sun Valley,ID,Mountain town,Camping,229,19097.78
+2023-01-01,Sun Valley,ID,Mountain town,Climbing,291,17340.31
+2023-01-01,Sun Valley,ID,Mountain town,Ski & Snow,925,125879.42
+2023-01-01,Sun Valley,ID,Mountain town,Apparel,786,41765.15
+2023-01-01,Sun Valley,ID,Mountain town,Footwear,208,23255.96
+2023-01-01,Sun Valley,ID,Mountain town,Bikes,18,11716.33
+2023-02-01,Sun Valley,ID,Mountain town,Camping,257,21692.09
+2023-02-01,Sun Valley,ID,Mountain town,Climbing,265,16224.51
+2023-02-01,Sun Valley,ID,Mountain town,Ski & Snow,774,106885.09
+2023-02-01,Sun Valley,ID,Mountain town,Apparel,854,46498.76
+2023-02-01,Sun Valley,ID,Mountain town,Footwear,226,25251.97
+2023-02-01,Sun Valley,ID,Mountain town,Bikes,24,15382.11
+2023-03-01,Sun Valley,ID,Mountain town,Camping,382,32405.16
+2023-03-01,Sun Valley,ID,Mountain town,Climbing,303,18031.24
+2023-03-01,Sun Valley,ID,Mountain town,Ski & Snow,513,71669.24
+2023-03-01,Sun Valley,ID,Mountain town,Apparel,914,49845.0
+2023-03-01,Sun Valley,ID,Mountain town,Footwear,274,30559.5
+2023-03-01,Sun Valley,ID,Mountain town,Bikes,45,29348.19
+2023-04-01,Sun Valley,ID,Mountain town,Camping,466,39559.92
+2023-04-01,Sun Valley,ID,Mountain town,Climbing,349,21391.3
+2023-04-01,Sun Valley,ID,Mountain town,Ski & Snow,187,26025.92
+2023-04-01,Sun Valley,ID,Mountain town,Apparel,860,48807.63
+2023-04-01,Sun Valley,ID,Mountain town,Footwear,313,34602.24
+2023-04-01,Sun Valley,ID,Mountain town,Bikes,67,43875.52
+2023-05-01,Sun Valley,ID,Mountain town,Camping,585,48738.79
+2023-05-01,Sun Valley,ID,Mountain town,Climbing,340,20391.33
+2023-05-01,Sun Valley,ID,Mountain town,Ski & Snow,67,9268.31
+2023-05-01,Sun Valley,ID,Mountain town,Apparel,990,55289.47
+2023-05-01,Sun Valley,ID,Mountain town,Footwear,336,38235.87
+2023-05-01,Sun Valley,ID,Mountain town,Bikes,67,43310.77
+2023-06-01,Sun Valley,ID,Mountain town,Camping,681,56661.58
+2023-06-01,Sun Valley,ID,Mountain town,Climbing,464,28229.66
+2023-06-01,Sun Valley,ID,Mountain town,Ski & Snow,38,5223.11
+2023-06-01,Sun Valley,ID,Mountain town,Apparel,953,51258.07
+2023-06-01,Sun Valley,ID,Mountain town,Footwear,327,35784.76
+2023-06-01,Sun Valley,ID,Mountain town,Bikes,93,57349.84
+2023-07-01,Sun Valley,ID,Mountain town,Camping,792,67102.45
+2023-07-01,Sun Valley,ID,Mountain town,Climbing,372,21868.18
+2023-07-01,Sun Valley,ID,Mountain town,Ski & Snow,43,6173.87
+2023-07-01,Sun Valley,ID,Mountain town,Apparel,990,53660.08
+2023-07-01,Sun Valley,ID,Mountain town,Footwear,330,36299.37
+2023-07-01,Sun Valley,ID,Mountain town,Bikes,80,51795.43
+2023-08-01,Sun Valley,ID,Mountain town,Camping,698,62804.15
+2023-08-01,Sun Valley,ID,Mountain town,Climbing,364,21855.42
+2023-08-01,Sun Valley,ID,Mountain town,Ski & Snow,56,8146.52
+2023-08-01,Sun Valley,ID,Mountain town,Apparel,1149,61298.55
+2023-08-01,Sun Valley,ID,Mountain town,Footwear,325,34873.72
+2023-08-01,Sun Valley,ID,Mountain town,Bikes,80,51085.49
+2023-09-01,Sun Valley,ID,Mountain town,Camping,507,42415.44
+2023-09-01,Sun Valley,ID,Mountain town,Climbing,359,21269.49
+2023-09-01,Sun Valley,ID,Mountain town,Ski & Snow,139,19138.32
+2023-09-01,Sun Valley,ID,Mountain town,Apparel,989,52395.76
+2023-09-01,Sun Valley,ID,Mountain town,Footwear,304,33763.48
+2023-09-01,Sun Valley,ID,Mountain town,Bikes,52,33373.55
+2023-10-01,Sun Valley,ID,Mountain town,Camping,310,25453.17
+2023-10-01,Sun Valley,ID,Mountain town,Climbing,322,19229.1
+2023-10-01,Sun Valley,ID,Mountain town,Ski & Snow,466,63310.65
+2023-10-01,Sun Valley,ID,Mountain town,Apparel,1137,60449.89
+2023-10-01,Sun Valley,ID,Mountain town,Footwear,275,30164.24
+2023-10-01,Sun Valley,ID,Mountain town,Bikes,39,26175.18
+2023-11-01,Sun Valley,ID,Mountain town,Camping,276,23827.77
+2023-11-01,Sun Valley,ID,Mountain town,Climbing,254,14833.71
+2023-11-01,Sun Valley,ID,Mountain town,Ski & Snow,920,129788.69
+2023-11-01,Sun Valley,ID,Mountain town,Apparel,1363,73150.12
+2023-11-01,Sun Valley,ID,Mountain town,Footwear,297,32189.71
+2023-11-01,Sun Valley,ID,Mountain town,Bikes,25,16186.12
+2023-12-01,Sun Valley,ID,Mountain town,Camping,436,36573.84
+2023-12-01,Sun Valley,ID,Mountain town,Climbing,330,20630.21
+2023-12-01,Sun Valley,ID,Mountain town,Ski & Snow,1115,157368.54
+2023-12-01,Sun Valley,ID,Mountain town,Apparel,1869,98503.59
+2023-12-01,Sun Valley,ID,Mountain town,Footwear,342,37462.1
+2023-12-01,Sun Valley,ID,Mountain town,Bikes,30,19317.72
+2024-01-01,Sun Valley,ID,Mountain town,Camping,217,18553.13
+2024-01-01,Sun Valley,ID,Mountain town,Climbing,251,15058.63
+2024-01-01,Sun Valley,ID,Mountain town,Ski & Snow,876,119240.0
+2024-01-01,Sun Valley,ID,Mountain town,Apparel,897,49130.48
+2024-01-01,Sun Valley,ID,Mountain town,Footwear,257,29178.79
+2024-01-01,Sun Valley,ID,Mountain town,Bikes,17,10828.34
+2024-02-01,Sun Valley,ID,Mountain town,Camping,246,20865.45
+2024-02-01,Sun Valley,ID,Mountain town,Climbing,240,14665.78
+2024-02-01,Sun Valley,ID,Mountain town,Ski & Snow,811,112154.33
+2024-02-01,Sun Valley,ID,Mountain town,Apparel,784,43884.98
+2024-02-01,Sun Valley,ID,Mountain town,Footwear,253,28565.57
+2024-02-01,Sun Valley,ID,Mountain town,Bikes,25,16282.17
+2024-03-01,Sun Valley,ID,Mountain town,Camping,347,29550.89
+2024-03-01,Sun Valley,ID,Mountain town,Climbing,283,16922.98
+2024-03-01,Sun Valley,ID,Mountain town,Ski & Snow,493,67515.45
+2024-03-01,Sun Valley,ID,Mountain town,Apparel,979,53593.41
+2024-03-01,Sun Valley,ID,Mountain town,Footwear,296,32492.75
+2024-03-01,Sun Valley,ID,Mountain town,Bikes,46,29938.52
+2024-04-01,Sun Valley,ID,Mountain town,Camping,441,37773.97
+2024-04-01,Sun Valley,ID,Mountain town,Climbing,378,22661.98
+2024-04-01,Sun Valley,ID,Mountain town,Ski & Snow,188,26337.64
+2024-04-01,Sun Valley,ID,Mountain town,Apparel,1056,57609.48
+2024-04-01,Sun Valley,ID,Mountain town,Footwear,324,35332.96
+2024-04-01,Sun Valley,ID,Mountain town,Bikes,65,42683.58
+2024-05-01,Sun Valley,ID,Mountain town,Camping,662,56453.16
+2024-05-01,Sun Valley,ID,Mountain town,Climbing,413,25052.03
+2024-05-01,Sun Valley,ID,Mountain town,Ski & Snow,61,8611.8
+2024-05-01,Sun Valley,ID,Mountain town,Apparel,1029,57111.97
+2024-05-01,Sun Valley,ID,Mountain town,Footwear,325,34991.19
+2024-05-01,Sun Valley,ID,Mountain town,Bikes,83,52735.38
+2024-06-01,Sun Valley,ID,Mountain town,Camping,748,62945.2
+2024-06-01,Sun Valley,ID,Mountain town,Climbing,401,23507.48
+2024-06-01,Sun Valley,ID,Mountain town,Ski & Snow,40,5469.36
+2024-06-01,Sun Valley,ID,Mountain town,Apparel,946,51320.0
+2024-06-01,Sun Valley,ID,Mountain town,Footwear,339,36977.59
+2024-06-01,Sun Valley,ID,Mountain town,Bikes,92,59674.44
+2024-07-01,Sun Valley,ID,Mountain town,Camping,787,64621.21
+2024-07-01,Sun Valley,ID,Mountain town,Climbing,393,23589.31
+2024-07-01,Sun Valley,ID,Mountain town,Ski & Snow,47,6403.76
+2024-07-01,Sun Valley,ID,Mountain town,Apparel,1057,58615.77
+2024-07-01,Sun Valley,ID,Mountain town,Footwear,296,31231.32
+2024-07-01,Sun Valley,ID,Mountain town,Bikes,88,56139.57
+2024-08-01,Sun Valley,ID,Mountain town,Camping,773,63120.44
+2024-08-01,Sun Valley,ID,Mountain town,Climbing,324,19692.55
+2024-08-01,Sun Valley,ID,Mountain town,Ski & Snow,64,8822.8
+2024-08-01,Sun Valley,ID,Mountain town,Apparel,1108,61903.42
+2024-08-01,Sun Valley,ID,Mountain town,Footwear,257,28758.01
+2024-08-01,Sun Valley,ID,Mountain town,Bikes,80,51077.36
+2024-09-01,Sun Valley,ID,Mountain town,Camping,586,47742.07
+2024-09-01,Sun Valley,ID,Mountain town,Climbing,339,20272.91
+2024-09-01,Sun Valley,ID,Mountain town,Ski & Snow,160,22502.19
+2024-09-01,Sun Valley,ID,Mountain town,Apparel,941,51086.97
+2024-09-01,Sun Valley,ID,Mountain town,Footwear,332,36850.25
+2024-09-01,Sun Valley,ID,Mountain town,Bikes,63,39599.33
+2024-10-01,Sun Valley,ID,Mountain town,Camping,391,33796.82
+2024-10-01,Sun Valley,ID,Mountain town,Climbing,354,20821.39
+2024-10-01,Sun Valley,ID,Mountain town,Ski & Snow,456,64128.8
+2024-10-01,Sun Valley,ID,Mountain town,Apparel,1125,64555.6
+2024-10-01,Sun Valley,ID,Mountain town,Footwear,329,36493.0
+2024-10-01,Sun Valley,ID,Mountain town,Bikes,42,26414.96
+2024-11-01,Sun Valley,ID,Mountain town,Camping,300,24826.27
+2024-11-01,Sun Valley,ID,Mountain town,Climbing,322,19459.68
+2024-11-01,Sun Valley,ID,Mountain town,Ski & Snow,742,104310.39
+2024-11-01,Sun Valley,ID,Mountain town,Apparel,1335,72825.14
+2024-11-01,Sun Valley,ID,Mountain town,Footwear,307,32514.66
+2024-11-01,Sun Valley,ID,Mountain town,Bikes,25,16228.68
+2024-12-01,Sun Valley,ID,Mountain town,Camping,456,39405.08
+2024-12-01,Sun Valley,ID,Mountain town,Climbing,279,17057.86
+2024-12-01,Sun Valley,ID,Mountain town,Ski & Snow,995,140213.04
+2024-12-01,Sun Valley,ID,Mountain town,Apparel,1782,95260.79
+2024-12-01,Sun Valley,ID,Mountain town,Footwear,350,39697.54
+2024-12-01,Sun Valley,ID,Mountain town,Bikes,30,19394.3
+2025-01-01,Sun Valley,ID,Mountain town,Camping,227,19577.91
+2025-01-01,Sun Valley,ID,Mountain town,Climbing,264,15711.12
+2025-01-01,Sun Valley,ID,Mountain town,Ski & Snow,871,124370.55
+2025-01-01,Sun Valley,ID,Mountain town,Apparel,903,48255.77
+2025-01-01,Sun Valley,ID,Mountain town,Footwear,265,28584.72
+2025-01-01,Sun Valley,ID,Mountain town,Bikes,18,11581.47
+2025-02-01,Sun Valley,ID,Mountain town,Camping,266,22267.51
+2025-02-01,Sun Valley,ID,Mountain town,Climbing,265,15423.12
+2025-02-01,Sun Valley,ID,Mountain town,Ski & Snow,722,99353.98
+2025-02-01,Sun Valley,ID,Mountain town,Apparel,841,47124.16
+2025-02-01,Sun Valley,ID,Mountain town,Footwear,283,31490.16
+2025-02-01,Sun Valley,ID,Mountain town,Bikes,26,16970.98
+2025-03-01,Sun Valley,ID,Mountain town,Camping,413,36392.52
+2025-03-01,Sun Valley,ID,Mountain town,Climbing,287,17217.47
+2025-03-01,Sun Valley,ID,Mountain town,Ski & Snow,495,69829.03
+2025-03-01,Sun Valley,ID,Mountain town,Apparel,970,54903.7
+2025-03-01,Sun Valley,ID,Mountain town,Footwear,287,31124.14
+2025-03-01,Sun Valley,ID,Mountain town,Bikes,43,28142.08
+2025-04-01,Sun Valley,ID,Mountain town,Camping,496,44661.15
+2025-04-01,Sun Valley,ID,Mountain town,Climbing,380,22471.29
+2025-04-01,Sun Valley,ID,Mountain town,Ski & Snow,209,29150.34
+2025-04-01,Sun Valley,ID,Mountain town,Apparel,1080,59477.27
+2025-04-01,Sun Valley,ID,Mountain town,Footwear,302,33836.79
+2025-04-01,Sun Valley,ID,Mountain town,Bikes,72,45763.12
+2025-05-01,Sun Valley,ID,Mountain town,Camping,572,47528.68
+2025-05-01,Sun Valley,ID,Mountain town,Climbing,438,26384.97
+2025-05-01,Sun Valley,ID,Mountain town,Ski & Snow,67,9628.7
+2025-05-01,Sun Valley,ID,Mountain town,Apparel,1045,55455.42
+2025-05-01,Sun Valley,ID,Mountain town,Footwear,339,37199.18
+2025-05-01,Sun Valley,ID,Mountain town,Bikes,88,57578.31
+2025-06-01,Sun Valley,ID,Mountain town,Camping,676,57643.75
+2025-06-01,Sun Valley,ID,Mountain town,Climbing,450,27411.77
+2025-06-01,Sun Valley,ID,Mountain town,Ski & Snow,45,6509.32
+2025-06-01,Sun Valley,ID,Mountain town,Apparel,1159,63817.89
+2025-06-01,Sun Valley,ID,Mountain town,Footwear,363,40338.07
+2025-06-01,Sun Valley,ID,Mountain town,Bikes,89,56935.6
+2025-07-01,Sun Valley,ID,Mountain town,Camping,792,66485.43
+2025-07-01,Sun Valley,ID,Mountain town,Climbing,405,25187.46
+2025-07-01,Sun Valley,ID,Mountain town,Ski & Snow,47,6441.52
+2025-07-01,Sun Valley,ID,Mountain town,Apparel,1058,57625.39
+2025-07-01,Sun Valley,ID,Mountain town,Footwear,349,38956.17
+2025-07-01,Sun Valley,ID,Mountain town,Bikes,88,56479.49
+2025-08-01,Sun Valley,ID,Mountain town,Camping,773,64888.62
+2025-08-01,Sun Valley,ID,Mountain town,Climbing,400,23614.21
+2025-08-01,Sun Valley,ID,Mountain town,Ski & Snow,66,9205.85
+2025-08-01,Sun Valley,ID,Mountain town,Apparel,1171,66739.75
+2025-08-01,Sun Valley,ID,Mountain town,Footwear,325,35796.61
+2025-08-01,Sun Valley,ID,Mountain town,Bikes,83,53707.55
+2025-09-01,Sun Valley,ID,Mountain town,Camping,534,45246.68
+2025-09-01,Sun Valley,ID,Mountain town,Climbing,409,23951.24
+2025-09-01,Sun Valley,ID,Mountain town,Ski & Snow,133,18211.27
+2025-09-01,Sun Valley,ID,Mountain town,Apparel,1163,63359.21
+2025-09-01,Sun Valley,ID,Mountain town,Footwear,287,33113.47
+2025-09-01,Sun Valley,ID,Mountain town,Bikes,61,39001.77
+2025-10-01,Sun Valley,ID,Mountain town,Camping,351,29667.68
+2025-10-01,Sun Valley,ID,Mountain town,Climbing,370,21854.16
+2025-10-01,Sun Valley,ID,Mountain town,Ski & Snow,442,61900.71
+2025-10-01,Sun Valley,ID,Mountain town,Apparel,1142,61457.74
+2025-10-01,Sun Valley,ID,Mountain town,Footwear,273,30270.64
+2025-10-01,Sun Valley,ID,Mountain town,Bikes,37,23043.18
+2025-11-01,Sun Valley,ID,Mountain town,Camping,296,25009.0
+2025-11-01,Sun Valley,ID,Mountain town,Climbing,294,17616.36
+2025-11-01,Sun Valley,ID,Mountain town,Ski & Snow,953,129823.2
+2025-11-01,Sun Valley,ID,Mountain town,Apparel,1396,76802.08
+2025-11-01,Sun Valley,ID,Mountain town,Footwear,299,32526.64
+2025-11-01,Sun Valley,ID,Mountain town,Bikes,25,16086.65
+2025-12-01,Sun Valley,ID,Mountain town,Camping,447,37428.71
+2025-12-01,Sun Valley,ID,Mountain town,Climbing,301,18866.44
+2025-12-01,Sun Valley,ID,Mountain town,Ski & Snow,1289,178816.25
+2025-12-01,Sun Valley,ID,Mountain town,Apparel,1726,95122.08
+2025-12-01,Sun Valley,ID,Mountain town,Footwear,349,38863.49
+2025-12-01,Sun Valley,ID,Mountain town,Bikes,32,20972.77
+2023-01-01,TEST STORE,WA,Urban,Camping,1,1.0
+2023-01-01,TEST STORE,WA,Urban,Climbing,1,1.0
+2023-01-01,TEST STORE,WA,Urban,Ski & Snow,1,1.0
+2023-01-01,TEST STORE,WA,Urban,Apparel,1,1.0
+2023-01-01,TEST STORE,WA,Urban,Footwear,1,1.0
+2023-01-01,TEST STORE,WA,Urban,Bikes,1,1.0
+2023-02-01,TEST STORE,WA,Urban,Camping,1,1.0
+2023-02-01,TEST STORE,WA,Urban,Climbing,1,1.0
+2023-02-01,TEST STORE,WA,Urban,Ski & Snow,1,1.0
+2023-02-01,TEST STORE,WA,Urban,Apparel,1,1.0
+2023-02-01,TEST STORE,WA,Urban,Footwear,1,1.0
+2023-02-01,TEST STORE,WA,Urban,Bikes,1,1.0

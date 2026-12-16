@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cleaning Your Data | Data Viz &amp; Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a href="portfolio.html"><span class="lbl">All quarter</span>Your Data Viz Portfolio</a>
+      <a href="recipe.html"><span class="lbl">Every week</span>The Data Story Recipe</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="project.html"><span class="lbl">Weeks 2 to 10</span>The Client Project (team)</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: standups and spotlights</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
+      <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
+      <a href="chapter3-building-dashboards-that-tell-a-story.html"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story</a>
+      <a href="chapter4-designing-interactive-dashboards.html"><span class="lbl">Chapter 4 &middot; Week 4</span>Designing Interactive Dashboards</a>
+      <a href="chapter5-seeing-change-over-time.html"><span class="lbl">Chapter 5 &middot; Week 5</span>Seeing Change Over Time</a>
+      <a href="chapter6-showing-how-parts-make-up-the-whole.html"><span class="lbl">Chapter 6 &middot; Week 7</span>Showing How Parts Make Up the Whole</a>
+      <a href="chapter7-cut-the-noise-then-direct-attention.html"><span class="lbl">Chapter 7 &middot; Week 8</span>Cut the Noise, Then Direct Attention</a>
+      <a href="chapter8-ai-and-the-data-storyteller.html"><span class="lbl">Chapter 8 &middot; Week 9</span>AI and the Data Storyteller</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
+      <a class="soon" href="#"><span class="lbl">Week 2 on</span>AI Client: meet your boss (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      <a href="data.html"><span class="lbl">Read first</span>Data dictionary: what every column and category means</a>
+      <a class="current" href="cleaning.html"><span class="lbl">Every dataset</span>Cleaning your data: extract, transform, load</a>
+      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/fernway-running.csv"><span class="lbl">Ch. 1 mini-case</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
+      <a href="data/harbor-lane-2023-2024.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, old system, 2023 to 2024 (.csv)</a>
+      <a href="data/harbor-lane-2025.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, new system, 2025 (.csv)</a>
+      <a href="data/cedar-ridge-sales.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)</a>
+      <a href="data/cedar-ridge-returns.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters returns, 2023 to 2025 (.csv)</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="chapwrap" id="main">
+<header class="chaphead">
+<p class="eyebrow">Use it every time you get new data</p>
+<h1>Cleaning Your Data: Extract, Transform, Load</h1>
+<p class="anchor">Real data is messy. Before you chart anything, get it in, check it, fix it, and write down what you did.</p>
+<div class="concepts"><span class="clabel">Key concepts</span><span>ETL</span><span>Profiling</span><span>Data types</span><span>Impossible values</span><span>Duplicates</span><span>Unions and joins</span><span>Cleaning log</span></div>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#why"><span class="tnum">1.</span> Why cleaning comes first</a>
+<a href="#etl"><span class="tnum">2.</span> ETL in plain words</a>
+<a href="#extract"><span class="tnum">3.</span> Extract: get it in, and know where it came from</a>
+<a href="#profile"><span class="tnum">4.</span> Profile: look before you fix</a>
+<a href="#transform"><span class="tnum">5.</span> Transform: the ten common fixes</a>
+<a href="#combine"><span class="tnum">6.</span> Combining files: union or join?</a>
+<a href="#load"><span class="tnum">7.</span> Load: check it, then write it down</a>
+<a href="#log"><span class="tnum">8.</span> Your cleaning log</a>
+<a href="#ai"><span class="tnum">9.</span> Using AI well: a second pair of eyes on messy data</a>
+</div>
+
+<p class="lede">Analysts often say most of the job is getting data ready. Charts built on messy data
+tell confident stories that aren't true: an average dragged up by a typo, a total that counts the same
+cars twice, a "trend" that's really a change in how something was recorded. Cleaning is where you earn
+the right to tell a story.</p>
+
+<div class="callout callout-ai"><strong>The Data Story Recipe &middot; Cleaning is C</strong><p>Context and guardrails start here. If you can't say what you fixed and why, you can't stand behind your numbers. See the full <a href="recipe.html">recipe, A to E</a>.</p></div>
+
+<h2 id="why"><span class="num">1</span>Why cleaning comes first</h2>
+<p>Suppose the ER data has one visit with a wait time typed as 999 minutes instead of 99. Among
+thousands of visits it barely moves the overall average, but in one small group, like Tuesday nights in
+March, it could double the average and create a "crisis" that never happened. A client who acts on that
+moves staff for no reason. Nothing about the chart looked wrong. The data was.</p>
+<p>So every assignment in this course starts with a quick check, and the case competitions start with
+real cleaning work. It's not busywork. It's the part of analysis that keeps you from being wrong.</p>
+
+<h2 id="etl"><span class="num">2</span>ETL in plain words</h2>
+<p>Data teams call the process of getting data ready <strong>ETL</strong>: extract, transform, load.</p>
+<div class="pipeline" role="img" aria-label="Extract, then transform, then load.">
+<div><b>Extract</b>Get the data out of where it lives: a file, a database, a website</div>
+<div><b>Transform</b>Check it and fix it: types, labels, blanks, errors, duplicates, combining files</div>
+<div><b>Load</b>Put the clean version where you'll analyze it, and check nothing broke</div>
+</div>
+<p>In this course, most of ETL happens in two places in Tableau: the <strong>Data Source page</strong>
+(the screen you see right after you connect to a file) and <strong>calculated fields</strong>. For bigger
+jobs, Tableau has a separate free tool for students, Tableau Prep Builder, which shows each cleaning step
+as a flow. You don't need it for this course, but it's worth a look for your project.</p>
+
+<h2 id="extract"><span class="num">3</span>Extract: get it in, and know where it came from</h2>
+<ul>
+<li><strong>Connect.</strong> On Tableau's start page, under <em>To a File</em>, pick <em>Text file</em> for
+a .csv or <em>Microsoft Excel</em> for a spreadsheet.</li>
+<li><strong>Write down the source.</strong> Who made the data, when, how, and where you got it. Save the
+link. You'll need it for your chart's source line and your data notes.</li>
+<li><strong>Read the documentation,</strong> if there is any. For course data, that's the
+<a href="data.html">Data Dictionary</a>. For your project, you may have to write your own.</li>
+<li><strong>Messy spreadsheet?</strong> If the file has titles, notes, or merged cells above the data,
+check <em>Use Data Interpreter</em> on the left side of the Data Source page. It finds the real table.</li>
+</ul>
+
+<h2 id="profile"><span class="num">4</span>Profile: look before you fix</h2>
+<p><strong>Profiling</strong> means getting to know your data before you change it. Ten minutes here
+saves hours later.</p>
+<table class="sumtable">
+<tr><th>Ask</th><th>How, in Tableau</th></tr>
+<tr><td>What is one row?</td><td>Look at the first rows on the Data Source page. Finish the sentence "Each row is one ____."</td></tr>
+<tr><td>How many rows?</td><td>The row count shows above the preview on the Data Source page. Does it make sense?</td></tr>
+<tr><td>Is each column the right type?</td><td>Each column has an icon: # for numbers, Abc for text, a calendar for dates, a globe for places. Wrong icon, wrong type.</td></tr>
+<tr><td>What's the range of each number?</td><td>On a sheet, drag the field to Rows with no aggregation (right-click, <em>Dimension</em>) or make a quick histogram. Look at the smallest and largest values.</td></tr>
+<tr><td>What are the categories, exactly?</td><td>Drag a text field to Rows. Every distinct value shows up, including misspellings and extra spaces.</td></tr>
+<tr><td>Any blanks?</td><td>Blank values show as <em>Null</em>. Tableau also flags them with a small indicator in the corner of a view.</td></tr>
+</table>
+
+<h2 id="transform"><span class="num">5</span>Transform: the ten common fixes</h2>
+<table class="sumtable">
+<tr><th>Problem</th><th>Example</th><th>Fix in Tableau</th></tr>
+<tr><td><strong>1. Wrong data type</strong></td><td>Sales stored as text ("$1,204"), so it won't add up</td><td>Click the column's type icon on the Data Source page and change it. If symbols block the change, make a calculated field that removes them.</td></tr>
+<tr><td><strong>2. Same thing, different labels</strong></td><td>"Pier Street," "Pier St.," and "pier street"</td><td>Right-click a value in a view, choose <em>Edit Alias</em>, or select the variants and <em>Group</em> them.</td></tr>
+<tr><td><strong>3. Impossible values</strong></td><td>An age of 200, a 0-to-10 score of 100</td><td>Decide: fix (if the true value is obvious), exclude with a filter, or set to blank. Never guess silently.</td></tr>
+<tr><td><strong>4. Blanks (nulls)</strong></td><td>No satisfaction score for most visits</td><td>Don't treat blank as zero. Usually leave them out of averages, and report how many there were.</td></tr>
+<tr><td><strong>5. Duplicates</strong></td><td>The same week appears twice for one store</td><td>Find them with a count by key fields (store and week). Remove the extra rows with a filter, and note it.</td></tr>
+<tr><td><strong>6. Totals mixed with details</strong></td><td>"World" listed next to countries</td><td>Filter out the total rows before you add things up.</td></tr>
+<tr><td><strong>7. Test or junk rows</strong></td><td>A store called "TEST STORE"</td><td>Filter them out.</td></tr>
+<tr><td><strong>8. One column holding two things</strong></td><td>"Bellingham, WA"</td><td>Column menu on the Data Source page, <em>Split</em>.</td></tr>
+<tr><td><strong>9. Wide instead of tall</strong></td><td>One column per year (2023, 2024, 2025)</td><td>Select the year columns on the Data Source page, then <em>Pivot</em>. Rename the new columns.</td></tr>
+<tr><td><strong>10. Unclear names</strong></td><td>RTN_UNITS_Q</td><td>Right-click the field, <em>Rename</em>, to plain words: "Units returned."</td></tr>
+</table>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Fix, exclude, or flag</span>
+<p>For every problem you find, make one of three choices: <strong>fix</strong> it (when you know the true
+value), <strong>exclude</strong> it (when you can't trust it), or <strong>flag</strong> it (keep it, but
+tell your audience). The wrong choice is the silent one. Always write down what you did.</p></div>
+<div class="callout callout-warn"><strong>Don't "clean away" the story</strong>
+<p>An odd value isn't automatically an error. A store with three times the normal returns might be the
+most important finding in the data (Chapter 7). Before you exclude something, ask whether it's
+impossible or just surprising. Remove the impossible. Investigate the surprising.</p></div>
+
+<h2 id="combine"><span class="num">6</span>Combining files: union or join?</h2>
+<p>Data often comes in pieces. There are two ways to put pieces together:</p>
+<table class="sumtable">
+<tr><th></th><th>Union</th><th>Join (or relationship)</th></tr>
+<tr><td><strong>What it does</strong></td><td>Stacks files on top of each other: more rows</td><td>Lines files up side by side: more columns</td></tr>
+<tr><td><strong>Use when</strong></td><td>Same columns, different rows: 2023-24 sales in one file, 2025 in another</td><td>Different facts about the same things: sales in one file, returns in another, matched by store and month</td></tr>
+<tr><td><strong>In Tableau</strong></td><td>On the Data Source page, drag the second file directly under the first, onto <em>Drag table to union</em></td><td>Drag the second file next to the first and set which fields match (for example, store and month)</td></tr>
+<tr><td><strong>Watch for</strong></td><td>Columns named differently in each file (select both, then <em>Merge Mismatched Fields</em>); overlapping dates (counted twice)</td><td>Fields that should match but don't ("Ski &amp; Snow" vs. "Ski/Snow", a stray space after a name, a month written two ways). Fix them with a join calculation, like TRIM([Store]). Check row counts after.</td></tr>
+</table>
+<p>After any union or join, check the row count and one total you know. If the total changed and you
+didn't expect it to, something didn't line up.</p>
+
+<h2 id="load"><span class="num">7</span>Load: check it, then write it down</h2>
+<p>Once your data is clean and in Tableau, check it before you trust it:</p>
+<ol>
+<li><strong>Row count:</strong> does it match what you expect after your fixes?</li>
+<li><strong>One known total:</strong> does a total you can check (total visits, total sales for one year) come out right?</li>
+<li><strong>Quick look:</strong> one bar chart of each category and one line of each date field. Anything strange?</li>
+</ol>
+
+<h2 id="log"><span class="num">8</span>Your cleaning log</h2>
+<p>Keep a short log of every change you make. It goes in your write-up under C (context and
+guardrails), and in your project's data notes. A teammate should be able to repeat your cleaning from
+the log alone.</p>
+<div class="callout"><strong>Cleaning log template</strong>
+<table class="sumtable">
+<tr><th>Problem found</th><th>How many rows</th><th>What I did (fix, exclude, flag)</th><th>Why</th></tr>
+<tr><td>Wait times of 999 minutes</td><td>[count]</td><td>Excluded with a filter</td><td>No ER wait is 16 hours; likely a placeholder for "unknown"</td></tr>
+<tr><td>"Pier St." and "Pier Street"</td><td>[count]</td><td>Fixed: grouped as Pier Street</td><td>Same store, two spellings</td></tr>
+<tr><td>Satisfaction score blank</td><td>[count]</td><td>Flagged: left out of averages, reported share missing</td><td>Most patients skip the survey</td></tr>
+</table></div>
+
+<h2 id="ai"><span class="num">9</span>Using AI well: a second pair of eyes on messy data</h2>
+<p>AI is good at spotting patterns of mess if you show it a sample. It's also good at writing Tableau
+calculated fields for fixes. Don't paste a whole dataset, and never paste personal records. Paste the
+column names and 20 or so rows:</p>
+<div class="prompt">Here are the column names and a sample of rows from a dataset about [topic]: [paste]. One row is supposed to be one [thing]. What cleaning problems should I check for in the full data: wrong types, inconsistent labels, impossible values, duplicates, totals mixed in? For each, tell me how I'd check for it in Tableau. Don't fix anything yet.</div>
+<ul>
+<li><strong>A sample can't show everything.</strong> AI can only spot what's in the rows you pasted.
+Profile the full data yourself (section 4).</li>
+<li><strong>The fix-exclude-flag call is yours.</strong> AI doesn't know whether a strange value is an
+error or the story.</li>
+</ul>
+
+<details class="srcbox">
+<summary><h3 id="sources">Sources and further reading</h3></summary>
+<ul>
+<li>Joshua N. Milligan, <em>Learning Tableau 2025</em> (Packt, 2025), chapter 14 on structuring messy data (Data Interpreter, split, pivot, unions) and chapter 15 on Tableau Prep.</li>
+<li>Hadley Wickham, "Tidy Data," <em>Journal of Statistical Software</em> 59, no. 10 (2014), on why tall, one-row-per-thing data is easiest to analyze.</li>
+</ul>
+</details>
+
+</main>
+<a href="#toc" class="tocbtn" id="tocbtn" hidden>Contents &uarr;</a>
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>
+</body></html>

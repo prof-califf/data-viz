@@ -47,11 +47,14 @@
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="ddd">
       <a href="data.html"><span class="lbl">Read first</span>Data dictionary: what every column and category means</a>
+      <a href="cleaning.html"><span class="lbl">Every dataset</span>Cleaning your data: extract, transform, load</a>
       <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
       <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
       <a href="data/fernway-running.csv"><span class="lbl">Ch. 1 mini-case</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
-      <a href="data/harbor-lane-coffee.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee weekly sales, 2023 to 2025 (.csv)</a>
-      <a href="data/cedar-ridge-outfitters.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters monthly sales and returns, 2023 to 2025 (.csv)</a>
+      <a href="data/harbor-lane-2023-2024.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, old system, 2023 to 2024 (.csv)</a>
+      <a href="data/harbor-lane-2025.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, new system, 2025 (.csv)</a>
+      <a href="data/cedar-ridge-sales.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)</a>
+      <a href="data/cedar-ridge-returns.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters returns, 2023 to 2025 (.csv)</a>
       </div>
     </div>
   </div>
@@ -364,12 +367,28 @@ suburbs. In March 2024 it launched a mobile ordering app. The owner, Theo Marsh,
 almost every month, and he's ready to spend real money on a big app marketing push.</p>
 <p><strong>Theo's question:</strong> "Is the app growing the business, or just moving our sales around?
 Should I spend more on it?"</p>
-<p><strong>Data:</strong> <a href="data/harbor-lane-coffee.csv">harbor-lane-coffee.csv</a>. Weekly orders
-and sales by store and channel (in-store or app), 2023 to 2025. One row per store, per channel, per week.
+<p><strong>Data:</strong> two raw exports, because Harbor Lane switched point-of-sale systems in 2025:
+<a href="data/harbor-lane-2023-2024.csv">harbor-lane-2023-2024.csv</a> (old system) and
+<a href="data/harbor-lane-2025.csv">harbor-lane-2025.csv</a> (new system). Weekly orders and sales by
+store and channel (in-store or app). One row per store, per channel, per week. The two systems don't
+agree on much, so your first job is ETL.
 Harbor Lane and its data are made up for this course. What each column and category means (including the three store types) is in the <a href="data.html#harbor">Data Dictionary</a>.</p>
 <p><strong>Your deliverable:</strong> an interactive dashboard Theo could keep using after your pitch,
 with a default view that answers his question on its own, plus a five-minute presentation.</p>
 
+<h3 id="case-etl">Step 0: extract, transform, load</h3>
+<p>Before any chart, get one clean table. Use the <a href="cleaning.html">cleaning guide</a>, and keep a
+cleaning log as you go.</p>
+<ul>
+<li><strong>Union</strong> the two files into one. The new system named its columns differently; merge the
+mismatched fields.</li>
+<li><strong>Profile</strong> the result. Check each column's type, the list of stores, and the list of
+channels. Does every store appear under one name? Does "App" mean the same thing in both files?</li>
+<li><strong>Fix, exclude, or flag</strong> what you find: text that should be numbers, duplicates,
+impossible values, blanks, rows that aren't real stores.</li>
+<li><strong>Check it:</strong> after cleaning you should have six stores, two channels, and one row per
+store, channel, and week. Prove it with a count.</li>
+</ul>
 <h3 id="case-think">Things to think about</h3>
 <ul>
 <li><strong>Seasons.</strong> Coffee sales move with the weather and the school calendar. Compare like
@@ -385,7 +404,7 @@ filter by?</li>
 <h3 id="case-run">How the two days run</h3>
 <table class="sumtable">
 <tr><th>When</th><th>Time</th><th>What happens</th></tr>
-<tr><td>Monday</td><td>About 35 min, after the lecture</td><td>Meet your team. Read the case. Open the data and explore. Agree on who does what. Split the exploring if you like: one person per store type.</td></tr>
+<tr><td>Monday</td><td>About 35 min, after the lecture</td><td>Meet your team. Read the case. Do Step 0 together, or give it to two teammates while the others plan the story and the dashboard. Agree on who does what.</td></tr>
 <tr><td>Between classes</td><td>As your team decides</td><td>Find your aha. Storyboard it (Chapter 3). Start building.</td></tr>
 <tr><td>Wednesday</td><td>70 min</td><td>Finish the dashboard, test it on someone from another team, rehearse once.</td></tr>
 <tr><td>Wednesday</td><td>40 min</td><td>Five minutes per team, then quick judging and a class vote.</td></tr>
@@ -394,6 +413,7 @@ filter by?</li>
 <h3 id="case-judging">How you're judged</h3>
 <table class="sumtable">
 <tr><th>Criterion</th><th>What strong looks like</th></tr>
+<tr><td><strong>Data prep</strong></td><td>One clean table from two messy files, with a cleaning log that says what was fixed, excluded, or flagged</td></tr>
 <tr><td><strong>The insight</strong></td><td>Tells real growth apart from sales moving between channels, and shows where each is happening</td></tr>
 <tr><td><strong>Viz for the job</strong></td><td>Before and after, and the seasons, compared fairly. The default view answers Theo's question without a click.</td></tr>
 <tr><td><strong>Interaction</strong></td><td>One or two controls that a store manager would actually use, labeled in plain words, with tooltips that talk</td></tr>
@@ -407,7 +427,7 @@ filter by?</li>
 <ol>
 <li><strong>A. Audience:</strong> Theo's decision, and what he cares about most.</li>
 <li><strong>B. Big Idea:</strong> one sentence. Your dashboard title should match it.</li>
-<li><strong>C. Context and guardrails:</strong> what you compared to separate real growth from moved sales, and the main limit.</li>
+<li><strong>C. Context and guardrails:</strong> what you compared to separate real growth from moved sales, the main limit, and your <a href="cleaning.html#log">cleaning log</a>.</li>
 <li><strong>D. Design:</strong> your Tableau Public link, why you chose those charts and controls, and one line each for plot, twist, and ending.</li>
 <li><strong>E. The ask:</strong> your recommendation to Theo, in three sentences or fewer.</li>
 <li><strong>Reflection:</strong> your team's AI decision log, and from each teammate a resume bullet and two sentences on what they contributed.</li>

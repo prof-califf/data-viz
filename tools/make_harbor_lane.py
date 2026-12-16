@@ -73,5 +73,5 @@ for name, kind, base in STORES:
 
 df = pd.DataFrame(rows, columns=["week_start", "store", "store_type", "channel", "orders", "sales"])
 os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
-df.to_csv(os.path.join(ROOT, "data", "harbor-lane-coffee.csv"), index=False)
+df.to_csv(os.path.join(ROOT, "tools", "answer-keys", "harbor-lane-coffee-clean.csv"), index=False)
 print(len(df), "rows")

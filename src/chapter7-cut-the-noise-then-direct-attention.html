@@ -282,12 +282,24 @@ buying budget and decide where to send her two regional managers.</p>
 <p><strong>Maren's request:</strong> "Every month I get a forty-page report, and I can't tell what
 matters. Total sales look fine. Show me the two or three things that actually need my attention, and
 what I should do about each."</p>
-<p><strong>Data:</strong> <a href="data/cedar-ridge-outfitters.csv">cedar-ridge-outfitters.csv</a>. Monthly
-units sold, sales, and units returned by store and product category, 2023 to 2025. One row per store, per
-category, per month. Cedar Ridge and its data are made up for this course. What each column, store type, and category means is in the <a href="data.html#cedar">Data Dictionary</a>.</p>
+<p><strong>Data:</strong> two raw files from two different teams.
+<a href="data/cedar-ridge-sales.csv">cedar-ridge-sales.csv</a> has monthly units sold and sales, and
+<a href="data/cedar-ridge-returns.csv">cedar-ridge-returns.csv</a> has monthly units returned, both by
+store and product category, 2023 to 2025. You'll need both, joined, to find a return rate. Cedar Ridge and its data are made up for this course. What each column, store type, and category means is in the <a href="data.html#cedar">Data Dictionary</a>.</p>
 <p><strong>Your deliverable:</strong> one decluttered dashboard (no more than four views) that directs
 Maren's attention to what matters, plus a five-minute pitch.</p>
 
+<h3 id="case-etl">Step 0: extract, transform, load</h3>
+<p>Use the <a href="cleaning.html">cleaning guide</a>, and keep a cleaning log.</p>
+<ul>
+<li><strong>Profile both files first.</strong> Do the store names, categories, and months match exactly
+between them? Any rows that aren't real stores? Any impossible values? Any duplicates?</li>
+<li><strong>Join</strong> sales and returns on month, store, and category. You'll probably need a join
+calculation to make the fields match.</li>
+<li><strong>Check it:</strong> ten stores, six categories, 36 months, one row each. If your row count or
+your total units returned changed after the join, find out why.</li>
+<li><strong>Then make a return rate:</strong> units returned divided by units sold.</li>
+</ul>
 <h3 id="case-think">Things to think about</h3>
 <ul>
 <li><strong>Most of this data is noise, on purpose.</strong> Your job is to find the few real signals and
@@ -303,7 +315,7 @@ return count (Chapter 6).</li>
 <h3 id="case-run">How the two days run</h3>
 <table class="sumtable">
 <tr><th>When</th><th>Time</th><th>What happens</th></tr>
-<tr><td>Monday</td><td>About 35 min, after the lecture</td><td>Meet your team. Read the case. Split the exploring: by store type, by category, by returns. Share what you find in the last 10 minutes.</td></tr>
+<tr><td>Monday</td><td>About 35 min, after the lecture</td><td>Meet your team. Read the case. Two teammates take Step 0 (the join and cleaning); the rest explore the sales file by store type and category. Share what you find in the last 10 minutes.</td></tr>
 <tr><td>Between classes</td><td>As your team decides</td><td>Pick your two or three signals. Write your team's story card. Build and declutter.</td></tr>
 <tr><td>Wednesday</td><td>70 min</td><td>Finish, test your dashboard on someone from another team (where do their eyes go first?), and rehearse once.</td></tr>
 <tr><td>Wednesday</td><td>40 min</td><td>Five minutes per team, then judging and a class vote.</td></tr>
@@ -312,6 +324,7 @@ return count (Chapter 6).</li>
 <h3 id="case-judging">How you're judged</h3>
 <table class="sumtable">
 <tr><th>Criterion</th><th>What strong looks like</th></tr>
+<tr><td><strong>Data prep</strong></td><td>A correct join of two messy files, checked with row counts and totals, with a cleaning log</td></tr>
 <tr><td><strong>The insight</strong></td><td>Finds the real signals, compares fairly (seasons, rates), and explains what each outlier is</td></tr>
 <tr><td><strong>Cut the noise</strong></td><td>Four views or fewer, no clutter, takeaway titles, and nothing that doesn't help Maren decide</td></tr>
 <tr><td><strong>Direct attention</strong></td><td>Color and position point at what matters, and eyes land on the most important thing first</td></tr>
@@ -325,7 +338,7 @@ return count (Chapter 6).</li>
 <ol>
 <li><strong>A. Audience:</strong> Maren's decisions, and what she cares about most.</li>
 <li><strong>B. Big Idea:</strong> one sentence. Your dashboard title should match it.</li>
-<li><strong>C. Context and guardrails:</strong> how you compared fairly (seasons, rates), what each outlier turned out to be, and the main limit.</li>
+<li><strong>C. Context and guardrails:</strong> how you compared fairly (seasons, rates), what each outlier turned out to be, the main limit, and your <a href="cleaning.html#log">cleaning log</a>.</li>
 <li><strong>D. Design:</strong> your Tableau Public link, what you cut and what you highlighted, and one line each for plot, twist, and ending.</li>
 <li><strong>E. The ask:</strong> your two or three recommendations, in priority order.</li>
 <li><strong>Reflection:</strong> your team's AI decision log, and from each teammate a resume bullet and two sentences on what they contributed.</li>

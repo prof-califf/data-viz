@@ -1,0 +1,2166 @@
+month,store,category,units_returned
+2025-12,Spokane,Footwear,35
+2023-08,Bellingham,Bikes,2
+2023-06,Portland,Climbing,30
+2025-02,Bend,Apparel,76
+2023-11,Seattle,Camping,24
+2025-05,Spokane,Footwear,27
+2025-01,Eugene,Bikes,1
+2025-02,Bend,Ski/Snow,62
+2024-04,Boise,Bikes,5
+2023-10,SunValley,Footwear,23
+2025-03,SunValley,Climbing,11
+2024-02,Portland,Apparel,95
+2024-07,Hood River ,Bikes,4
+2023-09,Boise,Bikes,6
+2024-01,Eugene,Climbing,13
+2025-01,Tacoma,Apparel,73
+2025-02,SunValley,Ski/Snow,40
+2023-05,Boise,Bikes,1
+2024-03,Hood River,Apparel,66
+2025-10,Tacoma,Bikes,1
+2024-12,Boise,Climbing,25
+2025-05,Hood River,Camping,36
+2024-07,Tacoma,Climbing,24
+2023-10,Tacoma,Camping,33
+2025-04,Hood River,Apparel,47
+2023-04,Tacoma,Apparel,129
+2024-03,Bellingham,Climbing,16
+2024-04,Eugene,Apparel,112
+2025-06,Hood River,Ski/Snow,2
+2023-02,Seattle,Climbing,36
+2025-04,Boise ,Apparel,79
+2023-06,Hood River,Climbing,25
+2025-01,Tacoma ,Climbing,18
+2023-04,Hood River,Ski/Snow,10
+2023-01,SunValley ,Climbing,14
+2024-08,Bellingham,Climbing,26
+2024-07,Seattle,Ski/Snow,3
+2023-05,Spokane,Camping,59
+2024-11,Eugene,Climbing,14
+2024-10,Boise,Camping,16
+2024-10,SunValley,Ski/Snow,31
+2024-04,Bellingham ,Climbing,22
+2024-10,Bend,Apparel,137
+2025-11,Seattle,Camping,34
+2025-03,Portland ,Bikes,5
+2023-06,Bellingham,Bikes,2
+2025-10,Bellingham,Bikes,1
+2025-09,Eugene ,Bikes,4
+2024-05,Spokane,Ski/Snow,3
+2025-07,Tacoma,Camping,77
+2023-08,Eugene,Bikes,4
+2025-06,Seattle,Bikes,9
+2024-03,Tacoma,Camping,28
+2025-07,SunValley,Climbing,20
+2024-11,Bend,Footwear,36
+2023-04,Boise,Bikes,8
+2025-11,Spokane,Footwear,25
+2023-01,Tacoma,Climbing,21
+2025-09,Eugene,Apparel,146
+2023-12,Tacoma,Ski/Snow,51
+2023-10,SunValley,Ski/Snow,22
+2025-12,Bend,Bikes,1
+2025-01,Eugene,Footwear,59
+2025-04,SunValley ,Footwear,17
+2025-03,Hood River,Footwear,14
+2023-07,SunValley,Apparel,88
+2023-01,Bend,Climbing,32
+2024-06,Spokane,Bikes,6
+2024-01,SunValley,Climbing,14
+2023-12,Hood River,Footwear,18
+2024-09,SunValley,Climbing,18
+2023-04,Spokane,Camping,35
+2024-07,Eugene,Camping,55
+2024-10,Hood River ,Bikes,1
+2024-09,Eugene,Bikes,5
+2023-02,Eugene,Climbing,14
+2024-03,SunValley,Camping,22
+2024-02,SunValley,Bikes,0
+2025-04,Portland,Ski/Snow,20
+2023-08,Boise,Climbing,23
+2025-06,Bellingham,Camping,54
+2023-12,Eugene,Footwear,43
+2024-07,Bend,Bikes,8
+2023-03,Tacoma,Climbing,19
+2024-12,Seattle,Ski/Snow,51
+2025-12,Seattle,Camping,45
+2025-09,Portland,Ski/Snow,12
+2024-10,Bend,Camping,24
+2024-05,Spokane,Footwear,36
+2023-09,Seattle,Apparel,197
+2024-09,Eugene,Camping,51
+2025-02,Eugene,Ski/Snow,24
+2025-04,SunValley,Bikes,2
+2023-08,Spokane,Climbing,21
+2023-12,SunValley,Camping,26
+2025-03,Spokane ,Ski/Snow,26
+2025-12,Tacoma,Camping,33
+2023-01,Seattle,Ski/Snow,60
+2023-05,Eugene,Ski/Snow,2
+2023-10,Hood River,Bikes,1
+2025-10,Hood River,Bikes,0
+2023-04,Bellingham,Footwear,24
+2024-06,Hood River,Footwear,28
+2024-04,Bend,Apparel,121
+2024-08,Boise,Bikes,7
+2024-02,Tacoma ,Bikes,3
+2024-07,Portland,Apparel,170
+2025-06,Eugene,Ski/Snow,2
+2024-10,Spokane,Bikes,4
+2023-12,Seattle,Bikes,5
+2024-10,Bellingham,Apparel,113
+2024-10,Eugene,Ski/Snow,20
+2025-02,Spokane,Bikes,0
+2023-10,Portland,Bikes,4
+2023-10,Seattle,Camping,37
+2025-12,Portland,Climbing,32
+2025-02,Boise,Footwear,23
+2025-02,Boise ,Apparel,76
+2024-11,Tacoma,Bikes,1
+2023-04,SunValley,Camping,22
+2023-01,Hood River,Footwear,8
+2025-05,Seattle,Footwear,58
+2025-04,SunValley,Apparel,119
+2025-10,Seattle,Ski/Snow,35
+2023-12,Spokane,Climbing,23
+2025-11,Bellingham,Footwear,19
+2024-11,SunValley ,Bikes,3
+2023-10,Eugene,Camping,34
+2023-08,Bend,Camping,57
+2025-07,Boise,Bikes,6
+2025-03,Bend ,Ski/Snow,50
+2023-06,Bellingham,Apparel,99
+2024-08,Spokane,Apparel,95
+2024-04,SunValley,Footwear,27
+2025-08,Eugene ,Bikes,6
+2023-02,Eugene,Footwear,23
+2023-04,Spokane ,Apparel,100
+2025-03,Tacoma,Camping,27
+2025-02,SunValley,Camping,12
+2024-11,Hood River,Ski/Snow,52
+2023-01,Spokane ,Climbing,20
+2024-07,Bellingham,Climbing,22
+2023-10,Eugene,Bikes,2
+2024-12,Tacoma,Footwear,31
+2023-11,Tacoma,Ski/Snow,49
+2025-05,Hood River,Ski/Snow,4
+2025-09,Portland,Camping,49
+2025-10,Tacoma ,Climbing,30
+2023-09,SunValley,Camping,29
+2023-01,Eugene ,Climbing,13
+2025-02,Tacoma,Climbing,18
+2023-10,Seattle,Footwear,38
+2023-02,Spokane,Footwear,22
+2023-01,Hood River ,Camping,13
+2024-12,Boise,Footwear,32
+2023-05,Tacoma,Climbing,27
+2023-05,Bend,Footwear,30
+2025-08,Bend,Ski/Snow,8
+2025-01,Bellingham,Ski/Snow,19
+2024-11,Hood River,Apparel,122
+2024-01,Bend,Camping,16
+2023-12,Eugene,Apparel,197
+2025-10,Boise,Camping,29
+2023-03,Tacoma,Footwear,27
+2023-09,Bend,Apparel,133
+2023-04,Boise,Climbing,22
+2024-09,Tacoma,Footwear,28
+2023-07,Spokane,Apparel,122
+2025-02,Bend,Climbing,22
+2024-05,Eugene,Ski/Snow,6
+2024-05,Boise,Bikes,5
+2024-04,Spokane ,Ski/Snow,12
+2023-09,Eugene,Bikes,3
+2024-04,Boise ,Climbing,21
+2023-08,Eugene ,Ski/Snow,4
+2025-09,Bend,Ski/Snow,15
+2024-08,Seattle,Apparel,150
+2025-01,Hood River,Camping,16
+2023-07,Boise,Camping,62
+2023-11,Portland,Footwear,35
+2025-09,Spokane,Bikes,5
+2025-10,Spokane,Ski/Snow,24
+2025-05,SunValley,Apparel,82
+2024-09,Portland,Ski/Snow,7
+2025-05,SunValley ,Bikes,5
+2025-12,Tacoma,Footwear,25
+2024-07,Tacoma,Footwear,32
+2023-02,Bend ,Climbing,27
+2024-03,SunValley ,Ski/Snow,20
+2025-10,Bend,Bikes,5
+2025-01,Eugene,Apparel,94
+2024-04,Tacoma,Ski/Snow,17
+2023-12,Seattle,Footwear,29
+2023-09,Spokane,Footwear,34
+2025-09,Seattle ,Footwear,39
+2024-07,SunValley,Climbing,20
+2023-02,Seattle,Apparel,134
+2025-09,SunValley ,Footwear,26
+2023-07,Bellingham,Apparel,92
+2023-08,Hood River ,Footwear,18
+2023-08,Tacoma,Climbing,33
+2024-11,Boise,Camping,33
+2025-05,Tacoma,Ski/Snow,2
+2025-11,Tacoma ,Apparel,150
+2024-10,Seattle,Climbing,40
+2024-08,Spokane,Camping,57
+2023-05,Seattle ,Footwear,38
+2023-08,Eugene,Climbing,29
+2023-06,SunValley,Ski/Snow,0
+2024-12,Boise ,Bikes,0
+2024-03,Spokane,Ski/Snow,27
+2023-01,Eugene,Ski/Snow,32
+2025-05,Eugene,Footwear,97
+2023-12,SunValley,Apparel,135
+2025-05,SunValley,Ski/Snow,3
+2023-11,Tacoma,Apparel,132
+2024-05,Seattle,Apparel,170
+2024-02,Bellingham ,Footwear,17
+2024-11,SunValley,Ski/Snow,48
+2023-07,Hood River,Camping,37
+2024-10,Eugene,Footwear,58
+2025-06,Hood River,Bikes,10
+2023-06,Seattle,Footwear,36
+2025-11,Seattle,Ski/Snow,59
+2023-07,Seattle,Climbing,41
+2023-05,Seattle,Camping,63
+2025-04,Bend,Climbing,26
+2024-09,Portland,Camping,65
+2024-03,Eugene,Camping,38
+2025-05,Bend ,Ski/Snow,5
+2024-06,Eugene,Footwear,24
+2024-10,SunValley ,Climbing,17
+2023-10,Bellingham,Ski/Snow,11
+2024-07,Seattle,Camping,99
+2025-03,Tacoma,Apparel,87
+2024-02,Spokane,Bikes,4
+2025-12,Hood River ,Bikes,2
+2025-04,Portland,Apparel,164
+2023-08,Tacoma,Footwear,27
+2023-03,Seattle,Camping,33
+2025-12,Spokane,Bikes,2
+2023-10,Spokane,Camping,27
+2024-04,Spokane,Climbing,24
+2024-06,Portland,Climbing,43
+2023-02,SunValley,Apparel,67
+2024-02,Hood River ,Camping,18
+2025-08,Seattle,Ski/Snow,5
+2024-08,Eugene,Ski/Snow,3
+2023-10,Bend,Footwear,24
+2023-04,Hood River,Apparel,67
+2024-03,Boise ,Bikes,1
+2023-04,Seattle,Ski/Snow,15
+2023-08,Spokane,Footwear,21
+2024-06,SunValley ,Apparel,88
+2025-08,Boise,Camping,68
+2025-04,Bend,Bikes,8
+2025-12,Hood River,Ski/Snow,71
+2024-12,Hood River,Climbing,26
+2025-04,Hood River,Ski/Snow,17
+2025-03,Bellingham ,Bikes,2
+2023-06,Bend,Climbing,25
+2025-08,Hood River,Footwear,21
+2023-12,Spokane,Ski/Snow,49
+2023-12,Eugene,Camping,34
+2025-08,Seattle,Footwear,50
+2025-11,Portland,Ski/Snow,54
+2024-05,Bend,Bikes,13
+2024-08,SunValley,Apparel,74
+2023-12,Portland,Camping,32
+2023-07,Bellingham,Camping,63
+2024-12,Seattle ,Footwear,50
+2025-03,Tacoma,Ski/Snow,16
+2025-10,SunValley,Bikes,0
+2024-02,Spokane,Apparel,54
+2023-09,Bend,Ski/Snow,9
+2024-08,Hood River,Ski/Snow,6
+2025-04,Bellingham,Climbing,25
+2025-01,Portland,Apparel,149
+2025-07,Seattle ,Bikes,7
+2025-06,Tacoma,Bikes,7
+2025-10,Eugene,Camping,40
+2025-03,Seattle,Footwear,31
+2025-10,SunValley ,Camping,17
+2025-12,Bend,Apparel,215
+2025-12,Spokane,Ski/Snow,73
+2023-08,Tacoma ,Bikes,4
+2025-07,Eugene,Apparel,140
+2025-05,Hood River,Footwear,13
+2025-01,Seattle,Apparel,99
+2025-05,Portland,Ski/Snow,9
+2025-09,Tacoma ,Footwear,27
+2025-06,Spokane,Ski/Snow,2
+2023-12,Spokane,Apparel,222
+2023-09,Spokane ,Apparel,125
+2025-12,Boise,Footwear,37
+2024-02,Boise,Ski/Snow,35
+2025-07,SunValley,Footwear,24
+2025-11,Spokane ,Bikes,2
+2023-08,Bellingham,Camping,49
+2023-03,Bellingham,Apparel,91
+2024-06,Bend,Climbing,32
+2025-09,SunValley,Camping,26
+2023-12,Eugene,Climbing,19
+2025-08,Seattle,Camping,80
+2024-08,Eugene ,Camping,49
+2023-04,Portland,Bikes,4
+2025-03,SunValley,Bikes,1
+2023-09,SunValley,Apparel,69
+2024-06,Spokane,Footwear,26
+2023-04,Hood River,Climbing,12
+2023-06,Bellingham,Climbing,17
+2025-11,Hood River,Footwear,9
+2025-08,Hood River,Ski/Snow,7
+2024-02,Bend,Camping,20
+2024-07,Bellingham,Footwear,20
+2023-07,Seattle,Camping,63
+2025-05,Bellingham,Apparel,79
+2023-08,Boise,Camping,59
+2025-01,Spokane,Bikes,1
+2023-04,Bellingham,Camping,29
+2025-11,Tacoma,Climbing,20
+2024-08,Boise,Camping,61
+2025-07,Eugene,Climbing,18
+2024-02,Portland ,Footwear,23
+2023-08,Boise ,Bikes,9
+2023-03,SunValley ,Climbing,16
+2025-02,Seattle,Climbing,17
+2023-09,Bend,Camping,42
+2024-11,Bend,Apparel,151
+2024-07,Bellingham,Camping,70
+2025-11,Bellingham,Ski/Snow,22
+2025-10,Boise,Apparel,120
+2025-01,Seattle,Ski/Snow,48
+2025-10,Boise,Climbing,22
+2024-09,Portland,Climbing,30
+2023-07,Hood River ,Climbing,17
+2023-01,Boise,Footwear,20
+2025-12,Tacoma ,Bikes,0
+2024-10,SunValley ,Apparel,91
+2023-10,Spokane,Ski/Snow,22
+2025-03,SunValley,Ski/Snow,32
+2024-03,Portland,Camping,49
+2023-03,Portland,Camping,37
+2024-06,Portland,Bikes,12
+2025-07,Bend,Footwear,36
+2023-04,Bellingham ,Apparel,69
+2023-07,Hood River,Bikes,4
+2023-07,Bend ,Footwear,23
+2023-10,Eugene,Footwear,23
+2025-06,Boise,Apparel,90
+2025-09,Bend,Apparel,118
+2024-12,Seattle,Apparel,265
+2025-09,Spokane,Climbing,32
+2025-04,Spokane,Camping,38
+2024-03,Spokane,Bikes,2
+2024-03,SunValley,Footwear,21
+2023-05,Bend,Camping,39
+2024-07,Portland ,Bikes,8
+2024-10,SunValley,Camping,19
+2024-09,Tacoma,Apparel,74
+2023-01,Tacoma,Footwear,24
+2023-03,Eugene,Apparel,59
+2025-03,Tacoma,Bikes,1
+2024-06,Eugene,Bikes,4
+2024-12,Bellingham,Ski/Snow,40
+2024-02,Hood River,Climbing,12
+2024-04,Seattle,Footwear,49
+2023-06,Eugene,Footwear,23
+2025-11,Bend,Ski/Snow,58
+2025-06,Bend,Apparel,120
+2025-05,Spokane,Camping,36
+2024-02,Tacoma,Footwear,21
+2024-09,Bend,Climbing,25
+2025-06,Bellingham,Bikes,1
+2025-09,Bend ,Bikes,9
+2023-08,SunValley,Ski/Snow,4
+2023-10,Portland,Apparel,111
+2025-08,Bellingham,Climbing,26
+2023-09,Portland,Apparel,155
+2024-12,Boise,Ski/Snow,46
+2025-09,SunValley ,Bikes,5
+2023-11,Boise,Camping,31
+2025-08,Bend,Climbing,42
+2023-09,Boise ,Ski/Snow,8
+2024-03,Boise,Climbing,15
+2023-11,Portland,Climbing,33
+2023-04,Bellingham,Ski/Snow,11
+2024-08,SunValley,Climbing,18
+2023-08,Bend ,Ski/Snow,6
+2024-02,SunValley,Climbing,17
+2025-11,Bellingham,Climbing,16
+2024-06,Boise,Camping,52
+2023-05,Boise ,Climbing,16
+2024-10,Tacoma,Bikes,3
+2024-07,Portland ,Footwear,27
+2023-05,Spokane ,Ski/Snow,7
+2024-08,Seattle,Ski/Snow,0
+2024-01,Hood River ,Bikes,2
+2024-12,Boise,Apparel,183
+2025-01,Bellingham,Apparel,89
+2023-02,Bend,Camping,21
+2023-01,Spokane,Apparel,84
+2023-01,Seattle,Footwear,18
+2024-02,Boise ,Apparel,94
+2025-09,Boise,Climbing,16
+2023-08,Seattle,Footwear,52
+2024-01,Bellingham,Ski/Snow,58
+2024-06,Spokane,Climbing,28
+2024-05,SunValley,Bikes,6
+2024-01,Eugene ,Camping,20
+2025-05,Bellingham,Ski/Snow,3
+2023-06,Hood River ,Ski/Snow,3
+2025-06,Boise,Footwear,26
+2024-04,Spokane ,Camping,41
+2024-01,Boise ,Climbing,10
+2024-01,Hood River,Apparel,76
+2024-10,Bellingham,Footwear,26
+2025-08,Bellingham,Bikes,3
+2023-07,Boise,Footwear,24
+2023-08,Boise,Ski/Snow,5
+2025-09,Seattle,Ski/Snow,11
+2023-05,Hood River,Climbing,19
+2023-06,SunValley,Bikes,5
+2024-10,Portland,Apparel,156
+2023-02,Bellingham,Apparel,68
+2025-04,Hood River,Climbing,17
+2023-01,Eugene,Apparel,79
+2023-11,Spokane ,Ski/Snow,32
+2023-01,Bend,Ski/Snow,57
+2024-07,Seattle,Bikes,5
+2023-03,Spokane,Camping,33
+2023-11,SunValley,Bikes,3
+2025-10,Portland,Camping,37
+2024-06,Boise,Ski/Snow,1
+2024-08,Tacoma,Camping,64
+2025-03,Seattle,Ski/Snow,20
+2025-07,Bend,Apparel,130
+2024-11,Tacoma,Ski/Snow,14
+2023-07,Eugene,Camping,64
+2025-09,Spokane,Camping,53
+2025-06,Bellingham,Footwear,26
+2024-01,Spokane,Climbing,16
+2024-07,Seattle,Climbing,38
+2024-03,Bend,Climbing,18
+2023-06,Eugene,Apparel,126
+2025-08,Portland,Camping,97
+2023-10,Spokane,Bikes,3
+2024-08,Eugene,Bikes,4
+2023-12,Hood River,Ski/Snow,46
+2025-01,Eugene,Ski/Snow,43
+2024-06,Bend,Camping,55
+2024-04,Tacoma,Bikes,3
+2024-04,Seattle,Bikes,4
+2024-10,Tacoma,Ski/Snow,21
+2023-11,SunValley,Ski/Snow,59
+2023-08,Seattle ,Climbing,36
+2023-04,Seattle,Climbing,33
+2023-08,Hood River,Camping,35
+2024-12,Tacoma,Apparel,224
+2025-01,Tacoma ,Camping,15
+2023-07,Boise,Bikes,10
+2024-03,Eugene,Climbing,16
+2023-02,Spokane,Apparel,80
+2023-12,Hood River ,Bikes,3
+2024-10,SunValley,Footwear,21
+2024-09,Bend,Apparel,116
+2025-05,Hood River,Climbing,17
+2025-06,Tacoma,Ski/Snow,1
+2024-04,Bellingham,Bikes,2
+2024-12,Bellingham,Footwear,41
+2023-01,Spokane,Footwear,28
+2024-12,Hood River,Footwear,22
+2023-02,Tacoma,Camping,25
+2024-11,Portland,Climbing,35
+2025-12,Eugene ,Footwear,52
+2024-06,Hood River,Camping,39
+2023-04,Portland,Camping,48
+2024-07,Seattle,Apparel,152
+2023-07,SunValley,Ski/Snow,3
+2023-12,Bend,Climbing,28
+2025-07,Tacoma ,Climbing,23
+2023-10,Boise,Bikes,3
+2024-12,Portland,Camping,46
+2025-04,Bellingham ,Ski/Snow,13
+2025-02,Portland,Climbing,36
+2025-07,Eugene,Camping,59
+2024-05,Tacoma ,Climbing,28
+2023-12,Tacoma,Bikes,3
+2024-07,Hood River,Climbing,25
+2024-07,Eugene,Climbing,13
+2024-07,SunValley,Ski/Snow,1
+2023-09,Spokane,Bikes,3
+2024-01,Boise,Apparel,86
+2023-10,Spokane,Apparel,124
+2023-02,SunValley,Camping,23
+2024-01,Bellingham ,Camping,13
+2024-09,Tacoma,Bikes,3
+2023-07,Bellingham,Ski/Snow,1
+2023-07,Spokane ,Footwear,18
+2025-12,SunValley,Bikes,1
+2025-07,Portland,Apparel,152
+2023-02,Bend,Footwear,25
+2024-04,Eugene,Ski/Snow,10
+2025-09,Boise,Ski/Snow,9
+2023-02,Bellingham,Camping,16
+2024-01,Bellingham,Apparel,58
+2024-04,Bellingham,Apparel,104
+2025-12,Spokane,Apparel,206
+2025-02,Bellingham,Bikes,2
+2024-12,Spokane,Apparel,205
+2023-03,Seattle,Bikes,5
+2024-07,Spokane ,Climbing,26
+2023-03,SunValley,Bikes,1
+2023-11,Tacoma,Bikes,1
+2023-01,Spokane,Bikes,1
+2024-11,Tacoma,Apparel,165
+2023-07,Eugene,Climbing,25
+2023-05,Boise ,Footwear,29
+2023-08,Seattle,Camping,72
+2024-05,Seattle,Bikes,2
+2023-10,Tacoma,Bikes,2
+2023-12,Tacoma,Footwear,18
+2023-03,Bellingham ,Ski/Snow,29
+2023-07,Spokane,Camping,64
+2023-06,Tacoma,Apparel,114
+2024-11,Seattle,Ski/Snow,24
+2024-09,Bellingham,Footwear,27
+2025-05,Bend,Apparel,153
+2023-11,Boise,Apparel,202
+2025-09,Tacoma,Ski/Snow,8
+2024-02,Hood River,Ski/Snow,40
+2023-08,Hood River ,Climbing,20
+2024-08,Portland,Bikes,5
+2024-03,Bend,Footwear,30
+2023-04,Boise,Apparel,94
+2025-03,Bellingham,Ski/Snow,15
+2023-07,Eugene,Footwear,24
+2024-07,Tacoma,Camping,69
+2024-04,SunValley,Ski/Snow,13
+2024-12,Tacoma,Climbing,13
+2023-11,Bellingham ,Climbing,15
+2024-12,Tacoma,Bikes,3
+2023-11,SunValley,Climbing,20
+2023-02,Tacoma,Ski/Snow,27
+2024-08,Bend,Climbing,17
+2024-01,Eugene,Footwear,19
+2025-05,Portland,Bikes,5
+2025-01,Portland,Camping,23
+2023-11,Hood River,Apparel,96
+2023-01,Seattle,Apparel,155
+2025-12,Seattle,Bikes,4
+2024-05,Seattle,Ski/Snow,7
+2023-03,Bend,Climbing,31
+2024-09,Bend,Bikes,5
+2024-04,SunValley,Bikes,4
+2024-09,Boise,Footwear,38
+2024-12,Hood River,Apparel,102
+2025-06,Portland,Apparel,194
+2023-09,Hood River,Climbing,14
+2025-04,Seattle,Bikes,6
+2024-08,Bend ,Ski/Snow,0
+2025-12,Portland,Apparel,253
+2023-11,Bellingham,Camping,15
+2023-04,Bellingham,Bikes,4
+2024-09,Hood River,Camping,34
+2025-02,Eugene ,Apparel,83
+2023-02,SunValley ,Bikes,3
+2025-12,Bend ,Camping,46
+2023-11,Portland,Apparel,243
+2023-03,Seattle,Climbing,22
+2025-05,Tacoma,Bikes,3
+2023-01,Bend,Bikes,2
+2024-12,Bend ,Apparel,164
+2023-10,Portland,Ski/Snow,25
+2023-10,Bend,Climbing,26
+2023-10,Portland,Camping,34
+2025-12,Bend,Climbing,22
+2023-05,SunValley,Climbing,22
+2024-05,Spokane ,Apparel,98
+2023-02,Hood River,Bikes,4
+2023-12,Bellingham,Apparel,157
+2024-02,SunValley,Apparel,67
+2025-08,Bellingham,Ski/Snow,4
+2023-05,SunValley ,Ski/Snow,5
+2024-08,Hood River ,Bikes,4
+2023-03,Bend,Camping,21
+2023-06,Spokane,Bikes,5
+2023-05,Seattle,Climbing,40
+2024-09,Spokane,Climbing,20
+2024-09,Hood River,Apparel,83
+2025-06,Bellingham,Apparel,124
+2025-06,Portland ,Footwear,49
+2025-04,Bellingham,Camping,47
+2024-08,Seattle,Climbing,32
+2023-06,Hood River,Footwear,15
+2023-10,Bend ,Bikes,2
+2025-02,Tacoma,Footwear,23
+2025-10,Portland ,Ski/Snow,18
+2024-07,Hood River ,Footwear,12
+2024-03,Spokane ,Apparel,97
+2024-07,Spokane,Ski/Snow,4
+2024-05,Seattle,Camping,83
+2023-11,Spokane,Bikes,0
+2025-02,Bellingham,Footwear,20
+2025-03,Eugene,Footwear,69
+2025-06,Hood River,Climbing,21
+2025-04,Hood River,Camping,29
+2023-11,Boise,Footwear,39
+2023-08,Boise ,Footwear,18
+2025-11,Eugene,Apparel,147
+2024-11,Bellingham,Climbing,18
+2023-08,SunValley ,Climbing,18
+2024-08,Seattle,Footwear,50
+2023-12,SunValley,Ski/Snow,72
+2025-08,Portland,Climbing,31
+2023-04,Seattle,Apparel,205
+2023-12,Bellingham,Ski/Snow,48
+2025-07,Spokane,Ski/Snow,2
+2024-03,Hood River,Camping,12
+2025-05,SunValley,Camping,38
+2025-01,Eugene,Climbing,19
+2025-04,Seattle,Ski/Snow,14
+2024-04,Spokane,Footwear,38
+2025-02,Hood River,Footwear,13
+2024-01,SunValley,Apparel,63
+2024-09,Eugene,Apparel,128
+2025-12,Bend ,Footwear,38
+2025-08,Hood River ,Climbing,16
+2025-04,Tacoma,Camping,27
+2023-11,Seattle,Apparel,150
+2025-03,Spokane,Camping,28
+2023-02,Eugene,Apparel,66
+2024-02,Tacoma,Camping,15
+2023-06,Spokane,Apparel,119
+2025-06,Portland ,Climbing,41
+2024-05,Tacoma,Apparel,93
+2024-05,Bellingham,Camping,40
+2024-10,Seattle ,Footwear,34
+2025-05,Portland,Climbing,25
+2025-08,Seattle ,Apparel,178
+2023-05,Seattle,Apparel,160
+2024-03,Portland,Apparel,137
+2025-12,Portland,Footwear,30
+2025-12,Boise,Camping,41
+2024-02,Bend,Climbing,17
+2024-11,Hood River,Camping,20
+2024-04,Portland ,Climbing,36
+2024-05,SunValley ,Ski/Snow,1
+2025-11,Portland ,Footwear,45
+2023-06,Boise,Camping,58
+2023-03,Bend,Bikes,4
+2024-11,Boise,Footwear,25
+2023-09,Tacoma ,Ski/Snow,6
+2024-05,Bend,Apparel,142
+2025-02,Bellingham,Apparel,60
+2025-08,Eugene,Climbing,34
+2023-02,Hood River,Camping,13
+2025-04,Hood River,Footwear,17
+2024-01,Seattle,Apparel,130
+2024-06,Hood River,Climbing,23
+2023-07,Hood River,Footwear,13
+2023-01,Tacoma,Apparel,91
+2024-04,SunValley,Camping,15
+2023-11,Portland,Climbing,33
+2024-12,Bellingham,Climbing,21
+2025-11,Eugene,Footwear,59
+2023-09,Boise,Camping,50
+2025-10,Bellingham,Camping,28
+2024-11,Bend ,Climbing,23
+2025-06,Bend,Climbing,31
+2024-02,Portland,Bikes,4
+2023-09,Spokane,Ski/Snow,2
+2025-03,Eugene,Bikes,2
+2025-07,Seattle ,Camping,139
+2024-04,SunValley,Apparel,115
+2025-07,Spokane,Climbing,30
+2025-03,Eugene ,Camping,27
+2025-03,Tacoma,Footwear,35
+2024-12,Portland,Apparel,307
+2023-04,Seattle,Bikes,3
+2023-08,Tacoma ,Bikes,4
+2023-10,Bend ,Camping,19
+2024-10,Tacoma,Footwear,26
+2025-01,SunValley,Climbing,18
+2025-12,Bellingham,Climbing,24
+2023-12,Spokane ,Footwear,24
+2025-10,Boise ,Footwear,26
+2023-02,Seattle,Ski/Snow,52
+2025-02,SunValley,Apparel,55
+2023-03,Tacoma ,Camping,21
+2023-10,Bellingham,Apparel,118
+2025-12,Seattle ,Apparel,265
+2025-10,Bend,Ski/Snow,33
+2025-05,Portland,Footwear,38
+2025-06,Spokane ,Climbing,28
+2023-03,Bellingham,Bikes,3
+2023-12,Portland,Bikes,1
+2023-03,Seattle,Apparel,168
+2025-04,SunValley,Camping,37
+2023-09,SunValley,Bikes,5
+2025-09,Eugene,Footwear,73
+2024-04,Hood River ,Footwear,20
+2025-11,Bend ,Footwear,30
+2023-06,Bend,Apparel,104
+2024-08,Bellingham,Camping,45
+2023-02,Bend,Ski/Snow,46
+2025-02,Spokane ,Footwear,21
+2024-12,Tacoma,Camping,11
+2024-11,Hood River,Climbing,25
+2025-11,Seattle,Apparel,169
+2024-12,Spokane,Ski/Snow,42
+2024-05,Spokane,Camping,31
+2023-12,Portland,Apparel,233
+2024-11,Eugene,Apparel,155
+2025-10,Tacoma,Ski/Snow,23
+2024-03,Hood River,Bikes,1
+2024-12,Eugene,Apparel,183
+2023-04,Bend ,Footwear,19
+2023-04,Portland,Apparel,136
+2023-02,Bellingham,Footwear,12
+2025-09,Boise,Camping,34
+2024-09,Spokane,Camping,50
+2024-06,Bellingham,Ski/Snow,2
+2025-02,SunValley,Footwear,25
+2024-11,Tacoma,Camping,20
+2024-01,SunValley,Camping,12
+2025-08,Tacoma,Climbing,42
+2025-01,Tacoma,Ski/Snow,35
+2023-05,Seattle,Ski/Snow,4
+2025-05,Eugene,Apparel,74
+2023-04,Bend,Bikes,10
+2025-06,Seattle,Apparel,168
+2024-12,Tacoma,Ski/Snow,30
+2025-07,Boise,Footwear,28
+2025-03,Portland,Ski/Snow,23
+2025-03,Hood River,Bikes,5
+2023-07,Tacoma,Camping,63
+2023-12,Boise,Camping,60
+2025-10,Tacoma,Camping,27
+2024-10,Bellingham,Camping,21
+2024-09,Bellingham ,Climbing,24
+2023-02,Portland,Bikes,2
+2025-09,Seattle,Climbing,61
+2024-09,SunValley,Footwear,17
+2025-10,Eugene,Apparel,121
+2023-05,Portland,Camping,51
+2025-09,Hood River ,Camping,33
+2025-09,SunValley,Apparel,89
+2023-03,Bellingham,Climbing,21
+2024-10,Portland,Ski/Snow,19
+2024-07,Eugene ,Apparel,127
+2023-08,Eugene,Apparel,103
+2024-09,Hood River,Footwear,11
+2023-04,Bellingham,Climbing,17
+2023-09,Hood River,Footwear,21
+2023-06,Bellingham,Ski/Snow,3
+2024-01,Spokane,Camping,12
+2023-01,Portland,Footwear,21
+2023-05,Bellingham,Ski/Snow,3
+2023-04,Hood River,Bikes,2
+2024-10,Boise,Apparel,148
+2024-07,SunValley,Camping,38
+2025-08,Bend,Bikes,14
+2025-02,Tacoma ,Apparel,76
+2023-09,Bellingham,Footwear,12
+2023-12,Hood River,Apparel,128
+2023-06,Bend,Footwear,24
+2024-04,Tacoma,Climbing,22
+2023-12,Tacoma,Apparel,196
+2025-04,Bend,Camping,43
+2023-02,Portland ,Climbing,28
+2024-08,Eugene,Climbing,17
+2025-08,Spokane,Climbing,24
+2024-06,Portland,Footwear,45
+2025-11,SunValley,Apparel,85
+2024-07,Hood River ,Apparel,97
+2024-01,Portland,Camping,21
+2024-08,SunValley ,Ski/Snow,6
+2025-12,Bend,Ski/Snow,76
+2025-06,Boise,Climbing,23
+2023-09,Boise,Apparel,115
+2023-10,Eugene,Apparel,107
+2025-08,SunValley,Footwear,23
+2025-01,Bend,Apparel,114
+2023-07,Hood River,Ski/Snow,3
+2024-10,Spokane,Camping,30
+2025-08,Spokane,Footwear,30
+2025-06,SunValley,Footwear,28
+2023-07,Bend,Climbing,32
+2023-06,SunValley,Apparel,59
+2024-07,Bend,Climbing,32
+2023-05,Portland ,Footwear,49
+2024-05,Seattle,Climbing,31
+2025-02,Portland ,Footwear,28
+2023-07,Boise ,Apparel,129
+2023-12,Eugene,Bikes,1
+2024-12,Seattle ,Climbing,28
+2025-01,Portland,Ski/Snow,45
+2023-12,Tacoma,Camping,37
+2023-01,Bend,Camping,12
+2023-01,Hood River,Apparel,71
+2025-06,SunValley,Camping,47
+2024-01,Bend,Apparel,107
+2023-01,Eugene,Footwear,11
+2023-12,SunValley,Bikes,2
+2023-03,Portland,Apparel,126
+2023-02,Boise,Ski/Snow,35
+2024-03,Portland,Bikes,2
+2024-07,Portland,Camping,102
+2024-10,Seattle,Ski/Snow,36
+2024-05,Bend,Footwear,40
+2025-10,Spokane,Climbing,27
+2024-12,SunValley ,Apparel,158
+2023-02,Hood River ,Ski/Snow,53
+2024-04,Bellingham,Camping,39
+2023-09,Tacoma,Camping,40
+2025-04,Seattle ,Footwear,38
+2023-02,Eugene,Ski/Snow,45
+2023-09,Boise,Footwear,32
+2023-03,Spokane,Apparel,104
+2025-01,Spokane,Apparel,106
+2025-10,Bellingham,Climbing,15
+2023-12,Bellingham,Camping,41
+2025-07,Hood River,Apparel,52
+2024-07,Boise ,Bikes,8
+2025-08,Bend,Apparel,154
+2025-04,SunValley,Climbing,29
+2025-12,Hood River,Footwear,20
+2023-01,Bellingham,Camping,10
+2025-01,Boise,Bikes,3
+2025-10,Portland,Bikes,5
+2024-08,Hood River,Camping,48
+2023-12,Seattle,Ski/Snow,62
+2025-12,Spokane,Camping,27
+2025-07,Bellingham,Bikes,8
+2024-02,Hood River,Footwear,7
+2023-08,Bend,Footwear,19
+2024-09,Seattle,Apparel,163
+2024-12,Bellingham ,Apparel,198
+2024-08,Tacoma,Footwear,23
+2025-07,Spokane,Bikes,7
+2024-09,Tacoma,Ski/Snow,8
+2025-07,Portland,Camping,84
+2024-08,Bend,Apparel,128
+2023-03,Spokane,Footwear,31
+2025-04,Tacoma,Bikes,2
+2025-07,Hood River,Bikes,7
+2023-10,Seattle,Climbing,31
+2025-04,Boise,Footwear,43
+2024-08,Portland,Camping,53
+2023-04,Portland,Climbing,38
+2025-04,Boise,Climbing,33
+2024-03,SunValley,Climbing,12
+2025-02,Boise,Ski/Snow,27
+2025-05,Seattle,Ski/Snow,4
+2025-07,Spokane,Camping,74
+2025-05,Seattle,Bikes,10
+2023-04,Eugene,Footwear,32
+2025-02,Spokane,Ski/Snow,30
+2025-11,Spokane,Apparel,205
+2025-08,Spokane,Apparel,186
+2024-07,Tacoma,Ski/Snow,1
+2023-12,Bellingham ,Bikes,0
+2023-09,Eugene,Footwear,19
+2024-12,Bend,Footwear,30
+2025-09,Tacoma,Climbing,30
+2023-03,Boise ,Footwear,19
+2024-02,Tacoma,Apparel,72
+2023-11,Hood River,Bikes,2
+2024-11,SunValley,Footwear,16
+2024-04,Portland,Apparel,135
+2024-02,Spokane,Ski/Snow,48
+2025-06,Portland,Camping,73
+2023-06,Boise,Ski/Snow,3
+2024-12,Eugene,Bikes,2
+2023-04,Spokane,Bikes,5
+2023-01,Spokane,Camping,16
+2023-08,Bellingham,Apparel,102
+2025-07,Boise,Ski/Snow,3
+2024-01,Spokane,Bikes,2
+2025-01,Boise,Footwear,17
+2025-12,Hood River,Apparel,113
+2025-10,Seattle,Apparel,198
+2023-07,Portland,Bikes,6
+2023-04,Bend,Ski/Snow,11
+2024-05,Bellingham ,Apparel,78
+2025-08,Tacoma,Bikes,4
+2025-10,Seattle,Climbing,33
+2023-07,Bellingham,Bikes,3
+2023-12,Spokane,Camping,29
+2025-06,Bend ,Camping,64
+2025-09,Boise,Apparel,136
+2025-10,Eugene ,Climbing,20
+2023-06,Portland,Bikes,8
+2023-01,Tacoma,Camping,20
+2023-06,Hood River,Apparel,64
+2023-07,Tacoma,Climbing,26
+2025-02,Seattle,Ski/Snow,32
+2025-05,Hood River,Apparel,81
+2025-05,Spokane,Climbing,32
+2023-01,Eugene,Bikes,0
+2023-08,Bellingham ,Footwear,18
+2024-08,Boise,Ski/Snow,7
+2024-06,Hood River,Ski/Snow,3
+2025-10,Bend,Climbing,25
+2025-10,Boise,Ski/Snow,18
+2024-02,Boise ,Footwear,16
+2024-01,Boise,Bikes,0
+2024-11,Boise,Apparel,202
+2025-12,Boise,Climbing,23
+2024-05,Bellingham,Ski/Snow,7
+2025-10,Eugene,Bikes,2
+2024-02,Portland,Climbing,20
+2024-06,Bend ,Apparel,95
+2023-05,Tacoma ,Camping,34
+2025-06,Eugene,Bikes,6
+2024-08,Bend ,Footwear,36
+2023-02,Portland,Ski/Snow,48
+2025-08,Seattle,Climbing,39
+2023-06,Tacoma,Camping,65
+2023-10,Bend,Ski/Snow,40
+2024-04,Boise,Camping,36
+2024-04,Eugene,Climbing,27
+2023-06,Bellingham ,Camping,59
+2023-08,Spokane,Ski/Snow,1
+2024-03,Tacoma,Ski/Snow,28
+2023-12,Tacoma,Climbing,19
+2023-03,Bend,Footwear,19
+2023-11,SunValley,Camping,18
+2024-01,Bellingham,Climbing,14
+2025-06,SunValley,Ski/Snow,2
+2023-07,Portland,Apparel,176
+2024-06,Tacoma,Apparel,88
+2024-12,Hood River,Camping,26
+2025-08,Hood River,Camping,33
+2023-03,Hood River,Ski/Snow,40
+2025-08,Bellingham,Apparel,120
+2025-04,Eugene,Bikes,5
+2024-04,Eugene,Camping,42
+2024-09,Seattle,Ski/Snow,6
+2025-02,Eugene,Climbing,24
+2024-02,Bellingham,Camping,17
+2023-11,Tacoma,Footwear,24
+2023-06,Hood River ,Bikes,0
+2024-06,Bend ,Bikes,4
+2025-05,Boise,Camping,58
+2024-05,Boise,Ski/Snow,4
+2023-01,Portland,Bikes,2
+2023-08,Eugene,Camping,61
+2023-08,Eugene ,Footwear,34
+2024-02,Eugene,Climbing,11
+2024-06,Eugene,Climbing,21
+2024-07,Spokane,Camping,53
+2023-05,Spokane,Bikes,2
+2024-03,Bellingham,Ski/Snow,21
+2024-10,Bend,Bikes,3
+2024-06,SunValley,Footwear,20
+2023-12,Seattle,Climbing,32
+2024-08,Tacoma,Ski/Snow,3
+2024-11,Bellingham,Footwear,30
+2024-09,Tacoma,Camping,55
+2023-09,Portland,Camping,39
+2025-07,SunValley,Bikes,7
+2024-04,Hood River,Camping,36
+2024-02,Eugene,Camping,18
+2023-07,Bellingham,Footwear,30
+2023-07,Portland ,Climbing,32
+2023-03,Boise,Camping,40
+2025-08,Eugene,Apparel,108
+2024-02,Bellingham,Climbing,7
+2023-12,Boise,Ski/Snow,65
+2023-08,Bellingham,Apparel,102
+2023-08,Bend,Camping,57
+2023-10,Hood River,Camping,24
+2024-06,Tacoma,Camping,49
+2024-02,Hood River,Bikes,1
+2025-09,Boise ,Footwear,29
+2023-10,Hood River,Ski/Snow,24
+2025-01,Bellingham,Bikes,1
+2024-11,Seattle,Camping,33
+2025-10,Boise ,Bikes,2
+2024-02,Eugene ,Footwear,15
+2024-08,Portland,Apparel,129
+2024-05,SunValley,Apparel,82
+2024-11,Boise ,Climbing,18
+2025-05,Bellingham,Footwear,24
+2025-02,Tacoma,Ski/Snow,22
+2024-03,Spokane,Camping,47
+2023-02,Hood River ,Footwear,10
+2024-09,Seattle ,Bikes,6
+2023-07,Boise,Ski/Snow,2
+2025-07,Spokane ,Footwear,37
+2024-03,Eugene,Footwear,21
+2023-07,Tacoma,Footwear,23
+2024-08,Bellingham,Footwear,22
+2025-04,Eugene,Ski/Snow,9
+2023-06,Portland,Footwear,29
+2024-01,Tacoma,Climbing,15
+2024-12,Bend,Climbing,22
+2024-10,Spokane,Apparel,104
+2024-02,Seattle,Apparel,120
+2023-09,Seattle ,Bikes,5
+2024-11,Spokane,Apparel,193
+2024-09,Bend,Footwear,25
+2024-09,Bellingham,Bikes,3
+2024-01,Hood River,Camping,10
+2024-05,Portland,Climbing,29
+2023-07,Seattle,Footwear,32
+2024-05,Eugene,Footwear,29
+2025-08,Eugene,Camping,54
+2023-08,Tacoma,Apparel,146
+2023-04,Spokane ,Ski/Snow,8
+2025-12,Boise ,Apparel,206
+2024-02,Seattle,Bikes,1
+2025-06,Eugene,Apparel,96
+2023-11,Bend,Footwear,23
+2023-02,Boise,Apparel,85
+2023-04,Bend,Climbing,32
+2023-02,SunValley ,Ski/Snow,43
+2024-07,Bend,Footwear,20
+2023-06,Seattle,Camping,74
+2024-02,Bellingham,Apparel,57
+2023-09,Eugene,Camping,31
+2025-02,Bend ,Footwear,16
+2025-01,Boise,Climbing,37
+2023-05,SunValley,Bikes,4
+2025-03,Portland,Camping,51
+2023-10,Boise,Camping,33
+2025-07,Portland,Footwear,31
+2024-11,SunValley,Apparel,116
+2023-09,Seattle,Camping,45
+2023-07,Bend,Ski/Snow,2
+2023-05,Portland,Bikes,10
+2025-02,Seattle,Apparel,129
+2025-06,Tacoma,Footwear,33
+2023-09,Tacoma,Footwear,46
+2025-05,Tacoma ,Climbing,28
+2023-07,Seattle,Bikes,10
+2025-04,Bellingham,Apparel,101
+2023-06,Spokane,Ski/Snow,2
+2025-08,Eugene,Ski/Snow,1
+2024-04,Bellingham,Ski/Snow,6
+2024-05,Eugene,Apparel,113
+2024-12,SunValley,Ski/Snow,48
+2024-10,Eugene,Apparel,149
+2025-02,Portland,Ski/Snow,40
+2025-01,Bend,Bikes,5
+2023-09,Hood River,Bikes,3
+2023-12,Hood River,Camping,35
+2023-02,Tacoma ,Apparel,75
+2023-05,SunValley,Footwear,28
+2024-06,SunValley,Ski/Snow,2
+2023-07,Eugene,Ski/Snow,1
+2025-12,SunValley,Ski/Snow,89
+2025-02,SunValley ,Climbing,18
+2025-11,Seattle,Climbing,37
+2025-04,Portland ,Climbing,33
+2024-09,Boise ,Climbing,29
+2025-12,Portland,Camping,65
+2025-07,Portland,Ski/Snow,2
+2023-08,Spokane,Apparel,95
+2024-09,Hood River,Bikes,3
+2024-07,Eugene,Ski/Snow,0
+2025-07,SunValley,Camping,35
+2023-09,Bend,Footwear,31
+2024-07,Eugene ,Footwear,69
+2025-03,Seattle,Climbing,20
+2023-08,SunValley,Camping,39
+2024-03,Tacoma,Bikes,2
+2023-02,Spokane,Ski/Snow,51
+2025-07,Tacoma ,Apparel,112
+2025-02,Spokane,Camping,28
+2024-04,SunValley,Climbing,13
+2025-08,Bellingham,Camping,53
+2024-01,Bellingham,Footwear,11
+2023-04,Hood River,Footwear,19
+2024-03,Spokane,Footwear,30
+2025-11,Eugene,Ski/Snow,48
+2025-01,Boise ,Ski/Snow,38
+2023-07,Eugene,Bikes,0
+2023-01,Portland,Apparel,158
+2023-05,Bellingham,Apparel,90
+2024-05,Hood River,Apparel,80
+2023-11,Seattle,Ski/Snow,61
+2025-04,Bellingham,Bikes,5
+2023-10,Eugene,Ski/Snow,10
+2024-03,Boise,Camping,37
+2023-05,Bellingham,Climbing,26
+2025-07,SunValley,Apparel,77
+2023-02,Portland,Camping,27
+2024-12,Spokane,Footwear,13
+2024-04,Boise,Ski/Snow,10
+2023-08,Bend ,Bikes,4
+2024-07,Spokane,Footwear,35
+2024-04,Portland,Camping,32
+2023-01,Spokane ,Ski/Snow,44
+2024-04,Bend,Camping,43
+2025-04,Tacoma,Climbing,27
+2024-11,Bellingham,Camping,21
+2024-12,Bend,Ski/Snow,91
+2024-04,Portland,Ski/Snow,19
+2024-04,Spokane,Apparel,102
+2025-03,Hood River,Camping,20
+2023-03,Tacoma ,Apparel,88
+2023-11,Bend ,Ski/Snow,57
+2025-04,Tacoma ,Footwear,36
+2023-11,Bend,Bikes,3
+2024-01,Seattle,Camping,27
+2023-03,Eugene,Ski/Snow,28
+2024-04,Boise,Footwear,29
+2025-11,Hood River ,Ski/Snow,41
+2025-05,Seattle,Apparel,147
+2024-03,Eugene,Apparel,93
+2025-05,Seattle,Camping,98
+2024-01,Eugene,Bikes,1
+2023-10,Tacoma,Ski/Snow,29
+2025-11,Tacoma,Camping,18
+2023-03,Hood River,Apparel,69
+2023-10,Boise,Ski/Snow,29
+2023-11,SunValley ,Apparel,99
+2023-10,Seattle,Ski/Snow,24
+2025-04,Eugene,Footwear,95
+2023-04,Bend ,Apparel,109
+2025-01,Bend,Ski/Snow,73
+2023-07,Seattle,Ski/Snow,1
+2024-04,Tacoma,Camping,34
+2023-02,Seattle,Camping,32
+2023-05,Eugene,Camping,39
+2024-11,Spokane ,Ski/Snow,24
+2025-09,Tacoma,Camping,47
+2025-02,Bend,Camping,18
+2024-11,Spokane,Climbing,21
+2024-06,Bellingham,Camping,55
+2025-02,Bellingham,Climbing,10
+2024-09,SunValley ,Apparel,97
+2025-03,SunValley ,Footwear,15
+2023-07,Boise,Climbing,12
+2024-03,Bend,Bikes,4
+2025-06,Bend,Bikes,12
+2024-05,SunValley,Camping,41
+2025-04,Spokane,Apparel,117
+2024-05,Tacoma,Footwear,23
+2025-01,Bend,Climbing,24
+2025-01,SunValley,Footwear,18
+2024-03,Bellingham,Camping,37
+2024-10,Eugene,Camping,25
+2025-01,Boise,Camping,23
+2024-05,Bellingham,Bikes,5
+2024-05,Eugene ,Climbing,15
+2023-10,Tacoma,Climbing,17
+2024-08,Bellingham,Ski/Snow,0
+2024-05,Portland,Footwear,32
+2025-06,Boise,Bikes,6
+2024-06,Boise,Climbing,28
+2025-04,Bellingham,Footwear,25
+2024-01,Boise ,Camping,18
+2024-12,Bellingham,Camping,26
+2024-01,Seattle,Ski/Snow,64
+2023-11,Seattle,Climbing,28
+2025-11,SunValley ,Climbing,22
+2025-03,Spokane,Bikes,4
+2023-05,Tacoma,Footwear,28
+2025-07,Portland ,Bikes,8
+2025-03,Eugene,Ski/Snow,9
+2024-07,Hood River,Camping,50
+2024-06,Seattle,Apparel,183
+2023-05,Spokane,Climbing,28
+2025-12,Bellingham,Camping,33
+2024-10,Bend,Climbing,29
+2023-03,Spokane,Bikes,3
+2024-01,Bellingham,Bikes,0
+2024-10,Seattle,Bikes,3
+2023-03,Bellingham ,Camping,25
+2023-01,Portland,Ski/Snow,53
+2024-01,SunValley,Footwear,15
+2025-11,SunValley,Camping,15
+2024-03,Boise,Ski/Snow,33
+2023-08,SunValley,Bikes,2
+2023-10,Seattle,Apparel,215
+2024-10,Boise,Climbing,22
+2024-05,Boise,Footwear,39
+2025-09,Eugene ,Climbing,30
+2024-03,Seattle ,Ski/Snow,47
+2024-09,SunValley ,Ski/Snow,12
+2024-09,Spokane ,Apparel,168
+2024-02,Bend ,Bikes,3
+2023-11,Spokane,Camping,24
+2023-05,Eugene,Bikes,4
+2023-03,Boise,Ski/Snow,29
+2025-10,Bend,Apparel,146
+2023-04,Boise,Ski/Snow,14
+2024-06,Bellingham ,Footwear,27
+2024-05,Hood River,Camping,18
+2023-04,SunValley,Bikes,3
+2023-02,Boise,Footwear,23
+2024-07,SunValley,Bikes,9
+2025-10,Tacoma,Footwear,25
+2023-11,Bellingham,Bikes,1
+2025-11,Portland,Bikes,2
+2024-08,SunValley,Footwear,13
+2024-11,Bend ,Bikes,3
+2025-10,Spokane,Bikes,2
+2023-03,SunValley,Apparel,72
+2025-11,Boise,Climbing,30
+2025-04,Boise,Ski/Snow,12
+2023-06,SunValley,Camping,41
+2024-07,Boise,Apparel,133
+2025-11,Boise,Bikes,2
+2023-12,SunValley,Climbing,18
+2024-03,Tacoma,Footwear,26
+2025-06,Hood River,Footwear,28
+2023-04,Eugene,Camping,36
+2024-08,Tacoma,Bikes,5
+2024-10,Portland,Bikes,7
+2024-11,Bellingham,Bikes,3
+2024-03,Seattle,Footwear,32
+2023-02,Portland,Footwear,37
+2025-12,Eugene,Apparel,239
+2025-08,Hood River,Bikes,4
+2023-11,Spokane,Footwear,32
+2023-03,SunValley,Camping,31
+2025-03,Hood River ,Apparel,34
+2024-08,SunValley,Bikes,5
+2023-06,Hood River ,Camping,36
+2023-01,Tacoma,Bikes,0
+2024-06,Tacoma,Climbing,30
+2023-04,SunValley,Apparel,80
+2023-03,Portland,Ski/Snow,44
+2024-01,SunValley,Ski/Snow,42
+2025-06,Spokane,Apparel,135
+2024-08,Eugene,Footwear,99
+2025-04,Portland ,Footwear,55
+2025-12,SunValley,Footwear,17
+2024-12,Seattle,Camping,77
+2025-04,Seattle,Climbing,31
+2023-09,SunValley,Ski/Snow,7
+2024-07,Hood River,Ski/Snow,1
+2024-05,Portland,Camping,75
+2023-01,SunValley,Camping,15
+2024-04,Bend,Footwear,15
+2023-05,Bend,Climbing,22
+2025-06,SunValley,Climbing,34
+2025-03,Bend ,Climbing,15
+2024-01,SunValley,Bikes,1
+2025-10,Bellingham,Apparel,165
+2025-04,Eugene ,Camping,36
+2023-06,Bend,Bikes,7
+2023-02,Spokane,Climbing,20
+2023-03,Seattle,Footwear,40
+2024-05,Boise,Climbing,22
+2023-02,Bend ,Bikes,0
+2024-11,Seattle,Bikes,2
+2024-01,Hood River,Footwear,13
+2023-09,Spokane,Climbing,34
+2023-03,Eugene,Bikes,1
+2024-03,Hood River,Footwear,11
+2024-02,Boise,Camping,19
+2023-03,Bellingham ,Footwear,16
+2023-06,Seattle,Bikes,10
+2024-07,Tacoma,Apparel,88
+2024-05,Tacoma,Bikes,7
+2025-09,Hood River,Bikes,2
+2024-03,Eugene,Bikes,1
+2024-04,Bellingham ,Footwear,25
+2024-03,Seattle,Apparel,115
+2024-10,Bend,Footwear,17
+2025-01,Seattle,Footwear,23
+2024-03,Boise ,Footwear,21
+2024-06,Boise,Footwear,32
+2023-10,Bend ,Apparel,156
+2024-09,Hood River,Ski/Snow,10
+2025-02,SunValley,Bikes,0
+2025-01,Tacoma,Bikes,2
+2025-03,Bellingham,Climbing,25
+2025-06,Hood River,Camping,35
+2025-10,Seattle,Camping,39
+2025-01,SunValley,Apparel,84
+2025-09,Seattle,Camping,79
+2025-08,Tacoma,Ski/Snow,5
+2023-06,Boise,Apparel,141
+2023-06,Tacoma,Footwear,29
+2023-09,Bellingham,Apparel,91
+2024-06,Eugene,Camping,48
+2025-10,Eugene,Ski/Snow,19
+2024-09,Hood River,Climbing,24
+2024-12,Spokane,Bikes,1
+2025-02,Spokane,Climbing,24
+2025-05,Tacoma ,Camping,49
+2024-06,Spokane ,Camping,47
+2024-09,Eugene,Climbing,25
+2025-11,Tacoma ,Ski/Snow,36
+2024-05,Tacoma,Ski/Snow,3
+2025-03,Portland,Climbing,31
+2024-07,Bellingham ,Apparel,72
+2023-09,Portland,Climbing,35
+2023-03,Spokane,Ski/Snow,23
+2023-07,Portland,Ski/Snow,4
+2025-11,Hood River,Apparel,111
+2023-07,Spokane,Climbing,26
+2025-01,Boise,Apparel,96
+2025-03,Seattle,Apparel,154
+2024-11,Portland,Apparel,249
+2025-03,Bend,Apparel,91
+2023-08,SunValley,Footwear,13
+2025-10,Seattle,Footwear,42
+2025-03,Portland ,Apparel,151
+2025-10,Hood River,Footwear,19
+2023-07,Bend,Camping,54
+2024-07,Seattle,Footwear,42
+2024-10,SunValley,Bikes,4
+2024-03,Bend,Ski/Snow,52
+2024-08,Portland,Ski/Snow,4
+2023-10,Portland,Footwear,35
+2025-04,Boise,Bikes,2
+2023-09,Boise,Climbing,22
+2025-07,Hood River ,Camping,45
+2024-04,Bend ,Bikes,6
+2025-04,Spokane,Bikes,4
+2023-03,Hood River,Camping,23
+2025-01,Bend,Footwear,22
+2023-06,Spokane,Climbing,17
+2023-03,Eugene,Climbing,21
+2024-02,Seattle,Ski/Snow,79
+2023-05,SunValley,Apparel,73
+2024-05,Boise,Camping,34
+2024-12,SunValley,Footwear,18
+2024-06,Spokane,Ski/Snow,1
+2025-03,Eugene,Apparel,96
+2025-11,Boise,Footwear,40
+2025-08,Portland,Footwear,31
+2023-05,Tacoma,Ski/Snow,7
+2024-12,SunValley,Bikes,1
+2025-11,Bellingham,Bikes,2
+2023-09,Spokane ,Camping,63
+2025-11,Seattle,Bikes,1
+2023-12,Bellingham,Footwear,23
+2024-09,Spokane,Ski/Snow,9
+2023-04,SunValley,Ski/Snow,10
+2023-01,Bellingham,Apparel,116
+2025-10,Portland,Climbing,24
+2024-07,Portland,Ski/Snow,6
+2024-08,Bellingham,Bikes,4
+2023-08,Hood River,Bikes,5
+2023-12,Boise,Footwear,47
+2025-01,Portland,Bikes,1
+2024-12,Portland,Bikes,4
+2025-09,Eugene,Ski/Snow,2
+2025-12,Eugene,Bikes,1
+2023-06,Bellingham,Footwear,33
+2024-11,Hood River,Footwear,12
+2025-04,Bend,Apparel,115
+2023-11,Tacoma ,Climbing,16
+2025-11,Portland,Climbing,20
+2025-02,Portland,Apparel,129
+2025-07,Bend,Ski/Snow,4
+2024-01,Spokane ,Ski/Snow,42
+2024-01,Portland,Footwear,29
+2024-12,Spokane,Camping,41
+2025-08,SunValley ,Bikes,2
+2023-05,Bend,Apparel,127
+2025-05,Bend,Camping,43
+2023-03,Hood River,Footwear,17
+2025-03,Bend,Bikes,6
+2023-08,Portland,Camping,80
+2024-10,Bellingham,Bikes,1
+2025-05,Eugene ,Climbing,23
+2025-05,Tacoma,Footwear,32
+2023-04,Seattle,Footwear,54
+2024-01,Bend,Climbing,16
+2024-09,Seattle,Footwear,27
+2023-01,Boise,Bikes,0
+2024-09,Spokane,Bikes,6
+2023-03,Portland,Footwear,32
+2023-11,Eugene,Footwear,30
+2024-03,Eugene,Ski/Snow,16
+2023-09,Seattle,Ski/Snow,9
+2025-08,Boise,Apparel,147
+2025-03,Boise,Footwear,22
+2023-05,Eugene,Climbing,24
+2023-10,Spokane,Climbing,26
+2023-09,Bellingham,Ski/Snow,8
+2023-09,Bend,Climbing,31
+2023-11,Eugene ,Bikes,3
+2025-10,Seattle ,Bikes,1
+2023-12,Seattle,Camping,53
+2025-11,SunValley,Bikes,6
+2024-03,Spokane ,Climbing,13
+2023-10,SunValley,Climbing,16
+2025-02,Spokane,Apparel,88
+2023-01,Boise,Climbing,21
+2024-10,Hood River,Footwear,19
+2023-08,Portland,Climbing,44
+2023-06,Seattle,Climbing,54
+2025-10,Tacoma,Apparel,126
+2023-03,Portland,Bikes,6
+2025-10,Bellingham,Ski/Snow,24
+2023-03,Boise ,Bikes,1
+2024-05,Hood River,Ski/Snow,4
+2023-11,Seattle ,Footwear,46
+2024-03,Boise,Apparel,112
+2023-12,Boise ,Apparel,143
+2024-01,Seattle,Bikes,1
+2023-10,Bellingham,Bikes,1
+2023-11,Hood River ,Footwear,22
+2025-09,Hood River,Climbing,26
+2024-05,Bellingham ,Footwear,30
+2023-11,Seattle,Bikes,1
+2025-04,Boise,Camping,34
+2025-11,Eugene,Camping,32
+2024-02,Tacoma,Ski/Snow,47
+2025-03,Bellingham,Apparel,98
+2024-08,Spokane ,Bikes,9
+2025-11,Eugene,Climbing,24
+2024-01,Spokane,Footwear,22
+2024-02,Hood River,Apparel,54
+2023-02,Bend ,Apparel,82
+2025-09,Bellingham,Ski/Snow,3
+2024-02,Bend ,Ski/Snow,64
+2023-11,Hood River ,Climbing,19
+2024-05,Spokane,Climbing,22
+2024-11,Eugene,Camping,23
+2024-01,Boise,Ski/Snow,50
+2023-06,Tacoma,Bikes,4
+2025-01,SunValley,Bikes,2
+2025-05,Bend ,Bikes,16
+2025-03,SunValley,Camping,26
+2024-08,Portland,Footwear,36
+2023-07,SunValley,Bikes,4
+2023-10,Spokane ,Footwear,33
+2023-10,Bellingham,Climbing,21
+2023-10,Tacoma,Apparel,105
+2025-04,Hood River,Bikes,2
+2024-12,Boise,Camping,35
+2024-05,Portland,Apparel,119
+2023-03,Portland,Climbing,28
+2024-06,SunValley,Camping,51
+2024-03,SunValley,Bikes,3
+2025-09,Tacoma,Apparel,160
+2024-06,Hood River,Bikes,9
+2023-04,Spokane,Climbing,25
+2025-07,Eugene,Ski/Snow,2
+2025-01,Seattle,Bikes,3
+2025-12,Bellingham,Ski/Snow,30
+2023-12,Boise,Climbing,27
+2023-01,Tacoma,Ski/Snow,36
+2023-04,Tacoma,Bikes,1
+2023-09,Eugene,Apparel,137
+2024-11,Eugene,Footwear,68
+2025-01,Spokane,Camping,42
+2025-08,Seattle,Bikes,9
+2024-08,Tacoma,Apparel,99
+2024-02,SunValley,Ski/Snow,32
+2025-07,Bend,Bikes,8
+2024-05,Portland,Ski/Snow,3
+2025-11,Hood River,Bikes,1
+2025-07,Bend ,Camping,77
+2025-08,SunValley,Ski/Snow,5
+2024-08,Boise ,Footwear,41
+2024-05,Hood River,Climbing,20
+2024-02,Boise,Climbing,10
+2025-02,Bellingham,Camping,11
+2025-03,SunValley,Apparel,75
+2024-04,Hood River,Ski/Snow,15
+2025-08,Spokane,Bikes,2
+2025-09,Bellingham,Apparel,97
+2024-06,Tacoma,Bikes,5
+2024-07,Boise ,Climbing,32
+2024-02,Eugene ,Ski/Snow,31
+2024-10,Spokane,Footwear,19
+2025-12,Portland,Ski/Snow,78
+2024-01,Portland,Apparel,133
+2023-01,Bellingham,Bikes,1
+2024-08,Seattle,Bikes,3
+2023-01,Hood River,Bikes,0
+2023-04,Boise,Camping,27
+2023-09,SunValley,Footwear,14
+2025-04,Portland,Camping,43
+2025-05,Eugene,Bikes,7
+2023-05,Hood River,Ski/Snow,4
+2024-03,Bend ,Camping,22
+2024-01,Seattle,Footwear,25
+2025-08,Portland,Apparel,197
+2023-07,Portland,Camping,55
+2025-02,Tacoma,Bikes,0
+2024-09,Eugene,Footwear,65
+2024-01,SunValley,Footwear,15
+2024-03,Portland,Climbing,26
+2024-01,Portland,Bikes,2
+2025-01,Bellingham,Climbing,13
+2025-05,Spokane,Apparel,105
+2024-10,Hood River ,Ski/Snow,21
+2025-02,Hood River,Climbing,10
+2025-12,Boise,Ski/Snow,57
+2023-05,Hood River,Apparel,67
+2023-04,Portland,Footwear,41
+2024-06,Portland ,Ski/Snow,6
+2023-10,Boise,Apparel,135
+2024-11,Spokane,Bikes,1
+2025-12,Hood River ,Climbing,12
+2025-02,Boise,Camping,18
+2023-12,Boise,Bikes,2
+2024-03,Tacoma,Climbing,18
+2023-07,Spokane,Bikes,4
+2025-04,Spokane ,Ski/Snow,8
+2025-09,Portland,Bikes,0
+2024-02,Bend ,Apparel,65
+2023-04,Tacoma ,Ski/Snow,10
+2023-06,Eugene,Bikes,3
+2023-01,Hood River,Climbing,12
+2023-12,Bellingham,Climbing,16
+2024-09,Boise,Apparel,138
+2025-12,Portland,Bikes,3
+2023-06,Bend ,Camping,37
+2025-01,Spokane ,Ski/Snow,29
+2025-05,SunValley,Footwear,25
+2023-05,Boise,Ski/Snow,3
+2025-06,SunValley,Apparel,89
+2024-10,Portland,Camping,39
+2024-01,Hood River,Ski/Snow,67
+2023-12,Portland,Footwear,36
+2025-05,Tacoma ,Apparel,95
+2024-07,SunValley,Apparel,86
+2025-06,Tacoma,Camping,56
+2024-04,Spokane ,Bikes,5
+2024-11,Tacoma,Footwear,35
+2024-11,Eugene,Bikes,1
+2023-04,Tacoma,Climbing,27
+2025-07,Boise,Apparel,108
+2023-09,Bellingham,Camping,38
+2024-11,Bellingham,Apparel,123
+2023-11,Eugene,Camping,20
+2025-02,Boise ,Climbing,27
+2024-05,Seattle ,Footwear,42
+2025-03,Hood River,Ski/Snow,22
+2023-04,Boise,Footwear,40
+2024-09,Seattle ,Camping,62
+2024-04,Bend,Ski/Snow,11
+2025-11,Boise,Ski/Snow,50
+2025-03,Portland,Footwear,45
+2023-02,Eugene,Camping,23
+2025-09,Eugene,Camping,40
+2025-07,Bend,Climbing,36
+2023-11,Portland,Ski/Snow,56
+2024-02,Bellingham,Bikes,2
+2023-02,Tacoma,Climbing,20
+2024-11,Hood River,Bikes,0
+2025-07,Bellingham,Climbing,21
+2025-09,Spokane,Apparel,111
+2025-04,Eugene,Apparel,117
+2025-08,Hood River,Apparel,81
+2025-09,Bend,Climbing,40
+2023-09,Seattle,Footwear,40
+2024-05,Bellingham,Climbing,19
+2023-09,Bellingham,Bikes,0
+2025-04,SunValley,Ski/Snow,16
+2025-05,Spokane,Ski/Snow,3
+2024-03,SunValley,Apparel,91
+2025-02,Seattle,Bikes,5
+2023-12,Bend,Footwear,26
+2025-05,Bellingham,Camping,43
+2023-11,Boise,Bikes,2
+2023-06,Tacoma,Ski/Snow,4
+2024-07,Spokane,Bikes,1
+2025-05,Bend,Climbing,26
+2025-03,Bellingham,Camping,31
+2023-09,Eugene,Ski/Snow,6
+2024-07,Bellingham ,Ski/Snow,2
+2025-01,Spokane,Climbing,21
+2023-11,Eugene,Climbing,9
+2024-08,Hood River,Climbing,39
+2025-09,Bellingham,Footwear,14
+2025-02,Seattle ,Camping,23
+2024-07,Boise,Camping,72
+2024-01,Tacoma,Apparel,86
+2023-09,Hood River,Apparel,87
+2025-04,Tacoma ,Apparel,112
+2023-07,Spokane,Ski/Snow,6
+2023-12,Bend,Bikes,0
+2025-01,Eugene,Camping,13
+2023-06,Portland,Apparel,171
+2023-01,SunValley,Bikes,1
+2025-11,Spokane,Ski/Snow,42
+2025-11,Portland,Apparel,184
+2024-09,Bellingham,Ski/Snow,13
+2024-02,Boise ,Bikes,2
+2025-03,Boise,Apparel,96
+2023-03,Hood River,Bikes,4
+2023-05,Portland,Apparel,123
+2023-04,SunValley,Footwear,21
+2024-06,Bellingham,Climbing,18
+2023-12,Bend,Ski/Snow,93
+2025-07,Bellingham ,Apparel,116
+2025-02,Seattle,Footwear,47
+2024-07,Eugene ,Bikes,3
+2025-02,Hood River,Bikes,1
+2025-08,Boise,Footwear,21
+2025-12,SunValley,Camping,36
+2023-10,SunValley ,Camping,25
+2024-06,Tacoma,Footwear,32
+2023-01,Boise,Ski/Snow,44
+2025-10,Eugene,Footwear,70
+2024-02,Seattle,Footwear,38
+2024-02,Bellingham,Ski/Snow,41
+2025-09,Bend,Camping,51
+2025-09,Hood River,Ski/Snow,8
+2025-01,Hood River,Apparel,64
+2023-11,Hood River,Ski/Snow,33
+2023-11,Portland,Bikes,2
+2024-05,Boise,Apparel,118
+2023-11,Bend ,Climbing,25
+2023-02,Seattle,Footwear,25
+2025-10,Bend,Camping,37
+2025-07,Spokane,Apparel,117
+2023-06,Seattle,Ski/Snow,2
+2023-08,SunValley,Apparel,98
+2025-09,Tacoma,Bikes,0
+2025-01,Bellingham,Footwear,13
+2024-07,Bend,Ski/Snow,3
+2023-02,Boise ,Camping,23
+2025-02,Hood River ,Apparel,55
+2024-06,Seattle,Bikes,5
+2025-07,Bellingham,Ski/Snow,3
+2025-07,Portland,Climbing,30
+2024-06,Bend,Footwear,33
+2025-02,Portland,Camping,21
+2024-03,Seattle,Bikes,6
+2023-10,SunValley,Bikes,2
+2025-05,Bellingham,Climbing,21
+2025-03,Eugene ,Climbing,22
+2024-07,SunValley,Footwear,20
+2024-11,Seattle,Climbing,24
+2024-01,Bend,Ski/Snow,55
+2024-09,Bellingham,Apparel,110
+2025-04,Portland,Bikes,4
+2023-05,Boise ,Camping,59
+2024-06,Tacoma,Ski/Snow,0
+2023-07,SunValley,Footwear,20
+2024-10,Eugene,Bikes,1
+2023-01,SunValley,Apparel,49
+2025-10,Bellingham,Footwear,23
+2024-09,Bellingham,Camping,37
+2023-06,Bend,Ski/Snow,5
+2025-08,Portland ,Bikes,8
+2025-06,Boise,Camping,43
+2025-01,Spokane,Footwear,24
+2024-10,Boise,Footwear,28
+2025-07,Eugene ,Footwear,59
+2025-08,Boise ,Ski/Snow,3
+2025-06,Seattle,Camping,97
+2024-08,Spokane,Footwear,35
+2023-05,Tacoma,Bikes,6
+2023-01,Eugene,Camping,27
+2025-08,SunValley,Climbing,22
+2023-01,SunValley,Ski/Snow,67
+2025-01,Seattle,Climbing,30
+2024-04,Seattle,Camping,56
+2024-09,Bend,Camping,29
+2023-06,Spokane ,Footwear,31
+2024-04,Tacoma,Footwear,33
+2024-03,Bend,Apparel,111
+2024-04,Seattle,Apparel,134
+2023-05,Boise ,Apparel,131
+2023-11,Portland ,Camping,37
+2025-03,Boise,Climbing,26
+2025-05,Portland,Apparel,196
+2024-06,Bend,Ski/Snow,4
+2023-05,Tacoma,Apparel,92
+2025-11,Bend,Camping,33
+2023-06,Eugene,Climbing,23
+2025-12,Seattle,Footwear,27
+2025-05,Bend ,Footwear,22
+2024-08,Eugene,Apparel,145
+2024-11,Portland,Ski/Snow,38
+2025-11,Spokane,Climbing,25
+2025-11,Tacoma,Bikes,1
+2023-06,SunValley,Climbing,33
+2023-11,Eugene,Ski/Snow,43
+2023-11,Eugene,Apparel,103
+2023-02,Tacoma,Footwear,32
+2024-04,Boise,Apparel,97
+2023-01,Seattle,Camping,24
+2024-09,Bend,Ski/Snow,5
+2025-07,Tacoma,Bikes,5
+2024-11,Bend ,Camping,25
+2023-04,Eugene,Bikes,1
+2024-03,Seattle,Camping,53
+2025-04,Seattle,Camping,44
+2024-08,Seattle,Camping,112
+2023-04,Spokane,Footwear,26
+2024-04,Eugene ,Footwear,25
+2025-09,Hood River,Footwear,22
+2025-07,Hood River,Climbing,26
+2025-08,Boise,Climbing,25
+2024-05,Bend,Camping,53
+2023-10,Hood River,Climbing,14
+2023-05,Portland ,Climbing,31
+2025-11,Bend,Climbing,22
+2025-01,Hood River ,Footwear,18
+2023-08,Hood River,Ski/Snow,3
+2025-09,Bellingham,Climbing,15
+2023-05,Hood River,Camping,37
+2024-06,SunValley,Bikes,7
+2023-03,Eugene,Footwear,21
+2024-03,Portland,Footwear,24
+2025-03,Spokane ,Apparel,118
+2023-08,Tacoma ,Camping,70
+2025-09,Bellingham,Camping,47
+2025-06,Spokane,Footwear,25
+2023-04,Tacoma,Camping,28
+2024-11,Seattle ,Apparel,237
+2025-07,Bellingham,Footwear,29
+2023-05,Hood River,Footwear,19
+2025-09,SunValley,Ski/Snow,6
+2025-08,Spokane,Ski/Snow,5
+2025-09,Spokane,Ski/Snow,18
+2024-04,Portland,Bikes,4
+2025-03,Bellingham,Footwear,17
+2023-04,Bend ,Camping,47
+2023-03,Hood River,Climbing,8
+2023-09,Hood River,Ski/Snow,8
+2025-12,Eugene,Climbing,19
+2024-04,Hood River,Apparel,71
+2024-10,Tacoma,Climbing,31
+2024-08,Boise,Apparel,99
+2023-06,Boise,Bikes,7
+2024-01,Tacoma ,Bikes,1
+2025-01,Tacoma,Footwear,18
+2025-06,Seattle ,Footwear,55
+2023-02,Spokane,Bikes,2
+2024-11,Portland,Camping,22
+2023-03,Seattle ,Ski/Snow,40
+2025-10,Hood River ,Camping,16
+2023-06,Eugene,Camping,47
+2024-05,Bend,Ski/Snow,11
+2025-04,Seattle,Apparel,198
+2025-01,SunValley ,Ski/Snow,35
+2023-11,Bend,Apparel,169
+2023-10,Seattle,Bikes,4
+2023-11,Spokane,Climbing,21
+2023-05,Spokane,Footwear,35
+2024-02,Bend ,Footwear,16
+2024-11,Spokane,Camping,19
+2025-11,Tacoma,Footwear,22
+2024-01,Tacoma,Footwear,22
+2025-10,Portland,Apparel,172
+2023-11,SunValley,Footwear,25
+2024-07,Tacoma,Bikes,5
+2024-10,Hood River,Camping,13
+2025-12,Tacoma,Apparel,238
+2025-01,Portland,Footwear,39
+2024-02,Seattle,Climbing,23
+2025-11,Hood River,Climbing,15
+2025-08,Portland,Ski/Snow,3
+2024-01,Portland,Climbing,31
+2023-01,Boise,Apparel,109
+2025-08,Spokane,Camping,71
+2024-05,Spokane,Bikes,5
+2023-05,Portland,Ski/Snow,4
+2023-07,Tacoma ,Ski/Snow,2
+2025-12,Boise,Bikes,2
+2025-08,Bend,Camping,73
+2025-09,SunValley,Climbing,17
+2024-07,Bend,Apparel,108
+2023-07,Bend,Bikes,8
+2023-05,Eugene,Footwear,22
+2024-03,Hood River,Ski/Snow,47
+2024-11,Seattle,Footwear,51
+2023-10,Eugene,Climbing,19
+2024-12,Eugene ,Camping,39
+2025-11,Spokane,Camping,26
+2024-09,Eugene ,Ski/Snow,3
+2023-12,Hood River,Climbing,16
+2024-01,Spokane,Apparel,118
+2025-12,Spokane ,Climbing,23
+2024-06,Portland,Apparel,160
+2023-11,Bellingham ,Footwear,14
+2024-03,Portland,Ski/Snow,35
+2025-03,Spokane,Climbing,20
+2024-10,Seattle,Apparel,270
+2023-02,Boise,Bikes,3
+2024-09,Tacoma,Climbing,20
+2024-02,Spokane,Footwear,22
+2025-06,Bellingham,Ski/Snow,2
+2023-12,Eugene,Ski/Snow,48
+2025-09,Seattle,Apparel,178
+2025-05,Eugene,Ski/Snow,5
+2025-10,Hood River ,Apparel,104
+2025-12,Eugene,Ski/Snow,34
+2025-10,SunValley,Footwear,13
+2023-08,Portland,Apparel,223
+2025-02,Bellingham,Ski/Snow,21
+2024-06,Seattle,Climbing,43
+2024-06,Hood River,Apparel,63
+2024-09,SunValley,Camping,26
+2024-09,Portland,Apparel,165
+2023-12,Spokane,Bikes,3
+2023-04,Portland,Ski/Snow,14
+2024-10,Spokane,Ski/Snow,21
+2023-10,Hood River,Apparel,79
+2025-10,Spokane,Apparel,124
+2023-06,Portland,Camping,74
+2023-02,Tacoma,Bikes,2
+2023-01,Bellingham,Ski/Snow,29
+2023-05,Bend,Bikes,5
+2023-01,Bend,Apparel,91
+2024-10,Seattle ,Camping,52
+2025-08,Tacoma,Apparel,120
+2024-10,Spokane,Climbing,16
+2025-05,Spokane,Bikes,5
+2023-11,Spokane,Apparel,188
+2023-11,Boise,Climbing,23
+2025-09,Hood River,Apparel,98
+2023-08,Boise,Apparel,122
+2023-05,Bellingham,Camping,37
+2025-09,Portland,Footwear,40
+2024-02,Eugene ,Bikes,1
+2024-03,Tacoma,Apparel,93
+2023-09,Tacoma,Apparel,130
+2023-08,Hood River,Apparel,90
+2024-07,Bellingham ,Bikes,4
+2025-12,Seattle ,Ski/Snow,117
+2023-06,Portland,Ski/Snow,3
+2025-09,Bend ,Footwear,24
+2024-12,Eugene,Footwear,57
+2025-07,Hood River,Footwear,16
+2023-09,Portland,Footwear,43
+2023-07,Hood River,Apparel,85
+2023-05,Spokane ,Apparel,112
+2025-11,Eugene,Bikes,2
+2025-04,Spokane,Footwear,42
+2025-07,Eugene,Bikes,3
+2024-10,Tacoma ,Camping,29
+2024-08,Bellingham,Apparel,117
+2024-08,Bend,Camping,58
+2024-11,Eugene,Ski/Snow,26
+2024-06,Portland,Camping,79
+2025-02,Eugene,Camping,22
+2024-02,Tacoma,Climbing,17
+2023-08,Spokane,Bikes,5
+2025-03,Bend ,Camping,23
+2024-01,Seattle,Climbing,25
+2025-05,Bellingham,Bikes,4
+2024-06,Seattle,Ski/Snow,2
+2025-12,Bellingham ,Apparel,152
+2024-07,Bend,Camping,58
+2023-11,Bellingham,Ski/Snow,38
+2025-06,Portland,Ski/Snow,3
+2023-02,Bellingham,Climbing,11
+2025-02,Portland,Bikes,1
+2024-04,Seattle,Climbing,39
+2023-06,Eugene ,Ski/Snow,0
+2023-05,SunValley,Camping,32
+2023-08,Portland,Ski/Snow,4
+2025-06,Bend,Footwear,38
+2023-03,Boise,Climbing,12
+2024-06,Seattle,Camping,67
+2023-04,Tacoma,Footwear,18
+2025-07,Boise,Climbing,32
+2024-02,Portland,Camping,24
+2025-08,Eugene ,Footwear,89
+2024-01,Portland ,Ski/Snow,40
+2025-05,Boise,Climbing,39
+2024-05,Eugene,Bikes,3
+2025-11,Bend,Apparel,184
+2024-11,Boise ,Ski/Snow,38
+2025-03,Hood River,Climbing,14
+2023-01,Seattle,Bikes,1
+2024-05,SunValley,Climbing,19
+2024-05,Portland,Bikes,5
+2023-04,Seattle,Camping,43
+2024-11,Bend,Ski/Snow,67
+2024-09,Seattle,Climbing,27
+2023-03,Spokane,Climbing,18
+2025-03,Boise ,Camping,30
+2023-10,Tacoma ,Footwear,18
+2023-01,Bellingham,Climbing,14
+2025-04,Spokane,Climbing,39
+2023-01,Bend,Footwear,20
+2023-07,Bend,Apparel,102
+2024-11,SunValley,Climbing,14
+2023-08,Tacoma,Ski/Snow,2
+2024-01,Boise,Footwear,35
+2023-10,Hood River ,Footwear,18
+2025-07,Seattle,Climbing,47
+2025-07,Seattle ,Footwear,30
+2025-08,Tacoma,Footwear,18
+2023-03,Boise,Apparel,85
+2023-01,Portland,Climbing,21
+2024-08,Hood River,Footwear,22
+2025-11,Hood River,Camping,13
+2024-03,Bellingham ,Footwear,18
+2025-03,Boise,Bikes,3
+2024-12,Portland,Climbing,42
+2025-04,Tacoma,Ski/Snow,5
+2024-12,Bend ,Camping,35
+2025-01,Hood River,Ski/Snow,52
+2024-05,Bend,Climbing,34
+2024-10,Bend,Ski/Snow,29
+2024-05,Hood River ,Footwear,21
+2025-12,Tacoma ,Climbing,28
+2025-05,Boise,Footwear,28
+2024-02,Seattle,Camping,23
+2025-03,Boise,Ski/Snow,23
+2024-03,Hood River,Climbing,15
+2025-01,Portland,Climbing,24
+2025-10,SunValley ,Ski/Snow,27
+2025-01,Hood River,Bikes,2
+2025-06,Bellingham ,Climbing,9
+2025-05,SunValley ,Climbing,19
+2025-11,SunValley,Footwear,23
+2025-02,Boise,Bikes,2
+2024-08,Tacoma,Climbing,27
+2025-09,Portland ,Climbing,27
+2025-01,Bend,Camping,21
+2023-01,Hood River ,Ski/Snow,52
+2024-01,Hood River ,Climbing,19
+2023-02,Eugene,Bikes,0
+2023-09,Hood River ,Camping,41
+2023-04,Eugene,Apparel,131
+2023-09,Eugene,Climbing,24
+2025-02,Eugene,Bikes,1
+2023-07,SunValley,Climbing,21
+2024-04,Portland,Footwear,42
+2025-02,Hood River,Camping,13
+2024-10,Bellingham ,Climbing,10
+2025-10,Spokane,Camping,29
+2023-03,SunValley,Ski/Snow,28
+2023-08,Spokane,Camping,61
+2023-07,SunValley,Camping,57
+2023-02,Hood River,Climbing,10
+2025-07,SunValley,Ski/Snow,3
+2024-11,SunValley,Camping,14
+2023-06,Boise,Climbing,26
+2023-01,Bellingham,Footwear,10
+2023-10,Bellingham ,Footwear,14
+2025-12,SunValley ,Climbing,11
+2024-09,Boise,Bikes,4
+2024-08,SunValley,Camping,42
+2024-08,Hood River,Apparel,88
+2024-04,Bend,Climbing,23
+2023-12,Seattle,Apparel,237
+2023-11,Hood River,Camping,19
+2025-03,Spokane,Footwear,24
+2024-06,Eugene,Ski/Snow,5
+2025-05,Boise,Ski/Snow,1
+2023-02,Seattle,Bikes,2
+2025-01,Seattle,Camping,30
+2023-09,Portland,Bikes,7
+2023-05,Hood River,Bikes,6
+2025-02,Bend ,Bikes,5
+2025-11,Bellingham ,Apparel,121
+2025-06,Seattle,Ski/Snow,2
+2024-10,Portland,Footwear,43
+2023-02,Bellingham,Ski/Snow,36
+2024-07,Boise,Ski/Snow,2
+2024-03,Bellingham,Bikes,2
+2025-11,Portland ,Camping,38
+2025-08,SunValley,Camping,36
+2025-10,Hood River,Ski/Snow,20
+2024-12,Portland ,Ski/Snow,42
+2025-06,Eugene,Climbing,20
+2025-02,Eugene ,Footwear,39
+2025-02,Hood River,Ski/Snow,50
+2024-12,Seattle ,Bikes,3
+2024-06,Spokane,Apparel,80
+2024-03,Bellingham,Apparel,85
+2025-12,SunValley,Apparel,156
+2023-05,Bend,Ski/Snow,10
+2025-06,Spokane,Camping,76
+2023-11,Boise ,Ski/Snow,47
+2025-12,Tacoma,Ski/Snow,44
+2025-07,Bellingham,Camping,62
+2025-11,Bend,Bikes,2
+2023-10,Boise ,Climbing,17
+2025-05,Portland,Camping,69
+2025-03,Seattle,Camping,49
+2024-06,Bellingham,Bikes,5
+2023-04,Hood River,Camping,20
+2025-04,Bend,Ski/Snow,16
+2025-12,Eugene,Camping,23
+2024-09,Boise,Ski/Snow,8
+2023-05,Bellingham,Bikes,4
+2025-01,Bellingham,Camping,16
+2023-12,Bend,Camping,35
+2023-07,Tacoma ,Apparel,98
+2024-08,Portland,Climbing,41
+2024-06,Eugene,Apparel,112
+2024-12,Portland,Footwear,65
+2023-02,Hood River,Apparel,68
+2025-06,Hood River,Apparel,88
+2024-10,Bellingham,Ski/Snow,23
+2025-11,Seattle,Footwear,42
+2023-08,Portland,Footwear,33
+2023-03,Bend,Apparel,99
+2023-01,Seattle,Climbing,28
+2023-04,SunValley ,Climbing,15
+2023-12,Bend,Apparel,155
+2023-09,Tacoma,Bikes,1
+2023-09,SunValley,Climbing,28
+2023-09,Tacoma,Climbing,22
+2023-09,Portland,Ski/Snow,12
+2023-03,Tacoma,Ski/Snow,25
+2025-10,SunValley,Apparel,108
+2025-06,Boise,Ski/Snow,2
+2023-07,Eugene ,Apparel,147
+2025-10,SunValley,Climbing,9
+2023-01,Portland ,Camping,33
+2025-10,Portland,Footwear,32
+2023-02,Portland,Apparel,126
+2023-12,SunValley,Footwear,18
+2025-07,Tacoma,Ski/Snow,2
+2023-08,Bellingham ,Climbing,23
+2024-12,Hood River ,Ski/Snow,67
+2023-03,SunValley,Footwear,26
+2023-08,Seattle,Apparel,140
+2025-03,Seattle,Bikes,3
+2024-10,Portland,Climbing,37
+2024-02,Spokane ,Climbing,22
+2025-09,Bellingham,Bikes,5
+2024-01,Tacoma,Camping,24
+2024-05,Hood River,Bikes,4
+2025-09,Portland,Apparel,167
+2025-09,Boise,Bikes,8
+2025-07,Tacoma,Footwear,27
+2023-01,SunValley,Footwear,8
+2024-12,Bellingham ,Bikes,2
+2025-10,Spokane,Footwear,32
+2023-08,Bend ,Climbing,21
+2025-01,SunValley,Camping,14
+2023-08,Portland,Bikes,10
+2025-06,Eugene ,Camping,60
+2024-06,Boise,Apparel,126
+2025-12,Hood River,Camping,14
+2024-06,SunValley,Climbing,21
+2023-02,Boise,Climbing,13
+2023-12,Portland,Ski/Snow,70
+2025-05,Boise,Bikes,6
+2023-04,Eugene,Ski/Snow,13
+2024-12,SunValley,Camping,25
+2025-01,Hood River,Climbing,12
+2024-10,Eugene ,Climbing,15
+2023-06,Tacoma,Climbing,30
+2024-08,Boise,Climbing,20
+2024-09,Boise,Camping,42
+2023-08,Bellingham ,Ski/Snow,1
+2025-05,Boise,Apparel,146
+2025-07,Hood River,Ski/Snow,6
+2024-03,Seattle,Climbing,19
+2023-07,Bellingham,Climbing,27
+2023-03,Tacoma,Bikes,3
+2025-06,SunValley,Bikes,4
+2025-10,Hood River,Climbing,22
+2025-07,Seattle ,Ski/Snow,3
+2024-09,Portland ,Footwear,54
+2024-11,Portland,Footwear,30
+2024-10,Hood River ,Apparel,100
+2023-11,Bend,Camping,22
+2025-04,Bend,Footwear,28
+2023-09,Seattle,Climbing,48
+2025-06,Eugene,Footwear,105
+2023-10,Bellingham,Camping,30
+2025-08,SunValley,Apparel,92
+2025-07,Boise,Camping,64
+2024-06,Seattle,Footwear,56
+2023-02,Bellingham,Bikes,0
+2023-02,SunValley ,Footwear,12
+2025-12,Bellingham,Footwear,22
+2023-06,Boise,Footwear,19
+2024-02,Spokane,Camping,32
+2024-10,Boise,Ski/Snow,17
+2023-05,Seattle,Bikes,6
+2025-05,Seattle,Climbing,34
+2024-11,Portland,Bikes,4
+2025-09,Seattle,Bikes,7
+2023-11,Bellingham,Apparel,128
+2024-02,SunValley,Footwear,13
+2025-12,Bellingham,Bikes,2
+2023-08,Seattle,Ski/Snow,4
+2025-03,Tacoma,Climbing,15
+2023-06,Spokane,Camping,80
+2024-11,Bellingham,Ski/Snow,28
+2023-05,Bellingham ,Footwear,38
+2025-11,Boise,Camping,28
+2024-01,Eugene ,Apparel,82
+2023-07,Seattle,Apparel,224
+2024-07,Portland ,Climbing,64
+2023-10,Boise,Footwear,35
+2025-10,Bend ,Footwear,17
+2024-06,Boise,Bikes,8
+2024-07,Boise,Footwear,25
+2024-12,SunValley ,Climbing,10
+2025-06,Spokane,Bikes,9
+2025-11,Boise,Apparel,229
+2024-05,SunValley,Footwear,25
+2024-04,Tacoma,Apparel,101
+2023-11,Tacoma,Camping,23
+2025-11,Bellingham,Camping,23
+2023-02,Spokane,Camping,24
+2025-08,Bellingham ,Footwear,20
+2024-10,Boise,Bikes,1
+2025-09,Spokane,Footwear,30
+2025-06,Tacoma,Apparel,115
+2024-11,Tacoma,Climbing,27
+2024-11,Spokane,Footwear,10
+2023-08,Seattle,Bikes,7
+2023-06,SunValley,Footwear,20
+2024-12,Hood River,Bikes,2
+2024-09,SunValley,Bikes,2
+2025-08,Tacoma,Camping,60
+2023-05,Eugene,Apparel,105
+2024-01,Eugene,Ski/Snow,41
+2024-12,Bend,Bikes,3
+2025-11,SunValley ,Ski/Snow,51
+2023-10,SunValley,Apparel,94
+2024-09,Portland,Bikes,4
+2024-11,Boise,Bikes,3
+2023-03,Bend,Ski/Snow,28
+2023-06,Seattle,Apparel,177
+2024-12,Spokane,Climbing,24
+2025-06,Portland ,Bikes,7
+2023-09,Bellingham,Climbing,28
+2025-04,Eugene,Climbing,25
+2023-12,Portland,Climbing,24
+2025-05,Hood River ,Bikes,4
+2025-05,Eugene,Camping,47
+2024-07,Spokane,Apparel,101
+2024-04,Seattle,Ski/Snow,21
+2024-04,Eugene,Bikes,7
+2024-08,Bend,Bikes,8
+2023-08,Bend,Apparel,104
+2025-06,Bend,Ski/Snow,2
+2024-04,Hood River,Bikes,4
+2024-08,Spokane,Ski/Snow,5
+2024-01,Bend,Bikes,1
+2023-02,SunValley,Climbing,19
+2023-01,Boise ,Camping,20
+2023-07,Tacoma,Bikes,5
+2024-02,Portland ,Ski/Snow,41
+2024-12,Eugene,Climbing,28
+2024-02,Eugene,Apparel,74
+2024-09,Spokane,Footwear,24
+2025-08,Bend,Footwear,38
+2024-05,Tacoma,Camping,42
+2024-01,Tacoma,Ski/Snow,35
+2024-08,Spokane,Climbing,25
+2025-07,Seattle,Apparel,144
+2024-05,Eugene,Camping,47
+2023-09,Bend,Bikes,3
+2023-04,Eugene,Climbing,17
+2025-06,Tacoma,Climbing,33
+2025-08,Boise,Bikes,4
+2025-03,Bend,Footwear,24
+2023-03,Eugene,Camping,27
+2024-02,SunValley,Camping,14
+2023-07,Portland ,Footwear,54
+2025-02,Tacoma,Camping,16
+2024-10,Tacoma,Apparel,102
+2024-01,Bend,Footwear,15
+2024-10,Hood River,Climbing,16
+2023-10,Portland,Climbing,22
+2025-12,Seattle,Climbing,26
+2024-04,Hood River,Climbing,17
+2024-06,Bellingham,Apparel,103
+2024-12,Eugene,Ski/Snow,33
+2025-06,Seattle ,Climbing,37

@@ -86,7 +86,7 @@ doesn't match what you see in the file, that's worth a question.</p>
 </table>
 
 <h2 id="harbor"><span class="num">6</span>Harbor Lane Coffee (Case 1)</h2>
-<p><strong>File:</strong> <a href="data/harbor-lane-coffee.csv">harbor-lane-coffee.csv</a>. A fictional six-store coffee chain; the data is made up for this course. <strong>One row:</strong> one store, through one channel, in one week, 2023 to 2025.</p>
+<p><strong>Files:</strong> <a href="data/harbor-lane-2023-2024.csv">harbor-lane-2023-2024.csv</a> (old point-of-sale system) and <a href="data/harbor-lane-2025.csv">harbor-lane-2025.csv</a> (new system). A fictional six-store coffee chain; the data is made up for this course. These are raw exports: expect to clean them (see <a href="cleaning.html">Cleaning Your Data</a>). <strong>One row:</strong> one store, through one channel, in one week. The columns below use the old system's names. The new system calls them Week, Location, Type, Order Channel, Orders, and Revenue.</p>
 <table class="sumtable">
 <tr><th>Column</th><th>What it means</th></tr>
 <tr><td><strong>week_start</strong></td><td>The first day of the week (a Friday). Each year has 52 weeks.</td></tr>
@@ -98,7 +98,7 @@ doesn't match what you see in the file, that's worth a question.</p>
 </table>
 
 <h2 id="cedar"><span class="num">7</span>Cedar Ridge Outfitters (Case 2)</h2>
-<p><strong>File:</strong> <a href="data/cedar-ridge-outfitters.csv">cedar-ridge-outfitters.csv</a>. A fictional outdoor gear retailer with ten stores; the data is made up for this course. <strong>One row:</strong> one product category, in one store, in one month, 2023 to 2025.</p>
+<p><strong>Files:</strong> <a href="data/cedar-ridge-sales.csv">cedar-ridge-sales.csv</a> and <a href="data/cedar-ridge-returns.csv">cedar-ridge-returns.csv</a>, from two different teams. A fictional outdoor gear retailer with ten stores; the data is made up for this course. These are raw files: expect to clean and join them (see <a href="cleaning.html">Cleaning Your Data</a>). <strong>One row:</strong> one product category, in one store, in one month, 2023 to 2025.</p>
 <table class="sumtable">
 <tr><th>Column</th><th>What it means</th></tr>
 <tr><td><strong>month</strong></td><td>The month of the sales.</td></tr>
@@ -107,5 +107,5 @@ doesn't match what you see in the file, that's worth a question.</p>
 <tr><td><strong>category</strong></td><td>What was sold. <em>Camping</em> = tents, sleeping bags, stoves. <em>Climbing</em> = ropes, harnesses, climbing shoes. <em>Ski &amp; Snow</em> = skis, snowboards, and snow gear. <em>Apparel</em> = jackets and outdoor clothing. <em>Footwear</em> = hiking boots and trail shoes. <em>Bikes</em> = bicycles and bike gear.</td></tr>
 <tr><td><strong>units_sold</strong></td><td>Items sold that month.</td></tr>
 <tr><td><strong>sales</strong></td><td>Dollars from items sold, before returns.</td></tr>
-<tr><td><strong>units_returned</strong></td><td>Items returned from that month's sales. Divide by units_sold for a return rate.</td></tr>
+<tr><td><strong>units_returned</strong></td><td>In the returns file. Items returned from that month's sales. Join it to the sales file, then divide by units_sold for a return rate.</td></tr>
 </table>
