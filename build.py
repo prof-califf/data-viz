@@ -29,6 +29,7 @@ CHAPTERS = [
 COURSE = [
     ("about.html", "Start here", "About this book"),
     ("first-day.html", "Week 1 &middot; Wed Jan 6", "First day: self-guided"),
+    ("portfolio.html", "All quarter", "Your Data Viz Portfolio"),
     ("recipe.html", "Every week", "The Data Story Recipe"),
     ("schedule.html", "Winter 2027", "Schedule"),
     ("project.html", "Weeks 2 to 10", "The Client Project (team)"),
@@ -50,6 +51,7 @@ DATA = [
 PAGES = [
     ("index.html", BOOK, "home"),
     ("about.html", "About this book", "page"),
+    ("portfolio.html", "Your Data Viz Portfolio", "page"),
     ("recipe.html", "The Data Story Recipe", "page"),
     ("schedule.html", "Schedule", "page"),
     ("project.html", "The Client Project", "page"),
