@@ -29,6 +29,7 @@ cards in `src/index.html`.
 - `data/electric-car-sales.csv` EV track. IEA Global EV Outlook 2026 (CC BY 4.0) via Our World in Data.
   Mixes countries with regional totals (World, Europe, European Union (27), Rest of World).
 - `data/cedar-ridge-outfitters.csv` Case competition 2. Synthetic, built by `tools/make_cedar_ridge.py`.
+- `data/fernway-running.csv` Chapter 1 mini-case. Synthetic, built by `tools/make_fernway.py`.
 - `data/harbor-lane-coffee.csv` Case competition 1. Synthetic, built by `tools/make_harbor_lane.py`.
 - `data/cascade-valley-er.csv` ER track. Fictional, adapted from the Real World Fake Data hospital ER dataset.
 - `.nojekyll` tells GitHub Pages to serve files as-is. Leave it in place.

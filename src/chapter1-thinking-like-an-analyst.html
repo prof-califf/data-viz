@@ -20,7 +20,7 @@
 <a href="#vocab"><span class="tnum">12.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">13.</span> Discussion questions</a>
 <a href="#assignment"><span class="tnum">14.</span> This week: your first data story</a>
-<a href="#minicase"><span class="tnum">15.</span> Monday mini-case: your first 25 minutes in Tableau</a>
+<a href="#minicase"><span class="tnum">15.</span> Monday mini-case: Fernway Running</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -348,24 +348,34 @@ meets for the first time on Wednesday, where you'll tell your story out loud in 
 <a href="speaking.html">Talking Data</a> to see how standups work.</p></div>
 <p><strong>Due:</strong> Sunday of Week 1 at 11:59 pm. Submit in Canvas.</p>
 
-<h2 id="minicase"><span class="num">15</span>Monday mini-case: your first 25 minutes in Tableau</h2>
-<p><strong>In class, Monday Jan 11, after the lecture.</strong> Your first hands-on time with Tableau, using
-the Sample Superstore data that comes with it. Work with the person next to you. If you finish early, help
-someone who's stuck.</p>
-<p><strong>The question.</strong> Superstore's sales director asks: "Which region sells the most? Is it also
-the one that makes the most money?"</p>
+<h2 id="minicase"><span class="num">15</span>Monday mini-case: Fernway Running</h2>
+<p class="eyebrow">In class &middot; Monday Jan 11, after the lecture &middot; about 25 minutes</p>
+<p>Today two analysts from Brooks Running visit class, so your first time in Tableau is about running
+shoes too. Work with the person next to you. If you finish early, help someone who's stuck.</p>
+<p><strong>The situation.</strong> Fernway Running Co. sells running shoes in three lines: road, trail,
+and racing. Its VP of sales has budget to push one line harder next season. Her question: <strong>"Which
+shoe line should we bet on, and where?"</strong></p>
+<p><strong>Data:</strong> <a href="data/fernway-running.csv">fernway-running.csv</a>. Monthly pairs sold,
+pairs returned, and sales for 2026, by region, sales channel, shoe line, and model. Fernway and its data
+are made up for this course. It is not Brooks data.</p>
 <table class="sumtable">
 <tr><th>Step</th><th>In Tableau</th></tr>
-<tr><td><strong>1. Connect</strong></td><td>Open Tableau. On the start page, under <em>Saved Data Sources</em>, click <em>Sample - Superstore</em>. Click <em>Sheet 1</em> at the bottom.</td></tr>
-<tr><td><strong>2. Sales by region</strong></td><td>Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Click the sort button in the toolbar so the biggest bar is on top.</td></tr>
-<tr><td><strong>3. Add profit</strong></td><td>Drag <em>Profit</em> onto <em>Color</em> on the Marks card. Hover over each bar to see its numbers.</td></tr>
-<tr><td><strong>4. Look for the surprise</strong></td><td>Compare the regions' sales rank to their profit. Which region sells more than another but makes less? That gap is a question worth asking.</td></tr>
-<tr><td><strong>5. Over time</strong></td><td>New sheet (the icon next to <em>Sheet 1</em>). Drag <em>Order Date</em> to Columns, click its arrow, and choose the second <em>Month</em> (the one that shows months across years). Drag <em>Sales</em> to Rows. What pattern repeats every year?</td></tr>
+<tr><td><strong>1. Connect</strong></td><td>Download the file. Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and pick fernway-running.csv. Click <em>Sheet 1</em> at the bottom.</td></tr>
+<tr><td><strong>2. What sells most?</strong></td><td>Drag <em>Shoe Line</em> to Rows and <em>Sales</em> to Columns. Click the sort button in the toolbar. Easy answer. Is it the right answer?</td></tr>
+<tr><td><strong>3. What's growing?</strong></td><td>New sheet. Drag <em>Month</em> to Columns, right-click it, and choose the second <em>Month</em> (the continuous one). Drag <em>Sales</em> to Rows and <em>Shoe Line</em> to Color. Which line is moving?</td></tr>
+<tr><td><strong>4. Where?</strong></td><td>New sheet. Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Drag <em>Shoe Line</em> to Filters and keep just the line you're interested in. Sort.</td></tr>
+<tr><td><strong>5. Anything odd?</strong> (if you have time)</td><td>From the Analysis menu, choose <em>Create Calculated Field</em>. Name it Return Rate and type <em>SUM([Pairs Returned]) / SUM([Pairs Sold])</em>. Put <em>Shoe Line</em> on Rows, <em>Channel</em> on Columns, and <em>Return Rate</em> on Text. What stands out?</td></tr>
 </table>
-<p><strong>Turn in (Canvas, before you leave):</strong> a screenshot of your region chart, plus three
-sentences: your Big Idea for the sales director (B), what you compared to make it (C), and what you'd
-ask them to do (E). Graded complete/incomplete. Exploring is the point; it doesn't
-have to be pretty yet.</p>
+<p>Notice what happened: the first chart gave you an easy answer. Thinking like an analyst means asking
+the next question: compared to what, growing or shrinking, where, and is anything hiding?</p>
+<div class="callout"><strong>Turn in before you leave (complete/incomplete)</strong>
+<p>A screenshot of the one chart that best supports your answer, plus three sentences:</p>
+<ul>
+<li><strong>B.</strong> Your Big Idea for the VP: which line, where, and why it matters.</li>
+<li><strong>C.</strong> What you compared to get there, and one thing that makes you less sure.</li>
+<li><strong>E.</strong> What you'd ask her to do.</li>
+</ul>
+<p>Then keep your answer in mind when our guests talk. Ask them how they'd approach a question like this.</p></div>
 
 <details class="srcbox">
 <summary><h3 id="sources">Sources and further reading</h3></summary>

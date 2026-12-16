@@ -44,6 +44,7 @@ AI_PAGES = [
 DATA = [
     ("data/electric-car-sales.csv", "EV track", "Electric car sales by country, 2010 to 2025 (.csv)"),
     ("data/cascade-valley-er.csv", "ER track", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
+    ("data/fernway-running.csv", "Ch. 1 mini-case", "Fernway Running Co. monthly shoe sales, 2026 (.csv)"),
     ("data/harbor-lane-coffee.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee weekly sales, 2023 to 2025 (.csv)"),
     ("data/cedar-ridge-outfitters.csv", "Case 2 &middot; Week 8", "Cedar Ridge Outfitters monthly sales and returns, 2023 to 2025 (.csv)"),
 ]

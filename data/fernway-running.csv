@@ -1,0 +1,1297 @@
+month,region,channel,shoe_line,model,pairs_sold,pairs_returned,price,sales
+2026-01-01,Northwest,Running stores,Road,Cruise,74,3,140,10360
+2026-01-01,Northwest,Running stores,Road,Tempo,60,5,160,9600
+2026-01-01,Northwest,Running stores,Trail,Switchback,51,1,150,7650
+2026-01-01,Northwest,Running stores,Trail,Ridgeback,38,6,165,6270
+2026-01-01,Northwest,Running stores,Racing,Velo,27,1,220,5940
+2026-01-01,Northwest,Running stores,Racing,Velo Pro,19,2,260,4940
+2026-01-01,Northwest,Online,Road,Cruise,56,3,140,7840
+2026-01-01,Northwest,Online,Road,Tempo,45,6,160,7200
+2026-01-01,Northwest,Online,Trail,Switchback,37,3,150,5550
+2026-01-01,Northwest,Online,Trail,Ridgeback,25,0,165,4125
+2026-01-01,Northwest,Online,Racing,Velo,20,4,220,4400
+2026-01-01,Northwest,Online,Racing,Velo Pro,13,3,260,3380
+2026-01-01,Northwest,Fernway stores,Road,Cruise,32,4,140,4480
+2026-01-01,Northwest,Fernway stores,Road,Tempo,26,0,160,4160
+2026-01-01,Northwest,Fernway stores,Trail,Switchback,24,1,150,3600
+2026-01-01,Northwest,Fernway stores,Trail,Ridgeback,17,0,165,2805
+2026-01-01,Northwest,Fernway stores,Racing,Velo,13,0,220,2860
+2026-01-01,Northwest,Fernway stores,Racing,Velo Pro,9,0,260,2340
+2026-01-01,California,Running stores,Road,Cruise,97,6,140,13580
+2026-01-01,California,Running stores,Road,Tempo,93,8,160,14880
+2026-01-01,California,Running stores,Trail,Switchback,39,4,150,5850
+2026-01-01,California,Running stores,Trail,Ridgeback,31,4,165,5115
+2026-01-01,California,Running stores,Racing,Velo,36,3,220,7920
+2026-01-01,California,Running stores,Racing,Velo Pro,25,1,260,6500
+2026-01-01,California,Online,Road,Cruise,90,8,140,12600
+2026-01-01,California,Online,Road,Tempo,64,4,160,10240
+2026-01-01,California,Online,Trail,Switchback,30,2,150,4500
+2026-01-01,California,Online,Trail,Ridgeback,22,1,165,3630
+2026-01-01,California,Online,Racing,Velo,33,9,220,7260
+2026-01-01,California,Online,Racing,Velo Pro,20,3,260,5200
+2026-01-01,California,Fernway stores,Road,Cruise,50,1,140,7000
+2026-01-01,California,Fernway stores,Road,Tempo,34,0,160,5440
+2026-01-01,California,Fernway stores,Trail,Switchback,19,2,150,2850
+2026-01-01,California,Fernway stores,Trail,Ridgeback,13,0,165,2145
+2026-01-01,California,Fernway stores,Racing,Velo,18,1,220,3960
+2026-01-01,California,Fernway stores,Racing,Velo Pro,12,1,260,3120
+2026-01-01,Southwest,Running stores,Road,Cruise,66,1,140,9240
+2026-01-01,Southwest,Running stores,Road,Tempo,48,3,160,7680
+2026-01-01,Southwest,Running stores,Trail,Switchback,39,3,150,5850
+2026-01-01,Southwest,Running stores,Trail,Ridgeback,28,2,165,4620
+2026-01-01,Southwest,Running stores,Racing,Velo,29,2,220,6380
+2026-01-01,Southwest,Running stores,Racing,Velo Pro,17,0,260,4420
+2026-01-01,Southwest,Online,Road,Cruise,51,2,140,7140
+2026-01-01,Southwest,Online,Road,Tempo,41,0,160,6560
+2026-01-01,Southwest,Online,Trail,Switchback,32,2,150,4800
+2026-01-01,Southwest,Online,Trail,Ridgeback,22,0,165,3630
+2026-01-01,Southwest,Online,Racing,Velo,19,4,220,4180
+2026-01-01,Southwest,Online,Racing,Velo Pro,12,2,260,3120
+2026-01-01,Southwest,Fernway stores,Road,Cruise,32,3,140,4480
+2026-01-01,Southwest,Fernway stores,Road,Tempo,23,3,160,3680
+2026-01-01,Southwest,Fernway stores,Trail,Switchback,19,2,150,2850
+2026-01-01,Southwest,Fernway stores,Trail,Ridgeback,14,0,165,2310
+2026-01-01,Southwest,Fernway stores,Racing,Velo,11,2,220,2420
+2026-01-01,Southwest,Fernway stores,Racing,Velo Pro,8,1,260,2080
+2026-01-01,Midwest,Running stores,Road,Cruise,89,7,140,12460
+2026-01-01,Midwest,Running stores,Road,Tempo,68,6,160,10880
+2026-01-01,Midwest,Running stores,Trail,Switchback,29,2,150,4350
+2026-01-01,Midwest,Running stores,Trail,Ridgeback,23,3,165,3795
+2026-01-01,Midwest,Running stores,Racing,Velo,35,2,220,7700
+2026-01-01,Midwest,Running stores,Racing,Velo Pro,22,1,260,5720
+2026-01-01,Midwest,Online,Road,Cruise,70,6,140,9800
+2026-01-01,Midwest,Online,Road,Tempo,47,5,160,7520
+2026-01-01,Midwest,Online,Trail,Switchback,26,0,150,3900
+2026-01-01,Midwest,Online,Trail,Ridgeback,17,1,165,2805
+2026-01-01,Midwest,Online,Racing,Velo,20,2,220,4400
+2026-01-01,Midwest,Online,Racing,Velo Pro,16,2,260,4160
+2026-01-01,Midwest,Fernway stores,Road,Cruise,36,2,140,5040
+2026-01-01,Midwest,Fernway stores,Road,Tempo,29,6,160,4640
+2026-01-01,Midwest,Fernway stores,Trail,Switchback,14,2,150,2100
+2026-01-01,Midwest,Fernway stores,Trail,Ridgeback,11,0,165,1815
+2026-01-01,Midwest,Fernway stores,Racing,Velo,14,0,220,3080
+2026-01-01,Midwest,Fernway stores,Racing,Velo Pro,9,0,260,2340
+2026-01-01,Northeast,Running stores,Road,Cruise,97,8,140,13580
+2026-01-01,Northeast,Running stores,Road,Tempo,85,7,160,13600
+2026-01-01,Northeast,Running stores,Trail,Switchback,41,2,150,6150
+2026-01-01,Northeast,Running stores,Trail,Ridgeback,29,5,165,4785
+2026-01-01,Northeast,Running stores,Racing,Velo,39,6,220,8580
+2026-01-01,Northeast,Running stores,Racing,Velo Pro,25,2,260,6500
+2026-01-01,Northeast,Online,Road,Cruise,76,7,140,10640
+2026-01-01,Northeast,Online,Road,Tempo,66,2,160,10560
+2026-01-01,Northeast,Online,Trail,Switchback,33,3,150,4950
+2026-01-01,Northeast,Online,Trail,Ridgeback,21,0,165,3465
+2026-01-01,Northeast,Online,Racing,Velo,30,7,220,6600
+2026-01-01,Northeast,Online,Racing,Velo Pro,20,4,260,5200
+2026-01-01,Northeast,Fernway stores,Road,Cruise,41,1,140,5740
+2026-01-01,Northeast,Fernway stores,Road,Tempo,36,0,160,5760
+2026-01-01,Northeast,Fernway stores,Trail,Switchback,18,0,150,2700
+2026-01-01,Northeast,Fernway stores,Trail,Ridgeback,12,0,165,1980
+2026-01-01,Northeast,Fernway stores,Racing,Velo,15,0,220,3300
+2026-01-01,Northeast,Fernway stores,Racing,Velo Pro,12,1,260,3120
+2026-01-01,Southeast,Running stores,Road,Cruise,91,3,140,12740
+2026-01-01,Southeast,Running stores,Road,Tempo,64,4,160,10240
+2026-01-01,Southeast,Running stores,Trail,Switchback,30,1,150,4500
+2026-01-01,Southeast,Running stores,Trail,Ridgeback,23,1,165,3795
+2026-01-01,Southeast,Running stores,Racing,Velo,33,2,220,7260
+2026-01-01,Southeast,Running stores,Racing,Velo Pro,20,3,260,5200
+2026-01-01,Southeast,Online,Road,Cruise,64,3,140,8960
+2026-01-01,Southeast,Online,Road,Tempo,55,2,160,8800
+2026-01-01,Southeast,Online,Trail,Switchback,24,2,150,3600
+2026-01-01,Southeast,Online,Trail,Ridgeback,19,0,165,3135
+2026-01-01,Southeast,Online,Racing,Velo,23,7,220,5060
+2026-01-01,Southeast,Online,Racing,Velo Pro,14,5,260,3640
+2026-01-01,Southeast,Fernway stores,Road,Cruise,35,4,140,4900
+2026-01-01,Southeast,Fernway stores,Road,Tempo,33,3,160,5280
+2026-01-01,Southeast,Fernway stores,Trail,Switchback,15,0,150,2250
+2026-01-01,Southeast,Fernway stores,Trail,Ridgeback,9,1,165,1485
+2026-01-01,Southeast,Fernway stores,Racing,Velo,16,2,220,3520
+2026-01-01,Southeast,Fernway stores,Racing,Velo Pro,9,1,260,2340
+2026-02-01,Northwest,Running stores,Road,Cruise,78,7,140,10920
+2026-02-01,Northwest,Running stores,Road,Tempo,63,3,160,10080
+2026-02-01,Northwest,Running stores,Trail,Switchback,59,5,150,8850
+2026-02-01,Northwest,Running stores,Trail,Ridgeback,44,0,165,7260
+2026-02-01,Northwest,Running stores,Racing,Velo,30,2,220,6600
+2026-02-01,Northwest,Running stores,Racing,Velo Pro,18,1,260,4680
+2026-02-01,Northwest,Online,Road,Cruise,58,7,140,8120
+2026-02-01,Northwest,Online,Road,Tempo,51,6,160,8160
+2026-02-01,Northwest,Online,Trail,Switchback,44,3,150,6600
+2026-02-01,Northwest,Online,Trail,Ridgeback,34,2,165,5610
+2026-02-01,Northwest,Online,Racing,Velo,25,6,220,5500
+2026-02-01,Northwest,Online,Racing,Velo Pro,16,1,260,4160
+2026-02-01,Northwest,Fernway stores,Road,Cruise,33,1,140,4620
+2026-02-01,Northwest,Fernway stores,Road,Tempo,29,3,160,4640
+2026-02-01,Northwest,Fernway stores,Trail,Switchback,24,3,150,3600
+2026-02-01,Northwest,Fernway stores,Trail,Ridgeback,19,1,165,3135
+2026-02-01,Northwest,Fernway stores,Racing,Velo,14,1,220,3080
+2026-02-01,Northwest,Fernway stores,Racing,Velo Pro,8,0,260,2080
+2026-02-01,California,Running stores,Road,Cruise,115,6,140,16100
+2026-02-01,California,Running stores,Road,Tempo,87,5,160,13920
+2026-02-01,California,Running stores,Trail,Switchback,46,3,150,6900
+2026-02-01,California,Running stores,Trail,Ridgeback,36,1,165,5940
+2026-02-01,California,Running stores,Racing,Velo,45,1,220,9900
+2026-02-01,California,Running stores,Racing,Velo Pro,26,2,260,6760
+2026-02-01,California,Online,Road,Cruise,89,9,140,12460
+2026-02-01,California,Online,Road,Tempo,69,8,160,11040
+2026-02-01,California,Online,Trail,Switchback,36,4,150,5400
+2026-02-01,California,Online,Trail,Ridgeback,24,2,165,3960
+2026-02-01,California,Online,Racing,Velo,35,6,220,7700
+2026-02-01,California,Online,Racing,Velo Pro,21,6,260,5460
+2026-02-01,California,Fernway stores,Road,Cruise,52,4,140,7280
+2026-02-01,California,Fernway stores,Road,Tempo,41,4,160,6560
+2026-02-01,California,Fernway stores,Trail,Switchback,18,0,150,2700
+2026-02-01,California,Fernway stores,Trail,Ridgeback,15,3,165,2475
+2026-02-01,California,Fernway stores,Racing,Velo,19,0,220,4180
+2026-02-01,California,Fernway stores,Racing,Velo Pro,13,0,260,3380
+2026-02-01,Southwest,Running stores,Road,Cruise,71,4,140,9940
+2026-02-01,Southwest,Running stores,Road,Tempo,54,3,160,8640
+2026-02-01,Southwest,Running stores,Trail,Switchback,42,3,150,6300
+2026-02-01,Southwest,Running stores,Trail,Ridgeback,27,1,165,4455
+2026-02-01,Southwest,Running stores,Racing,Velo,25,1,220,5500
+2026-02-01,Southwest,Running stores,Racing,Velo Pro,18,0,260,4680
+2026-02-01,Southwest,Online,Road,Cruise,55,2,140,7700
+2026-02-01,Southwest,Online,Road,Tempo,46,3,160,7360
+2026-02-01,Southwest,Online,Trail,Switchback,33,2,150,4950
+2026-02-01,Southwest,Online,Trail,Ridgeback,23,1,165,3795
+2026-02-01,Southwest,Online,Racing,Velo,20,4,220,4400
+2026-02-01,Southwest,Online,Racing,Velo Pro,13,4,260,3380
+2026-02-01,Southwest,Fernway stores,Road,Cruise,34,2,140,4760
+2026-02-01,Southwest,Fernway stores,Road,Tempo,25,2,160,4000
+2026-02-01,Southwest,Fernway stores,Trail,Switchback,19,2,150,2850
+2026-02-01,Southwest,Fernway stores,Trail,Ridgeback,15,0,165,2475
+2026-02-01,Southwest,Fernway stores,Racing,Velo,11,0,220,2420
+2026-02-01,Southwest,Fernway stores,Racing,Velo Pro,8,1,260,2080
+2026-02-01,Midwest,Running stores,Road,Cruise,94,5,140,13160
+2026-02-01,Midwest,Running stores,Road,Tempo,73,4,160,11680
+2026-02-01,Midwest,Running stores,Trail,Switchback,34,1,150,5100
+2026-02-01,Midwest,Running stores,Trail,Ridgeback,25,4,165,4125
+2026-02-01,Midwest,Running stores,Racing,Velo,34,3,220,7480
+2026-02-01,Midwest,Running stores,Racing,Velo Pro,22,1,260,5720
+2026-02-01,Midwest,Online,Road,Cruise,72,7,140,10080
+2026-02-01,Midwest,Online,Road,Tempo,56,2,160,8960
+2026-02-01,Midwest,Online,Trail,Switchback,27,0,150,4050
+2026-02-01,Midwest,Online,Trail,Ridgeback,21,3,165,3465
+2026-02-01,Midwest,Online,Racing,Velo,23,7,220,5060
+2026-02-01,Midwest,Online,Racing,Velo Pro,16,3,260,4160
+2026-02-01,Midwest,Fernway stores,Road,Cruise,39,2,140,5460
+2026-02-01,Midwest,Fernway stores,Road,Tempo,30,2,160,4800
+2026-02-01,Midwest,Fernway stores,Trail,Switchback,15,1,150,2250
+2026-02-01,Midwest,Fernway stores,Trail,Ridgeback,10,1,165,1650
+2026-02-01,Midwest,Fernway stores,Racing,Velo,15,0,220,3300
+2026-02-01,Midwest,Fernway stores,Racing,Velo Pro,10,2,260,2600
+2026-02-01,Northeast,Running stores,Road,Cruise,112,6,140,15680
+2026-02-01,Northeast,Running stores,Road,Tempo,74,3,160,11840
+2026-02-01,Northeast,Running stores,Trail,Switchback,44,1,150,6600
+2026-02-01,Northeast,Running stores,Trail,Ridgeback,29,0,165,4785
+2026-02-01,Northeast,Running stores,Racing,Velo,41,4,220,9020
+2026-02-01,Northeast,Running stores,Racing,Velo Pro,26,3,260,6760
+2026-02-01,Northeast,Online,Road,Cruise,84,5,140,11760
+2026-02-01,Northeast,Online,Road,Tempo,60,3,160,9600
+2026-02-01,Northeast,Online,Trail,Switchback,32,2,150,4800
+2026-02-01,Northeast,Online,Trail,Ridgeback,23,2,165,3795
+2026-02-01,Northeast,Online,Racing,Velo,31,4,220,6820
+2026-02-01,Northeast,Online,Racing,Velo Pro,21,4,260,5460
+2026-02-01,Northeast,Fernway stores,Road,Cruise,47,3,140,6580
+2026-02-01,Northeast,Fernway stores,Road,Tempo,44,2,160,7040
+2026-02-01,Northeast,Fernway stores,Trail,Switchback,18,1,150,2700
+2026-02-01,Northeast,Fernway stores,Trail,Ridgeback,14,0,165,2310
+2026-02-01,Northeast,Fernway stores,Racing,Velo,18,0,220,3960
+2026-02-01,Northeast,Fernway stores,Racing,Velo Pro,10,2,260,2600
+2026-02-01,Southeast,Running stores,Road,Cruise,84,6,140,11760
+2026-02-01,Southeast,Running stores,Road,Tempo,76,4,160,12160
+2026-02-01,Southeast,Running stores,Trail,Switchback,34,2,150,5100
+2026-02-01,Southeast,Running stores,Trail,Ridgeback,23,1,165,3795
+2026-02-01,Southeast,Running stores,Racing,Velo,36,3,220,7920
+2026-02-01,Southeast,Running stores,Racing,Velo Pro,19,1,260,4940
+2026-02-01,Southeast,Online,Road,Cruise,69,9,140,9660
+2026-02-01,Southeast,Online,Road,Tempo,52,2,160,8320
+2026-02-01,Southeast,Online,Trail,Switchback,28,0,150,4200
+2026-02-01,Southeast,Online,Trail,Ridgeback,20,1,165,3300
+2026-02-01,Southeast,Online,Racing,Velo,28,7,220,6160
+2026-02-01,Southeast,Online,Racing,Velo Pro,17,3,260,4420
+2026-02-01,Southeast,Fernway stores,Road,Cruise,42,4,140,5880
+2026-02-01,Southeast,Fernway stores,Road,Tempo,29,1,160,4640
+2026-02-01,Southeast,Fernway stores,Trail,Switchback,15,1,150,2250
+2026-02-01,Southeast,Fernway stores,Trail,Ridgeback,11,2,165,1815
+2026-02-01,Southeast,Fernway stores,Racing,Velo,16,0,220,3520
+2026-02-01,Southeast,Fernway stores,Racing,Velo Pro,10,2,260,2600
+2026-03-01,Northwest,Running stores,Road,Cruise,103,8,140,14420
+2026-03-01,Northwest,Running stores,Road,Tempo,80,3,160,12800
+2026-03-01,Northwest,Running stores,Trail,Switchback,72,3,150,10800
+2026-03-01,Northwest,Running stores,Trail,Ridgeback,53,4,165,8745
+2026-03-01,Northwest,Running stores,Racing,Velo,35,2,220,7700
+2026-03-01,Northwest,Running stores,Racing,Velo Pro,21,0,260,5460
+2026-03-01,Northwest,Online,Road,Cruise,74,6,140,10360
+2026-03-01,Northwest,Online,Road,Tempo,62,3,160,9920
+2026-03-01,Northwest,Online,Trail,Switchback,50,4,150,7500
+2026-03-01,Northwest,Online,Trail,Ridgeback,42,1,165,6930
+2026-03-01,Northwest,Online,Racing,Velo,27,5,220,5940
+2026-03-01,Northwest,Online,Racing,Velo Pro,18,2,260,4680
+2026-03-01,Northwest,Fernway stores,Road,Cruise,45,2,140,6300
+2026-03-01,Northwest,Fernway stores,Road,Tempo,35,3,160,5600
+2026-03-01,Northwest,Fernway stores,Trail,Switchback,38,0,150,5700
+2026-03-01,Northwest,Fernway stores,Trail,Ridgeback,21,1,165,3465
+2026-03-01,Northwest,Fernway stores,Racing,Velo,15,1,220,3300
+2026-03-01,Northwest,Fernway stores,Racing,Velo Pro,10,0,260,2600
+2026-03-01,California,Running stores,Road,Cruise,136,11,140,19040
+2026-03-01,California,Running stores,Road,Tempo,101,12,160,16160
+2026-03-01,California,Running stores,Trail,Switchback,60,4,150,9000
+2026-03-01,California,Running stores,Trail,Ridgeback,40,1,165,6600
+2026-03-01,California,Running stores,Racing,Velo,49,4,220,10780
+2026-03-01,California,Running stores,Racing,Velo Pro,33,3,260,8580
+2026-03-01,California,Online,Road,Cruise,115,9,140,16100
+2026-03-01,California,Online,Road,Tempo,85,7,160,13600
+2026-03-01,California,Online,Trail,Switchback,38,3,150,5700
+2026-03-01,California,Online,Trail,Ridgeback,33,3,165,5445
+2026-03-01,California,Online,Racing,Velo,38,11,220,8360
+2026-03-01,California,Online,Racing,Velo Pro,24,5,260,6240
+2026-03-01,California,Fernway stores,Road,Cruise,60,4,140,8400
+2026-03-01,California,Fernway stores,Road,Tempo,45,1,160,7200
+2026-03-01,California,Fernway stores,Trail,Switchback,27,1,150,4050
+2026-03-01,California,Fernway stores,Trail,Ridgeback,17,0,165,2805
+2026-03-01,California,Fernway stores,Racing,Velo,24,2,220,5280
+2026-03-01,California,Fernway stores,Racing,Velo Pro,14,0,260,3640
+2026-03-01,Southwest,Running stores,Road,Cruise,72,4,140,10080
+2026-03-01,Southwest,Running stores,Road,Tempo,69,6,160,11040
+2026-03-01,Southwest,Running stores,Trail,Switchback,50,2,150,7500
+2026-03-01,Southwest,Running stores,Trail,Ridgeback,42,3,165,6930
+2026-03-01,Southwest,Running stores,Racing,Velo,30,2,220,6600
+2026-03-01,Southwest,Running stores,Racing,Velo Pro,22,0,260,5720
+2026-03-01,Southwest,Online,Road,Cruise,70,13,140,9800
+2026-03-01,Southwest,Online,Road,Tempo,51,9,160,8160
+2026-03-01,Southwest,Online,Trail,Switchback,46,6,150,6900
+2026-03-01,Southwest,Online,Trail,Ridgeback,32,2,165,5280
+2026-03-01,Southwest,Online,Racing,Velo,25,7,220,5500
+2026-03-01,Southwest,Online,Racing,Velo Pro,16,5,260,4160
+2026-03-01,Southwest,Fernway stores,Road,Cruise,35,3,140,4900
+2026-03-01,Southwest,Fernway stores,Road,Tempo,30,2,160,4800
+2026-03-01,Southwest,Fernway stores,Trail,Switchback,23,1,150,3450
+2026-03-01,Southwest,Fernway stores,Trail,Ridgeback,17,1,165,2805
+2026-03-01,Southwest,Fernway stores,Racing,Velo,13,3,220,2860
+2026-03-01,Southwest,Fernway stores,Racing,Velo Pro,9,2,260,2340
+2026-03-01,Midwest,Running stores,Road,Cruise,111,11,140,15540
+2026-03-01,Midwest,Running stores,Road,Tempo,86,6,160,13760
+2026-03-01,Midwest,Running stores,Trail,Switchback,43,5,150,6450
+2026-03-01,Midwest,Running stores,Trail,Ridgeback,31,1,165,5115
+2026-03-01,Midwest,Running stores,Racing,Velo,41,4,220,9020
+2026-03-01,Midwest,Running stores,Racing,Velo Pro,25,2,260,6500
+2026-03-01,Midwest,Online,Road,Cruise,79,6,140,11060
+2026-03-01,Midwest,Online,Road,Tempo,69,4,160,11040
+2026-03-01,Midwest,Online,Trail,Switchback,34,1,150,5100
+2026-03-01,Midwest,Online,Trail,Ridgeback,22,3,165,3630
+2026-03-01,Midwest,Online,Racing,Velo,30,6,220,6600
+2026-03-01,Midwest,Online,Racing,Velo Pro,19,4,260,4940
+2026-03-01,Midwest,Fernway stores,Road,Cruise,50,3,140,7000
+2026-03-01,Midwest,Fernway stores,Road,Tempo,35,1,160,5600
+2026-03-01,Midwest,Fernway stores,Trail,Switchback,17,1,150,2550
+2026-03-01,Midwest,Fernway stores,Trail,Ridgeback,15,0,165,2475
+2026-03-01,Midwest,Fernway stores,Racing,Velo,17,2,220,3740
+2026-03-01,Midwest,Fernway stores,Racing,Velo Pro,11,2,260,2860
+2026-03-01,Northeast,Running stores,Road,Cruise,129,13,140,18060
+2026-03-01,Northeast,Running stores,Road,Tempo,104,9,160,16640
+2026-03-01,Northeast,Running stores,Trail,Switchback,55,4,150,8250
+2026-03-01,Northeast,Running stores,Trail,Ridgeback,35,4,165,5775
+2026-03-01,Northeast,Running stores,Racing,Velo,48,4,220,10560
+2026-03-01,Northeast,Running stores,Racing,Velo Pro,30,0,260,7800
+2026-03-01,Northeast,Online,Road,Cruise,99,6,140,13860
+2026-03-01,Northeast,Online,Road,Tempo,72,2,160,11520
+2026-03-01,Northeast,Online,Trail,Switchback,43,2,150,6450
+2026-03-01,Northeast,Online,Trail,Ridgeback,27,3,165,4455
+2026-03-01,Northeast,Online,Racing,Velo,37,10,220,8140
+2026-03-01,Northeast,Online,Racing,Velo Pro,22,5,260,5720
+2026-03-01,Northeast,Fernway stores,Road,Cruise,61,4,140,8540
+2026-03-01,Northeast,Fernway stores,Road,Tempo,41,4,160,6560
+2026-03-01,Northeast,Fernway stores,Trail,Switchback,24,1,150,3600
+2026-03-01,Northeast,Fernway stores,Trail,Ridgeback,16,0,165,2640
+2026-03-01,Northeast,Fernway stores,Racing,Velo,19,1,220,4180
+2026-03-01,Northeast,Fernway stores,Racing,Velo Pro,14,1,260,3640
+2026-03-01,Southeast,Running stores,Road,Cruise,112,14,140,15680
+2026-03-01,Southeast,Running stores,Road,Tempo,88,7,160,14080
+2026-03-01,Southeast,Running stores,Trail,Switchback,48,4,150,7200
+2026-03-01,Southeast,Running stores,Trail,Ridgeback,31,3,165,5115
+2026-03-01,Southeast,Running stores,Racing,Velo,41,4,220,9020
+2026-03-01,Southeast,Running stores,Racing,Velo Pro,26,1,260,6760
+2026-03-01,Southeast,Online,Road,Cruise,86,9,140,12040
+2026-03-01,Southeast,Online,Road,Tempo,63,5,160,10080
+2026-03-01,Southeast,Online,Trail,Switchback,36,4,150,5400
+2026-03-01,Southeast,Online,Trail,Ridgeback,26,2,165,4290
+2026-03-01,Southeast,Online,Racing,Velo,29,3,220,6380
+2026-03-01,Southeast,Online,Racing,Velo Pro,21,4,260,5460
+2026-03-01,Southeast,Fernway stores,Road,Cruise,45,6,140,6300
+2026-03-01,Southeast,Fernway stores,Road,Tempo,37,3,160,5920
+2026-03-01,Southeast,Fernway stores,Trail,Switchback,18,0,150,2700
+2026-03-01,Southeast,Fernway stores,Trail,Ridgeback,15,3,165,2475
+2026-03-01,Southeast,Fernway stores,Racing,Velo,19,1,220,4180
+2026-03-01,Southeast,Fernway stores,Racing,Velo Pro,10,2,260,2600
+2026-04-01,Northwest,Running stores,Road,Cruise,112,6,140,15680
+2026-04-01,Northwest,Running stores,Road,Tempo,76,5,160,12160
+2026-04-01,Northwest,Running stores,Trail,Switchback,69,5,150,10350
+2026-04-01,Northwest,Running stores,Trail,Ridgeback,55,4,165,9075
+2026-04-01,Northwest,Running stores,Racing,Velo,36,4,220,7920
+2026-04-01,Northwest,Running stores,Racing,Velo Pro,26,2,260,6760
+2026-04-01,Northwest,Online,Road,Cruise,80,11,140,11200
+2026-04-01,Northwest,Online,Road,Tempo,59,9,160,9440
+2026-04-01,Northwest,Online,Trail,Switchback,61,7,150,9150
+2026-04-01,Northwest,Online,Trail,Ridgeback,46,6,165,7590
+2026-04-01,Northwest,Online,Racing,Velo,32,5,220,7040
+2026-04-01,Northwest,Online,Racing,Velo Pro,19,2,260,4940
+2026-04-01,Northwest,Fernway stores,Road,Cruise,50,2,140,7000
+2026-04-01,Northwest,Fernway stores,Road,Tempo,38,1,160,6080
+2026-04-01,Northwest,Fernway stores,Trail,Switchback,37,0,150,5550
+2026-04-01,Northwest,Fernway stores,Trail,Ridgeback,26,2,165,4290
+2026-04-01,Northwest,Fernway stores,Racing,Velo,19,0,220,4180
+2026-04-01,Northwest,Fernway stores,Racing,Velo Pro,12,1,260,3120
+2026-04-01,California,Running stores,Road,Cruise,154,7,140,21560
+2026-04-01,California,Running stores,Road,Tempo,116,8,160,18560
+2026-04-01,California,Running stores,Trail,Switchback,58,7,150,8700
+2026-04-01,California,Running stores,Trail,Ridgeback,50,6,165,8250
+2026-04-01,California,Running stores,Racing,Velo,53,3,220,11660
+2026-04-01,California,Running stores,Racing,Velo Pro,37,6,260,9620
+2026-04-01,California,Online,Road,Cruise,131,9,140,18340
+2026-04-01,California,Online,Road,Tempo,87,6,160,13920
+2026-04-01,California,Online,Trail,Switchback,51,6,150,7650
+2026-04-01,California,Online,Trail,Ridgeback,37,2,165,6105
+2026-04-01,California,Online,Racing,Velo,41,8,220,9020
+2026-04-01,California,Online,Racing,Velo Pro,30,12,260,7800
+2026-04-01,California,Fernway stores,Road,Cruise,69,3,140,9660
+2026-04-01,California,Fernway stores,Road,Tempo,51,5,160,8160
+2026-04-01,California,Fernway stores,Trail,Switchback,30,3,150,4500
+2026-04-01,California,Fernway stores,Trail,Ridgeback,20,3,165,3300
+2026-04-01,California,Fernway stores,Racing,Velo,24,0,220,5280
+2026-04-01,California,Fernway stores,Racing,Velo Pro,18,1,260,4680
+2026-04-01,Southwest,Running stores,Road,Cruise,94,6,140,13160
+2026-04-01,Southwest,Running stores,Road,Tempo,67,5,160,10720
+2026-04-01,Southwest,Running stores,Trail,Switchback,59,2,150,8850
+2026-04-01,Southwest,Running stores,Trail,Ridgeback,39,0,165,6435
+2026-04-01,Southwest,Running stores,Racing,Velo,39,3,220,8580
+2026-04-01,Southwest,Running stores,Racing,Velo Pro,20,2,260,5200
+2026-04-01,Southwest,Online,Road,Cruise,66,5,140,9240
+2026-04-01,Southwest,Online,Road,Tempo,57,5,160,9120
+2026-04-01,Southwest,Online,Trail,Switchback,50,2,150,7500
+2026-04-01,Southwest,Online,Trail,Ridgeback,36,2,165,5940
+2026-04-01,Southwest,Online,Racing,Velo,29,6,220,6380
+2026-04-01,Southwest,Online,Racing,Velo Pro,17,5,260,4420
+2026-04-01,Southwest,Fernway stores,Road,Cruise,42,2,140,5880
+2026-04-01,Southwest,Fernway stores,Road,Tempo,34,3,160,5440
+2026-04-01,Southwest,Fernway stores,Trail,Switchback,26,1,150,3900
+2026-04-01,Southwest,Fernway stores,Trail,Ridgeback,19,0,165,3135
+2026-04-01,Southwest,Fernway stores,Racing,Velo,15,1,220,3300
+2026-04-01,Southwest,Fernway stores,Racing,Velo Pro,10,0,260,2600
+2026-04-01,Midwest,Running stores,Road,Cruise,120,6,140,16800
+2026-04-01,Midwest,Running stores,Road,Tempo,91,8,160,14560
+2026-04-01,Midwest,Running stores,Trail,Switchback,51,3,150,7650
+2026-04-01,Midwest,Running stores,Trail,Ridgeback,37,0,165,6105
+2026-04-01,Midwest,Running stores,Racing,Velo,47,5,220,10340
+2026-04-01,Midwest,Running stores,Racing,Velo Pro,28,1,260,7280
+2026-04-01,Midwest,Online,Road,Cruise,97,3,140,13580
+2026-04-01,Midwest,Online,Road,Tempo,71,9,160,11360
+2026-04-01,Midwest,Online,Trail,Switchback,38,4,150,5700
+2026-04-01,Midwest,Online,Trail,Ridgeback,29,1,165,4785
+2026-04-01,Midwest,Online,Racing,Velo,31,5,220,6820
+2026-04-01,Midwest,Online,Racing,Velo Pro,21,6,260,5460
+2026-04-01,Midwest,Fernway stores,Road,Cruise,48,4,140,6720
+2026-04-01,Midwest,Fernway stores,Road,Tempo,38,4,160,6080
+2026-04-01,Midwest,Fernway stores,Trail,Switchback,23,4,150,3450
+2026-04-01,Midwest,Fernway stores,Trail,Ridgeback,17,0,165,2805
+2026-04-01,Midwest,Fernway stores,Racing,Velo,19,3,220,4180
+2026-04-01,Midwest,Fernway stores,Racing,Velo Pro,11,2,260,2860
+2026-04-01,Northeast,Running stores,Road,Cruise,144,10,140,20160
+2026-04-01,Northeast,Running stores,Road,Tempo,100,4,160,16000
+2026-04-01,Northeast,Running stores,Trail,Switchback,57,2,150,8550
+2026-04-01,Northeast,Running stores,Trail,Ridgeback,45,5,165,7425
+2026-04-01,Northeast,Running stores,Racing,Velo,49,3,220,10780
+2026-04-01,Northeast,Running stores,Racing,Velo Pro,31,4,260,8060
+2026-04-01,Northeast,Online,Road,Cruise,114,9,140,15960
+2026-04-01,Northeast,Online,Road,Tempo,83,6,160,13280
+2026-04-01,Northeast,Online,Trail,Switchback,46,1,150,6900
+2026-04-01,Northeast,Online,Trail,Ridgeback,34,3,165,5610
+2026-04-01,Northeast,Online,Racing,Velo,42,12,220,9240
+2026-04-01,Northeast,Online,Racing,Velo Pro,27,7,260,7020
+2026-04-01,Northeast,Fernway stores,Road,Cruise,62,2,140,8680
+2026-04-01,Northeast,Fernway stores,Road,Tempo,44,2,160,7040
+2026-04-01,Northeast,Fernway stores,Trail,Switchback,25,2,150,3750
+2026-04-01,Northeast,Fernway stores,Trail,Ridgeback,20,1,165,3300
+2026-04-01,Northeast,Fernway stores,Racing,Velo,23,0,220,5060
+2026-04-01,Northeast,Fernway stores,Racing,Velo Pro,14,0,260,3640
+2026-04-01,Southeast,Running stores,Road,Cruise,118,5,140,16520
+2026-04-01,Southeast,Running stores,Road,Tempo,86,7,160,13760
+2026-04-01,Southeast,Running stores,Trail,Switchback,53,8,150,7950
+2026-04-01,Southeast,Running stores,Trail,Ridgeback,39,1,165,6435
+2026-04-01,Southeast,Running stores,Racing,Velo,42,1,220,9240
+2026-04-01,Southeast,Running stores,Racing,Velo Pro,30,3,260,7800
+2026-04-01,Southeast,Online,Road,Cruise,86,6,140,12040
+2026-04-01,Southeast,Online,Road,Tempo,69,4,160,11040
+2026-04-01,Southeast,Online,Trail,Switchback,37,1,150,5550
+2026-04-01,Southeast,Online,Trail,Ridgeback,27,1,165,4455
+2026-04-01,Southeast,Online,Racing,Velo,33,7,220,7260
+2026-04-01,Southeast,Online,Racing,Velo Pro,21,3,260,5460
+2026-04-01,Southeast,Fernway stores,Road,Cruise,53,3,140,7420
+2026-04-01,Southeast,Fernway stores,Road,Tempo,42,3,160,6720
+2026-04-01,Southeast,Fernway stores,Trail,Switchback,23,3,150,3450
+2026-04-01,Southeast,Fernway stores,Trail,Ridgeback,15,0,165,2475
+2026-04-01,Southeast,Fernway stores,Racing,Velo,19,2,220,4180
+2026-04-01,Southeast,Fernway stores,Racing,Velo Pro,11,0,260,2860
+2026-05-01,Northwest,Running stores,Road,Cruise,107,10,140,14980
+2026-05-01,Northwest,Running stores,Road,Tempo,86,5,160,13760
+2026-05-01,Northwest,Running stores,Trail,Switchback,88,4,150,13200
+2026-05-01,Northwest,Running stores,Trail,Ridgeback,62,1,165,10230
+2026-05-01,Northwest,Running stores,Racing,Velo,40,3,220,8800
+2026-05-01,Northwest,Running stores,Racing,Velo Pro,26,1,260,6760
+2026-05-01,Northwest,Online,Road,Cruise,83,4,140,11620
+2026-05-01,Northwest,Online,Road,Tempo,73,5,160,11680
+2026-05-01,Northwest,Online,Trail,Switchback,75,8,150,11250
+2026-05-01,Northwest,Online,Trail,Ridgeback,49,4,165,8085
+2026-05-01,Northwest,Online,Racing,Velo,31,6,220,6820
+2026-05-01,Northwest,Online,Racing,Velo Pro,22,3,260,5720
+2026-05-01,Northwest,Fernway stores,Road,Cruise,51,7,140,7140
+2026-05-01,Northwest,Fernway stores,Road,Tempo,35,0,160,5600
+2026-05-01,Northwest,Fernway stores,Trail,Switchback,38,2,150,5700
+2026-05-01,Northwest,Fernway stores,Trail,Ridgeback,27,4,165,4455
+2026-05-01,Northwest,Fernway stores,Racing,Velo,17,2,220,3740
+2026-05-01,Northwest,Fernway stores,Racing,Velo Pro,13,0,260,3380
+2026-05-01,California,Running stores,Road,Cruise,152,10,140,21280
+2026-05-01,California,Running stores,Road,Tempo,133,8,160,21280
+2026-05-01,California,Running stores,Trail,Switchback,69,5,150,10350
+2026-05-01,California,Running stores,Trail,Ridgeback,48,7,165,7920
+2026-05-01,California,Running stores,Racing,Velo,54,2,220,11880
+2026-05-01,California,Running stores,Racing,Velo Pro,36,1,260,9360
+2026-05-01,California,Online,Road,Cruise,107,10,140,14980
+2026-05-01,California,Online,Road,Tempo,85,8,160,13600
+2026-05-01,California,Online,Trail,Switchback,52,4,150,7800
+2026-05-01,California,Online,Trail,Ridgeback,39,7,165,6435
+2026-05-01,California,Online,Racing,Velo,43,9,220,9460
+2026-05-01,California,Online,Racing,Velo Pro,26,7,260,6760
+2026-05-01,California,Fernway stores,Road,Cruise,79,4,140,11060
+2026-05-01,California,Fernway stores,Road,Tempo,55,3,160,8800
+2026-05-01,California,Fernway stores,Trail,Switchback,30,4,150,4500
+2026-05-01,California,Fernway stores,Trail,Ridgeback,23,1,165,3795
+2026-05-01,California,Fernway stores,Racing,Velo,24,2,220,5280
+2026-05-01,California,Fernway stores,Racing,Velo Pro,14,1,260,3640
+2026-05-01,Southwest,Running stores,Road,Cruise,88,9,140,12320
+2026-05-01,Southwest,Running stores,Road,Tempo,75,6,160,12000
+2026-05-01,Southwest,Running stores,Trail,Switchback,65,2,150,9750
+2026-05-01,Southwest,Running stores,Trail,Ridgeback,48,3,165,7920
+2026-05-01,Southwest,Running stores,Racing,Velo,35,3,220,7700
+2026-05-01,Southwest,Running stores,Racing,Velo Pro,23,2,260,5980
+2026-05-01,Southwest,Online,Road,Cruise,74,5,140,10360
+2026-05-01,Southwest,Online,Road,Tempo,52,3,160,8320
+2026-05-01,Southwest,Online,Trail,Switchback,53,7,150,7950
+2026-05-01,Southwest,Online,Trail,Ridgeback,39,1,165,6435
+2026-05-01,Southwest,Online,Racing,Velo,28,6,220,6160
+2026-05-01,Southwest,Online,Racing,Velo Pro,17,4,260,4420
+2026-05-01,Southwest,Fernway stores,Road,Cruise,46,4,140,6440
+2026-05-01,Southwest,Fernway stores,Road,Tempo,33,1,160,5280
+2026-05-01,Southwest,Fernway stores,Trail,Switchback,29,2,150,4350
+2026-05-01,Southwest,Fernway stores,Trail,Ridgeback,23,4,165,3795
+2026-05-01,Southwest,Fernway stores,Racing,Velo,15,0,220,3300
+2026-05-01,Southwest,Fernway stores,Racing,Velo Pro,10,0,260,2600
+2026-05-01,Midwest,Running stores,Road,Cruise,113,13,140,15820
+2026-05-01,Midwest,Running stores,Road,Tempo,91,7,160,14560
+2026-05-01,Midwest,Running stores,Trail,Switchback,48,2,150,7200
+2026-05-01,Midwest,Running stores,Trail,Ridgeback,39,2,165,6435
+2026-05-01,Midwest,Running stores,Racing,Velo,40,2,220,8800
+2026-05-01,Midwest,Running stores,Racing,Velo Pro,27,3,260,7020
+2026-05-01,Midwest,Online,Road,Cruise,92,7,140,12880
+2026-05-01,Midwest,Online,Road,Tempo,69,2,160,11040
+2026-05-01,Midwest,Online,Trail,Switchback,46,1,150,6900
+2026-05-01,Midwest,Online,Trail,Ridgeback,29,0,165,4785
+2026-05-01,Midwest,Online,Racing,Velo,37,8,220,8140
+2026-05-01,Midwest,Online,Racing,Velo Pro,21,6,260,5460
+2026-05-01,Midwest,Fernway stores,Road,Cruise,57,8,140,7980
+2026-05-01,Midwest,Fernway stores,Road,Tempo,35,3,160,5600
+2026-05-01,Midwest,Fernway stores,Trail,Switchback,22,3,150,3300
+2026-05-01,Midwest,Fernway stores,Trail,Ridgeback,19,2,165,3135
+2026-05-01,Midwest,Fernway stores,Racing,Velo,21,3,220,4620
+2026-05-01,Midwest,Fernway stores,Racing,Velo Pro,13,1,260,3380
+2026-05-01,Northeast,Running stores,Road,Cruise,142,10,140,19880
+2026-05-01,Northeast,Running stores,Road,Tempo,111,6,160,17760
+2026-05-01,Northeast,Running stores,Trail,Switchback,64,5,150,9600
+2026-05-01,Northeast,Running stores,Trail,Ridgeback,47,2,165,7755
+2026-05-01,Northeast,Running stores,Racing,Velo,56,6,220,12320
+2026-05-01,Northeast,Running stores,Racing,Velo Pro,37,4,260,9620
+2026-05-01,Northeast,Online,Road,Cruise,112,9,140,15680
+2026-05-01,Northeast,Online,Road,Tempo,89,7,160,14240
+2026-05-01,Northeast,Online,Trail,Switchback,50,4,150,7500
+2026-05-01,Northeast,Online,Trail,Ridgeback,36,4,165,5940
+2026-05-01,Northeast,Online,Racing,Velo,42,10,220,9240
+2026-05-01,Northeast,Online,Racing,Velo Pro,24,6,260,6240
+2026-05-01,Northeast,Fernway stores,Road,Cruise,58,2,140,8120
+2026-05-01,Northeast,Fernway stores,Road,Tempo,49,5,160,7840
+2026-05-01,Northeast,Fernway stores,Trail,Switchback,29,2,150,4350
+2026-05-01,Northeast,Fernway stores,Trail,Ridgeback,23,1,165,3795
+2026-05-01,Northeast,Fernway stores,Racing,Velo,26,1,220,5720
+2026-05-01,Northeast,Fernway stores,Racing,Velo Pro,16,0,260,4160
+2026-05-01,Southeast,Running stores,Road,Cruise,123,13,140,17220
+2026-05-01,Southeast,Running stores,Road,Tempo,95,8,160,15200
+2026-05-01,Southeast,Running stores,Trail,Switchback,51,5,150,7650
+2026-05-01,Southeast,Running stores,Trail,Ridgeback,35,2,165,5775
+2026-05-01,Southeast,Running stores,Racing,Velo,43,2,220,9460
+2026-05-01,Southeast,Running stores,Racing,Velo Pro,30,6,260,7800
+2026-05-01,Southeast,Online,Road,Cruise,87,7,140,12180
+2026-05-01,Southeast,Online,Road,Tempo,71,6,160,11360
+2026-05-01,Southeast,Online,Trail,Switchback,39,2,150,5850
+2026-05-01,Southeast,Online,Trail,Ridgeback,30,0,165,4950
+2026-05-01,Southeast,Online,Racing,Velo,38,7,220,8360
+2026-05-01,Southeast,Online,Racing,Velo Pro,25,5,260,6500
+2026-05-01,Southeast,Fernway stores,Road,Cruise,51,3,140,7140
+2026-05-01,Southeast,Fernway stores,Road,Tempo,39,1,160,6240
+2026-05-01,Southeast,Fernway stores,Trail,Switchback,25,3,150,3750
+2026-05-01,Southeast,Fernway stores,Trail,Ridgeback,16,2,165,2640
+2026-05-01,Southeast,Fernway stores,Racing,Velo,20,0,220,4400
+2026-05-01,Southeast,Fernway stores,Racing,Velo Pro,13,3,260,3380
+2026-06-01,Northwest,Running stores,Road,Cruise,97,9,140,13580
+2026-06-01,Northwest,Running stores,Road,Tempo,77,5,160,12320
+2026-06-01,Northwest,Running stores,Trail,Switchback,77,4,150,11550
+2026-06-01,Northwest,Running stores,Trail,Ridgeback,56,6,165,9240
+2026-06-01,Northwest,Running stores,Racing,Velo,41,3,220,9020
+2026-06-01,Northwest,Running stores,Racing,Velo Pro,23,1,260,5980
+2026-06-01,Northwest,Online,Road,Cruise,73,4,140,10220
+2026-06-01,Northwest,Online,Road,Tempo,65,7,160,10400
+2026-06-01,Northwest,Online,Trail,Switchback,64,4,150,9600
+2026-06-01,Northwest,Online,Trail,Ridgeback,44,0,165,7260
+2026-06-01,Northwest,Online,Racing,Velo,30,5,220,6600
+2026-06-01,Northwest,Online,Racing,Velo Pro,20,4,260,5200
+2026-06-01,Northwest,Fernway stores,Road,Cruise,40,4,140,5600
+2026-06-01,Northwest,Fernway stores,Road,Tempo,32,4,160,5120
+2026-06-01,Northwest,Fernway stores,Trail,Switchback,33,2,150,4950
+2026-06-01,Northwest,Fernway stores,Trail,Ridgeback,25,3,165,4125
+2026-06-01,Northwest,Fernway stores,Racing,Velo,16,1,220,3520
+2026-06-01,Northwest,Fernway stores,Racing,Velo Pro,11,0,260,2860
+2026-06-01,California,Running stores,Road,Cruise,147,9,140,20580
+2026-06-01,California,Running stores,Road,Tempo,124,6,160,19840
+2026-06-01,California,Running stores,Trail,Switchback,61,4,150,9150
+2026-06-01,California,Running stores,Trail,Ridgeback,44,3,165,7260
+2026-06-01,California,Running stores,Racing,Velo,54,4,220,11880
+2026-06-01,California,Running stores,Racing,Velo Pro,35,2,260,9100
+2026-06-01,California,Online,Road,Cruise,114,5,140,15960
+2026-06-01,California,Online,Road,Tempo,84,6,160,13440
+2026-06-01,California,Online,Trail,Switchback,54,6,150,8100
+2026-06-01,California,Online,Trail,Ridgeback,37,0,165,6105
+2026-06-01,California,Online,Racing,Velo,39,15,220,8580
+2026-06-01,California,Online,Racing,Velo Pro,29,2,260,7540
+2026-06-01,California,Fernway stores,Road,Cruise,62,4,140,8680
+2026-06-01,California,Fernway stores,Road,Tempo,47,3,160,7520
+2026-06-01,California,Fernway stores,Trail,Switchback,29,0,150,4350
+2026-06-01,California,Fernway stores,Trail,Ridgeback,23,0,165,3795
+2026-06-01,California,Fernway stores,Racing,Velo,20,1,220,4400
+2026-06-01,California,Fernway stores,Racing,Velo Pro,15,1,260,3900
+2026-06-01,Southwest,Running stores,Road,Cruise,92,6,140,12880
+2026-06-01,Southwest,Running stores,Road,Tempo,70,3,160,11200
+2026-06-01,Southwest,Running stores,Trail,Switchback,65,4,150,9750
+2026-06-01,Southwest,Running stores,Trail,Ridgeback,48,4,165,7920
+2026-06-01,Southwest,Running stores,Racing,Velo,31,6,220,6820
+2026-06-01,Southwest,Running stores,Racing,Velo Pro,19,2,260,4940
+2026-06-01,Southwest,Online,Road,Cruise,70,7,140,9800
+2026-06-01,Southwest,Online,Road,Tempo,52,3,160,8320
+2026-06-01,Southwest,Online,Trail,Switchback,46,5,150,6900
+2026-06-01,Southwest,Online,Trail,Ridgeback,39,1,165,6435
+2026-06-01,Southwest,Online,Racing,Velo,27,9,220,5940
+2026-06-01,Southwest,Online,Racing,Velo Pro,16,4,260,4160
+2026-06-01,Southwest,Fernway stores,Road,Cruise,42,2,140,5880
+2026-06-01,Southwest,Fernway stores,Road,Tempo,32,1,160,5120
+2026-06-01,Southwest,Fernway stores,Trail,Switchback,29,2,150,4350
+2026-06-01,Southwest,Fernway stores,Trail,Ridgeback,21,0,165,3465
+2026-06-01,Southwest,Fernway stores,Racing,Velo,15,1,220,3300
+2026-06-01,Southwest,Fernway stores,Racing,Velo Pro,10,1,260,2600
+2026-06-01,Midwest,Running stores,Road,Cruise,113,11,140,15820
+2026-06-01,Midwest,Running stores,Road,Tempo,90,5,160,14400
+2026-06-01,Midwest,Running stores,Trail,Switchback,53,0,150,7950
+2026-06-01,Midwest,Running stores,Trail,Ridgeback,36,2,165,5940
+2026-06-01,Midwest,Running stores,Racing,Velo,39,2,220,8580
+2026-06-01,Midwest,Running stores,Racing,Velo Pro,27,2,260,7020
+2026-06-01,Midwest,Online,Road,Cruise,81,6,140,11340
+2026-06-01,Midwest,Online,Road,Tempo,71,5,160,11360
+2026-06-01,Midwest,Online,Trail,Switchback,38,2,150,5700
+2026-06-01,Midwest,Online,Trail,Ridgeback,30,1,165,4950
+2026-06-01,Midwest,Online,Racing,Velo,33,5,220,7260
+2026-06-01,Midwest,Online,Racing,Velo Pro,22,5,260,5720
+2026-06-01,Midwest,Fernway stores,Road,Cruise,48,2,140,6720
+2026-06-01,Midwest,Fernway stores,Road,Tempo,36,3,160,5760
+2026-06-01,Midwest,Fernway stores,Trail,Switchback,22,1,150,3300
+2026-06-01,Midwest,Fernway stores,Trail,Ridgeback,17,0,165,2805
+2026-06-01,Midwest,Fernway stores,Racing,Velo,17,3,220,3740
+2026-06-01,Midwest,Fernway stores,Racing,Velo Pro,12,1,260,3120
+2026-06-01,Northeast,Running stores,Road,Cruise,133,13,140,18620
+2026-06-01,Northeast,Running stores,Road,Tempo,107,5,160,17120
+2026-06-01,Northeast,Running stores,Trail,Switchback,63,1,150,9450
+2026-06-01,Northeast,Running stores,Trail,Ridgeback,40,3,165,6600
+2026-06-01,Northeast,Running stores,Racing,Velo,51,1,220,11220
+2026-06-01,Northeast,Running stores,Racing,Velo Pro,33,1,260,8580
+2026-06-01,Northeast,Online,Road,Cruise,95,11,140,13300
+2026-06-01,Northeast,Online,Road,Tempo,70,7,160,11200
+2026-06-01,Northeast,Online,Trail,Switchback,45,3,150,6750
+2026-06-01,Northeast,Online,Trail,Ridgeback,35,3,165,5775
+2026-06-01,Northeast,Online,Racing,Velo,41,10,220,9020
+2026-06-01,Northeast,Online,Racing,Velo Pro,24,9,260,6240
+2026-06-01,Northeast,Fernway stores,Road,Cruise,57,3,140,7980
+2026-06-01,Northeast,Fernway stores,Road,Tempo,47,5,160,7520
+2026-06-01,Northeast,Fernway stores,Trail,Switchback,27,0,150,4050
+2026-06-01,Northeast,Fernway stores,Trail,Ridgeback,21,2,165,3465
+2026-06-01,Northeast,Fernway stores,Racing,Velo,22,1,220,4840
+2026-06-01,Northeast,Fernway stores,Racing,Velo Pro,14,0,260,3640
+2026-06-01,Southeast,Running stores,Road,Cruise,109,9,140,15260
+2026-06-01,Southeast,Running stores,Road,Tempo,82,6,160,13120
+2026-06-01,Southeast,Running stores,Trail,Switchback,53,4,150,7950
+2026-06-01,Southeast,Running stores,Trail,Ridgeback,43,2,165,7095
+2026-06-01,Southeast,Running stores,Racing,Velo,40,3,220,8800
+2026-06-01,Southeast,Running stores,Racing,Velo Pro,26,0,260,6760
+2026-06-01,Southeast,Online,Road,Cruise,80,7,140,11200
+2026-06-01,Southeast,Online,Road,Tempo,70,5,160,11200
+2026-06-01,Southeast,Online,Trail,Switchback,39,4,150,5850
+2026-06-01,Southeast,Online,Trail,Ridgeback,29,1,165,4785
+2026-06-01,Southeast,Online,Racing,Velo,32,6,220,7040
+2026-06-01,Southeast,Online,Racing,Velo Pro,21,4,260,5460
+2026-06-01,Southeast,Fernway stores,Road,Cruise,50,4,140,7000
+2026-06-01,Southeast,Fernway stores,Road,Tempo,39,1,160,6240
+2026-06-01,Southeast,Fernway stores,Trail,Switchback,20,2,150,3000
+2026-06-01,Southeast,Fernway stores,Trail,Ridgeback,15,1,165,2475
+2026-06-01,Southeast,Fernway stores,Racing,Velo,20,3,220,4400
+2026-06-01,Southeast,Fernway stores,Racing,Velo Pro,12,0,260,3120
+2026-07-01,Northwest,Running stores,Road,Cruise,91,7,140,12740
+2026-07-01,Northwest,Running stores,Road,Tempo,81,3,160,12960
+2026-07-01,Northwest,Running stores,Trail,Switchback,82,8,150,12300
+2026-07-01,Northwest,Running stores,Trail,Ridgeback,54,5,165,8910
+2026-07-01,Northwest,Running stores,Racing,Velo,35,2,220,7700
+2026-07-01,Northwest,Running stores,Racing,Velo Pro,23,4,260,5980
+2026-07-01,Northwest,Online,Road,Cruise,71,5,140,9940
+2026-07-01,Northwest,Online,Road,Tempo,52,6,160,8320
+2026-07-01,Northwest,Online,Trail,Switchback,66,4,150,9900
+2026-07-01,Northwest,Online,Trail,Ridgeback,48,6,165,7920
+2026-07-01,Northwest,Online,Racing,Velo,28,3,220,6160
+2026-07-01,Northwest,Online,Racing,Velo Pro,18,4,260,4680
+2026-07-01,Northwest,Fernway stores,Road,Cruise,41,4,140,5740
+2026-07-01,Northwest,Fernway stores,Road,Tempo,29,2,160,4640
+2026-07-01,Northwest,Fernway stores,Trail,Switchback,38,3,150,5700
+2026-07-01,Northwest,Fernway stores,Trail,Ridgeback,24,1,165,3960
+2026-07-01,Northwest,Fernway stores,Racing,Velo,15,0,220,3300
+2026-07-01,Northwest,Fernway stores,Racing,Velo Pro,10,0,260,2600
+2026-07-01,California,Running stores,Road,Cruise,135,11,140,18900
+2026-07-01,California,Running stores,Road,Tempo,112,8,160,17920
+2026-07-01,California,Running stores,Trail,Switchback,64,6,150,9600
+2026-07-01,California,Running stores,Trail,Ridgeback,48,2,165,7920
+2026-07-01,California,Running stores,Racing,Velo,49,6,220,10780
+2026-07-01,California,Running stores,Racing,Velo Pro,32,1,260,8320
+2026-07-01,California,Online,Road,Cruise,113,10,140,15820
+2026-07-01,California,Online,Road,Tempo,81,8,160,12960
+2026-07-01,California,Online,Trail,Switchback,52,4,150,7800
+2026-07-01,California,Online,Trail,Ridgeback,37,6,165,6105
+2026-07-01,California,Online,Racing,Velo,42,9,220,9240
+2026-07-01,California,Online,Racing,Velo Pro,25,2,260,6500
+2026-07-01,California,Fernway stores,Road,Cruise,61,1,140,8540
+2026-07-01,California,Fernway stores,Road,Tempo,48,2,160,7680
+2026-07-01,California,Fernway stores,Trail,Switchback,30,4,150,4500
+2026-07-01,California,Fernway stores,Trail,Ridgeback,19,2,165,3135
+2026-07-01,California,Fernway stores,Racing,Velo,24,2,220,5280
+2026-07-01,California,Fernway stores,Racing,Velo Pro,14,1,260,3640
+2026-07-01,Southwest,Running stores,Road,Cruise,80,8,140,11200
+2026-07-01,Southwest,Running stores,Road,Tempo,68,3,160,10880
+2026-07-01,Southwest,Running stores,Trail,Switchback,67,4,150,10050
+2026-07-01,Southwest,Running stores,Trail,Ridgeback,52,4,165,8580
+2026-07-01,Southwest,Running stores,Racing,Velo,31,5,220,6820
+2026-07-01,Southwest,Running stores,Racing,Velo Pro,17,0,260,4420
+2026-07-01,Southwest,Online,Road,Cruise,65,6,140,9100
+2026-07-01,Southwest,Online,Road,Tempo,55,2,160,8800
+2026-07-01,Southwest,Online,Trail,Switchback,51,8,150,7650
+2026-07-01,Southwest,Online,Trail,Ridgeback,33,1,165,5445
+2026-07-01,Southwest,Online,Racing,Velo,22,6,220,4840
+2026-07-01,Southwest,Online,Racing,Velo Pro,17,6,260,4420
+2026-07-01,Southwest,Fernway stores,Road,Cruise,34,1,140,4760
+2026-07-01,Southwest,Fernway stores,Road,Tempo,28,2,160,4480
+2026-07-01,Southwest,Fernway stores,Trail,Switchback,30,2,150,4500
+2026-07-01,Southwest,Fernway stores,Trail,Ridgeback,20,2,165,3300
+2026-07-01,Southwest,Fernway stores,Racing,Velo,13,1,220,2860
+2026-07-01,Southwest,Fernway stores,Racing,Velo Pro,9,1,260,2340
+2026-07-01,Midwest,Running stores,Road,Cruise,100,10,140,14000
+2026-07-01,Midwest,Running stores,Road,Tempo,86,5,160,13760
+2026-07-01,Midwest,Running stores,Trail,Switchback,49,5,150,7350
+2026-07-01,Midwest,Running stores,Trail,Ridgeback,43,3,165,7095
+2026-07-01,Midwest,Running stores,Racing,Velo,41,2,220,9020
+2026-07-01,Midwest,Running stores,Racing,Velo Pro,25,2,260,6500
+2026-07-01,Midwest,Online,Road,Cruise,81,3,140,11340
+2026-07-01,Midwest,Online,Road,Tempo,64,6,160,10240
+2026-07-01,Midwest,Online,Trail,Switchback,36,4,150,5400
+2026-07-01,Midwest,Online,Trail,Ridgeback,29,1,165,4785
+2026-07-01,Midwest,Online,Racing,Velo,31,5,220,6820
+2026-07-01,Midwest,Online,Racing,Velo Pro,18,7,260,4680
+2026-07-01,Midwest,Fernway stores,Road,Cruise,49,5,140,6860
+2026-07-01,Midwest,Fernway stores,Road,Tempo,40,2,160,6400
+2026-07-01,Midwest,Fernway stores,Trail,Switchback,25,1,150,3750
+2026-07-01,Midwest,Fernway stores,Trail,Ridgeback,18,1,165,2970
+2026-07-01,Midwest,Fernway stores,Racing,Velo,17,1,220,3740
+2026-07-01,Midwest,Fernway stores,Racing,Velo Pro,11,1,260,2860
+2026-07-01,Northeast,Running stores,Road,Cruise,127,11,140,17780
+2026-07-01,Northeast,Running stores,Road,Tempo,101,8,160,16160
+2026-07-01,Northeast,Running stores,Trail,Switchback,62,3,150,9300
+2026-07-01,Northeast,Running stores,Trail,Ridgeback,42,6,165,6930
+2026-07-01,Northeast,Running stores,Racing,Velo,41,1,220,9020
+2026-07-01,Northeast,Running stores,Racing,Velo Pro,28,2,260,7280
+2026-07-01,Northeast,Online,Road,Cruise,116,14,140,16240
+2026-07-01,Northeast,Online,Road,Tempo,85,8,160,13600
+2026-07-01,Northeast,Online,Trail,Switchback,47,6,150,7050
+2026-07-01,Northeast,Online,Trail,Ridgeback,32,1,165,5280
+2026-07-01,Northeast,Online,Racing,Velo,44,13,220,9680
+2026-07-01,Northeast,Online,Racing,Velo Pro,22,6,260,5720
+2026-07-01,Northeast,Fernway stores,Road,Cruise,62,3,140,8680
+2026-07-01,Northeast,Fernway stores,Road,Tempo,42,0,160,6720
+2026-07-01,Northeast,Fernway stores,Trail,Switchback,28,3,150,4200
+2026-07-01,Northeast,Fernway stores,Trail,Ridgeback,20,1,165,3300
+2026-07-01,Northeast,Fernway stores,Racing,Velo,21,1,220,4620
+2026-07-01,Northeast,Fernway stores,Racing,Velo Pro,14,2,260,3640
+2026-07-01,Southeast,Running stores,Road,Cruise,109,11,140,15260
+2026-07-01,Southeast,Running stores,Road,Tempo,85,12,160,13600
+2026-07-01,Southeast,Running stores,Trail,Switchback,49,2,150,7350
+2026-07-01,Southeast,Running stores,Trail,Ridgeback,37,2,165,6105
+2026-07-01,Southeast,Running stores,Racing,Velo,38,2,220,8360
+2026-07-01,Southeast,Running stores,Racing,Velo Pro,24,3,260,6240
+2026-07-01,Southeast,Online,Road,Cruise,69,5,140,9660
+2026-07-01,Southeast,Online,Road,Tempo,58,1,160,9280
+2026-07-01,Southeast,Online,Trail,Switchback,41,3,150,6150
+2026-07-01,Southeast,Online,Trail,Ridgeback,31,2,165,5115
+2026-07-01,Southeast,Online,Racing,Velo,30,2,220,6600
+2026-07-01,Southeast,Online,Racing,Velo Pro,20,4,260,5200
+2026-07-01,Southeast,Fernway stores,Road,Cruise,43,2,140,6020
+2026-07-01,Southeast,Fernway stores,Road,Tempo,35,3,160,5600
+2026-07-01,Southeast,Fernway stores,Trail,Switchback,19,3,150,2850
+2026-07-01,Southeast,Fernway stores,Trail,Ridgeback,16,2,165,2640
+2026-07-01,Southeast,Fernway stores,Racing,Velo,17,2,220,3740
+2026-07-01,Southeast,Fernway stores,Racing,Velo Pro,11,0,260,2860
+2026-08-01,Northwest,Running stores,Road,Cruise,95,4,140,13300
+2026-08-01,Northwest,Running stores,Road,Tempo,78,5,160,12480
+2026-08-01,Northwest,Running stores,Trail,Switchback,79,3,150,11850
+2026-08-01,Northwest,Running stores,Trail,Ridgeback,60,4,165,9900
+2026-08-01,Northwest,Running stores,Racing,Velo,34,3,220,7480
+2026-08-01,Northwest,Running stores,Racing,Velo Pro,21,4,260,5460
+2026-08-01,Northwest,Online,Road,Cruise,68,6,140,9520
+2026-08-01,Northwest,Online,Road,Tempo,56,3,160,8960
+2026-08-01,Northwest,Online,Trail,Switchback,64,5,150,9600
+2026-08-01,Northwest,Online,Trail,Ridgeback,52,3,165,8580
+2026-08-01,Northwest,Online,Racing,Velo,25,5,220,5500
+2026-08-01,Northwest,Online,Racing,Velo Pro,16,5,260,4160
+2026-08-01,Northwest,Fernway stores,Road,Cruise,43,2,140,6020
+2026-08-01,Northwest,Fernway stores,Road,Tempo,32,0,160,5120
+2026-08-01,Northwest,Fernway stores,Trail,Switchback,40,1,150,6000
+2026-08-01,Northwest,Fernway stores,Trail,Ridgeback,28,1,165,4620
+2026-08-01,Northwest,Fernway stores,Racing,Velo,14,0,220,3080
+2026-08-01,Northwest,Fernway stores,Racing,Velo Pro,10,0,260,2600
+2026-08-01,California,Running stores,Road,Cruise,145,11,140,20300
+2026-08-01,California,Running stores,Road,Tempo,127,8,160,20320
+2026-08-01,California,Running stores,Trail,Switchback,77,2,150,11550
+2026-08-01,California,Running stores,Trail,Ridgeback,50,1,165,8250
+2026-08-01,California,Running stores,Racing,Velo,51,4,220,11220
+2026-08-01,California,Running stores,Racing,Velo Pro,32,2,260,8320
+2026-08-01,California,Online,Road,Cruise,108,8,140,15120
+2026-08-01,California,Online,Road,Tempo,82,5,160,13120
+2026-08-01,California,Online,Trail,Switchback,51,6,150,7650
+2026-08-01,California,Online,Trail,Ridgeback,43,3,165,7095
+2026-08-01,California,Online,Racing,Velo,43,5,220,9460
+2026-08-01,California,Online,Racing,Velo Pro,24,7,260,6240
+2026-08-01,California,Fernway stores,Road,Cruise,59,5,140,8260
+2026-08-01,California,Fernway stores,Road,Tempo,48,5,160,7680
+2026-08-01,California,Fernway stores,Trail,Switchback,33,2,150,4950
+2026-08-01,California,Fernway stores,Trail,Ridgeback,22,1,165,3630
+2026-08-01,California,Fernway stores,Racing,Velo,25,3,220,5500
+2026-08-01,California,Fernway stores,Racing,Velo Pro,14,1,260,3640
+2026-08-01,Southwest,Running stores,Road,Cruise,87,7,140,12180
+2026-08-01,Southwest,Running stores,Road,Tempo,62,3,160,9920
+2026-08-01,Southwest,Running stores,Trail,Switchback,70,2,150,10500
+2026-08-01,Southwest,Running stores,Trail,Ridgeback,44,6,165,7260
+2026-08-01,Southwest,Running stores,Racing,Velo,35,2,220,7700
+2026-08-01,Southwest,Running stores,Racing,Velo Pro,20,0,260,5200
+2026-08-01,Southwest,Online,Road,Cruise,62,3,140,8680
+2026-08-01,Southwest,Online,Road,Tempo,54,2,160,8640
+2026-08-01,Southwest,Online,Trail,Switchback,49,0,150,7350
+2026-08-01,Southwest,Online,Trail,Ridgeback,34,2,165,5610
+2026-08-01,Southwest,Online,Racing,Velo,23,4,220,5060
+2026-08-01,Southwest,Online,Racing,Velo Pro,15,3,260,3900
+2026-08-01,Southwest,Fernway stores,Road,Cruise,37,4,140,5180
+2026-08-01,Southwest,Fernway stores,Road,Tempo,26,1,160,4160
+2026-08-01,Southwest,Fernway stores,Trail,Switchback,32,2,150,4800
+2026-08-01,Southwest,Fernway stores,Trail,Ridgeback,22,2,165,3630
+2026-08-01,Southwest,Fernway stores,Racing,Velo,13,0,220,2860
+2026-08-01,Southwest,Fernway stores,Racing,Velo Pro,10,0,260,2600
+2026-08-01,Midwest,Running stores,Road,Cruise,103,7,140,14420
+2026-08-01,Midwest,Running stores,Road,Tempo,93,10,160,14880
+2026-08-01,Midwest,Running stores,Trail,Switchback,49,2,150,7350
+2026-08-01,Midwest,Running stores,Trail,Ridgeback,37,1,165,6105
+2026-08-01,Midwest,Running stores,Racing,Velo,35,4,220,7700
+2026-08-01,Midwest,Running stores,Racing,Velo Pro,25,1,260,6500
+2026-08-01,Midwest,Online,Road,Cruise,84,10,140,11760
+2026-08-01,Midwest,Online,Road,Tempo,67,7,160,10720
+2026-08-01,Midwest,Online,Trail,Switchback,38,5,150,5700
+2026-08-01,Midwest,Online,Trail,Ridgeback,30,0,165,4950
+2026-08-01,Midwest,Online,Racing,Velo,29,7,220,6380
+2026-08-01,Midwest,Online,Racing,Velo Pro,18,1,260,4680
+2026-08-01,Midwest,Fernway stores,Road,Cruise,43,1,140,6020
+2026-08-01,Midwest,Fernway stores,Road,Tempo,41,1,160,6560
+2026-08-01,Midwest,Fernway stores,Trail,Switchback,25,3,150,3750
+2026-08-01,Midwest,Fernway stores,Trail,Ridgeback,19,1,165,3135
+2026-08-01,Midwest,Fernway stores,Racing,Velo,19,2,220,4180
+2026-08-01,Midwest,Fernway stores,Racing,Velo Pro,12,0,260,3120
+2026-08-01,Northeast,Running stores,Road,Cruise,118,4,140,16520
+2026-08-01,Northeast,Running stores,Road,Tempo,95,7,160,15200
+2026-08-01,Northeast,Running stores,Trail,Switchback,62,3,150,9300
+2026-08-01,Northeast,Running stores,Trail,Ridgeback,46,4,165,7590
+2026-08-01,Northeast,Running stores,Racing,Velo,48,3,220,10560
+2026-08-01,Northeast,Running stores,Racing,Velo Pro,28,1,260,7280
+2026-08-01,Northeast,Online,Road,Cruise,96,9,140,13440
+2026-08-01,Northeast,Online,Road,Tempo,79,9,160,12640
+2026-08-01,Northeast,Online,Trail,Switchback,53,3,150,7950
+2026-08-01,Northeast,Online,Trail,Ridgeback,41,4,165,6765
+2026-08-01,Northeast,Online,Racing,Velo,36,7,220,7920
+2026-08-01,Northeast,Online,Racing,Velo Pro,24,6,260,6240
+2026-08-01,Northeast,Fernway stores,Road,Cruise,54,9,140,7560
+2026-08-01,Northeast,Fernway stores,Road,Tempo,42,3,160,6720
+2026-08-01,Northeast,Fernway stores,Trail,Switchback,32,5,150,4800
+2026-08-01,Northeast,Fernway stores,Trail,Ridgeback,21,3,165,3465
+2026-08-01,Northeast,Fernway stores,Racing,Velo,22,2,220,4840
+2026-08-01,Northeast,Fernway stores,Racing,Velo Pro,14,0,260,3640
+2026-08-01,Southeast,Running stores,Road,Cruise,109,11,140,15260
+2026-08-01,Southeast,Running stores,Road,Tempo,83,9,160,13280
+2026-08-01,Southeast,Running stores,Trail,Switchback,52,2,150,7800
+2026-08-01,Southeast,Running stores,Trail,Ridgeback,37,2,165,6105
+2026-08-01,Southeast,Running stores,Racing,Velo,38,1,220,8360
+2026-08-01,Southeast,Running stores,Racing,Velo Pro,23,3,260,5980
+2026-08-01,Southeast,Online,Road,Cruise,76,3,140,10640
+2026-08-01,Southeast,Online,Road,Tempo,60,4,160,9600
+2026-08-01,Southeast,Online,Trail,Switchback,41,4,150,6150
+2026-08-01,Southeast,Online,Trail,Ridgeback,30,1,165,4950
+2026-08-01,Southeast,Online,Racing,Velo,30,7,220,6600
+2026-08-01,Southeast,Online,Racing,Velo Pro,19,8,260,4940
+2026-08-01,Southeast,Fernway stores,Road,Cruise,45,1,140,6300
+2026-08-01,Southeast,Fernway stores,Road,Tempo,33,1,160,5280
+2026-08-01,Southeast,Fernway stores,Trail,Switchback,21,3,150,3150
+2026-08-01,Southeast,Fernway stores,Trail,Ridgeback,18,0,165,2970
+2026-08-01,Southeast,Fernway stores,Racing,Velo,17,3,220,3740
+2026-08-01,Southeast,Fernway stores,Racing,Velo Pro,10,1,260,2600
+2026-09-01,Northwest,Running stores,Road,Cruise,99,2,140,13860
+2026-09-01,Northwest,Running stores,Road,Tempo,83,9,160,13280
+2026-09-01,Northwest,Running stores,Trail,Switchback,92,5,150,13800
+2026-09-01,Northwest,Running stores,Trail,Ridgeback,71,4,165,11715
+2026-09-01,Northwest,Running stores,Racing,Velo,36,2,220,7920
+2026-09-01,Northwest,Running stores,Racing,Velo Pro,20,1,260,5200
+2026-09-01,Northwest,Online,Road,Cruise,85,9,140,11900
+2026-09-01,Northwest,Online,Road,Tempo,63,8,160,10080
+2026-09-01,Northwest,Online,Trail,Switchback,67,4,150,10050
+2026-09-01,Northwest,Online,Trail,Ridgeback,49,2,165,8085
+2026-09-01,Northwest,Online,Racing,Velo,29,9,220,6380
+2026-09-01,Northwest,Online,Racing,Velo Pro,19,6,260,4940
+2026-09-01,Northwest,Fernway stores,Road,Cruise,39,3,140,5460
+2026-09-01,Northwest,Fernway stores,Road,Tempo,34,2,160,5440
+2026-09-01,Northwest,Fernway stores,Trail,Switchback,42,2,150,6300
+2026-09-01,Northwest,Fernway stores,Trail,Ridgeback,29,3,165,4785
+2026-09-01,Northwest,Fernway stores,Racing,Velo,16,1,220,3520
+2026-09-01,Northwest,Fernway stores,Racing,Velo Pro,10,1,260,2600
+2026-09-01,California,Running stores,Road,Cruise,147,10,140,20580
+2026-09-01,California,Running stores,Road,Tempo,123,7,160,19680
+2026-09-01,California,Running stores,Trail,Switchback,71,6,150,10650
+2026-09-01,California,Running stores,Trail,Ridgeback,53,4,165,8745
+2026-09-01,California,Running stores,Racing,Velo,52,6,220,11440
+2026-09-01,California,Running stores,Racing,Velo Pro,33,3,260,8580
+2026-09-01,California,Online,Road,Cruise,99,8,140,13860
+2026-09-01,California,Online,Road,Tempo,83,7,160,13280
+2026-09-01,California,Online,Trail,Switchback,55,4,150,8250
+2026-09-01,California,Online,Trail,Ridgeback,42,5,165,6930
+2026-09-01,California,Online,Racing,Velo,40,7,220,8800
+2026-09-01,California,Online,Racing,Velo Pro,29,2,260,7540
+2026-09-01,California,Fernway stores,Road,Cruise,68,4,140,9520
+2026-09-01,California,Fernway stores,Road,Tempo,51,2,160,8160
+2026-09-01,California,Fernway stores,Trail,Switchback,37,3,150,5550
+2026-09-01,California,Fernway stores,Trail,Ridgeback,24,2,165,3960
+2026-09-01,California,Fernway stores,Racing,Velo,23,1,220,5060
+2026-09-01,California,Fernway stores,Racing,Velo Pro,15,0,260,3900
+2026-09-01,Southwest,Running stores,Road,Cruise,88,8,140,12320
+2026-09-01,Southwest,Running stores,Road,Tempo,70,8,160,11200
+2026-09-01,Southwest,Running stores,Trail,Switchback,68,4,150,10200
+2026-09-01,Southwest,Running stores,Trail,Ridgeback,51,6,165,8415
+2026-09-01,Southwest,Running stores,Racing,Velo,32,3,220,7040
+2026-09-01,Southwest,Running stores,Racing,Velo Pro,21,2,260,5460
+2026-09-01,Southwest,Online,Road,Cruise,71,5,140,9940
+2026-09-01,Southwest,Online,Road,Tempo,54,6,160,8640
+2026-09-01,Southwest,Online,Trail,Switchback,64,2,150,9600
+2026-09-01,Southwest,Online,Trail,Ridgeback,45,3,165,7425
+2026-09-01,Southwest,Online,Racing,Velo,24,6,220,5280
+2026-09-01,Southwest,Online,Racing,Velo Pro,17,2,260,4420
+2026-09-01,Southwest,Fernway stores,Road,Cruise,41,2,140,5740
+2026-09-01,Southwest,Fernway stores,Road,Tempo,33,2,160,5280
+2026-09-01,Southwest,Fernway stores,Trail,Switchback,34,0,150,5100
+2026-09-01,Southwest,Fernway stores,Trail,Ridgeback,24,4,165,3960
+2026-09-01,Southwest,Fernway stores,Racing,Velo,15,0,220,3300
+2026-09-01,Southwest,Fernway stores,Racing,Velo Pro,9,1,260,2340
+2026-09-01,Midwest,Running stores,Road,Cruise,115,7,140,16100
+2026-09-01,Midwest,Running stores,Road,Tempo,81,6,160,12960
+2026-09-01,Midwest,Running stores,Trail,Switchback,58,4,150,8700
+2026-09-01,Midwest,Running stores,Trail,Ridgeback,40,5,165,6600
+2026-09-01,Midwest,Running stores,Racing,Velo,40,0,220,8800
+2026-09-01,Midwest,Running stores,Racing,Velo Pro,26,2,260,6760
+2026-09-01,Midwest,Online,Road,Cruise,85,8,140,11900
+2026-09-01,Midwest,Online,Road,Tempo,67,6,160,10720
+2026-09-01,Midwest,Online,Trail,Switchback,48,2,150,7200
+2026-09-01,Midwest,Online,Trail,Ridgeback,34,2,165,5610
+2026-09-01,Midwest,Online,Racing,Velo,34,7,220,7480
+2026-09-01,Midwest,Online,Racing,Velo Pro,19,5,260,4940
+2026-09-01,Midwest,Fernway stores,Road,Cruise,44,4,140,6160
+2026-09-01,Midwest,Fernway stores,Road,Tempo,41,2,160,6560
+2026-09-01,Midwest,Fernway stores,Trail,Switchback,24,2,150,3600
+2026-09-01,Midwest,Fernway stores,Trail,Ridgeback,18,1,165,2970
+2026-09-01,Midwest,Fernway stores,Racing,Velo,19,0,220,4180
+2026-09-01,Midwest,Fernway stores,Racing,Velo Pro,11,0,260,2860
+2026-09-01,Northeast,Running stores,Road,Cruise,129,9,140,18060
+2026-09-01,Northeast,Running stores,Road,Tempo,123,8,160,19680
+2026-09-01,Northeast,Running stores,Trail,Switchback,75,3,150,11250
+2026-09-01,Northeast,Running stores,Trail,Ridgeback,53,5,165,8745
+2026-09-01,Northeast,Running stores,Racing,Velo,45,4,220,9900
+2026-09-01,Northeast,Running stores,Racing,Velo Pro,30,2,260,7800
+2026-09-01,Northeast,Online,Road,Cruise,112,5,140,15680
+2026-09-01,Northeast,Online,Road,Tempo,79,7,160,12640
+2026-09-01,Northeast,Online,Trail,Switchback,53,4,150,7950
+2026-09-01,Northeast,Online,Trail,Ridgeback,41,2,165,6765
+2026-09-01,Northeast,Online,Racing,Velo,39,5,220,8580
+2026-09-01,Northeast,Online,Racing,Velo Pro,25,1,260,6500
+2026-09-01,Northeast,Fernway stores,Road,Cruise,61,4,140,8540
+2026-09-01,Northeast,Fernway stores,Road,Tempo,46,4,160,7360
+2026-09-01,Northeast,Fernway stores,Trail,Switchback,29,1,150,4350
+2026-09-01,Northeast,Fernway stores,Trail,Ridgeback,23,1,165,3795
+2026-09-01,Northeast,Fernway stores,Racing,Velo,21,1,220,4620
+2026-09-01,Northeast,Fernway stores,Racing,Velo Pro,14,0,260,3640
+2026-09-01,Southeast,Running stores,Road,Cruise,116,7,140,16240
+2026-09-01,Southeast,Running stores,Road,Tempo,84,6,160,13440
+2026-09-01,Southeast,Running stores,Trail,Switchback,55,4,150,8250
+2026-09-01,Southeast,Running stores,Trail,Ridgeback,44,2,165,7260
+2026-09-01,Southeast,Running stores,Racing,Velo,42,2,220,9240
+2026-09-01,Southeast,Running stores,Racing,Velo Pro,26,1,260,6760
+2026-09-01,Southeast,Online,Road,Cruise,85,7,140,11900
+2026-09-01,Southeast,Online,Road,Tempo,65,3,160,10400
+2026-09-01,Southeast,Online,Trail,Switchback,38,4,150,5700
+2026-09-01,Southeast,Online,Trail,Ridgeback,36,3,165,5940
+2026-09-01,Southeast,Online,Racing,Velo,29,3,220,6380
+2026-09-01,Southeast,Online,Racing,Velo Pro,20,2,260,5200
+2026-09-01,Southeast,Fernway stores,Road,Cruise,50,2,140,7000
+2026-09-01,Southeast,Fernway stores,Road,Tempo,41,3,160,6560
+2026-09-01,Southeast,Fernway stores,Trail,Switchback,27,4,150,4050
+2026-09-01,Southeast,Fernway stores,Trail,Ridgeback,19,1,165,3135
+2026-09-01,Southeast,Fernway stores,Racing,Velo,17,0,220,3740
+2026-09-01,Southeast,Fernway stores,Racing,Velo Pro,10,0,260,2600
+2026-10-01,Northwest,Running stores,Road,Cruise,106,5,140,14840
+2026-10-01,Northwest,Running stores,Road,Tempo,74,5,160,11840
+2026-10-01,Northwest,Running stores,Trail,Switchback,91,12,150,13650
+2026-10-01,Northwest,Running stores,Trail,Ridgeback,67,4,165,11055
+2026-10-01,Northwest,Running stores,Racing,Velo,38,1,220,8360
+2026-10-01,Northwest,Running stores,Racing,Velo Pro,23,0,260,5980
+2026-10-01,Northwest,Online,Road,Cruise,74,2,140,10360
+2026-10-01,Northwest,Online,Road,Tempo,57,1,160,9120
+2026-10-01,Northwest,Online,Trail,Switchback,77,5,150,11550
+2026-10-01,Northwest,Online,Trail,Ridgeback,49,4,165,8085
+2026-10-01,Northwest,Online,Racing,Velo,27,5,220,5940
+2026-10-01,Northwest,Online,Racing,Velo Pro,20,3,260,5200
+2026-10-01,Northwest,Fernway stores,Road,Cruise,40,3,140,5600
+2026-10-01,Northwest,Fernway stores,Road,Tempo,33,1,160,5280
+2026-10-01,Northwest,Fernway stores,Trail,Switchback,44,5,150,6600
+2026-10-01,Northwest,Fernway stores,Trail,Ridgeback,31,5,165,5115
+2026-10-01,Northwest,Fernway stores,Racing,Velo,14,0,220,3080
+2026-10-01,Northwest,Fernway stores,Racing,Velo Pro,11,0,260,2860
+2026-10-01,California,Running stores,Road,Cruise,144,13,140,20160
+2026-10-01,California,Running stores,Road,Tempo,119,12,160,19040
+2026-10-01,California,Running stores,Trail,Switchback,75,6,150,11250
+2026-10-01,California,Running stores,Trail,Ridgeback,52,5,165,8580
+2026-10-01,California,Running stores,Racing,Velo,44,3,220,9680
+2026-10-01,California,Running stores,Racing,Velo Pro,34,2,260,8840
+2026-10-01,California,Online,Road,Cruise,109,12,140,15260
+2026-10-01,California,Online,Road,Tempo,86,6,160,13760
+2026-10-01,California,Online,Trail,Switchback,58,4,150,8700
+2026-10-01,California,Online,Trail,Ridgeback,50,3,165,8250
+2026-10-01,California,Online,Racing,Velo,42,7,220,9240
+2026-10-01,California,Online,Racing,Velo Pro,24,5,260,6240
+2026-10-01,California,Fernway stores,Road,Cruise,55,2,140,7700
+2026-10-01,California,Fernway stores,Road,Tempo,51,1,160,8160
+2026-10-01,California,Fernway stores,Trail,Switchback,32,1,150,4800
+2026-10-01,California,Fernway stores,Trail,Ridgeback,24,2,165,3960
+2026-10-01,California,Fernway stores,Racing,Velo,22,1,220,4840
+2026-10-01,California,Fernway stores,Racing,Velo Pro,14,2,260,3640
+2026-10-01,Southwest,Running stores,Road,Cruise,83,6,140,11620
+2026-10-01,Southwest,Running stores,Road,Tempo,70,5,160,11200
+2026-10-01,Southwest,Running stores,Trail,Switchback,75,3,150,11250
+2026-10-01,Southwest,Running stores,Trail,Ridgeback,48,2,165,7920
+2026-10-01,Southwest,Running stores,Racing,Velo,32,4,220,7040
+2026-10-01,Southwest,Running stores,Racing,Velo Pro,19,2,260,4940
+2026-10-01,Southwest,Online,Road,Cruise,61,5,140,8540
+2026-10-01,Southwest,Online,Road,Tempo,50,3,160,8000
+2026-10-01,Southwest,Online,Trail,Switchback,58,4,150,8700
+2026-10-01,Southwest,Online,Trail,Ridgeback,46,2,165,7590
+2026-10-01,Southwest,Online,Racing,Velo,25,7,220,5500
+2026-10-01,Southwest,Online,Racing,Velo Pro,17,4,260,4420
+2026-10-01,Southwest,Fernway stores,Road,Cruise,34,4,140,4760
+2026-10-01,Southwest,Fernway stores,Road,Tempo,30,2,160,4800
+2026-10-01,Southwest,Fernway stores,Trail,Switchback,31,1,150,4650
+2026-10-01,Southwest,Fernway stores,Trail,Ridgeback,24,1,165,3960
+2026-10-01,Southwest,Fernway stores,Racing,Velo,15,0,220,3300
+2026-10-01,Southwest,Fernway stores,Racing,Velo Pro,8,0,260,2080
+2026-10-01,Midwest,Running stores,Road,Cruise,105,11,140,14700
+2026-10-01,Midwest,Running stores,Road,Tempo,77,1,160,12320
+2026-10-01,Midwest,Running stores,Trail,Switchback,61,3,150,9150
+2026-10-01,Midwest,Running stores,Trail,Ridgeback,42,5,165,6930
+2026-10-01,Midwest,Running stores,Racing,Velo,34,1,220,7480
+2026-10-01,Midwest,Running stores,Racing,Velo Pro,24,1,260,6240
+2026-10-01,Midwest,Online,Road,Cruise,78,7,140,10920
+2026-10-01,Midwest,Online,Road,Tempo,63,1,160,10080
+2026-10-01,Midwest,Online,Trail,Switchback,42,1,150,6300
+2026-10-01,Midwest,Online,Trail,Ridgeback,34,0,165,5610
+2026-10-01,Midwest,Online,Racing,Velo,33,7,220,7260
+2026-10-01,Midwest,Online,Racing,Velo Pro,21,8,260,5460
+2026-10-01,Midwest,Fernway stores,Road,Cruise,46,1,140,6440
+2026-10-01,Midwest,Fernway stores,Road,Tempo,40,0,160,6400
+2026-10-01,Midwest,Fernway stores,Trail,Switchback,25,3,150,3750
+2026-10-01,Midwest,Fernway stores,Trail,Ridgeback,20,1,165,3300
+2026-10-01,Midwest,Fernway stores,Racing,Velo,18,4,220,3960
+2026-10-01,Midwest,Fernway stores,Racing,Velo Pro,11,1,260,2860
+2026-10-01,Northeast,Running stores,Road,Cruise,130,8,140,18200
+2026-10-01,Northeast,Running stores,Road,Tempo,112,5,160,17920
+2026-10-01,Northeast,Running stores,Trail,Switchback,70,8,150,10500
+2026-10-01,Northeast,Running stores,Trail,Ridgeback,50,4,165,8250
+2026-10-01,Northeast,Running stores,Racing,Velo,46,1,220,10120
+2026-10-01,Northeast,Running stores,Racing,Velo Pro,32,0,260,8320
+2026-10-01,Northeast,Online,Road,Cruise,102,5,140,14280
+2026-10-01,Northeast,Online,Road,Tempo,72,1,160,11520
+2026-10-01,Northeast,Online,Trail,Switchback,56,5,150,8400
+2026-10-01,Northeast,Online,Trail,Ridgeback,37,6,165,6105
+2026-10-01,Northeast,Online,Racing,Velo,38,9,220,8360
+2026-10-01,Northeast,Online,Racing,Velo Pro,23,4,260,5980
+2026-10-01,Northeast,Fernway stores,Road,Cruise,55,1,140,7700
+2026-10-01,Northeast,Fernway stores,Road,Tempo,41,0,160,6560
+2026-10-01,Northeast,Fernway stores,Trail,Switchback,32,3,150,4800
+2026-10-01,Northeast,Fernway stores,Trail,Ridgeback,24,0,165,3960
+2026-10-01,Northeast,Fernway stores,Racing,Velo,20,2,220,4400
+2026-10-01,Northeast,Fernway stores,Racing,Velo Pro,13,0,260,3380
+2026-10-01,Southeast,Running stores,Road,Cruise,111,11,140,15540
+2026-10-01,Southeast,Running stores,Road,Tempo,82,8,160,13120
+2026-10-01,Southeast,Running stores,Trail,Switchback,55,1,150,8250
+2026-10-01,Southeast,Running stores,Trail,Ridgeback,42,2,165,6930
+2026-10-01,Southeast,Running stores,Racing,Velo,41,4,220,9020
+2026-10-01,Southeast,Running stores,Racing,Velo Pro,27,0,260,7020
+2026-10-01,Southeast,Online,Road,Cruise,74,2,140,10360
+2026-10-01,Southeast,Online,Road,Tempo,67,6,160,10720
+2026-10-01,Southeast,Online,Trail,Switchback,46,3,150,6900
+2026-10-01,Southeast,Online,Trail,Ridgeback,30,1,165,4950
+2026-10-01,Southeast,Online,Racing,Velo,25,4,220,5500
+2026-10-01,Southeast,Online,Racing,Velo Pro,20,5,260,5200
+2026-10-01,Southeast,Fernway stores,Road,Cruise,48,1,140,6720
+2026-10-01,Southeast,Fernway stores,Road,Tempo,41,4,160,6560
+2026-10-01,Southeast,Fernway stores,Trail,Switchback,24,1,150,3600
+2026-10-01,Southeast,Fernway stores,Trail,Ridgeback,18,1,165,2970
+2026-10-01,Southeast,Fernway stores,Racing,Velo,17,3,220,3740
+2026-10-01,Southeast,Fernway stores,Racing,Velo Pro,11,1,260,2860
+2026-11-01,Northwest,Running stores,Road,Cruise,94,6,140,13160
+2026-11-01,Northwest,Running stores,Road,Tempo,76,4,160,12160
+2026-11-01,Northwest,Running stores,Trail,Switchback,107,5,150,16050
+2026-11-01,Northwest,Running stores,Trail,Ridgeback,60,6,165,9900
+2026-11-01,Northwest,Running stores,Racing,Velo,35,5,220,7700
+2026-11-01,Northwest,Running stores,Racing,Velo Pro,21,4,260,5460
+2026-11-01,Northwest,Online,Road,Cruise,70,7,140,9800
+2026-11-01,Northwest,Online,Road,Tempo,57,5,160,9120
+2026-11-01,Northwest,Online,Trail,Switchback,76,7,150,11400
+2026-11-01,Northwest,Online,Trail,Ridgeback,56,9,165,9240
+2026-11-01,Northwest,Online,Racing,Velo,23,3,220,5060
+2026-11-01,Northwest,Online,Racing,Velo Pro,18,2,260,4680
+2026-11-01,Northwest,Fernway stores,Road,Cruise,45,4,140,6300
+2026-11-01,Northwest,Fernway stores,Road,Tempo,32,2,160,5120
+2026-11-01,Northwest,Fernway stores,Trail,Switchback,39,2,150,5850
+2026-11-01,Northwest,Fernway stores,Trail,Ridgeback,34,5,165,5610
+2026-11-01,Northwest,Fernway stores,Racing,Velo,16,0,220,3520
+2026-11-01,Northwest,Fernway stores,Racing,Velo Pro,10,0,260,2600
+2026-11-01,California,Running stores,Road,Cruise,126,9,140,17640
+2026-11-01,California,Running stores,Road,Tempo,107,7,160,17120
+2026-11-01,California,Running stores,Trail,Switchback,88,8,150,13200
+2026-11-01,California,Running stores,Trail,Ridgeback,54,2,165,8910
+2026-11-01,California,Running stores,Racing,Velo,53,7,220,11660
+2026-11-01,California,Running stores,Racing,Velo Pro,33,7,260,8580
+2026-11-01,California,Online,Road,Cruise,108,8,140,15120
+2026-11-01,California,Online,Road,Tempo,80,8,160,12800
+2026-11-01,California,Online,Trail,Switchback,63,1,150,9450
+2026-11-01,California,Online,Trail,Ridgeback,45,1,165,7425
+2026-11-01,California,Online,Racing,Velo,37,13,220,8140
+2026-11-01,California,Online,Racing,Velo Pro,28,7,260,7280
+2026-11-01,California,Fernway stores,Road,Cruise,58,5,140,8120
+2026-11-01,California,Fernway stores,Road,Tempo,53,5,160,8480
+2026-11-01,California,Fernway stores,Trail,Switchback,35,5,150,5250
+2026-11-01,California,Fernway stores,Trail,Ridgeback,25,2,165,4125
+2026-11-01,California,Fernway stores,Racing,Velo,22,1,220,4840
+2026-11-01,California,Fernway stores,Racing,Velo Pro,15,0,260,3900
+2026-11-01,Southwest,Running stores,Road,Cruise,95,18,140,13300
+2026-11-01,Southwest,Running stores,Road,Tempo,69,5,160,11040
+2026-11-01,Southwest,Running stores,Trail,Switchback,83,12,150,12450
+2026-11-01,Southwest,Running stores,Trail,Ridgeback,59,7,165,9735
+2026-11-01,Southwest,Running stores,Racing,Velo,30,1,220,6600
+2026-11-01,Southwest,Running stores,Racing,Velo Pro,19,3,260,4940
+2026-11-01,Southwest,Online,Road,Cruise,61,2,140,8540
+2026-11-01,Southwest,Online,Road,Tempo,54,5,160,8640
+2026-11-01,Southwest,Online,Trail,Switchback,59,2,150,8850
+2026-11-01,Southwest,Online,Trail,Ridgeback,50,2,165,8250
+2026-11-01,Southwest,Online,Racing,Velo,25,9,220,5500
+2026-11-01,Southwest,Online,Racing,Velo Pro,16,2,260,4160
+2026-11-01,Southwest,Fernway stores,Road,Cruise,37,3,140,5180
+2026-11-01,Southwest,Fernway stores,Road,Tempo,29,3,160,4640
+2026-11-01,Southwest,Fernway stores,Trail,Switchback,33,1,150,4950
+2026-11-01,Southwest,Fernway stores,Trail,Ridgeback,27,1,165,4455
+2026-11-01,Southwest,Fernway stores,Racing,Velo,14,1,220,3080
+2026-11-01,Southwest,Fernway stores,Racing,Velo Pro,9,0,260,2340
+2026-11-01,Midwest,Running stores,Road,Cruise,109,6,140,15260
+2026-11-01,Midwest,Running stores,Road,Tempo,79,6,160,12640
+2026-11-01,Midwest,Running stores,Trail,Switchback,57,2,150,8550
+2026-11-01,Midwest,Running stores,Trail,Ridgeback,41,5,165,6765
+2026-11-01,Midwest,Running stores,Racing,Velo,41,1,220,9020
+2026-11-01,Midwest,Running stores,Racing,Velo Pro,24,3,260,6240
+2026-11-01,Midwest,Online,Road,Cruise,78,0,140,10920
+2026-11-01,Midwest,Online,Road,Tempo,72,6,160,11520
+2026-11-01,Midwest,Online,Trail,Switchback,49,6,150,7350
+2026-11-01,Midwest,Online,Trail,Ridgeback,33,2,165,5445
+2026-11-01,Midwest,Online,Racing,Velo,32,7,220,7040
+2026-11-01,Midwest,Online,Racing,Velo Pro,20,9,260,5200
+2026-11-01,Midwest,Fernway stores,Road,Cruise,47,7,140,6580
+2026-11-01,Midwest,Fernway stores,Road,Tempo,44,3,160,7040
+2026-11-01,Midwest,Fernway stores,Trail,Switchback,30,4,150,4500
+2026-11-01,Midwest,Fernway stores,Trail,Ridgeback,18,1,165,2970
+2026-11-01,Midwest,Fernway stores,Racing,Velo,17,2,220,3740
+2026-11-01,Midwest,Fernway stores,Racing,Velo Pro,11,1,260,2860
+2026-11-01,Northeast,Running stores,Road,Cruise,110,7,140,15400
+2026-11-01,Northeast,Running stores,Road,Tempo,106,2,160,16960
+2026-11-01,Northeast,Running stores,Trail,Switchback,70,3,150,10500
+2026-11-01,Northeast,Running stores,Trail,Ridgeback,57,1,165,9405
+2026-11-01,Northeast,Running stores,Racing,Velo,47,4,220,10340
+2026-11-01,Northeast,Running stores,Racing,Velo Pro,31,5,260,8060
+2026-11-01,Northeast,Online,Road,Cruise,96,11,140,13440
+2026-11-01,Northeast,Online,Road,Tempo,78,5,160,12480
+2026-11-01,Northeast,Online,Trail,Switchback,56,4,150,8400
+2026-11-01,Northeast,Online,Trail,Ridgeback,38,1,165,6270
+2026-11-01,Northeast,Online,Racing,Velo,33,9,220,7260
+2026-11-01,Northeast,Online,Racing,Velo Pro,23,4,260,5980
+2026-11-01,Northeast,Fernway stores,Road,Cruise,58,5,140,8120
+2026-11-01,Northeast,Fernway stores,Road,Tempo,48,1,160,7680
+2026-11-01,Northeast,Fernway stores,Trail,Switchback,32,3,150,4800
+2026-11-01,Northeast,Fernway stores,Trail,Ridgeback,23,2,165,3795
+2026-11-01,Northeast,Fernway stores,Racing,Velo,23,3,220,5060
+2026-11-01,Northeast,Fernway stores,Racing,Velo Pro,13,0,260,3380
+2026-11-01,Southeast,Running stores,Road,Cruise,114,8,140,15960
+2026-11-01,Southeast,Running stores,Road,Tempo,79,3,160,12640
+2026-11-01,Southeast,Running stores,Trail,Switchback,61,6,150,9150
+2026-11-01,Southeast,Running stores,Trail,Ridgeback,44,5,165,7260
+2026-11-01,Southeast,Running stores,Racing,Velo,44,2,220,9680
+2026-11-01,Southeast,Running stores,Racing,Velo Pro,25,1,260,6500
+2026-11-01,Southeast,Online,Road,Cruise,85,6,140,11900
+2026-11-01,Southeast,Online,Road,Tempo,56,4,160,8960
+2026-11-01,Southeast,Online,Trail,Switchback,43,11,150,6450
+2026-11-01,Southeast,Online,Trail,Ridgeback,33,2,165,5445
+2026-11-01,Southeast,Online,Racing,Velo,32,10,220,7040
+2026-11-01,Southeast,Online,Racing,Velo Pro,18,4,260,4680
+2026-11-01,Southeast,Fernway stores,Road,Cruise,48,4,140,6720
+2026-11-01,Southeast,Fernway stores,Road,Tempo,36,2,160,5760
+2026-11-01,Southeast,Fernway stores,Trail,Switchback,29,1,150,4350
+2026-11-01,Southeast,Fernway stores,Trail,Ridgeback,19,1,165,3135
+2026-11-01,Southeast,Fernway stores,Racing,Velo,16,0,220,3520
+2026-11-01,Southeast,Fernway stores,Racing,Velo Pro,11,6,260,2860
+2026-12-01,Northwest,Running stores,Road,Cruise,104,6,140,14560
+2026-12-01,Northwest,Running stores,Road,Tempo,89,3,160,14240
+2026-12-01,Northwest,Running stores,Trail,Switchback,117,6,150,17550
+2026-12-01,Northwest,Running stores,Trail,Ridgeback,92,5,165,15180
+2026-12-01,Northwest,Running stores,Racing,Velo,44,2,220,9680
+2026-12-01,Northwest,Running stores,Racing,Velo Pro,26,2,260,6760
+2026-12-01,Northwest,Online,Road,Cruise,81,5,140,11340
+2026-12-01,Northwest,Online,Road,Tempo,64,4,160,10240
+2026-12-01,Northwest,Online,Trail,Switchback,93,7,150,13950
+2026-12-01,Northwest,Online,Trail,Ridgeback,71,7,165,11715
+2026-12-01,Northwest,Online,Racing,Velo,31,9,220,6820
+2026-12-01,Northwest,Online,Racing,Velo Pro,19,2,260,4940
+2026-12-01,Northwest,Fernway stores,Road,Cruise,52,2,140,7280
+2026-12-01,Northwest,Fernway stores,Road,Tempo,36,3,160,5760
+2026-12-01,Northwest,Fernway stores,Trail,Switchback,51,6,150,7650
+2026-12-01,Northwest,Fernway stores,Trail,Ridgeback,40,5,165,6600
+2026-12-01,Northwest,Fernway stores,Racing,Velo,17,3,220,3740
+2026-12-01,Northwest,Fernway stores,Racing,Velo Pro,12,1,260,3120
+2026-12-01,California,Running stores,Road,Cruise,151,7,140,21140
+2026-12-01,California,Running stores,Road,Tempo,122,3,160,19520
+2026-12-01,California,Running stores,Trail,Switchback,94,8,150,14100
+2026-12-01,California,Running stores,Trail,Ridgeback,75,6,165,12375
+2026-12-01,California,Running stores,Racing,Velo,59,4,220,12980
+2026-12-01,California,Running stores,Racing,Velo Pro,38,6,260,9880
+2026-12-01,California,Online,Road,Cruise,126,11,140,17640
+2026-12-01,California,Online,Road,Tempo,104,5,160,16640
+2026-12-01,California,Online,Trail,Switchback,79,5,150,11850
+2026-12-01,California,Online,Trail,Ridgeback,54,5,165,8910
+2026-12-01,California,Online,Racing,Velo,47,8,220,10340
+2026-12-01,California,Online,Racing,Velo Pro,30,2,260,7800
+2026-12-01,California,Fernway stores,Road,Cruise,66,10,140,9240
+2026-12-01,California,Fernway stores,Road,Tempo,56,5,160,8960
+2026-12-01,California,Fernway stores,Trail,Switchback,45,1,150,6750
+2026-12-01,California,Fernway stores,Trail,Ridgeback,31,2,165,5115
+2026-12-01,California,Fernway stores,Racing,Velo,28,0,220,6160
+2026-12-01,California,Fernway stores,Racing,Velo Pro,16,0,260,4160
+2026-12-01,Southwest,Running stores,Road,Cruise,107,10,140,14980
+2026-12-01,Southwest,Running stores,Road,Tempo,75,2,160,12000
+2026-12-01,Southwest,Running stores,Trail,Switchback,87,3,150,13050
+2026-12-01,Southwest,Running stores,Trail,Ridgeback,70,4,165,11550
+2026-12-01,Southwest,Running stores,Racing,Velo,35,1,220,7700
+2026-12-01,Southwest,Running stores,Racing,Velo Pro,24,1,260,6240
+2026-12-01,Southwest,Online,Road,Cruise,81,3,140,11340
+2026-12-01,Southwest,Online,Road,Tempo,59,5,160,9440
+2026-12-01,Southwest,Online,Trail,Switchback,72,6,150,10800
+2026-12-01,Southwest,Online,Trail,Ridgeback,55,2,165,9075
+2026-12-01,Southwest,Online,Racing,Velo,29,12,220,6380
+2026-12-01,Southwest,Online,Racing,Velo Pro,18,3,260,4680
+2026-12-01,Southwest,Fernway stores,Road,Cruise,44,3,140,6160
+2026-12-01,Southwest,Fernway stores,Road,Tempo,34,2,160,5440
+2026-12-01,Southwest,Fernway stores,Trail,Switchback,41,3,150,6150
+2026-12-01,Southwest,Fernway stores,Trail,Ridgeback,32,3,165,5280
+2026-12-01,Southwest,Fernway stores,Racing,Velo,17,2,220,3740
+2026-12-01,Southwest,Fernway stores,Racing,Velo Pro,10,0,260,2600
+2026-12-01,Midwest,Running stores,Road,Cruise,125,12,140,17500
+2026-12-01,Midwest,Running stores,Road,Tempo,95,4,160,15200
+2026-12-01,Midwest,Running stores,Trail,Switchback,71,4,150,10650
+2026-12-01,Midwest,Running stores,Trail,Ridgeback,60,3,165,9900
+2026-12-01,Midwest,Running stores,Racing,Velo,44,3,220,9680
+2026-12-01,Midwest,Running stores,Racing,Velo Pro,31,0,260,8060
+2026-12-01,Midwest,Online,Road,Cruise,95,5,140,13300
+2026-12-01,Midwest,Online,Road,Tempo,75,7,160,12000
+2026-12-01,Midwest,Online,Trail,Switchback,58,5,150,8700
+2026-12-01,Midwest,Online,Trail,Ridgeback,44,3,165,7260
+2026-12-01,Midwest,Online,Racing,Velo,34,7,220,7480
+2026-12-01,Midwest,Online,Racing,Velo Pro,23,7,260,5980
+2026-12-01,Midwest,Fernway stores,Road,Cruise,53,2,140,7420
+2026-12-01,Midwest,Fernway stores,Road,Tempo,43,1,160,6880
+2026-12-01,Midwest,Fernway stores,Trail,Switchback,33,1,150,4950
+2026-12-01,Midwest,Fernway stores,Trail,Ridgeback,24,1,165,3960
+2026-12-01,Midwest,Fernway stores,Racing,Velo,21,1,220,4620
+2026-12-01,Midwest,Fernway stores,Racing,Velo Pro,14,1,260,3640
+2026-12-01,Northeast,Running stores,Road,Cruise,147,12,140,20580
+2026-12-01,Northeast,Running stores,Road,Tempo,120,2,160,19200
+2026-12-01,Northeast,Running stores,Trail,Switchback,89,10,150,13350
+2026-12-01,Northeast,Running stores,Trail,Ridgeback,71,8,165,11715
+2026-12-01,Northeast,Running stores,Racing,Velo,48,3,220,10560
+2026-12-01,Northeast,Running stores,Racing,Velo Pro,32,1,260,8320
+2026-12-01,Northeast,Online,Road,Cruise,113,9,140,15820
+2026-12-01,Northeast,Online,Road,Tempo,98,13,160,15680
+2026-12-01,Northeast,Online,Trail,Switchback,64,6,150,9600
+2026-12-01,Northeast,Online,Trail,Ridgeback,50,1,165,8250
+2026-12-01,Northeast,Online,Racing,Velo,48,8,220,10560
+2026-12-01,Northeast,Online,Racing,Velo Pro,28,7,260,7280
+2026-12-01,Northeast,Fernway stores,Road,Cruise,61,2,140,8540
+2026-12-01,Northeast,Fernway stores,Road,Tempo,51,6,160,8160
+2026-12-01,Northeast,Fernway stores,Trail,Switchback,38,1,150,5700
+2026-12-01,Northeast,Fernway stores,Trail,Ridgeback,27,2,165,4455
+2026-12-01,Northeast,Fernway stores,Racing,Velo,23,2,220,5060
+2026-12-01,Northeast,Fernway stores,Racing,Velo Pro,16,1,260,4160
+2026-12-01,Southeast,Running stores,Road,Cruise,111,7,140,15540
+2026-12-01,Southeast,Running stores,Road,Tempo,86,5,160,13760
+2026-12-01,Southeast,Running stores,Trail,Switchback,81,4,150,12150
+2026-12-01,Southeast,Running stores,Trail,Ridgeback,50,4,165,8250
+2026-12-01,Southeast,Running stores,Racing,Velo,46,5,220,10120
+2026-12-01,Southeast,Running stores,Racing,Velo Pro,26,0,260,6760
+2026-12-01,Southeast,Online,Road,Cruise,104,7,140,14560
+2026-12-01,Southeast,Online,Road,Tempo,70,11,160,11200
+2026-12-01,Southeast,Online,Trail,Switchback,53,2,150,7950
+2026-12-01,Southeast,Online,Trail,Ridgeback,42,2,165,6930
+2026-12-01,Southeast,Online,Racing,Velo,32,8,220,7040
+2026-12-01,Southeast,Online,Racing,Velo Pro,21,8,260,5460
+2026-12-01,Southeast,Fernway stores,Road,Cruise,57,6,140,7980
+2026-12-01,Southeast,Fernway stores,Road,Tempo,39,2,160,6240
+2026-12-01,Southeast,Fernway stores,Trail,Switchback,30,2,150,4500
+2026-12-01,Southeast,Fernway stores,Trail,Ridgeback,22,2,165,3630
+2026-12-01,Southeast,Fernway stores,Racing,Velo,20,2,220,4400
+2026-12-01,Southeast,Fernway stores,Racing,Velo Pro,14,2,260,3640
