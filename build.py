@@ -155,6 +155,8 @@ def page(fname, title, kind, body):
 def main():
     for fname, title, kind in PAGES:
         body = open(os.path.join(SRC, fname), encoding="utf-8").read()
+        if "<!--HERO-->" in body:
+            body = body.replace("<!--HERO-->", open(os.path.join(SRC, "hero-dashboard.svg.inc"), encoding="utf-8").read())
         html = page(fname, title, kind, body)
         if "—" in html or "&mdash;" in html:
             raise SystemExit(f"{fname}: em dash found. The house style uses none.")

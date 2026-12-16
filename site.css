@@ -184,3 +184,52 @@ a.card:hover{border-color:var(--accent);color:var(--ink)}
 .tut-head{border:1px solid var(--border);border-left:4px solid var(--accent);background:var(--accent-pale);padding:1rem 1.3rem;margin:1.2rem 0}
 .tut-head p{margin:.3rem 0}
 .tut-head ul{margin:.2rem 0 .4rem 1.2rem;padding:0}
+
+/* ---------- theme: matches the Intro to AI book (white bar, dark bands, pink + teal) ---------- */
+:root{
+  --dark:#0E1116; --ink:#14181D; --bg:#FCFCFA; --rule:#E7E7E2;
+  --accent:#D61F69; --accent-dark:#B0185A; --accent-pale:#FFE9F2;
+  --pink:#FF3D8A; --teal:#2FD3B5; --teal-dark:#0E8F78;
+  --border:#E7E7E2; --gray:#9AA1AB; --muted:#5A626C;
+}
+body{background:var(--bg)}
+.topnav{background:var(--bg);border-bottom:1px solid var(--rule)}
+.topnav-brand{color:var(--ink)}
+.topnav a.dd-btn,.dd-btn{color:var(--muted);border:1px solid var(--rule);border-radius:999px;padding:.5rem .9rem;margin-left:.2rem;background:#fff}
+.dd-btn:hover,.dd-btn:focus-visible{color:var(--accent);border-color:var(--accent);background:#fff}
+.hero{background:var(--dark);border-bottom:0;padding:4rem 1.5rem 2.5rem}
+.hero-in{max-width:880px}
+.hero-stamp{color:var(--teal);border-color:rgba(47,211,181,.4)}
+.hero h1 span{color:var(--pink)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:1.6rem}
+.hero-actions a{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none}
+.hero-actions .primary{background:var(--pink);color:#fff}
+.hero-actions .primary:hover{background:var(--accent)}
+.hero-actions .ghost{border:1.5px solid #3A414B;color:#E8EAED}
+.hero-actions .ghost:hover{border-color:var(--teal);color:#fff}
+.herochart{display:block;width:100%;max-width:800px;height:auto;margin:2.4rem auto .6rem}
+.herocap{font-size:14px!important;color:var(--gray)!important;margin:0 auto!important}
+.herochart .hl{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.4s .3s ease-out forwards}
+.herochart .dot,.herochart .beat{opacity:0;animation:fade .4s ease-out forwards}
+.herochart .dot{animation-delay:1.6s}
+.herochart .beat{animation-delay:2.4s}
+.herochart .bar{transform-box:fill-box;transform-origin:left;animation:grow .8s .2s ease-out both}
+.herochart .rec{opacity:0;animation:pop .5s 1.9s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pop{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.herochart *{animation:none!important;opacity:1!important;stroke-dashoffset:0!important;transform:none!important}}
+.card{background:#fff;border-radius:10px}
+a.card:hover{border-color:var(--pink)}
+.steps6 li{border-radius:8px}
+.steps6 li.ai::before{color:var(--teal-dark)}
+/* chapter title band */
+.chaphead{background:var(--dark);color:#fff;border-bottom:0;box-shadow:0 0 0 100vmax var(--dark);clip-path:inset(0 -100vmax);margin-top:-2.6rem;padding:2.6rem 0 2rem;margin-bottom:2.6rem}
+.chaphead h1{color:#fff}
+.chaphead .eyebrow{color:var(--pink)}
+.chaphead .anchor{color:#C9CED6}
+.chaphead .anchor strong{color:#fff}
+.chaphead .concepts span{background:transparent;border-color:#3A414B;color:#E8EAED}
+.chaphead .concepts .clabel{color:var(--teal)}
+h2 .num{color:var(--accent)}
