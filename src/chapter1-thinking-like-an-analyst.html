@@ -18,6 +18,7 @@
 <a href="#vocab"><span class="tnum">10.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">11.</span> Discussion questions</a>
 <a href="#assignment"><span class="tnum">12.</span> This week: your first data story</a>
+<a href="#minicase"><span class="tnum">13.</span> Monday mini-case: your first 25 minutes in Tableau</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -267,7 +268,7 @@ and a clean design, shows what you can do in a way a list can't. So from this we
 <div class="callout"><strong>Before you start: get set up</strong>
 <ol>
 <li>Create a free Tableau Public account at <a href="https://public.tableau.com" target="_blank" rel="noopener">public.tableau.com</a>. Your portfolio will live here all quarter.</li>
-<li>Download and install Tableau Desktop with the student license key posted in Canvas.</li>
+<li>Download and install Tableau Desktop using the steps and key on the <a href="first-day.html">First Day</a> page. It's also installed in the PH 045 and PH 210 labs.</li>
 <li>Open Tableau once to make sure it launches. If it doesn't, post in the course Q&amp;A so we can fix it before Week 2's lab.</li>
 <li>Sign up for a free Claude account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> and read the <a href="primer.html">student AI primer</a>.</li>
 </ol>
@@ -292,11 +293,30 @@ stores? Need your take by Monday." You'll get 90 seconds with her.</p>
 <p>Parts 1 to 4 are yours alone: no AI. Part 5 is where AI comes in. Add a short AI note at the end
 naming the tool you used and what you asked it. When in doubt, just tell me what you did.</p></div>
 <p><strong>Grading:</strong> complete/incomplete. I'm looking for real thinking, not polish.</p>
-<div class="callout"><strong>Next Monday: your first story standup</strong>
-<p>You'll meet your pod and tell your Part 3 story out loud in 90 seconds, then take one question.
-No slides, no reading. Then we'll look at what this chart does and doesn't show. Read
+<div class="callout"><strong>Next Monday: our first day in the room</strong>
+<p>Bring your Part 3 story. We'll talk about this chart together, you'll take your first steps in
+Tableau, and two analysts from Brooks Running will show how they think about data on the job. Your pod
+meets for the first time on Wednesday, where you'll tell your story out loud in 90 seconds. Read
 <a href="speaking.html">Talking Data</a> to see how standups work.</p></div>
 <p><strong>Due:</strong> Sunday of Week 1 at 11:59 pm. Submit in Canvas.</p>
+
+<h2 id="minicase"><span class="num">13</span>Monday mini-case: your first 25 minutes in Tableau</h2>
+<p><strong>In class, Monday Jan 11, after the lecture.</strong> Your first hands-on time with Tableau, using
+the Sample Superstore data that comes with it. Work with the person next to you. If you finish early, help
+someone who's stuck.</p>
+<p><strong>The question.</strong> Superstore's sales director asks: "Which region sells the most? Is it also
+the one that makes the most money?"</p>
+<table class="sumtable">
+<tr><th>Step</th><th>In Tableau</th></tr>
+<tr><td><strong>1. Connect</strong></td><td>Open Tableau. On the start page, under <em>Saved Data Sources</em>, click <em>Sample - Superstore</em>. Click <em>Sheet 1</em> at the bottom.</td></tr>
+<tr><td><strong>2. Sales by region</strong></td><td>Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Click the sort button in the toolbar so the biggest bar is on top.</td></tr>
+<tr><td><strong>3. Add profit</strong></td><td>Drag <em>Profit</em> onto <em>Color</em> on the Marks card. Hover over each bar to see its numbers.</td></tr>
+<tr><td><strong>4. Look for the surprise</strong></td><td>Compare the regions' sales rank to their profit. Which region sells more than another but makes less? That gap is a question worth asking.</td></tr>
+<tr><td><strong>5. Over time</strong></td><td>New sheet (the icon next to <em>Sheet 1</em>). Drag <em>Order Date</em> to Columns, click its arrow, and choose the second <em>Month</em> (the one that shows months across years). Drag <em>Sales</em> to Rows. What pattern repeats every year?</td></tr>
+</table>
+<p><strong>Turn in (Canvas, before you leave):</strong> a screenshot of your region chart and your Big Idea
+for the sales director in one sentence. Graded complete/incomplete. Exploring is the point; it doesn't
+have to be pretty yet.</p>
 
 <details class="srcbox">
 <summary><h3 id="sources">Sources and further reading</h3></summary>
