@@ -16,7 +16,8 @@
 <a href="#ai"><span class="tnum">8.</span> Using AI well: options and tradeoffs</a>
 <a href="#vocab"><span class="tnum">9.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">10.</span> Discussion questions</a>
-<a href="#lab"><span class="tnum">11.</span> Lab 2: meet your client</a>
+<a href="#minicase"><span class="tnum">11.</span> Mini-case: six questions, six charts</a>
+<a href="#lab"><span class="tnum">12.</span> Lab 2: meet your client</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -269,37 +270,42 @@ That's why we explore before we ask.</li>
 <li>Someone argues that labels clutter a chart and should be cut. When are they right, and when are they wrong?</li>
 </ol>
 
-<h2 id="lab"><span class="num">11</span>Lab 2: meet your client</h2>
-<p><strong>This week you pick your track.</strong> You'll work with the same dataset all quarter, so
-choose the one you'd rather spend ten weeks with. No switching later.</p>
+<h2 id="minicase"><span class="num">11</span>Mini-case: six questions, six charts</h2>
+<p class="eyebrow">In class &middot; Wednesday Jan 13 &middot; about 40 minutes</p>
+<p><strong>The situation.</strong> Superstore just hired a new regional manager, Dana. On her first day she
+sends you six quick questions. She doesn't want a dashboard. She wants the right chart for each question,
+and then your read on which one matters most. Use Sample Superstore, the practice data that comes with
+Tableau. Make each chart on its own sheet and name the sheet for its question.</p>
+<table class="sumtable">
+<tr><th>Dana asks</th><th>The question is about...</th><th>Steps in Tableau</th></tr>
+<tr><td><strong>Getting started</strong></td><td></td><td>On the start page, under Saved Data Sources, click <em>Sample - Superstore</em>.</td></tr>
+<tr><td>"Which sub-categories sell the most?"</td><td>Ranking</td><td>Drag <em>Sub-Category</em> to Rows and <em>Sales</em> to Columns. Click the sort descending button in the toolbar.</td></tr>
+<tr><td>"How have sales changed over time?"</td><td>Change over time</td><td>Drag <em>Order Date</em> to Columns. Right-click it and choose the second, continuous <em>Month</em>. Drag <em>Sales</em> to Rows.</td></tr>
+<tr><td>"What share of sales comes from each customer segment?"</td><td>Parts of a whole</td><td>Drag <em>Sales</em> to Columns and <em>Segment</em> to Color. Drag <em>Sales</em> again onto Label, right-click that label, and choose Quick Table Calculation, then Percent of Total.</td></tr>
+<tr><td>"How big is a typical order?"</td><td>Distribution</td><td>Click <em>Sales</em> in the Data pane, open Show Me, and pick the histogram. Then, on a new sheet, drag <em>Sales</em> to Text, right-click it, and change Measure to Average. Do it again with Median. How far apart are they, and why?</td></tr>
+<tr><td>"Do customers who buy more also bring more profit?"</td><td>Relationship</td><td>Drag <em>Sales</em> to Columns and <em>Profit</em> to Rows. Drag <em>Customer Name</em> to Detail so each dot is a customer.</td></tr>
+<tr><td>"What were total sales?"</td><td>A single number</td><td>Drag <em>Sales</em> to Text. Make the font large, and add a title that says what the number is.</td></tr>
+</table>
+<div class="callout"><strong>Turn in before you leave (complete/incomplete)</strong>
+<p>Pick the one chart Dana should see first, and submit a screenshot of it, fixed up using section 6:
+a title, axis labels with units, readable numbers. Then write two sentences:</p>
+<ul>
+<li><strong>B.</strong> Your Big Idea for Dana, in one sentence.</li>
+<li><strong>D.</strong> Why that chart type fits her question better than the others you made.</li>
+</ul></div>
+
+<h2 id="lab"><span class="num">12</span>Lab 2: meet your client</h2>
+<p><strong>Start in class Wednesday, finish as homework.</strong> This week you pick your track. You'll
+work with the same dataset all quarter, so choose the one you'd rather spend ten weeks with. No switching
+later.</p>
 <table class="sumtable">
 <tr><th>Track</th><th>Data</th><th>Your client</th></tr>
 <tr><td><strong>EV</strong></td><td><a href="data/electric-car-sales.csv">Electric car sales</a> by country and region, 2010 to 2025</td><td>A strategy leader at a car maker deciding where to grow</td></tr>
 <tr><td><strong>ER</strong></td><td><a href="data/cascade-valley-er.csv">Cascade Valley Medical Center</a> emergency room visits, 2023 to 2025 (fictional patients)</td><td>The hospital's director of emergency services</td></tr>
 </table>
-
-<p><strong>Monday: talk, then listen.</strong> You'll meet your pod for your first
-<a href="speaking.html">story standup</a> and tell your NorthStar story in 90 seconds. Then a guest
-from industry will talk about how analysts use data and tell stories with it on the job. Come with a
-question.</p>
-
-<p><strong>Wednesday: skill practice, then your track.</strong></p>
-<h3 id="superstore">Warm-up: six charts in 30 minutes</h3>
-<p>Before you touch your track's data, build each chart type from section 2 on Sample Superstore, the
-practice data that comes with Tableau. Learning the clicks on data you don't care about frees you to
-think on data you do. Make each chart on its own sheet and name the sheet.</p>
-<table class="sumtable">
-<tr><th>Chart</th><th>Question</th><th>Steps in Tableau</th></tr>
-<tr><td><strong>Connect</strong></td><td></td><td>On the start page, under Saved Data Sources, click <em>Sample - Superstore</em>.</td></tr>
-<tr><td><strong>Bar</strong></td><td>Which sub-categories sell the most?</td><td>Drag <em>Sub-Category</em> to Rows and <em>Sales</em> to Columns. Click the sort descending button in the toolbar.</td></tr>
-<tr><td><strong>Line</strong></td><td>How have sales changed over time?</td><td>Drag <em>Order Date</em> to Columns. Right-click it and choose the second, continuous <em>Month</em>. Drag <em>Sales</em> to Rows.</td></tr>
-<tr><td><strong>Stacked bar</strong></td><td>What share of sales comes from each customer segment?</td><td>Drag <em>Sales</em> to Columns and <em>Segment</em> to Color. Drag <em>Sales</em> again onto Label, right-click that label, and choose Quick Table Calculation, then Percent of Total.</td></tr>
-<tr><td><strong>Histogram</strong></td><td>How big is a typical order line?</td><td>Click <em>Sales</em> in the Data pane, open Show Me, and pick the histogram. Then, on a new sheet, drag <em>Sales</em> to Text, right-click it, and change Measure to Average. Do it again with Median. How far apart are they, and why?</td></tr>
-<tr><td><strong>Scatterplot</strong></td><td>Do customers who buy more also bring more profit?</td><td>Drag <em>Sales</em> to Columns and <em>Profit</em> to Rows. Drag <em>Customer Name</em> to Detail so each dot is a customer.</td></tr>
-<tr><td><strong>Big number</strong></td><td>What were total sales?</td><td>Drag <em>Sales</em> to Text. Make the font large, and add a title that says what the number is.</td></tr>
-</table>
-<p>Finished early? Fix each chart using section 6: title, axis labels with units, readable numbers.</p>
-
+<p><strong>How this week runs.</strong> Monday Jan 11 is our first day in the room, with guests from Brooks
+Running. Wednesday starts with your pod's first <a href="speaking.html">story standup</a>: tell your
+NorthStar story in 90 seconds. Then the mini-case above, then pick your track and start the lab.</p>
 <h3 id="track">Then: your track</h3>
 <ol class="deliver">
 <li><strong>Explore first, no AI.</strong> Open your track's data in Tableau. Make at least three rough exploring charts. Write down two things that surprised you and one thing that looks wrong or confusing.</li>
@@ -307,7 +313,7 @@ think on data you do. Make each chart on its own sheet and name the sheet.</p>
 <li><strong>Get chart options.</strong> Use the prompt in section 8 to ask Claude for two or three chart options. Pick one and write why.</li>
 <li><strong>Build and publish.</strong> Build one explaining chart that answers your client's question. Title it, label it, cite the source. Publish it to Tableau Public.</li>
 <li><strong>Write the client email.</strong> About 150 words to your client: your answer in the first sentence, the link, one or two numbers that back it up, and what you'd look at next.</li>
-<li><strong>Get ready to talk.</strong> Next Monday you'll present this chart at your pod's standup. Write your first line (your point) and your last line (your recommendation).</li>
+<li><strong>Get ready to talk.</strong> Next week you'll present this chart at your pod's standup (on Wednesday, since Monday is MLK Day). Write your first line (your point) and your last line (your recommendation).</li>
 </ol>
 
 <div class="callout"><strong>What to submit in Canvas: your weekly write-up</strong>
