@@ -2,7 +2,7 @@
 <p class="eyebrow">Chapter 2 &middot; Week 2</p>
 <h1>Choosing the Right Visual</h1>
 <p class="anchor">Running examples: <strong>NorthStar Retail</strong> revisited, and electric car sales by country</p>
-<div class="concepts"><span class="clabel">Key concepts</span><span>Match the chart to the question</span><span>Familiar charts first</span><span>Bars start at zero</span><span>Mean vs. median</span><span>Distributions</span><span>Labels and titles</span></div>
+<div class="concepts"><span class="clabel">Key concepts</span><span>Check and clean first</span><span>Match the chart to the question</span><span>Familiar charts first</span><span>Bars start at zero</span><span>Mean vs. median</span><span>Distributions</span><span>Labels and titles</span></div>
 </header>
 
 <div class="toc" id="toc"><strong>Contents</strong>
@@ -11,13 +11,14 @@
 <a href="#familiar"><span class="tnum">3.</span> Use familiar charts (mostly)</a>
 <a href="#zero"><span class="tnum">4.</span> Bars start at zero</a>
 <a href="#typical"><span class="tnum">5.</span> Typical vs. average: mean, median, and distributions</a>
-<a href="#labels"><span class="tnum">6.</span> Label everything</a>
-<a href="#tryit"><span class="tnum">7.</span> Try it: pick the chart</a>
-<a href="#ai"><span class="tnum">8.</span> Using AI well: options and tradeoffs</a>
-<a href="#vocab"><span class="tnum">9.</span> Vocabulary</a>
-<a href="#discussion"><span class="tnum">10.</span> Discussion questions</a>
-<a href="#minicase"><span class="tnum">11.</span> Mini-case: six questions, six charts</a>
-<a href="#lab"><span class="tnum">12.</span> Lab 2: meet your client</a>
+<a href="#clean"><span class="tnum">6.</span> Before you chart: check and clean your data</a>
+<a href="#labels"><span class="tnum">7.</span> Label everything</a>
+<a href="#tryit"><span class="tnum">8.</span> Try it: pick the chart</a>
+<a href="#ai"><span class="tnum">9.</span> Using AI well: options and tradeoffs</a>
+<a href="#vocab"><span class="tnum">10.</span> Vocabulary</a>
+<a href="#discussion"><span class="tnum">11.</span> Discussion questions</a>
+<a href="#minicase"><span class="tnum">12.</span> Mini-case: six questions, six charts</a>
+<a href="#lab"><span class="tnum">13.</span> Lab 2: meet your client</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -34,6 +35,7 @@ many bad ones. This chapter is about getting into the good group quickly, and kn
 <li>Choose between the mean and the median, and explain why they can tell very different stories.</li>
 <li>Title and label a chart so no one has to guess what they're looking at.</li>
 <li>Use AI to generate chart options, then pick one and defend the choice yourself.</li>
+<li>Check a new dataset in five steps and decide whether to fix, exclude, or flag each problem.</li>
 </ol>
 </div>
 
@@ -153,7 +155,45 @@ right. A single number can't tell you that. A distribution chart can.</p>
 value. When data has a few very large values, the mean is pulled up and the median better describes a
 typical case. When they're far apart, that gap is itself worth telling your audience.</p></div>
 
-<h2 id="labels"><span class="num">6</span>Label everything</h2>
+<h2 id="clean"><span class="num">6</span>Before you chart: check and clean your data</h2>
+<p>Section 5 showed how one huge order can drag an average up. Now imagine that huge order isn't real:
+someone typed 99999 by mistake. Your chart would be clean, well labeled, and wrong. Every chart you build
+sits on top of the data, so before you choose a chart, check what you're standing on.</p>
+<p>Here's a messy little table, the kind you'll really get:</p>
+<table class="sumtable">
+<tr><th>store</th><th>month</th><th>sales</th><th>wait_minutes</th></tr>
+<tr><td>Pier Street</td><td>2025-01</td><td>$4,210</td><td>12</td></tr>
+<tr><td>Pier St.</td><td>2025-02</td><td>$3,980</td><td>14</td></tr>
+<tr><td>Market Square</td><td>2025-01</td><td>$5,105</td><td>999</td></tr>
+<tr><td>Market Square</td><td>2025-01</td><td>$5,105</td><td>999</td></tr>
+<tr><td>TEST</td><td>2025-01</td><td>$1</td><td>0</td></tr>
+<tr><td>Market Square</td><td>2025-02</td><td></td><td>11</td></tr>
+</table>
+<p>How many problems can you find? There are at least six: one store spelled two ways, sales stored as
+text with dollar signs, an impossible wait time (999 minutes), a duplicated row, a test store, and a
+blank. Charted as-is, this table would invent a third store, ignore the sales column, and show a
+16-hour wait.</p>
+
+<h3 id="routine">What to do: the five-step check</h3>
+<p>Do this every time you open a new dataset, before any chart. It takes about 15 minutes.</p>
+<table class="sumtable">
+<tr><th>Step</th><th>Ask</th><th>Do this in Tableau</th></tr>
+<tr><td><strong>1. One row</strong></td><td>What is one row?</td><td>On the Data Source page, read the first rows. Write "Each row is one ____." Check the row count above the preview.</td></tr>
+<tr><td><strong>2. Types</strong></td><td>Is every column the right kind?</td><td>Look at each column's icon: # number, Abc text, calendar for dates. If sales shows Abc, click the icon and change it to a number.</td></tr>
+<tr><td><strong>3. Ranges</strong></td><td>Are any numbers impossible?</td><td>For each number field, make a quick histogram (click the field, then Show Me). Look at the smallest and largest values. Could a real person, store, or patient have that?</td></tr>
+<tr><td><strong>4. Categories</strong></td><td>Is each thing called one name?</td><td>Drag each text field to Rows. Read the list. Look for misspellings, extra spaces, totals like "World," and test rows.</td></tr>
+<tr><td><strong>5. Decide and log</strong></td><td>What will you do about each problem?</td><td>For each one: <strong>fix</strong> it (Edit Alias or Group for spellings), <strong>exclude</strong> it (drag the field to Filters), or <strong>flag</strong> it (keep it, but say so). Write each choice in your cleaning log.</td></tr>
+</table>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Fix, exclude, or flag</span>
+<p>For every data problem: <strong>fix</strong> it when you know the true value, <strong>exclude</strong> it
+when you can't trust it, or <strong>flag</strong> it when you keep it but your audience should know. Never
+change data silently. An odd value isn't always an error: before you exclude it, ask whether it's
+impossible or just surprising. Surprising might be your story.</p></div>
+<p>The <a href="cleaning.html">cleaning guide</a> goes further: the ten most common fixes, combining
+files, and a cleaning log template. You'll use it in this week's lab, and both case competitions start
+with messy files you'll need to clean.</p>
+
+<h2 id="labels"><span class="num">7</span>Label everything</h2>
 <p>A chart should never make people guess what they're looking at. Words do a lot of the work.</p>
 <figure class="wide">
 <img src="img/ch2-labels.png" alt="Two line charts of the same U.S. EV sales data. The left one has no title, no axis labels, and raw numbers in scientific notation on the y-axis. The right one has a title, U.S. electric car sales per year, 2010 to 2025, labeled axes in millions, and the 2025 value of 1.53 million labeled at the end of the line.">
@@ -173,7 +213,7 @@ the line, so no one has to look back and forth.</li>
 <p>Labeling feels like busywork. It isn't. It's the difference between a chart that works when you're
 in the room and one that still works when it's forwarded to someone who has never met you.</p>
 
-<h2 id="tryit"><span class="num">7</span>Try it: pick the chart</h2>
+<h2 id="tryit"><span class="num">8</span>Try it: pick the chart</h2>
 <div class="tryit" id="quiz">
 <div class="tryit-head">Try it &middot; Match the question to the chart</div>
 <p class="tryit-intro">Each question comes from a real business request. Pick the chart you'd start with.</p>
@@ -217,7 +257,7 @@ in the room and one that still works when it's forwarded to someone who has neve
 })();
 </script>
 
-<h2 id="ai"><span class="num">8</span>Using AI well: options and tradeoffs</h2>
+<h2 id="ai"><span class="num">9</span>Using AI well: options and tradeoffs</h2>
 <p>This week AI joins your work for the first time. Its job here is narrow: help you see your options
 before you choose one. You still choose.</p>
 <p>Once you know your audience and your point, ask for options like this:</p>
@@ -247,8 +287,10 @@ That's why we explore before we ask.</li>
 <li>AI can list options. You pick, and you explain why.</li>
 </ul></div>
 
-<h2 id="vocab"><span class="num">9</span>Vocabulary</h2>
+<h2 id="vocab"><span class="num">10</span>Vocabulary</h2>
 <dl class="vocab">
+<div><dt>Data cleaning</dt><dd>Finding and dealing with problems in data (wrong types, misspellings, impossible values, duplicates, blanks) before analyzing it.</dd></div>
+<div><dt>Cleaning log</dt><dd>A short record of every problem you found in the data and whether you fixed, excluded, or flagged it.</dd></div>
 <div><dt>Bar chart</dt><dd>Compares values across items using bar length. The axis must start at zero.</dd></div>
 <div><dt>Line chart</dt><dd>Shows change over time by connecting values in order.</dd></div>
 <div><dt>Stacked bar</dt><dd>Shows how parts make up a whole within one bar.</dd></div>
@@ -261,7 +303,7 @@ That's why we explore before we ask.</li>
 <div><dt>Direct label</dt><dd>A label placed right next to the data it names, in place of a legend.</dd></div>
 </dl>
 
-<h2 id="discussion"><span class="num">10</span>Discussion questions</h2>
+<h2 id="discussion"><span class="num">11</span>Discussion questions</h2>
 <ol class="dq">
 <li>Did you catch NorthStar's axis or the metro note last week? What made the chart convincing at first glance?</li>
 <li>Find a chart in the news this week that uses an unusual chart type. Was it worth the reading cost? What familiar chart could replace it?</li>
@@ -270,7 +312,7 @@ That's why we explore before we ask.</li>
 <li>Someone argues that labels clutter a chart and should be cut. When are they right, and when are they wrong?</li>
 </ol>
 
-<h2 id="minicase"><span class="num">11</span>Mini-case: six questions, six charts</h2>
+<h2 id="minicase"><span class="num">12</span>Mini-case: six questions, six charts</h2>
 <p class="eyebrow">In class &middot; Wednesday Jan 13 &middot; about 40 minutes</p>
 <p><strong>The situation.</strong> Superstore just hired a new regional manager, Dana. On her first day she
 sends you six quick questions. She doesn't want a dashboard. She wants the right chart for each question,
@@ -294,7 +336,7 @@ a title, axis labels with units, readable numbers. Then write two sentences:</p>
 <li><strong>D.</strong> Why that chart type fits her question better than the others you made.</li>
 </ul></div>
 
-<h2 id="lab"><span class="num">12</span>Lab 2: meet your client</h2>
+<h2 id="lab"><span class="num">13</span>Lab 2: meet your client</h2>
 <p><strong>Start in class Wednesday, finish as homework.</strong> This week you pick your track. You'll
 work with the same dataset all quarter, so choose the one you'd rather spend ten weeks with. No switching
 later.</p>
@@ -309,7 +351,7 @@ Running. Wednesday starts with your pod's first <a href="speaking.html">story st
 NorthStar story in 90 seconds. Then the mini-case above, then pick your track and start the lab.</p>
 <h3 id="track">Then: your track</h3>
 <ol class="deliver">
-<li><strong>Check and clean (about 15 minutes).</strong> Before any chart, profile your data with the <a href="cleaning.html">cleaning guide</a>: what one row is, the type of every column, the range of every number, and the list of every category. Start a cleaning log. Both track files have problems to find.</li>
+<li><strong>Check and clean (about 15 minutes).</strong> Run the five-step check from section 6 on your track's data: one row, types, ranges, categories, then decide and log. Both track files have problems to find. Start your cleaning log; it goes in your write-up.</li>
 <li><strong>Explore first, no AI.</strong> Open your track's data in Tableau. Make at least three rough exploring charts. Write down two things that surprised you and one thing that looks wrong or confusing.</li>
 <li><strong>Interview your AI Client.</strong> Your client has a business question for you this week. Use Who, What, Why, How, and What if to find out what they need. The link to the AI Client is in Canvas. Save the transcript.</li>
 <li><strong>Get chart options.</strong> Use the prompt in section 8 to ask Claude for two or three chart options. Pick one and write why.</li>
