@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Data Story Recipe | Data Viz &amp; Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a class="current" href="recipe.html"><span class="lbl">Every week</span>The Data Story Recipe</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="project.html"><span class="lbl">Weeks 2 to 10</span>The Client Project (team)</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: standups and spotlights</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
+      <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
+      <a href="chapter3-building-dashboards-that-tell-a-story.html"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story</a>
+      <a href="chapter4-designing-interactive-dashboards.html"><span class="lbl">Chapter 4 &middot; Week 4</span>Designing Interactive Dashboards</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 5 &middot; Week 5</span>Seeing Change Over Time (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 6 &middot; Week 7</span>Showing How Parts Make Up the Whole (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 7 &middot; Week 8</span>Cut the Noise, Then Direct Attention (coming soon)</a>
+      <a class="soon" href="#"><span class="lbl">Chapter 8 &middot; Week 9</span>AI and the Data Storyteller (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
+      <a class="soon" href="#"><span class="lbl">Week 2 on</span>AI Client: meet your boss (coming soon)</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/harbor-lane-coffee.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee weekly sales, 2023 to 2025 (.csv)</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="chapwrap" id="main">
+<header class="chaphead">
+<p class="eyebrow">Use it every week</p>
+<h1>The Data Story Recipe</h1>
+<p class="anchor">Five ingredients, A to E. Leave one out and the story falls flat.</p>
+</header>
+
+<p class="lede">When we say "data story" in this class, we mean something specific: five ingredients,
+mixed in the right order. Think of a cake. Flour, eggs, sugar, butter, and heat. Skip the eggs and it's
+not a worse cake. It's not a cake. Same here.</p>
+
+<table class="sumtable">
+<tr><th></th><th>Ingredient</th><th>The question it answers</th><th>Leave it out and...</th></tr>
+<tr><td><strong>A</strong></td><td><strong>Audience framing</strong></td><td>Who's deciding, what do they care about, and what format fits them?</td><td>You build for yourself. Right answer, wrong person.</td></tr>
+<tr><td><strong>B</strong></td><td><strong>Big Idea</strong></td><td>What's my point, in one sentence, and why does it matter to them?</td><td>A tour of charts. "Interesting... so what?"</td></tr>
+<tr><td><strong>C</strong></td><td><strong>Context and guardrails</strong></td><td>Compared to what? What else could explain it? What are the limits?</td><td>Numbers that mean nothing, or mean too much.</td></tr>
+<tr><td><strong>D</strong></td><td><strong>Design with purpose</strong></td><td>Which visual proves my point fastest, with nothing extra?</td><td>A data dump. The point is in there somewhere.</td></tr>
+<tr><td><strong>E</strong></td><td><strong>End with the ask</strong></td><td>What should they decide or do next, and by when?</td><td>A nice meeting where nothing happens.</td></tr>
+</table>
+
+<div class="kc"><span class="kc-tag">Ingredients vs. method</span><span class="kc-term">A to E, then plot, twist, ending</span>
+<p>A to E are the ingredients: what every data story needs. Plot, twist, and ending (Chapter 3) is the
+method: the order you mix and bake them. Same ingredients, different method, different story.</p></div>
+
+<h2 id="examples"><span class="num">1</span>Each ingredient, weak vs. strong</h2>
+<p>All examples use NorthStar Retail from the chapters. Sarah Chen, VP of Sales, wants to know whether
+to roll out the loyalty app to all 98 stores. NorthStar and its numbers are made up.</p>
+
+<h3 id="a">A: Audience framing</h3>
+<table class="sumtable">
+<tr><th>Weak</th><th>Strong</th></tr>
+<tr><td>"Here's everything we have on the app pilot." Twelve charts, one dashboard, sent to everyone.</td><td>"Sarah decides Friday whether to fund the app for all 98 stores. She cares about sales per store and has about two minutes. So: one screen, the answer in the title, three numbers, two charts."</td></tr>
+</table>
+<p><strong>The test:</strong> can you name the person, the decision, and the deadline? Did you pick the
+format (dashboard, memo, slide, a 90-second talk) for them, not for you?</p>
+
+<h3 id="b">B: Big Idea</h3>
+<table class="sumtable">
+<tr><th>Weak</th><th>Strong</th></tr>
+<tr><td>"This dashboard shows loyalty app performance."</td><td>"The app added about 1.3 points of sales growth, almost all from the four stores with sign-up staff, so rolling it out without staff would likely waste the money."</td></tr>
+</table>
+<p><strong>The test:</strong> is it one full sentence? Does it take a position someone could disagree
+with? Does it say what's at stake for your audience?</p>
+
+<h3 id="c">C: Context and guardrails</h3>
+<table class="sumtable">
+<tr><th>Weak</th><th>Strong</th></tr>
+<tr><td>"Pilot stores grew 6.1%!"</td><td>"Pilot stores grew 6.1% over last year. Similar stores without the app grew 4.8%, so the app likely added about 1.3 points. Guardrails: only 12 big-city stores, only three months, and those months include the holidays. Treat it as a strong first signal, not proof."</td></tr>
+</table>
+<p><strong>The test:</strong> does every key number have a comparison (last year, a target, a similar
+group)? Did you name at least one other explanation, and the main limit of your data?</p>
+
+<h3 id="d">D: Design with purpose</h3>
+<table class="sumtable">
+<tr><th>Weak</th><th>Strong</th></tr>
+<tr><td>A dashboard titled "Sales Data." Twelve charts, rainbow colors, a legend for every chart, three pie charts.</td><td>One line chart titled "Pilot stores pulled ahead after the app launched." Pilot stores in blue, similar stores in gray, both labeled at the end of the line. A dotted line marks the launch. Nothing else.</td></tr>
+</table>
+<p><strong>The test:</strong> does the chart type match the question (Chapter 2)? Does the title say
+the point? Is color used only to point at what matters? Could you delete anything without losing
+meaning?</p>
+
+<h3 id="e">E: End with the ask</h3>
+<table class="sumtable">
+<tr><th>Weak</th><th>Strong</th></tr>
+<tr><td>"Let me know if you have any questions!"</td><td>"I recommend we hold off on the full rollout. Instead, approve sign-up staff in 20 randomly chosen stores next quarter. I'll report back in April with a clear answer."</td></tr>
+</table>
+<p><strong>The test:</strong> does it name an action, who takes it, and when? Could your audience say
+yes or no to it today?</p>
+
+<h2 id="together"><span class="num">2</span>All five together: a 90-second story</h2>
+<p>Here's the NorthStar story out loud, as you'd tell it in a standup. Each ingredient is marked.</p>
+<div class="callout"><p><strong>[A]</strong> Sarah, you're deciding Friday whether the app goes to all 98 stores, so here's what the pilot tells us about sales per store.</p><p><strong>[B]</strong> Bottom line: the app works, but only where staff sign people up.</p><p><strong>[C]</strong> The pilot stores grew 6.1% over last year. That sounds great, but similar stores without the app grew 4.8%, so the app's real effect is about 1.3 points. And it was only 12 big-city stores over the holidays, so this is a first signal.</p><p><strong>[D]</strong> This chart shows it. The two groups grew alike until launch, then the pilot pulled ahead. And this one shows four stores, the ones with sign-up staff, did almost all of the work.</p><p><strong>[E]</strong> So I'd hold the full rollout. Let's put sign-up staff in 20 random stores next quarter, and I'll come back in April with a real answer.</p></div>
+<p>Notice the order follows plot, twist, ending. The plot is A and B, the twist lives in C and D, and E is
+the ending.</p>
+
+<h2 id="use"><span class="num">3</span>How you'll use it every week</h2>
+<ul>
+<li><strong>Chapters:</strong> each one opens by naming the ingredient it sharpens.</li>
+<li><strong>Standups:</strong> when you listen, find the weakest ingredient and ask about it. "What's your E?" is always a fair question.</li>
+<li><strong>Labs and cases:</strong> rubrics are scored on A to E.</li>
+<li><strong>Your project:</strong> the executive summary on page 1 of your client report is A to E in five sentences.</li>
+<li><strong>With AI:</strong> paste your story into Claude and ask, "Which of these five ingredients is weakest: audience, Big Idea, context and guardrails, design, or the ask? Be specific." Then decide for yourself.</li>
+</ul>
+
+<div class="callout"><strong>Quick self-check before you submit anything</strong>
+<ol>
+<li><strong>A:</strong> I can name who's deciding, what, and by when.</li>
+<li><strong>B:</strong> My point fits in one sentence that someone could disagree with.</li>
+<li><strong>C:</strong> Every key number has a comparison, and I named a limit.</li>
+<li><strong>D:</strong> Every chart earns its place, and its title says the point.</li>
+<li><strong>E:</strong> I asked for a specific action.</li>
+</ol></div>
+
+<details class="srcbox">
+<summary><h3 id="sources">Where the recipe comes from</h3></summary>
+<ul>
+<li>Brent Dykes, <em>Effective Data Storytelling</em> (Wiley, 2019): a data story is data, narrative, and visuals working together.</li>
+<li>Cole Nussbaumer Knaflic, <em>Storytelling with Data</em> (Wiley, 2015) and <em>storytelling with data: before &amp; after</em> (Wiley, 2025): audience first, the Big Idea, and decluttered, purposeful design.</li>
+<li>Edward Tufte, <em>Envisioning Information</em> (Graphics Press, 1990): "Compared to what?"</li>
+<li>The A to E recipe is this course's own way of bundling these ideas.</li>
+</ul>
+</details>
+
+</main>
+
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>
+</body></html>
