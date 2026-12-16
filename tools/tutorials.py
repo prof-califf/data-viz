@@ -282,7 +282,7 @@ fairly, and test whether the trend is real.""",
 
 TUTORIALS["chapter6-showing-how-parts-make-up-the-whole.html"] = dict(
     title="Tutorial: where does the money come from?",
-    when="Part 1 of this week's assignment &middot; In class, Wednesday Feb 17 &middot; about 40 minutes",
+    when="Part 1 of this week's assignment &middot; In class, Wednesday Feb 17, after the rough-cut stories &middot; about 35 minutes, finish on your own",
     situation="""Superstore's new CEO asks: <strong>"Where does our money actually come from, and where are we losing
 it?"</strong> You'll show the parts five ways and decide which one answers her best.""",
     need=["Tableau", "Data: Sample - Superstore"],
