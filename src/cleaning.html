@@ -107,6 +107,36 @@ impossible or just surprising. Remove the impossible. Investigate the surprising
 <p>After any union or join, check the row count and one total you know. If the total changed and you
 didn't expect it to, something didn't line up.</p>
 
+<h3 id="join-types">What each kind of join keeps</h3>
+<p>A join lines up two tables using a key. The kind of join decides what happens to rows that <em>don't</em>
+find a match. Try it below: Orders has six orders, and Returns has three rows, one of them (A-999) for an order
+that isn't in Orders at all.</p>
+<figure class="ifig" id="join-explorer">
+<p class="ifig-try">Try it: click each kind of join.</p>
+<div class="ifig-card">
+<div class="je-inputs">
+<table class="je-table"><caption>Orders (left table)</caption><tr><th>Order ID</th><th>Region</th><th>Sales</th></tr>
+<tr><td>A-101</td><td>West</td><td>$120</td></tr><tr><td>A-102</td><td>East</td><td>$80</td></tr><tr><td>A-103</td><td>West</td><td>$45</td></tr>
+<tr><td>A-104</td><td>South</td><td>$200</td></tr><tr><td>A-105</td><td>Central</td><td>$60</td></tr><tr><td>A-106</td><td>East</td><td>$95</td></tr></table>
+<table class="je-table"><caption>Returns (right table)</caption><tr><th>Order ID</th><th>Returned</th></tr>
+<tr><td>A-102</td><td>Yes</td></tr><tr><td>A-105</td><td>Yes</td></tr><tr><td>A-999</td><td>Yes</td></tr></table>
+</div>
+<div class="ifig-toggle je-btns" role="group" aria-label="Kind of join"><button type="button" data-kind="inner">Inner</button><button type="button" data-kind="left">Left</button><button type="button" data-kind="right">Right</button><button type="button" data-kind="full">Full outer</button></div>
+<p class="je-text"></p>
+<div class="je-result" aria-live="polite"></div>
+<noscript><p>Inner keeps only matches (2 rows). Left keeps every order (6 rows). Right keeps every return (3 rows). Full outer keeps everything (7 rows).</p></noscript>
+</div>
+<figcaption>Blank cells (null) are rows that had no match on the other side. Made-up orders.</figcaption>
+</figure>
+<table class="sumtable">
+<tr><th>Join</th><th>Keeps</th><th>Use it when</th></tr>
+<tr><td><strong>Inner</strong></td><td>Only rows that match in both tables</td><td>You only care about matches ("show me just the returned orders"). Tableau's default, so check it.</td></tr>
+<tr><td><strong>Left</strong></td><td>Every row from the left table, plus matches</td><td>Your main table is on the left and you're adding detail to it. Most of the time, this one.</td></tr>
+<tr><td><strong>Right</strong></td><td>Every row from the right table, plus matches</td><td>Same as left, flipped. Usually easier to swap the tables and use left.</td></tr>
+<tr><td><strong>Full outer</strong></td><td>Everything from both</td><td>Checking what didn't match on either side</td></tr>
+<tr><td><strong>Relationship</strong> (Tableau's default)</td><td>Tables stay separate; Tableau picks the right match for each chart</td><td>Almost always, in Tableau. It avoids the inner-join trap and doubled totals.</td></tr>
+</table>
+
 <h2 id="yours"><span class="num">7</span>Combining your own data: five steps</h2>
 <p>Superstore's tables were built to fit together. Data you find yourself almost never is. Say your team
 wants electric cars <em>per person</em> by country: EV sales from one source, population from another. Here's
@@ -181,7 +211,7 @@ own data for Milestone 1.</p>
 <h3>Part 3: Break it on purpose: inner vs. left (7 minutes)</h3>
 <ol class="steps">
 <li>Back on the <em>Data Source</em> tab, double-click <em>Orders</em>. A new box opens. Drag <em>Returns</em> from the left pane into that box, next to Orders. <span class="see">a Venn diagram icon between them, and the new table may be called <em>Returns1</em> (Tableau adds a 1 because Returns is already in use).</span> <span class="means">this is an old-style <strong>join</strong>. Unlike a relationship, a join glues the two tables into one big table before you build anything, so its type matters a lot.</span></li>
-<li>Click the Venn icon. Tableau picked <em>Inner</em> for you. Look at the row count just above the data grid (click <em>Update Now</em> if the grid is empty). <span class="see">800 rows, down from 10,194.</span> <span class="means">an inner join keeps only rows that match in <em>both</em> tables. Returns only lists returned orders, so the 9,394 rows for orders that weren't returned just disappeared. And Inner is Tableau's default: if you don't look, this is what you get.</span></li>
+<li>Click the Venn icon. Tableau picked <em>Inner</em> for you. Look at the row count just above the data grid (click <em>Update Now</em> if the grid is empty). <span class="see">800 rows, down from 10,194.</span> <span class="means">an inner join keeps only rows that match in <em>both</em> tables. Returns only lists returned orders, so the 9,394 rows for orders that weren't returned just disappeared. And Inner is Tableau's default: if you don't look, this is what you get. (Want to see it row by row? Try the <a href="#join-types">join explorer</a>.)</span></li>
 <li>Go back to your Return Rate sheet. <span class="see">every region shows 100% instead of about 3% to 12%, and total sales collapsed.</span> <span class="means">nothing errored. Tableau did exactly what you asked. This is why you always check the row count and a known total.</span></li>
 <li>Switch the join to <em>Left</em>. <span class="see">10,194 rows again, about $2.33M again, and normal return rates.</span> <span class="means">a left join keeps every row from the left table (Orders) and adds the return info where it exists. That's what you want for a rate.</span></li>
 <li>Drag <em>Returns</em> back out of the Orders box, so it's a relationship again. <span class="means">relationships decide this for you, chart by chart, which is why they're Tableau's default. Now you know what can go wrong underneath.</span></li>
@@ -243,3 +273,5 @@ error or the story.</li>
 <li>Hadley Wickham, "Tidy Data," <em>Journal of Statistical Software</em> 59, no. 10 (2014), on why tall, one-row-per-thing data is easiest to analyze.</li>
 </ul>
 </details>
+
+<script src="js/joins.js" defer></script>
