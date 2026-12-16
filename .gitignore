@@ -1,3 +1,6 @@
 __pycache__/
 .DS_Store
 tools/answer-keys/
+tools/make_harbor_lane.py
+tools/make_cedar_ridge.py
+tools/make_messy_cases.py
