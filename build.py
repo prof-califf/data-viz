@@ -42,6 +42,7 @@ AI_PAGES = [
 ]
 
 DATA = [
+    ("data.html", "Read first", "Data dictionary: what every column and category means"),
     ("data/electric-car-sales.csv", "EV track", "Electric car sales by country, 2010 to 2025 (.csv)"),
     ("data/cascade-valley-er.csv", "ER track", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
     ("data/fernway-running.csv", "Ch. 1 mini-case", "Fernway Running Co. monthly shoe sales, 2026 (.csv)"),
@@ -56,6 +57,7 @@ PAGES = [
     ("portfolio.html", "Your Data Viz Portfolio", "page"),
     ("recipe.html", "The Data Story Recipe", "page"),
     ("schedule.html", "Schedule", "page"),
+    ("data.html", "Data Dictionary", "page"),
     ("project.html", "The Client Project", "page"),
     ("first-day.html", "First day", "page"),
     ("speaking.html", "Talking data", "page"),

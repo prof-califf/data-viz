@@ -1,0 +1,111 @@
+<header class="chaphead">
+<p class="eyebrow">Read before you open a file</p>
+<h1>Data Dictionary</h1>
+<p class="anchor">What every dataset is, what one row means, and what every column and category stands for.</p>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#how"><span class="tnum">1.</span> How to read a dataset</a>
+<a href="#ev"><span class="tnum">2.</span> EV track: electric car sales</a>
+<a href="#er"><span class="tnum">3.</span> ER track: Cascade Valley Medical Center</a>
+<a href="#superstore"><span class="tnum">4.</span> Sample Superstore</a>
+<a href="#fernway"><span class="tnum">5.</span> Fernway Running Co. (Chapter 1 mini-case)</a>
+<a href="#harbor"><span class="tnum">6.</span> Harbor Lane Coffee (Case 1)</a>
+<a href="#cedar"><span class="tnum">7.</span> Cedar Ridge Outfitters (Case 2)</a>
+</div>
+
+<p class="lede">You can't tell a true story about data you don't understand. Before you build anything,
+know what one row is, what each column measures, and what each category means. When something here
+doesn't match what you see in the file, that's worth a question.</p>
+
+<h2 id="how"><span class="num">1</span>How to read a dataset</h2>
+<p>Ask these four questions every time you open a new file:</p>
+<ol>
+<li><strong>What is one row?</strong> One visit? One store in one month? Finish the sentence "I have 17,000 ____." Everything else depends on it.</li>
+<li><strong>What does each column measure, and in what units?</strong> Dollars or thousands of dollars? Minutes or hours? Pairs sold or pairs shipped?</li>
+<li><strong>What do the categories mean?</strong> If you can't explain a category to your client in one sentence, look it up or ask.</li>
+<li><strong>What looks wrong?</strong> Impossible values, blanks, totals mixed in with details. Real data always has some.</li>
+</ol>
+
+<h2 id="ev"><span class="num">2</span>EV track: electric car sales</h2>
+<p><strong>File:</strong> <a href="data/electric-car-sales.csv">electric-car-sales.csv</a>. <strong>Source:</strong> IEA Global EV Outlook, via Our World in Data. <strong>One row:</strong> one country (or group of countries) in one year, 2010 to 2025.</p>
+<table class="sumtable">
+<tr><th>Column</th><th>What it means</th></tr>
+<tr><td><strong>entity</strong></td><td>A country, or a group of countries. Groups: <em>World</em> (everything), <em>Europe</em>, <em>European Union (27)</em> (the 27 EU member countries), and <em>Rest of World</em> (everything outside China, Europe, and the U.S.). Never add groups to countries, or you'll count cars twice.</td></tr>
+<tr><td><strong>code</strong></td><td>A three-letter country code (USA, CHN). Groups have special codes or are blank.</td></tr>
+<tr><td><strong>year</strong></td><td>The calendar year of the sales.</td></tr>
+<tr><td><strong>ev_sales</strong></td><td>New electric cars sold that year. "Electric" includes both <em>battery electric</em> cars (run only on a battery, like a Tesla Model 3) and <em>plug-in hybrids</em> (a battery plus a gas engine). It doesn't include regular hybrids that can't plug in.</td></tr>
+</table>
+
+<h2 id="er"><span class="num">3</span>ER track: Cascade Valley Medical Center</h2>
+<p><strong>File:</strong> <a href="data/cascade-valley-er.csv">cascade-valley-er.csv</a>. <strong>Source:</strong> adapted for this course from the Real World Fake Data hospital ER dataset. Cascade Valley and every patient are fictional. <strong>One row:</strong> one emergency room visit, 2023 to 2025.</p>
+<table class="sumtable">
+<tr><th>Column</th><th>What it means</th></tr>
+<tr><td><strong>date</strong></td><td>Date and time the patient arrived. You can pull out year, month, weekday, or hour.</td></tr>
+<tr><td><strong>patient_id</strong></td><td>A visit ID. Treat it as a label, not a number.</td></tr>
+<tr><td><strong>patient_gender</strong></td><td>F (female), M (male), or NC (non-conforming).</td></tr>
+<tr><td><strong>patient_age</strong></td><td>Age in years. Real ages run from 0 to about 105. Check for impossible values.</td></tr>
+<tr><td><strong>patient_sat_score</strong></td><td>Satisfaction rating from 0 (worst) to 10 (best), from a survey after the visit. Blank if the patient didn't fill one out, which most didn't. Check for values outside 0 to 10.</td></tr>
+<tr><td><strong>patient_first_initial, patient_last_name</strong></td><td>Fictional names. You'll never need them for analysis. Leave them out of any AI chat, as you would with real patient data.</td></tr>
+<tr><td><strong>patient_race</strong></td><td>Self-reported race, including "Declined to Identify." Only use it if your client's question is about fair treatment across groups, and handle it with care.</td></tr>
+<tr><td><strong>patient_admin_flag</strong></td><td>True if the patient was admitted to the hospital (kept for a stay) after the ER visit; False if they went home.</td></tr>
+<tr><td><strong>patient_waittime</strong></td><td>Minutes from arrival until the patient was seen by a provider. Check for values no ER would really have.</td></tr>
+<tr><td><strong>department_referral</strong></td><td>The specialty department the patient was sent to after the ER, such as Orthopedics (bones and joints), Cardiology (heart), Neurology (brain and nerves), Gastroenterology (stomach and gut), Renal (kidneys), Physiotherapy (physical therapy), or General Practice (a regular doctor). <em>No Referral</em> means the patient wasn't sent anywhere.</td></tr>
+<tr><td><strong>triage_protocol</strong></td><td>How the patient was sorted on arrival. <em>Standard</em> is the usual process. <em>Fast Track</em> is a separate, quicker lane for minor cases (like sprains or small cuts), added in 2025.</td></tr>
+</table>
+
+<h2 id="superstore"><span class="num">4</span>Sample Superstore</h2>
+<p><strong>File:</strong> comes with Tableau (start page, Saved Data Sources). A fictional U.S. office and home supply retailer. <strong>One row:</strong> one product on one order. An order with three products is three rows.</p>
+<table class="sumtable">
+<tr><th>Column</th><th>What it means</th></tr>
+<tr><td><strong>Order Date, Ship Date</strong></td><td>When the order was placed and shipped. The years differ between Tableau versions.</td></tr>
+<tr><td><strong>Ship Mode</strong></td><td>How fast it shipped: Same Day, First Class, Second Class, or Standard Class.</td></tr>
+<tr><td><strong>Segment</strong></td><td>Who bought it. <em>Consumer</em> = individuals. <em>Corporate</em> = businesses. <em>Home Office</em> = people running a small business from home.</td></tr>
+<tr><td><strong>Region, State, City</strong></td><td>Where it shipped. Region is one of Central, East, South, or West.</td></tr>
+<tr><td><strong>Category, Sub-Category</strong></td><td>What was sold. <em>Furniture</em> (chairs, tables, bookcases), <em>Office Supplies</em> (paper, binders, storage), and <em>Technology</em> (phones, copiers, machines). Sub-categories break these down.</td></tr>
+<tr><td><strong>Sales</strong></td><td>Dollars charged for that row, after any discount.</td></tr>
+<tr><td><strong>Quantity</strong></td><td>Number of units on that row.</td></tr>
+<tr><td><strong>Discount</strong></td><td>Share taken off the list price, from 0 (none) to 0.8 (80% off).</td></tr>
+<tr><td><strong>Profit</strong></td><td>Dollars made or lost on that row. Negative means it lost money.</td></tr>
+<tr><td><strong>Profit Ratio</strong></td><td>A calculated field: profit divided by sales. A rate, so it's fair to compare across big and small groups.</td></tr>
+</table>
+
+<h2 id="fernway"><span class="num">5</span>Fernway Running Co. (Chapter 1 mini-case)</h2>
+<p><strong>File:</strong> <a href="data/fernway-running.csv">fernway-running.csv</a>. A fictional running shoe brand; the data is made up for this course. It is not Brooks data. <strong>One row:</strong> one shoe model, in one region, through one sales channel, in one month of 2026.</p>
+<table class="sumtable">
+<tr><th>Column</th><th>What it means</th></tr>
+<tr><td><strong>month</strong></td><td>The month of the sales.</td></tr>
+<tr><td><strong>region</strong></td><td>One of six U.S. sales regions.</td></tr>
+<tr><td><strong>channel</strong></td><td>Where the shoes were sold. <em>Running stores</em> = independent running shops that carry Fernway shoes. <em>Online</em> = Fernway's own website. <em>Fernway stores</em> = the brand's own retail stores.</td></tr>
+<tr><td><strong>shoe_line</strong></td><td>The kind of shoe. <em>Road</em> = everyday running shoes for pavement, the most common kind. <em>Trail</em> = shoes with grippy soles and extra protection for dirt and mountain trails. <em>Racing</em> = lightweight, snug-fitting shoes built for races and fast workouts, often with a stiff carbon plate in the sole, and the most expensive.</td></tr>
+<tr><td><strong>model</strong></td><td>The shoe's name. Two models per line.</td></tr>
+<tr><td><strong>pairs_sold</strong></td><td>Pairs sold that month.</td></tr>
+<tr><td><strong>pairs_returned</strong></td><td>Pairs sent back from that month's sales.</td></tr>
+<tr><td><strong>price</strong></td><td>List price per pair, in dollars.</td></tr>
+<tr><td><strong>sales</strong></td><td>Dollars from pairs sold (pairs_sold &times; price), before returns.</td></tr>
+</table>
+
+<h2 id="harbor"><span class="num">6</span>Harbor Lane Coffee (Case 1)</h2>
+<p><strong>File:</strong> <a href="data/harbor-lane-coffee.csv">harbor-lane-coffee.csv</a>. A fictional six-store coffee chain; the data is made up for this course. <strong>One row:</strong> one store, through one channel, in one week, 2023 to 2025.</p>
+<table class="sumtable">
+<tr><th>Column</th><th>What it means</th></tr>
+<tr><td><strong>week_start</strong></td><td>The first day of the week (a Friday). Each year has 52 weeks.</td></tr>
+<tr><td><strong>store</strong></td><td>The store's name.</td></tr>
+<tr><td><strong>store_type</strong></td><td><em>Downtown</em> = in the city center, mostly office workers. <em>Campus</em> = next to the university, mostly students, so they follow the school calendar. <em>Suburban</em> = in residential neighborhoods, mostly families and commuters.</td></tr>
+<tr><td><strong>channel</strong></td><td>How the order was placed. <em>In-store</em> = ordered at the counter. <em>App</em> = ordered ahead on Harbor Lane's mobile app, which launched in March 2024. Before then, there are no App rows.</td></tr>
+<tr><td><strong>orders</strong></td><td>Number of orders that week.</td></tr>
+<tr><td><strong>sales</strong></td><td>Dollars from those orders.</td></tr>
+</table>
+
+<h2 id="cedar"><span class="num">7</span>Cedar Ridge Outfitters (Case 2)</h2>
+<p><strong>File:</strong> <a href="data/cedar-ridge-outfitters.csv">cedar-ridge-outfitters.csv</a>. A fictional outdoor gear retailer with ten stores; the data is made up for this course. <strong>One row:</strong> one product category, in one store, in one month, 2023 to 2025.</p>
+<table class="sumtable">
+<tr><th>Column</th><th>What it means</th></tr>
+<tr><td><strong>month</strong></td><td>The month of the sales.</td></tr>
+<tr><td><strong>store, state</strong></td><td>The store (named for its town) and its state: WA, OR, or ID.</td></tr>
+<tr><td><strong>store_type</strong></td><td><em>Urban</em> = in a big city. <em>Suburban</em> = in a smaller city or suburb. <em>Mountain town</em> = near ski areas and trails, where many customers are serious outdoor people and tourists.</td></tr>
+<tr><td><strong>category</strong></td><td>What was sold. <em>Camping</em> = tents, sleeping bags, stoves. <em>Climbing</em> = ropes, harnesses, climbing shoes. <em>Ski &amp; Snow</em> = skis, snowboards, and snow gear. <em>Apparel</em> = jackets and outdoor clothing. <em>Footwear</em> = hiking boots and trail shoes. <em>Bikes</em> = bicycles and bike gear.</td></tr>
+<tr><td><strong>units_sold</strong></td><td>Items sold that month.</td></tr>
+<tr><td><strong>sales</strong></td><td>Dollars from items sold, before returns.</td></tr>
+<tr><td><strong>units_returned</strong></td><td>Items returned from that month's sales. Divide by units_sold for a return rate.</td></tr>
+</table>
