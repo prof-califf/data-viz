@@ -421,6 +421,7 @@ solve real business problems, work with a client, and present a recommendation.<
   function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
   btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
   document.addEventListener('click',closeAll);
+  document.querySelectorAll('[data-expires]').forEach(function(el){if(new Date()>=new Date(el.getAttribute('data-expires')+'T00:00:00'))el.remove();});
   var th=document.getElementById('themebtn');
   if(th){var setLbl=function(){var d=document.documentElement.getAttribute('data-theme')==='dark';th.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');};setLbl();
     th.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',d);try{localStorage.setItem('theme',d);}catch(e){}setLbl();});}

@@ -75,7 +75,7 @@ by Chris Califf.</p>
 </header>
 
 <main class="home" id="main">
-<div class="callout callout-ai"><strong>Internship alert &middot; deadline Jan 22, 2027</strong>
+<div class="callout callout-ai" data-expires="2027-01-23"><strong>Internship alert &middot; deadline Jan 22, 2027</strong>
 <p>Brooks Running is hiring twelve summer 2027 interns, including <strong>five in AI &amp; Data
 Innovation</strong>, a great fit for this class. There are also roles in Sports Marketing and Supply Chain
 Digital Excellence. Applications are open now and close <strong>January 22, 2027</strong>. You'll meet two
@@ -130,6 +130,7 @@ Brooks analysts in class on Monday, January 11. Apply early, then come with ques
   function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
   btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
   document.addEventListener('click',closeAll);
+  document.querySelectorAll('[data-expires]').forEach(function(el){if(new Date()>=new Date(el.getAttribute('data-expires')+'T00:00:00'))el.remove();});
   var th=document.getElementById('themebtn');
   if(th){var setLbl=function(){var d=document.documentElement.getAttribute('data-theme')==='dark';th.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');};setLbl();
     th.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',d);try{localStorage.setItem('theme',d);}catch(e){}setLbl();});}
