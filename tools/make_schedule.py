@@ -16,7 +16,7 @@ WEEKS=[
   ('due','Sunday &middot; 11:59',WU,WUP)]),
  (3,'Building Dashboards That Tell a Story','Jan 18 &ndash; 24','m1',[
   ('quiet','Monday','No class','Martin Luther King Jr. Day.'),
-  ('','Wednesday &middot; lecture + tutorial',f'<a href="{C3}">Chapter 3</a>','Standup, lecture, and the tutorial: build a story dashboard. Last 15 minutes: project work time to finish Milestone 1. Your own analysis is homework.'),
+  ('','Wednesday &middot; lecture + tutorial',f'<a href="{C3}">Chapter 3</a>','Standup, lecture, and the tutorial: build the dashboard from the front of this book, on Superstore. Last 15 minutes: project work time to finish Milestone 1. Your own analysis is homework.'),
   ('due','Sunday &middot; 11:59','Weekly write-up and Project Milestone 1<span class="tag">due</span>','Milestone 1: your project brief, story card, client interview, and data check. See <a href="project.html">The Client Project</a>.')]),
  (4,'Designing Interactive Dashboards','Jan 25 &ndash; 31','case',[
   ('','Monday &middot; lecture + case',f'<a href="{C4}">Chapter 4</a> &middot; Case Competition 1 kickoff','Lecture and the tutorial, then teams get the case: <a href="{C4}#case-brief">Harbor Lane Coffee</a>. Clean the data, find the story, build.'),

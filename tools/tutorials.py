@@ -126,52 +126,72 @@ section 7 (title, axis labels with units, readable numbers), and submit a screen
 )
 
 TUTORIALS["chapter3-building-dashboards-that-tell-a-story.html"] = dict(
-    title="Tutorial: build a story dashboard",
-    when="Part 1 of this week's assignment &middot; In class, Wednesday Jan 20 &middot; about 40 minutes",
-    situation="""Superstore's VP of operations has a quarterly review on Friday. She asks: <strong>"Which region is
-falling behind on profit, and why? I need one screen I can show the leadership team."</strong> You'll storyboard
-first, then build three pieces, then put them together into a dashboard that tells the story.""",
+    title="Tutorial: build the dashboard on the front of this book",
+    when="Part 1 of this week's assignment &middot; In class, Wednesday Jan 20 &middot; about 55 minutes",
+    situation="""Superstore's VP of Sales has to lock next quarter's budget on Friday. She asks:
+<strong>"Where are we growing, where are we slipping, and what should I do about it? One screen."</strong>
+You'll build the dashboard from the <a href="index.html">home page of this book</a>, with real numbers:
+three tiles, a trend, a comparison, and the ask. Every piece matches one ingredient of the
+<a href="recipe.html">recipe</a>.""",
     need=["Tableau", "Data: Sample - Superstore (comes with Tableau)", "A sheet of paper or sticky notes"],
-    able=["Storyboard a dashboard before building it", "Make a big-number tile", "Add a reference line to show \"compared to what\"",
-          "Use color to point at one thing", "Assemble a dashboard with a takeaway title and a recommendation"],
-    extra="",
+    able=["Storyboard a dashboard with the recipe, A to E",
+          "Write calculated fields that compare this year to last year",
+          "Build big-number tiles that show the change, not only the total",
+          "Use color to point at the one region that matters",
+          "Assemble a dashboard with a takeaway title and an ask"],
+    extra="""<div class="callout"><strong>Your data's years</strong>
+<p>Tableau moves Superstore's dates forward in each new version, so your years may differ from a
+classmate's. That's fine. The formulas below always use the latest year in your data and the year
+before it. The numbers in "You should see" are rounded.</p></div>""",
     parts=[
-        ("Part 1: Storyboard (5 minutes, no Tableau)", [
-            "On paper, write three notes: <strong>Plot</strong> (what the VP needs to decide), <strong>Twist</strong> (leave room: you'll fill it in when you find it), and <strong>Ending</strong> (what she should do).",
-            "Sketch the layout from section 5: title on top, a number tile, a main chart, a supporting chart, and a \"so what\" box.",
+        ("Part 1: Storyboard with the recipe (5 minutes, no Tableau)", [
+            "On paper, write five lines: <strong>A</strong> who it's for (the VP of Sales), <strong>B</strong> leave blank for your Big Idea, <strong>C</strong> what you'll compare to (last year, other regions), <strong>D</strong> which region you'll color (blank for now), <strong>E</strong> leave blank for the ask.",
+            "Sketch the layout from the home page: a title on top, three tiles in a row, a trend chart on the left, a bar chart on the right, and the ask in a box.",
         ]),
-        ("Part 2: The number tile", [
-            "Connect to Sample - Superstore. On Sheet 1, drag <em>Profit Ratio</em> to Text on the Marks card. SEE: one number.",
-            "Right-click <em>Profit Ratio</em> in the Data pane, <em>Default Properties</em>, <em>Number Format</em>, <em>Percentage</em>, 1 decimal.",
-            "Click <em>Text</em> on the Marks card, click the <em>...</em> button, and make the number large (about 28 pt). Add a line underneath: \"Company profit ratio, all regions.\"",
-            "Rename the sheet <strong>Tile</strong>.",
+        ("Part 2: Calculated fields for this year vs. last year (10 minutes)", [
+            "Connect to <em>Sample - Superstore</em>. Choose <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Latest Year</strong> and type <code>{ FIXED : MAX(YEAR([Order Date])) }</code>. Click OK. SEE: a new field in the Data pane. This finds the last year in your data, whatever it is.",
+            "Make four more the same way:<br><strong>This Year Sales</strong>: <code>IF YEAR([Order Date]) = [Latest Year] THEN [Sales] END</code><br><strong>Last Year Sales</strong>: <code>IF YEAR([Order Date]) = [Latest Year] - 1 THEN [Sales] END</code><br><strong>This Year Profit</strong>: <code>IF YEAR([Order Date]) = [Latest Year] THEN [Profit] END</code><br><strong>Last Year Profit</strong>: <code>IF YEAR([Order Date]) = [Latest Year] - 1 THEN [Profit] END</code>",
+            "Now the comparisons:<br><strong>Sales Growth</strong>: <code>SUM([This Year Sales]) / SUM([Last Year Sales]) - 1</code><br><strong>This Year Profit Ratio</strong>: <code>SUM([This Year Profit]) / SUM([This Year Sales])</code><br><strong>Profit Ratio Change</strong>: <code>(SUM([This Year Profit]) / SUM([This Year Sales]) - SUM([Last Year Profit]) / SUM([Last Year Sales])) * 100</code>",
+            "And customers:<br><strong>This Year Customers</strong>: <code>COUNTD(IF YEAR([Order Date]) = [Latest Year] THEN [Customer ID] END)</code><br><strong>Customer Growth</strong>: <code>COUNTD(IF YEAR([Order Date]) = [Latest Year] THEN [Customer ID] END) / COUNTD(IF YEAR([Order Date]) = [Latest Year] - 1 THEN [Customer ID] END) - 1</code>",
+            "Typo check: if a field shows a red error at the bottom of the box, compare it letter by letter with the formula above. Brackets and capital letters matter.",
         ]),
-        ("Part 3: The main chart, with a comparison", [
-            "New sheet. <em>Region</em> to Rows, <em>Profit Ratio</em> to Columns, sort descending.",
-            "Open the <em>Analytics</em> pane (tab next to Data). Drag <em>Reference Line</em> onto the view and drop it on <em>Table</em>. Set the value to <em>Profit Ratio</em>, <em>Average</em>, and click OK. SEE: a dotted line marking the average across regions. Now every bar is compared to something.",
-            "Drag <em>Region</em> to Color. Click <em>Color</em>, <em>Edit Colors</em>, and make the weakest region a strong color and the others gray.",
-            "Click <em>Show Mark Labels</em> in the toolbar. Double-click the title and write what it shows, like \"Central earns the least on every dollar.\" Rename the sheet <strong>Main</strong>.",
+        ("Part 3: Three tiles (10 minutes)", [
+            "New sheet. Drag <em>This Year Sales</em> to <em>Text</em> on the Marks card. Then drag <em>Sales Growth</em> to <em>Text</em> too. SEE: two numbers, about $733K and 0.2.",
+            "Right-click <em>Sales Growth</em> in the Data pane, <em>Default Properties</em>, <em>Number Format</em>, <em>Custom</em>, and type <code>+0%;-0%</code>. Do the same for <em>Customer Growth</em>. For <em>Profit Ratio Change</em>, type <code>+0.0 \"pts\";-0.0 \"pts\"</code>. For <em>This Year Profit Ratio</em>, choose <em>Percentage</em>, 1 decimal. SEE: the tile now reads about $733K and +20%.",
+            "Click <em>Text</em> on the Marks card, then the <em>...</em> button. Put a small gray line on top, \"Revenue vs. last year.\" Make the dollar amount big (about 24 pt) and the +20% bold and teal. Rename the sheet <strong>Tile Sales</strong>.",
+            "Right-click the sheet tab, <em>Duplicate</em>. Swap the two fields for <em>This Year Profit Ratio</em> and <em>Profit Ratio Change</em>, change the top line to \"Profit ratio vs. last year,\" and make the change <strong>pink</strong>, because it went down. Rename it <strong>Tile Profit</strong>. SEE: about 12.7% and -0.7 pts.",
+            "Duplicate again for <em>This Year Customers</em> and <em>Customer Growth</em>, \"Customers vs. last year,\" in teal. Rename it <strong>Tile Customers</strong>. SEE: about 693 and +9%.",
         ]),
-        ("Part 4: The supporting chart: the why", [
-            "New sheet. <em>Sub-Category</em> to Rows, <em>Profit</em> to Columns. Drag <em>Region</em> to Filters and keep only your weakest region. Sort.",
-            "Drag <em>Profit</em> to Color. SEE: losing sub-categories stand out. Now you have your twist.",
-            "Title it with what it shows. Rename the sheet <strong>Why</strong>.",
+        ("Part 4: The trend, with one region in color (10 minutes)", [
+            "New sheet. Drag <em>Order Date</em> to Columns (it shows as YEAR). Drag <em>Profit Ratio</em> to Rows. Drag <em>Region</em> to <em>Color</em>. SEE: four lines, one per region. If your data has no <em>Profit Ratio</em> field, create it: <code>SUM([Profit]) / SUM([Sales])</code>.",
+            "Look at the last year. SEE: Central drops from about 13.5% to about 5%. South dips too, but its sales grew a lot (you'll see that next). Central is your story.",
+            "Click <em>Color</em>, <em>Edit Colors</em>. Make Central pink, West teal, and East and South light gray. Click a region on the left, then a color on the right. To match the book exactly, double-click a color square and type the hex code: pink <code>#FF3D8A</code>, teal <code>#2FD3B5</code>.",
+            "Click <em>Label</em> on the Marks card, check <em>Show mark labels</em>, and choose <em>Line Ends</em>. Double-click the title and write what it shows, like \"Central's margin fell to 5% last year.\" Rename the sheet <strong>Trend</strong>.",
         ]),
-        ("Part 5: The dashboard", [
-            "Click the <em>New Dashboard</em> icon at the bottom. Under <em>Size</em>, choose <em>Automatic</em>. Leave <em>Tiled</em> selected.",
-            "Drag <strong>Tile</strong> to the top, <strong>Main</strong> below it on the left, and <strong>Why</strong> on the right. SEE: the pieces snap into place.",
-            "Check <em>Show dashboard title</em> at the bottom left. Double-click the title and write your answer as a sentence.",
-            "Drag a <em>Text</em> object to the bottom and write the ending: what the VP should do next.",
-            "Remove legends you don't need (click one, then the X). For each chart, click its small arrow, <em>Fit</em>, <em>Entire View</em>.",
+        ("Part 5: Growth by region (5 minutes)", [
+            "New sheet. <em>Region</em> to Rows, <em>Sales Growth</em> to Columns. Click the sort-descending button in the toolbar. SEE: West and South near +30%, East near +18%, Central at about 0%.",
+            "Drag <em>Region</em> to <em>Color</em>. SEE: Tableau reuses the colors you picked in Part 4, so Central is pink and West is teal on both charts.",
+            "Turn on mark labels. Title it \"Growth by region.\" Rename the sheet <strong>Growth</strong>.",
         ]),
-        ("Part 6: Read it like the VP", [
-            "Read only the titles and the text box, top to bottom. Do they tell plot, twist, and ending without the charts? If not, rewrite them until they do.",
+        ("Part 6: The dashboard (10 minutes)", [
+            "Click the <em>New Dashboard</em> icon at the bottom. Under <em>Size</em>, choose <em>Automatic</em>.",
+            "Drag a <em>Horizontal</em> container to the top, then drop <strong>Tile Sales</strong>, <strong>Tile Profit</strong>, and <strong>Tile Customers</strong> into it, side by side. Drop <strong>Trend</strong> below on the left and <strong>Growth</strong> on the right. Remove the legends (click, then the X).",
+            "Check <em>Show dashboard title</em>. Double-click it and write your Big Idea as a sentence, like \"West is growing. Central is slipping.\" That's <strong>B</strong>.",
+            "Drag a <em>Text</em> object above the tiles and write who it's for: \"For: VP of Sales.\" That's <strong>A</strong>.",
+            "Drag another <em>Text</em> object next to the Growth chart. Write \"The ask\" and one or two actions, like \"Move Q1 growth budget to West. Find out why Central's margin fell.\" With the object selected, open the <em>Layout</em> pane and set <em>Background</em> to teal. That's <strong>E</strong>.",
+        ]),
+        ("Part 7: Read it like the VP (5 minutes)", [
+            "Put your dashboard next to the <a href=\"index.html\">home page</a>. Find A to E on yours, the same way the pink markers show them on the book's. Anything missing? Fix it.",
+            "Read only the title, the chart titles, and the ask. Do they tell the whole story without the charts? If not, rewrite them until they do.",
+        ]),
+        ("Stretch, if you finish early: the why", [
+            "Create <strong>Discount Band</strong>: <code>IF [Discount] = 0 THEN \"No discount\" ELSEIF [Discount] <= 0.2 THEN \"Up to 20%\" ELSE \"Over 20%\" END</code>.",
+            "New sheet. <em>Discount Band</em> to Rows, <em>This Year Profit</em> to Columns. Drag <em>Region</em> to Filters and keep only Central. SEE: Central's orders discounted over 20% lost about $19.5K last year. That's the why, and it sharpens your ask: \"Cap Central's discounts at 20%.\"",
         ]),
     ],
-    turnin="""<p>A screenshot of your dashboard, plus four lines:</p>
+    turnin="""<p>A screenshot of your dashboard, plus five lines, one per ingredient:</p>
 <ul>
-<li><strong>Plot, twist, ending:</strong> one line each.</li>
-<li><strong>C.</strong> The comparison that makes your twist a twist.</li>
+<li><strong>A to E:</strong> who it's for, your Big Idea, your comparison, the one thing you colored and why, and your ask.</li>
 </ul>""",
 )
 
