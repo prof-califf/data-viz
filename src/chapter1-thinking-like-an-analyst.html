@@ -2,23 +2,25 @@
 <p class="eyebrow">Chapter 1 &middot; Week 1</p>
 <h1>Thinking Like an Analyst</h1>
 <p class="anchor">Running example: <strong>NorthStar Retail</strong> (a fictional company) and real electric car sales data</p>
-<div class="concepts"><span class="clabel">Key concepts</span><span>The last mile of analytics</span><span>Exploring vs. explaining</span><span>Audience and stakes</span><span>The Big Idea</span><span>Correlation is not causation</span><span>Requirements gathering</span></div>
+<div class="concepts"><span class="clabel">Key concepts</span><span>The last mile of analytics</span><span>What makes a data story</span><span>The recipe, A to E</span><span>Exploring vs. explaining</span><span>Audience and stakes</span><span>The Big Idea</span><span>Correlation is not causation</span><span>Requirements gathering</span></div>
 </header>
 
 <div class="toc" id="toc"><strong>Contents</strong>
 <a href="#dashboard"><span class="tnum">1.</span> The dashboard nobody opened twice</a>
 <a href="#lastmile"><span class="tnum">2.</span> The last mile of analytics</a>
-<a href="#explore"><span class="tnum">3.</span> Exploring vs. explaining</a>
-<a href="#audience"><span class="tnum">4.</span> Start with the audience, not the data</a>
-<a href="#bigidea"><span class="tnum">5.</span> Say your point in one sentence</a>
-<a href="#cause"><span class="tnum">6.</span> Correlation is not causation</a>
-<a href="#requirements"><span class="tnum">7.</span> Gathering requirements: five questions</a>
-<a href="#ai"><span class="tnum">8.</span> Where AI fits, and where it doesn't</a>
-<a href="#tools"><span class="tnum">9.</span> Why Tableau, and why your work goes public</a>
-<a href="#vocab"><span class="tnum">10.</span> Vocabulary</a>
-<a href="#discussion"><span class="tnum">11.</span> Discussion questions</a>
-<a href="#assignment"><span class="tnum">12.</span> This week: your first data story</a>
-<a href="#minicase"><span class="tnum">13.</span> Monday mini-case: your first 25 minutes in Tableau</a>
+<a href="#story"><span class="tnum">3.</span> What makes any story good?</a>
+<a href="#datastory"><span class="tnum">4.</span> What is a data story?</a>
+<a href="#explore"><span class="tnum">5.</span> Exploring vs. explaining</a>
+<a href="#audience"><span class="tnum">6.</span> Ingredient A: start with the audience, not the data</a>
+<a href="#bigidea"><span class="tnum">7.</span> Ingredient B: say your point in one sentence</a>
+<a href="#cause"><span class="tnum">8.</span> A guardrail: correlation is not causation</a>
+<a href="#requirements"><span class="tnum">9.</span> Gathering requirements: five questions</a>
+<a href="#ai"><span class="tnum">10.</span> Where AI fits, and where it doesn't</a>
+<a href="#tools"><span class="tnum">11.</span> Why Tableau, and why your work goes public</a>
+<a href="#vocab"><span class="tnum">12.</span> Vocabulary</a>
+<a href="#discussion"><span class="tnum">13.</span> Discussion questions</a>
+<a href="#assignment"><span class="tnum">14.</span> This week: your first data story</a>
+<a href="#minicase"><span class="tnum">15.</span> Monday mini-case: your first 25 minutes in Tableau</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -26,11 +28,12 @@
 sentence. What is still rare, and what companies still hire for, is the person who knows which chart to
 make, for whom, and what it should get them to do.</p>
 
-<div class="callout callout-ai"><strong>The Data Story Recipe &middot; This week: A and B</strong><p>Audience framing and Big Idea. This chapter introduces the whole recipe and starts with the first two ingredients. See the full <a href="recipe.html">recipe, A to E</a>.</p></div>
+<div class="callout callout-ai"><strong>The Data Story Recipe &middot; This week: A and B</strong><p>This chapter introduces the whole recipe in sections 3 and 4, then digs into Audience framing and the Big Idea. See the full <a href="recipe.html">recipe, A to E</a>.</p></div>
 <div class="objectives"><span class="obj-tag">Learning objectives</span>
 <p>By the end of this chapter you should be able to:</p>
 <ol>
 <li>Explain where data visualization sits in the analytics pipeline, and why the last step is where most analysis succeeds or fails.</li>
+<li>Explain what makes a story good, and name the five ingredients of a data story (A to E).</li>
 <li>Tell the difference between a chart made to explore data and a chart made to explain it to someone else.</li>
 <li>Describe an audience: who they are, what they care about, and what is at stake for them.</li>
 <li>Write a Big Idea: one sentence that states your point and why it matters.</li>
@@ -79,7 +82,50 @@ the audience, and what is at stake.</p>
 with your own eyes. You won't build anything in it. The point is to see where the data you'll use all
 quarter comes from, and how much work happens before it reaches you.</p></div>
 
-<h2 id="explore"><span class="num">3</span>Exploring vs. explaining</h2>
+<h2 id="story"><span class="num">3</span>What makes any story good?</h2>
+<p>This is a course about data stories, so start with stories. Think of the last movie or book that
+stuck with you. Why did it work? Take one almost everyone knows, <em>The Wonderful Wizard of Oz</em>:</p>
+<table class="sumtable">
+<tr><th>Every good story has...</th><th>In <em>The Wizard of Oz</em></th></tr>
+<tr><td><strong>A hero who wants something</strong></td><td>Dorothy wants to get home to Kansas.</td></tr>
+<tr><td><strong>Setting and stakes</strong></td><td>She's stranded in a strange land. If she fails, she never sees home again.</td></tr>
+<tr><td><strong>Conflict, often with a twist</strong></td><td>The witch, the long road, and the great wizard turns out to be a fake.</td></tr>
+<tr><td><strong>Vivid scenes</strong></td><td>The yellow brick road. You remember pictures, not summaries.</td></tr>
+<tr><td><strong>A theme in one line</strong></td><td>There's no place like home.</td></tr>
+<tr><td><strong>A resolution</strong></td><td>She clicks her heels and goes home.</td></tr>
+</table>
+<div class="callout"><strong>Try it (2 minutes, with a partner)</strong>
+<p>Pick a movie or show you both know. Name the hero and what they want, the stakes, the twist, one scene
+you remember, the theme in one sentence, and how it ends. Almost every story that works has all six.
+The ones that don't feel like something's missing.</p></div>
+
+<h2 id="datastory"><span class="num">4</span>What is a data story?</h2>
+<p>A data story uses the same parts, with one big change: <strong>your audience is the hero, not you and
+not the data.</strong> Nancy Duarte, who studies business presentations, puts it this way: you're not
+Luke Skywalker, you're Yoda. Your job is to give the hero what they need to win.</p>
+<p>In this course, a data story has five ingredients. We call it the <a href="recipe.html">Data Story
+Recipe</a>, and you'll use it every week. Think of a cake: skip the eggs and it's not a worse cake, it's
+not a cake.</p>
+<table class="sumtable">
+<tr><th></th><th>Ingredient</th><th>In a movie, it's...</th><th>The question it answers</th></tr>
+<tr><td><strong>A</strong></td><td><strong>Audience framing</strong></td><td>The hero</td><td>Who's deciding, what do they care about, and what format fits them?</td></tr>
+<tr><td><strong>B</strong></td><td><strong>Big Idea</strong></td><td>The theme</td><td>What's my point, in one sentence, and why does it matter to them?</td></tr>
+<tr><td><strong>C</strong></td><td><strong>Context and guardrails</strong></td><td>Setting, stakes, and conflict</td><td>Compared to what? What else could explain it? What are the limits?</td></tr>
+<tr><td><strong>D</strong></td><td><strong>Design with purpose</strong></td><td>The scenes</td><td>Which visual proves my point fastest, with nothing extra?</td></tr>
+<tr><td><strong>E</strong></td><td><strong>End with the ask</strong></td><td>The resolution</td><td>What should they decide or do next, and by when?</td></tr>
+</table>
+<p>Data stories also break a few movie rules. Every claim must be true and checkable: a movie can invent a
+witch, but you can't invent a trend. Don't save the twist for the end, because busy people won't wait.
+And the ending is a decision, not a feeling.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Data story</span>
+<p>Data, shown with purpose, framed for a specific audience, built around one point, and ending in a
+decision. If any of the five ingredients is missing, it's a report, a chart, or a data dump, but not a
+story.</p></div>
+<p>This chapter focuses on <strong>A</strong> and <strong>B</strong>, plus the habits of mind behind
+<strong>C</strong>. Later chapters add the rest. The <a href="recipe.html">recipe page</a> has weak and
+strong examples of every ingredient.</p>
+
+<h2 id="explore"><span class="num">5</span>Exploring vs. explaining</h2>
 <p>Cole Nussbaumer Knaflic, whose book <em>Storytelling with Data</em> shapes much of this course,
 draws a line between two kinds of charts. One kind is for <strong>exploring</strong>: you make it for
 yourself, to find out what is in the data. The other is for <strong>explaining</strong>: you make it
@@ -104,7 +150,7 @@ another chart.</p>
 crowded. An <strong>explaining</strong> chart helps someone else understand one thing you found. It
 should be clean and focused. Most of your work in this course is turning the first into the second.</p></div>
 
-<h2 id="audience"><span class="num">4</span>Start with the audience, not the data</h2>
+<h2 id="audience"><span class="num">6</span>Ingredient A: start with the audience, not the data</h2>
 <p>New analysts usually start with the data: "What's in here? What can I show?" Experienced analysts
 start somewhere else: "Who is going to see this, and what do they need to decide?"</p>
 <p>The same data can tell different stories to different people. Take the EV sales data you just saw.</p>
@@ -120,7 +166,7 @@ you show them? What happens if they don't? Stakes give a story its tension, the 
 keep listening. "EV sales grew" is a fact. "EV sales in our three biggest markets have stalled, and our
 plan assumes they keep growing" is a story, because now something is at risk.</p>
 
-<h2 id="bigidea"><span class="num">5</span>Say your point in one sentence</h2>
+<h2 id="bigidea"><span class="num">7</span>Ingredient B: say your point in one sentence</h2>
 <p>Before you build anything for an audience, try to say your main point in one sentence. Knaflic calls
 this the <strong>Big Idea</strong>. It should state your point of view and what is at stake. If you
 can't write it, you aren't ready to design a chart yet, because you don't yet know what the chart is
@@ -140,7 +186,7 @@ can't depend on Europe and the U.S. alone." (A point, plus what's at stake.)</li
 one, and setting the others aside for now, is the hard part. It is also the part that turns an analyst
 into someone people listen to.</p>
 
-<h2 id="cause"><span class="num">6</span>Correlation is not causation</h2>
+<h2 id="cause"><span class="num">8</span>A guardrail: correlation is not causation</h2>
 <p>Here is a mistake you will see all the time, at work and in the news. Two things move together, and
 someone concludes that one caused the other.</p>
 <p>Say a retailer notices that stores with self-checkout machines have higher sales. Did self-checkout
@@ -162,7 +208,7 @@ a company from spending money on a guess.</p>
 <div class="callout callout-warn"><strong>Keep this section handy</strong>
 <p>You'll need these four questions for this week's assignment.</p></div>
 
-<h2 id="requirements"><span class="num">7</span>Gathering requirements: five questions</h2>
+<h2 id="requirements"><span class="num">9</span>Gathering requirements: five questions</h2>
 <p>Maya's real mistake happened before she touched the data. She never asked what the COO needed. In
 business, the work of finding that out is called <strong>requirements gathering</strong>. It is part of
 almost every analyst, consultant, and systems job, and most people are never taught how to do it.</p>
@@ -187,7 +233,7 @@ fully electric cars <em>and</em> plug-in hybrids together. It also has rows like
 mixed in with single countries. Add up every row and you'll count many cars twice. You only learn these
 things by asking.</p>
 
-<h2 id="ai"><span class="num">8</span>Where AI fits, and where it doesn't</h2>
+<h2 id="ai"><span class="num">10</span>Where AI fits, and where it doesn't</h2>
 <p>AI exists, and you'll use it in this course. It is good at some parts of this work and bad at
 others, and knowing the difference is a skill in itself.</p>
 <table class="sumtable">
@@ -212,7 +258,7 @@ compare. Watch whether it questions the chart or just accepts it.</p>
 <p>Before you start, read the <a href="primer.html">student AI primer</a>. It explains how we use AI
 in this class and what to paste in at the start of every chat.</p></div>
 
-<h2 id="tools"><span class="num">9</span>Why Tableau, and why your work goes public</h2>
+<h2 id="tools"><span class="num">11</span>Why Tableau, and why your work goes public</h2>
 <p>We'll use Tableau all quarter. You'll hear that more companies use Microsoft Power BI, and in many
 places that's true. So why Tableau?</p>
 <p>The main reason is <strong>Tableau Public</strong>, a free site where you can publish your work for
@@ -242,8 +288,9 @@ and a clean design, shows what you can do in a way a list can't. So from this we
 <li>First for you, then for AI.</li>
 </ul></div>
 
-<h2 id="vocab"><span class="num">10</span>Vocabulary</h2>
+<h2 id="vocab"><span class="num">12</span>Vocabulary</h2>
 <dl class="vocab">
+<div><dt>Data story</dt><dd>Data shown with purpose, framed for an audience, built around one point, and ending in a decision. Five ingredients: A to E.</dd></div>
 <div><dt>Last mile of analytics</dt><dd>The final step of turning analysis into understanding and action for an audience. Term from Brent Dykes.</dd></div>
 <div><dt>Exploring chart</dt><dd>A chart you make for yourself to find out what the data says.</dd></div>
 <div><dt>Explaining chart</dt><dd>A chart you make for someone else to show them one thing you found.</dd></div>
@@ -256,7 +303,7 @@ and a clean design, shows what you can do in a way a list can't. So from this we
 <div><dt>Tableau Public</dt><dd>Tableau's free site for publishing visualizations anyone can view. Your portfolio lives here.</dd></div>
 </dl>
 
-<h2 id="discussion"><span class="num">11</span>Discussion questions</h2>
+<h2 id="discussion"><span class="num">13</span>Discussion questions</h2>
 <ol class="dq">
 <li>Think of a chart or dashboard you've seen at a job, in a class, or in the news. Was it made to explore or to explain? How could you tell?</li>
 <li>Maya's analysis was accurate, but it failed. Whose job was it to ask the COO what she needed: Maya's, or her manager's? What would you have asked?</li>
@@ -265,7 +312,7 @@ and a clean design, shows what you can do in a way a list can't. So from this we
 <li>Is "we can't tell yet" a weak answer or a strong one? When would a boss be glad to hear it?</li>
 </ol>
 
-<h2 id="assignment"><span class="num">12</span>This week: your first data story</h2>
+<h2 id="assignment"><span class="num">14</span>This week: your first data story</h2>
 <div class="callout"><strong>Before you start: get set up</strong>
 <ol>
 <li>Create a free Tableau Public account at <a href="https://public.tableau.com" target="_blank" rel="noopener">public.tableau.com</a>. Your portfolio will live here all quarter.</li>
@@ -286,7 +333,7 @@ stores? Need your take by Monday." You'll get 90 seconds with her.</p>
 <ol class="deliver">
 <li><strong>Observe (3 to 5 bullets).</strong> What does the chart literally show? Describe only what you see. No interpretation yet.</li>
 <li><strong>Interrogate (short answers).</strong> What information is missing that you'd want before deciding? Give at least one other explanation for the pattern besides "the app works." Look closely at the design: is anything about how the chart is built shaping your first impression?</li>
-<li><strong>Tell the story.</strong> Write your Big Idea in one sentence. Then write what you'd actually say to Sarah in 90 seconds (about 200 words). Lead with your takeaway, use specific numbers, say why it matters to her, and end with a recommendation or an ask.</li>
+<li><strong>Tell the story.</strong> Use the <a href="recipe.html">recipe</a>: all five ingredients, A to E. Write your Big Idea in one sentence. Then write what you'd actually say to Sarah in 90 seconds (about 200 words). Lead with your takeaway, use specific numbers, say why it matters to her, and end with a recommendation or an ask.</li>
 <li><strong>Face the skeptic.</strong> Sarah pushes back. What's the toughest question she'd ask, and how would you answer it?</li>
 <li><strong>Compare with AI (after Parts 1 to 4 are done).</strong> Give Claude the chart and ask: "Should NorthStar roll out this app to all stores?" In 2 or 3 sentences, write what AI noticed that you didn't, what you noticed that it didn't, and whether it questioned the chart or took it at face value.</li>
 </ol>
@@ -301,7 +348,7 @@ meets for the first time on Wednesday, where you'll tell your story out loud in 
 <a href="speaking.html">Talking Data</a> to see how standups work.</p></div>
 <p><strong>Due:</strong> Sunday of Week 1 at 11:59 pm. Submit in Canvas.</p>
 
-<h2 id="minicase"><span class="num">13</span>Monday mini-case: your first 25 minutes in Tableau</h2>
+<h2 id="minicase"><span class="num">15</span>Monday mini-case: your first 25 minutes in Tableau</h2>
 <p><strong>In class, Monday Jan 11, after the lecture.</strong> Your first hands-on time with Tableau, using
 the Sample Superstore data that comes with it. Work with the person next to you. If you finish early, help
 someone who's stuck.</p>
@@ -322,6 +369,8 @@ have to be pretty yet.</p>
 <details class="srcbox">
 <summary><h3 id="sources">Sources and further reading</h3></summary>
 <ul>
+<li>Nancy Duarte, <em>Resonate: Present Visual Stories That Transform Audiences</em> (Wiley, 2010), on the audience as the hero of a presentation.</li>
+<li>L. Frank Baum, <em>The Wonderful Wizard of Oz</em> (1900).</li>
 <li>Brent Dykes, <em>Effective Data Storytelling: How to Drive Change with Data, Narrative, and Visuals</em> (Wiley, 2019). Source of the "last mile of analytics" framing in section 2.</li>
 <li>Cole Nussbaumer Knaflic, <em>Storytelling with Data: A Data Visualization Guide for Business Professionals</em> (Wiley, 2015). Source of the exploring vs. explaining distinction and the Big Idea.</li>
 <li>storytelling with data, <a href="https://www.storytellingwithdata.com/ai-data-storytelling" target="_blank" rel="noopener">AI and data storytelling</a>: a free primer, a five-part blog series, and an Analytics Power Hour podcast episode on using AI in data storytelling.</li>
