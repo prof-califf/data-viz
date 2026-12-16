@@ -51,7 +51,7 @@
       <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
       <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
       <a href="data/practice-messy-coffee.csv"><span class="lbl">Ch. 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
-      <a href="data/fernway-running.csv"><span class="lbl">Ch. 1 mini-case</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
+      <a href="data/fernway-running.csv"><span class="lbl">Ch. 1 tutorial</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
       <a href="data/harbor-lane-2023-2024.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, old system, 2023 to 2024 (.csv)</a>
       <a href="data/harbor-lane-2025.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, new system, 2025 (.csv)</a>
       <a href="data/cedar-ridge-sales.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)</a>
@@ -78,7 +78,7 @@
 <a href="#tryit"><span class="tnum">7.</span> Try it: AI or you?</a>
 <a href="#vocab"><span class="tnum">8.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">9.</span> Discussion questions</a>
-<a href="#minicase"><span class="tnum">10.</span> Mini-case: fact-check the AI</a>
+<a href="#tutorial"><span class="tnum">10.</span> Tutorial: fact-check the AI</a>
 <a href="#project"><span class="tnum">11.</span> This week: your project</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
@@ -288,32 +288,52 @@ to take into your first job.</p>
 <li>Is it ever fine not to disclose that AI helped? Where would you draw the line?</li>
 </ol>
 
-<h2 id="minicase"><span class="num">10</span>Mini-case: fact-check the AI</h2>
-<p class="eyebrow">In class &middot; Monday Mar 1, after the standup and lecture &middot; about 40 minutes</p>
-<p><strong>The situation.</strong> Superstore's VP of sales turned on an AI summary feature and forwarded
-you what it wrote about the business. She's about to send it to the leadership team. Before she does,
-check every claim against the data in Sample Superstore.</p>
+<h2 id="tutorial"><span class="num">10</span>Tutorial: fact-check the AI</h2>
+<p class="eyebrow">Part 1 of this week's assignment &middot; In class, Monday Mar 1, after the standup and lecture &middot; about 40 minutes</p>
+<div class="tut-head">
+<p><strong>The situation.</strong> Superstore's VP of sales turned on an AI summary feature and forwarded you what it wrote. She's about to
+send it to the leadership team. Before she does, check every claim against the data.</p>
+<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
+<p><strong>When you finish, you will be able to:</strong></p><ul><li>Turn a written claim into a chart that tests it</li><li>Mark a claim true, false, or misleading with evidence</li><li>Spot a correlation being sold as a cause</li><li>Rewrite an AI summary as an honest Big Idea and ask</li></ul>
+</div>
 <div class="callout"><p><em>"Superstore had a strong year across the board. (1) Technology leads all categories in
-sales. (2) Furniture is our most profitable category, with Tables as a star performer thanks to strong
-sales. (3) Heavy discounting is clearly driving profit by bringing in more volume. (4) The Central region
-is our biggest profit center. Recommendation: increase discounts on Furniture to grow profit further."</em></p></div>
-<table class="sumtable">
-<tr><th>Claim</th><th>How to check in Tableau</th></tr>
-<tr><td>(1) Technology leads in sales</td><td><em>Category</em> to Rows, <em>Sales</em> to Columns, sort.</td></tr>
-<tr><td>(2) Furniture most profitable; Tables a star</td><td>Swap <em>Sales</em> for <em>Profit</em>. Then <em>Sub-Category</em> to Rows with both <em>Sales</em> and <em>Profit</em> on Columns.</td></tr>
-<tr><td>(3) Discounts drive profit</td><td><em>Discount</em> to Columns (as a dimension: right-click, Dimension), <em>Profit</em> to Rows. What happens to profit as discounts grow? And remember Chapter 1: is this cause?</td></tr>
-<tr><td>(4) Central is the biggest profit center</td><td><em>Region</em> to Rows, <em>Profit</em> to Columns, sort.</td></tr>
-</table>
-<div class="callout"><strong>Turn in before you leave (complete/incomplete)</strong>
-<ul>
+sales. (2) Furniture is our most profitable category, with Tables as a star performer thanks to strong sales. (3)
+Heavy discounting is clearly driving profit by bringing in more volume. (4) The Central region is our biggest
+profit center. Recommendation: increase discounts on Furniture to grow profit further."</em></p></div>
+<h3>Part 1: Claim 1, Technology leads in sales</h3>
+<ol class="steps">
+<li>Connect to Sample - Superstore. <em>Category</em> to Rows, <em>Sales</em> to Columns, sort. <span class="see">which category is on top?</span></li>
+<li>Rename the sheet <strong>Claim 1</strong>. Write: true, false, or misleading, and one sentence of evidence.</li>
+</ol>
+<h3>Part 2: Claim 2, Furniture and Tables</h3>
+<ol class="steps">
+<li>Duplicate Claim 1. Swap <em>Sales</em> for <em>Profit</em>. <span class="see">is Furniture most profitable?</span></li>
+<li>New sheet. <em>Sub-Category</em> to Rows. Drag <em>Sales</em> to Columns, then drag <em>Profit</em> to Columns next to it. <span class="see">two bar charts side by side. Find Tables in both.</span></li>
+<li>Rename it <strong>Claim 2</strong>. Is "star performer" true, false, or misleading?</li>
+</ol>
+<h3>Part 3: Claim 3, discounts drive profit</h3>
+<ol class="steps">
+<li>New sheet. Right-click <em>Discount</em> in the Data pane and choose <em>Convert to Dimension</em>. Drag it to Columns.</li>
+<li>Drag <em>Profit</em> to Rows. <span class="see">what happens to profit as discounts grow?</span></li>
+<li>Even if the pattern went the other way, could the chart prove that discounts <em>cause</em> profit? What would you need? (Hint: section 4.) Rename it <strong>Claim 3</strong>.</li>
+</ol>
+<h3>Part 4: Claim 4, Central is the biggest profit center</h3>
+<ol class="steps">
+<li>New sheet. <em>Region</em> to Rows, <em>Profit</em> to Columns, sort. Rename it <strong>Claim 4</strong>.</li>
+</ol>
+<h3>Part 5: Rewrite it</h3>
+<ol class="steps">
+<li>Look at your four verdicts. Then write the summary the VP should actually send: a Big Idea (B) and a recommendation (E) that the data supports.</li>
+</ol>
+<div class="callout"><strong>Turn in (complete/incomplete)</strong><ul>
 <li>For each claim: <strong>true, false, or misleading</strong>, with one sentence of evidence.</li>
 <li>A screenshot of the one chart that most changes the story.</li>
-<li>Your rewrite of the summary as <strong>B</strong> (one sentence) and <strong>E</strong> (what the VP
-should actually recommend).</li>
+<li>Your rewrite of the summary as <strong>B</strong> (one sentence) and <strong>E</strong> (what the VP should actually recommend).</li>
 </ul></div>
 
 <h2 id="project"><span class="num">11</span>This week: your project</h2>
-<p>There's no separate lab this week. Your <a href="project.html">Client Project</a> is the assignment.</p>
+<p class="eyebrow">Part 2 of this week's assignment</p>
+<p>Your own analysis this week is your <a href="project.html">Client Project</a>. Fact-check your own team's claims the way you fact-checked the AI in the tutorial.</p>
 <ul>
 <li><strong>Wednesday, first 30 minutes:</strong> the rough-cut swap. Each team critiques another team's
 dashboard cold: main point, where eyes go first, what you'd click, and the one change that would help

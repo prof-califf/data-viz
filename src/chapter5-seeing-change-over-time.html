@@ -16,8 +16,8 @@
 <a href="#ai"><span class="tnum">8.</span> Using AI well: a statistics tutor, not a calculator</a>
 <a href="#vocab"><span class="tnum">9.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">10.</span> Discussion questions</a>
-<a href="#minicase"><span class="tnum">11.</span> Mini-case: should we worry about January?</a>
-<a href="#lab"><span class="tnum">12.</span> Lab 5: what's changing, and is it real?</a>
+<a href="#tutorial"><span class="tnum">11.</span> Tutorial: should we worry about January?</a>
+<a href="#lab"><span class="tnum">12.</span> Your analysis: what's changing, and is it real?</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -273,30 +273,70 @@ your own sentence, then have AI check it for overclaiming. Log what it caught an
 <li>Why might a p-value of 0.06 and a p-value of 0.04 lead to very different headlines, even though the evidence is almost the same?</li>
 </ol>
 
-<h2 id="minicase"><span class="num">11</span>Mini-case: should we worry about January?</h2>
-<p class="eyebrow">In class &middot; Monday Feb 1, after project pitches and the lecture &middot; about 40 minutes</p>
-<p><strong>The situation.</strong> Superstore's CFO looks at a monthly sales report and sees January fell
-hard from December. "Is something wrong with the business?" Your job: compare like with like, check the
-trend, and answer in two sentences.</p>
-<table class="sumtable">
-<tr><th>Step</th><th>In Tableau (Sample - Superstore)</th></tr>
-<tr><td><strong>1. The scary chart</strong></td><td>Drag <em>Order Date</em> to Columns, right-click it, and choose the second (continuous) <em>Month</em>. Drag <em>Sales</em> to Rows. Find the December-to-January drops.</td></tr>
-<tr><td><strong>2. One line per year</strong></td><td>New sheet. Drag <em>Order Date</em> to Columns and choose the first (discrete) <em>Month</em>. Drag <em>Order Date</em> again to Color; it shows as YEAR. Drag <em>Sales</em> to Rows. Do the years have the same shape?</td></tr>
-<tr><td><strong>3. Year over year</strong></td><td>On the sheet from step 2, right-click <em>SUM(Sales)</em> on Rows, choose Quick Table Calculation, then <em>Year over Year Growth</em>. Is January usually up or down compared to the January before?</td></tr>
-<tr><td><strong>4. Smooth it</strong></td><td>Back on the step 1 chart, drag <em>Sales</em> to Rows again, then Quick Table Calculation, <em>Moving Average</em>. What does the smoothed line say about the long-run direction?</td></tr>
-<tr><td><strong>5. Is the trend real?</strong></td><td>On the step 1 chart, open the Analytics pane (next to the Data pane) and drag <em>Trend Line</em> onto the view. Hover over the trend line to see its p-value. Is the upward trend likely real, or could it be noise?</td></tr>
-</table>
-<div class="callout"><strong>Turn in before you leave (complete/incomplete)</strong>
-<p>A screenshot of your one-line-per-year chart, plus three sentences:</p>
+<h2 id="tutorial"><span class="num">11</span>Tutorial: should we worry about January?</h2>
+<p class="eyebrow">Part 1 of this week's assignment &middot; In class, Monday Feb 1, after project pitches and the lecture &middot; about 40 minutes</p>
+<div class="tut-head">
+<p><strong>The situation.</strong> Superstore's CFO looks at a monthly sales report and sees January fell hard from December. <strong>"Is
+something wrong with the business?"</strong> You'll compare like with like, smooth out the wiggles, compare growth
+fairly, and test whether the trend is real.</p>
+<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
+<p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a time series</li><li>Show one line per year</li><li>Use year over year growth and moving averages</li><li>Index series to 100</li><li>Annotate an event</li><li>Add a trend line and read its p-value</li><li>Show an average with a 95% confidence interval</li></ul>
+</div>
+<h3>Part 1: The scary chart</h3>
+<ol class="steps">
+<li>Connect to Sample - Superstore. <em>Order Date</em> to Columns, right-click it, choose the second <em>Month</em>. <em>Sales</em> to Rows. <span class="see">a jagged line with a big drop every January.</span></li>
+<li>Rename the sheet <strong>Monthly Sales</strong>.</li>
+</ol>
+<h3>Part 2: One line per year</h3>
+<ol class="steps">
+<li>New sheet. Drag <em>Order Date</em> to Columns and choose the first <em>Month</em> (just the month name). <span class="see">January to December along the bottom.</span></li>
+<li>Drag <em>Order Date</em> again, this time to Color. <span class="see">it shows as YEAR(Order Date), one line per year.</span></li>
+<li>Drag <em>Sales</em> to Rows. Do the years have the same shape? Rename the sheet <strong>Years Compared</strong>.</li>
+</ol>
+<h3>Part 3: Year over year growth</h3>
+<ol class="steps">
+<li>Duplicate the Years Compared sheet (right-click its tab, <em>Duplicate</em>).</li>
+<li>Right-click <em>SUM(Sales)</em> on Rows, <em>Quick Table Calculation</em>, <em>Year over Year Growth</em>. If the numbers look wrong, right-click it again, <em>Edit Table Calculation</em>, <em>Specific Dimensions</em>, and check only <em>Year of Order Date</em>. <span class="see">each month's growth vs. the same month last year.</span></li>
+<li>Is January usually up or down compared to the January before?</li>
+</ol>
+<h3>Part 4: Smooth it</h3>
+<ol class="steps">
+<li>Duplicate Monthly Sales. Right-click <em>SUM(Sales)</em>, <em>Quick Table Calculation</em>, <em>Moving Average</em>. <span class="see">a smoother line.</span></li>
+<li>Right-click it, <em>Edit Table Calculation</em>, and set it to average the 3 previous values. What's the long-run direction?</li>
+</ol>
+<h3>Part 5: Index the categories</h3>
+<ol class="steps">
+<li>New sheet. <em>Order Date</em> to Columns (as YEAR), <em>Sales</em> to Rows, <em>Category</em> to Color. <span class="see">three lines of different sizes.</span></li>
+<li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Index</strong>: <code>SUM([Sales]) / LOOKUP(SUM([Sales]), FIRST()) * 100</code>.</li>
+<li>Replace <em>Sales</em> on Rows with <em>Index</em>. Right-click it, <em>Compute Using</em>, <em>Order Date</em>. <span class="see">every line starts at 100. Which category grew fastest?</span></li>
+<li>Rename the sheet <strong>Indexed Growth</strong>.</li>
+</ol>
+<h3>Part 6: Mark what happened</h3>
+<ol class="steps">
+<li>On Monthly Sales, right-click the highest point, <em>Annotate</em>, <em>Point</em>, and type a short note, like "Holiday peak."</li>
+</ol>
+<h3>Part 7: Is the trend real?</h3>
+<ol class="steps">
+<li>On Monthly Sales, open the Analytics pane and drag <em>Trend Line</em> onto the view, dropping it on <em>Linear</em>. <span class="see">a straight line through the data.</span></li>
+<li>Hover over the trend line. <span class="see">an equation, R-squared, and a p-value. Write one sentence on what the p-value tells you, and one on what it doesn't (section 6).</span></li>
+</ol>
+<h3>Part 8: An average with its range</h3>
+<ol class="steps">
+<li>New sheet. <em>Category</em> to Rows. Drag <em>Sales</em> to Columns, right-click it, <em>Measure</em>, <em>Average</em>. <span class="see">average order line size per category.</span></li>
+<li>From the Analytics pane, drag <em>Average with 95% CI</em> onto the view and drop it on <em>Cell</em>. <span class="see">a shaded band around each average. Where do the bands overlap?</span></li>
+</ol>
+<div class="callout"><strong>Turn in (complete/incomplete)</strong><p>A screenshot of your Years Compared chart, plus three sentences:</p>
 <ul>
 <li><strong>B.</strong> Your answer to the CFO, in one sentence.</li>
 <li><strong>C.</strong> The comparison that supports it, with a number.</li>
 <li><strong>C.</strong> What the trend line's p-value tells you, in plain words, and what it doesn't.</li>
 </ul></div>
 
-<h2 id="lab"><span class="num">12</span>Lab 5: what's changing, and is it real?</h2>
+<h2 id="lab"><span class="num">12</span>Your analysis: what's changing, and is it real?</h2>
+<p class="eyebrow">Part 2 of this week's assignment &middot; Wednesday, finish as homework</p>
+<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (comparing years, year over year growth, moving averages, indexing, annotations, trend lines, and confidence intervals) on your own track's data, for your own client's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
 <p><strong>Wednesday:</strong> start with your pod's <a href="speaking.html">story standup</a>, then work
-on the lab. Finish as homework.</p>
+on your analysis.</p>
 <ol class="deliver">
 <li><strong>Interview your AI Client.</strong> This week your client asks about change over time. Use Who,
 What, Why, How, and What if. Ask what period matters to them, what they'd compare it to, and what events

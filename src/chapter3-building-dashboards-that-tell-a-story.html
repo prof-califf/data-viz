@@ -16,8 +16,8 @@
 <a href="#ai"><span class="tnum">8.</span> Using AI well: a critic for your storyboard</a>
 <a href="#vocab"><span class="tnum">9.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">10.</span> Discussion questions</a>
-<a href="#minicase"><span class="tnum">11.</span> Mini-case: the region that's falling behind</a>
-<a href="#lab"><span class="tnum">12.</span> Lab 3: your first story dashboard</a>
+<a href="#tutorial"><span class="tnum">11.</span> Tutorial: build a story dashboard</a>
+<a href="#lab"><span class="tnum">12.</span> Your analysis: your first story dashboard</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -318,32 +318,64 @@ See the <a href="primer.html">student AI primer</a> for more conversation starte
 <li>Your storyboard has a strong twist, but your client's boss won't like it. Do you soften the twist? Why or why not?</li>
 </ol>
 
-<h2 id="minicase"><span class="num">11</span>Mini-case: the region that's falling behind</h2>
-<p class="eyebrow">In class &middot; Wednesday Jan 20 &middot; about 40 minutes</p>
-<p><strong>The situation.</strong> Superstore's VP of operations has a quarterly review on Friday. She asks
-you: "Which region is falling behind on profit, and why? I need one screen I can show the leadership
-team." Build a small story dashboard on Sample Superstore. Storyboard it first, on paper, in five minutes:
-plot, twist, ending. Then build each piece on its own sheet and put them together.</p>
-<table class="sumtable">
-<tr><th>Piece</th><th>Steps in Tableau</th></tr>
-<tr><td><strong>Number tile</strong></td><td>New sheet. Drag <em>Profit Ratio</em> to Text. Make the font large. Name the sheet "Profit ratio."</td></tr>
-<tr><td><strong>Main chart</strong></td><td>New sheet. Drag <em>Region</em> to Rows and <em>Profit Ratio</em> to Columns. Sort descending. Name it "Profit ratio by region."</td></tr>
-<tr><td><strong>Supporting chart</strong></td><td>New sheet. Drag <em>Sub-Category</em> to Rows and <em>Profit</em> to Columns. Drag <em>Region</em> to Filters and keep only the weakest region from the main chart. Sort it. Name it for what it shows.</td></tr>
-<tr><td><strong>Dashboard</strong></td><td>Click the <em>New Dashboard</em> button at the bottom of the window. Under Size, choose <em>Automatic</em>. Drag the number tile to the top, the main chart below it on the left, and the supporting chart on the right. Leave <em>Tiled</em> selected so pieces snap into place.</td></tr>
-<tr><td><strong>Words</strong></td><td>Check <em>Show dashboard title</em> at the bottom of the left pane, then double-click the title and write your answer as a sentence. Drag a <em>Text</em> object to the bottom and write one sentence on what the company should look at next.</td></tr>
-<tr><td><strong>Clean up</strong></td><td>Remove any legends you don't need (select them, click the X). For each chart, click the small arrow at its top right and choose <em>Fit</em>, then <em>Entire View</em>.</td></tr>
-</table>
-<div class="callout"><strong>Turn in before you leave (complete/incomplete)</strong>
-<p>A screenshot of your dashboard, plus four lines:</p>
+<h2 id="tutorial"><span class="num">11</span>Tutorial: build a story dashboard</h2>
+<p class="eyebrow">Part 1 of this week's assignment &middot; In class, Wednesday Jan 20 &middot; about 40 minutes</p>
+<div class="tut-head">
+<p><strong>The situation.</strong> Superstore's VP of operations has a quarterly review on Friday. She asks: <strong>"Which region is
+falling behind on profit, and why? I need one screen I can show the leadership team."</strong> You'll storyboard
+first, then build three pieces, then put them together into a dashboard that tells the story.</p>
+<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore (comes with Tableau)</li><li>A sheet of paper or sticky notes</li></ul>
+<p><strong>When you finish, you will be able to:</strong></p><ul><li>Storyboard a dashboard before building it</li><li>Make a big-number tile</li><li>Add a reference line to show "compared to what"</li><li>Use color to point at one thing</li><li>Assemble a dashboard with a takeaway title and a recommendation</li></ul>
+</div>
+<h3>Part 1: Storyboard (5 minutes, no Tableau)</h3>
+<ol class="steps">
+<li>On paper, write three notes: <strong>Plot</strong> (what the VP needs to decide), <strong>Twist</strong> (leave room: you'll fill it in when you find it), and <strong>Ending</strong> (what she should do).</li>
+<li>Sketch the layout from section 5: title on top, a number tile, a main chart, a supporting chart, and a "so what" box.</li>
+</ol>
+<h3>Part 2: The number tile</h3>
+<ol class="steps">
+<li>Connect to Sample - Superstore. On Sheet 1, drag <em>Profit Ratio</em> to Text on the Marks card. <span class="see">one number.</span></li>
+<li>Right-click <em>Profit Ratio</em> in the Data pane, <em>Default Properties</em>, <em>Number Format</em>, <em>Percentage</em>, 1 decimal.</li>
+<li>Click <em>Text</em> on the Marks card, click the <em>...</em> button, and make the number large (about 28 pt). Add a line underneath: "Company profit ratio, all regions."</li>
+<li>Rename the sheet <strong>Tile</strong>.</li>
+</ol>
+<h3>Part 3: The main chart, with a comparison</h3>
+<ol class="steps">
+<li>New sheet. <em>Region</em> to Rows, <em>Profit Ratio</em> to Columns, sort descending.</li>
+<li>Open the <em>Analytics</em> pane (tab next to Data). Drag <em>Reference Line</em> onto the view and drop it on <em>Table</em>. Set the value to <em>Profit Ratio</em>, <em>Average</em>, and click OK. <span class="see">a dotted line marking the average across regions. Now every bar is compared to something.</span></li>
+<li>Drag <em>Region</em> to Color. Click <em>Color</em>, <em>Edit Colors</em>, and make the weakest region a strong color and the others gray.</li>
+<li>Click <em>Show Mark Labels</em> in the toolbar. Double-click the title and write what it shows, like "Central earns the least on every dollar." Rename the sheet <strong>Main</strong>.</li>
+</ol>
+<h3>Part 4: The supporting chart: the why</h3>
+<ol class="steps">
+<li>New sheet. <em>Sub-Category</em> to Rows, <em>Profit</em> to Columns. Drag <em>Region</em> to Filters and keep only your weakest region. Sort.</li>
+<li>Drag <em>Profit</em> to Color. <span class="see">losing sub-categories stand out. Now you have your twist.</span></li>
+<li>Title it with what it shows. Rename the sheet <strong>Why</strong>.</li>
+</ol>
+<h3>Part 5: The dashboard</h3>
+<ol class="steps">
+<li>Click the <em>New Dashboard</em> icon at the bottom. Under <em>Size</em>, choose <em>Automatic</em>. Leave <em>Tiled</em> selected.</li>
+<li>Drag <strong>Tile</strong> to the top, <strong>Main</strong> below it on the left, and <strong>Why</strong> on the right. <span class="see">the pieces snap into place.</span></li>
+<li>Check <em>Show dashboard title</em> at the bottom left. Double-click the title and write your answer as a sentence.</li>
+<li>Drag a <em>Text</em> object to the bottom and write the ending: what the VP should do next.</li>
+<li>Remove legends you don't need (click one, then the X). For each chart, click its small arrow, <em>Fit</em>, <em>Entire View</em>.</li>
+</ol>
+<h3>Part 6: Read it like the VP</h3>
+<ol class="steps">
+<li>Read only the titles and the text box, top to bottom. Do they tell plot, twist, and ending without the charts? If not, rewrite them until they do.</li>
+</ol>
+<div class="callout"><strong>Turn in (complete/incomplete)</strong><p>A screenshot of your dashboard, plus four lines:</p>
 <ul>
 <li><strong>Plot, twist, ending:</strong> one line each.</li>
-<li><strong>C.</strong> The comparison that makes your twist a twist (the other regions? the company average?).</li>
+<li><strong>C.</strong> The comparison that makes your twist a twist.</li>
 </ul></div>
 
-<h2 id="lab"><span class="num">12</span>Lab 3: your first story dashboard</h2>
+<h2 id="lab"><span class="num">12</span>Your analysis: your first story dashboard</h2>
+<p class="eyebrow">Part 2 of this week's assignment &middot; Wednesday, finish as homework</p>
+<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (storyboarding, a number tile with a comparison, a main and a supporting chart, and dashboard layout) on your own track's data, for your own client's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
 <p><strong>No class Monday (Martin Luther King Jr. Day).</strong> Wednesday runs: your pod's
 <a href="speaking.html">story standup</a> (present last week's chart in 90 seconds, point first,
-recommendation last), then the lecture, then the mini-case above. The lab is homework this week.</p>
+recommendation last), then the lecture, then the tutorial above. Your analysis is homework this week.</p>
 <h3 id="track">Then: your track</h3>
 <ol class="deliver">
 <li><strong>Interview your AI Client.</strong> Your client has a new question this week, and it needs

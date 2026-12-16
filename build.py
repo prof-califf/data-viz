@@ -47,7 +47,7 @@ DATA = [
     ("data/electric-car-sales.csv", "EV track", "Electric car sales by country, 2010 to 2025 (.csv)"),
     ("data/cascade-valley-er.csv", "ER track", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
     ("data/practice-messy-coffee.csv", "Ch. 2 tutorial", "A small messy file for practicing the five-step data check (.csv)"),
-    ("data/fernway-running.csv", "Ch. 1 mini-case", "Fernway Running Co. monthly shoe sales, 2026 (.csv)"),
+    ("data/fernway-running.csv", "Ch. 1 tutorial", "Fernway Running Co. monthly shoe sales, 2026 (.csv)"),
     ("data/harbor-lane-2023-2024.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee, old system, 2023 to 2024 (.csv)"),
     ("data/harbor-lane-2025.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee, new system, 2025 (.csv)"),
     ("data/cedar-ridge-sales.csv", "Case 2 &middot; Week 8", "Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)"),

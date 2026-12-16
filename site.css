@@ -177,3 +177,10 @@ a.card:hover{border-color:var(--accent);color:var(--ink)}
 }
 .chapwrap .steps6{grid-template-columns:repeat(3,1fr)}
 @media (max-width:600px){.chapwrap .steps6{grid-template-columns:repeat(2,1fr)}}
+.steps{margin:.4rem 0 1.2rem 1.3rem;padding:0}
+.steps li{margin:.45rem 0;line-height:1.55}
+.see{display:block;font-size:15px;color:var(--accent-dark);margin-top:.15rem}
+.see::before{content:"You should see: ";font-weight:600}
+.tut-head{border:1px solid var(--border);border-left:4px solid var(--accent);background:var(--accent-pale);padding:1rem 1.3rem;margin:1.2rem 0}
+.tut-head p{margin:.3rem 0}
+.tut-head ul{margin:.2rem 0 .4rem 1.2rem;padding:0}

@@ -51,7 +51,7 @@
       <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
       <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
       <a href="data/practice-messy-coffee.csv"><span class="lbl">Ch. 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
-      <a href="data/fernway-running.csv"><span class="lbl">Ch. 1 mini-case</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
+      <a href="data/fernway-running.csv"><span class="lbl">Ch. 1 tutorial</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
       <a href="data/harbor-lane-2023-2024.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, old system, 2023 to 2024 (.csv)</a>
       <a href="data/harbor-lane-2025.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, new system, 2025 (.csv)</a>
       <a href="data/cedar-ridge-sales.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)</a>
@@ -79,8 +79,8 @@
 <a href="#ai"><span class="tnum">8.</span> Using AI well: an auditor for your categories</a>
 <a href="#vocab"><span class="tnum">9.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">10.</span> Discussion questions</a>
-<a href="#minicase"><span class="tnum">11.</span> Mini-case: where does the money come from?</a>
-<a href="#lab"><span class="tnum">12.</span> Lab 6: what's the mix, and where is it moving?</a>
+<a href="#tutorial"><span class="tnum">11.</span> Tutorial: where does the money come from?</a>
+<a href="#lab"><span class="tnum">12.</span> Your analysis: what's the mix, and where is it moving?</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -287,29 +287,59 @@ problems only, verify anything it flags, and log what you changed.</p></div>
 <li>Who decides what goes in "Other"? What could go wrong if the analyst decides alone?</li>
 </ol>
 
-<h2 id="minicase"><span class="num">11</span>Mini-case: where does the money come from?</h2>
-<p class="eyebrow">In class &middot; Wednesday Feb 17 &middot; about 40 minutes</p>
-<p><strong>The situation.</strong> Superstore's new CEO asks: "Where does our money actually come from,
-and where are we losing it?" Show her the parts.</p>
-<table class="sumtable">
-<tr><th>Step</th><th>In Tableau (Sample - Superstore)</th></tr>
-<tr><td><strong>1. Treemap</strong></td><td>Click <em>Sub-Category</em>, then Ctrl-click (Cmd on a Mac) <em>Sales</em> and <em>Profit</em>. Open Show Me and pick the treemap. Make sure Sales sets the size and Profit sets the color. Which big boxes are losing money?</td></tr>
-<tr><td><strong>2. Shares</strong></td><td>New sheet. <em>Category</em> to Rows, <em>Sales</em> to Columns, sort. Drag <em>Sales</em> onto Label, then Quick Table Calculation, <em>Percent of Total</em>. Do the shares add to 100%?</td></tr>
-<tr><td><strong>3. Mix by group</strong></td><td>New sheet. <em>Region</em> to Rows, <em>Sales</em> to Columns, <em>Segment</em> to Color. Right-click <em>SUM(Sales)</em>, Quick Table Calculation, <em>Percent of Total</em>, then right-click again, <em>Compute Using</em>, <em>Segment</em>. Now each bar is 100%. Does the mix differ by region?</td></tr>
-<tr><td><strong>4. Map it, fairly</strong></td><td>New sheet. Double-click <em>State/Province</em> (called <em>State</em> in some versions) to make a map. Drag <em>Profit</em> to Color. Then swap it for <em>Profit Ratio</em>. How does the story change when you use a rate?</td></tr>
-</table>
-<div class="callout"><strong>Turn in before you leave (complete/incomplete)</strong>
-<p>A screenshot of the one chart you'd show the CEO, plus three sentences:</p>
+<h2 id="tutorial"><span class="num">11</span>Tutorial: where does the money come from?</h2>
+<p class="eyebrow">Part 1 of this week's assignment &middot; In class, Wednesday Feb 17 &middot; about 40 minutes</p>
+<div class="tut-head">
+<p><strong>The situation.</strong> Superstore's new CEO asks: <strong>"Where does our money actually come from, and where are we losing
+it?"</strong> You'll show the parts five ways and decide which one answers her best.</p>
+<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
+<p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a treemap</li><li>Show shares with Percent of Total</li><li>Build a 100% stacked bar</li><li>Make a map that uses a rate, not a count</li><li>Build a waterfall chart (stretch)</li></ul>
+</div>
+<h3>Part 1: Treemap</h3>
+<ol class="steps">
+<li>Connect to Sample - Superstore. Click <em>Sub-Category</em>, then Ctrl-click (Cmd on a Mac) <em>Sales</em> and <em>Profit</em>. Open Show Me and click the treemap.</li>
+<li>Make sure <em>SUM(Sales)</em> is on Size and <em>SUM(Profit)</em> is on Color (drag them there if not). Click Color, Edit Colors, and pick a diverging palette. <span class="see">big boxes for big sellers, with money-losers in a different color.</span></li>
+<li>Rename the sheet <strong>Treemap</strong>. Which big boxes are losing money?</li>
+</ol>
+<h3>Part 2: Shares that add up</h3>
+<ol class="steps">
+<li>New sheet. <em>Category</em> to Rows, <em>Sales</em> to Columns, sort.</li>
+<li>Drag <em>Sales</em> onto Label. Right-click that label pill, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. <span class="see">three shares that add to 100%.</span></li>
+<li>Rename the sheet <strong>Category Share</strong>.</li>
+</ol>
+<h3>Part 3: The mix by region (100% stacked bar)</h3>
+<ol class="steps">
+<li>New sheet. <em>Region</em> to Rows, <em>Sales</em> to Columns, <em>Segment</em> to Color.</li>
+<li>Right-click <em>SUM(Sales)</em> on Columns, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. Right-click it again, <em>Compute Using</em>, <em>Segment</em>. <span class="see">every bar is now 100%, split by segment.</span></li>
+<li>Drag <em>Sales</em> onto Label and repeat the Percent of Total steps so each piece is labeled. Does the mix differ by region? Rename the sheet <strong>Mix by Region</strong>.</li>
+</ol>
+<h3>Part 4: A fair map</h3>
+<ol class="steps">
+<li>New sheet. Double-click <em>State/Province</em> (or <em>State</em>). Drag <em>Profit</em> to Color. <span class="see">big states look dramatic.</span></li>
+<li>Now drag <em>Profit Ratio</em> onto Color to replace Profit. <span class="see">the picture changes. A rate compares states fairly, whatever their size.</span></li>
+<li>Rename the sheet <strong>Profit Ratio Map</strong>.</li>
+</ol>
+<h3>Part 5 (stretch): A waterfall</h3>
+<ol class="steps">
+<li>New sheet. <em>Sub-Category</em> to Columns, <em>Profit</em> to Rows. Sort by profit, descending.</li>
+<li>Right-click <em>SUM(Profit)</em>, <em>Quick Table Calculation</em>, <em>Running Total</em>.</li>
+<li>On the Marks card, change the mark type from Automatic to <em>Gantt Bar</em>.</li>
+<li>Create a calculated field called <strong>Negative Profit</strong>: <code>-[Profit]</code>. Drag it to Size. <span class="see">floating bars that step up and down.</span></li>
+<li>Drag <em>Profit</em> to Color, then from the <em>Analysis</em> menu choose <em>Totals</em>, <em>Show Row Grand Totals</em>. <span class="see">a waterfall from zero to total profit, with each sub-category's push up or pull down.</span></li>
+</ol>
+<div class="callout"><strong>Turn in (complete/incomplete)</strong><p>A screenshot of the one chart you'd show the CEO, plus three sentences:</p>
 <ul>
 <li><strong>B.</strong> Where the money comes from (and where it leaks), in one sentence.</li>
 <li><strong>C.</strong> One guardrail: what a raw total would have made you get wrong, or what doesn't add up.</li>
 <li><strong>D.</strong> Why that chart type beats the others you made.</li>
 </ul></div>
 
-<h2 id="lab"><span class="num">12</span>Lab 6: what's the mix, and where is it moving?</h2>
+<h2 id="lab"><span class="num">12</span>Your analysis: what's the mix, and where is it moving?</h2>
+<p class="eyebrow">Part 2 of this week's assignment &middot; Wednesday, finish as homework</p>
+<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (treemaps, shares, 100% stacked bars, fair maps, and waterfalls) on your own track's data, for your own client's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
 <p><strong>No class Monday (Presidents' Day).</strong> Wednesday runs: your pod's
-<a href="speaking.html">story standup</a>, the lecture, then the mini-case above. The lab is homework,
-and Project Milestone 2 is due the same Sunday, so keep this lab focused: one main chart, done well.</p>
+<a href="speaking.html">story standup</a>, the lecture, then the tutorial above. Your analysis is homework,
+and Project Milestone 2 is due the same Sunday, so keep it focused: one main chart, done well.</p>
 <ol class="deliver">
 <li><strong>Interview your AI Client.</strong> This week your client asks what their total is made of and
 how that's changing. Use Who, What, Why, How, and What if. Ask which parts they care about most and

@@ -51,7 +51,7 @@
       <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
       <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
       <a href="data/practice-messy-coffee.csv"><span class="lbl">Ch. 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
-      <a href="data/fernway-running.csv"><span class="lbl">Ch. 1 mini-case</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
+      <a href="data/fernway-running.csv"><span class="lbl">Ch. 1 tutorial</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
       <a href="data/harbor-lane-2023-2024.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, old system, 2023 to 2024 (.csv)</a>
       <a href="data/harbor-lane-2025.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, new system, 2025 (.csv)</a>
       <a href="data/cedar-ridge-sales.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)</a>
@@ -80,7 +80,7 @@
 <a href="#ai"><span class="tnum">9.</span> Using AI well: a declutter critic</a>
 <a href="#vocab"><span class="tnum">10.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">11.</span> Discussion questions</a>
-<a href="#practice"><span class="tnum">12.</span> Skill practice: declutter and highlight</a>
+<a href="#tutorial"><span class="tnum">12.</span> Tutorial: declutter, highlight, and find the outlier</a>
 <a href="#case"><span class="tnum">13.</span> Case competition 2: Cedar Ridge Outfitters</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
@@ -318,22 +318,50 @@ In the case competition, your team decides how to use AI. Keep one shared AI dec
 <li>Is there such a thing as too clean? When might removing elements hurt?</li>
 </ol>
 
-<h2 id="practice"><span class="num">12</span>Skill practice: declutter and highlight</h2>
-<p class="eyebrow">This week the case is your mini-case and your lab. Do this practice on your own before Wednesday.</p>
-<p>Start with a default chart in Sample Superstore: <em>Sub-Category</em> on Rows, <em>Profit</em> on
-Columns, <em>Category</em> on Color. Then make it client-ready.</p>
-<table class="sumtable">
-<tr><th>Skill</th><th>Steps in Tableau</th></tr>
-<tr><td><strong>Sort and simplify</strong></td><td>Sort descending. Drag <em>Category</em> off Color. Everything goes one color.</td></tr>
-<tr><td><strong>Gray plus one color</strong></td><td>Create a calculated field: <em>IF SUM([Profit]) &lt; 0 THEN "Losing money" ELSE "Making money" END</em>. Drag it to Color. Click the color legend, Edit Colors: gray for "Making money," a strong color for "Losing money." Then remove the legend from view.</td></tr>
-<tr><td><strong>Lose the lines</strong></td><td>Format menu, <em>Lines</em>. Set Grid Lines to None. Format menu, <em>Borders</em>, and set Row Divider to None.</td></tr>
-<tr><td><strong>Label directly</strong></td><td>Click <em>Show Mark Labels</em> in the toolbar. Right-click the Profit axis and uncheck <em>Show Header</em>. Right-click a label, Format, and set the number to currency with no decimals.</td></tr>
-<tr><td><strong>Takeaway title</strong></td><td>Double-click the title and write your point as a sentence. Add a smaller second line describing the data.</td></tr>
-<tr><td><strong>Spot outliers</strong></td><td>On a new sheet, put <em>Order Date</em> (Month, continuous) on Columns and <em>Profit</em> on Rows. From the Analytics pane, drag <em>Distribution Band</em> onto the view, choose <em>Table</em>, and set the value to <em>Standard Deviation</em> with factors -2 and 2. Which months fall outside? Error, noise, or story?</td></tr>
-</table>
+<h2 id="tutorial"><span class="num">12</span>Tutorial: declutter, highlight, and find the outlier</h2>
+<p class="eyebrow">Part 1 of this week's assignment &middot; On your own before Wednesday &middot; about 40 minutes. Your team will need these skills for the case.</p>
+<div class="tut-head">
+<p><strong>The situation.</strong> You'll take a default Superstore chart and make it client-ready: cut the clutter, use color only for
+the point, add a performance rule (a KPI), write a takeaway title, and find the months that don't fit.</p>
+<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
+<p><strong>When you finish, you will be able to:</strong></p><ul><li>Remove gridlines, borders, axes, and legends</li><li>Use gray plus one color with a calculated field</li><li>Set a KPI threshold and show it with color or shapes</li><li>Write a takeaway title</li><li>Find outliers with a standard deviation band</li></ul>
+</div>
+<h3>Part 1: Start with the default</h3>
+<ol class="steps">
+<li>Connect to Sample - Superstore. <em>Sub-Category</em> to Rows, <em>Profit</em> to Columns, <em>Category</em> to Color. <span class="see">a busy chart with three colors and a legend.</span></li>
+<li>Duplicate the sheet so you can compare before and after later. Rename the copy <strong>Clean</strong>.</li>
+</ol>
+<h3>Part 2: Cut the clutter</h3>
+<ol class="steps">
+<li>Sort descending. Drag <em>Category</em> off Color. <span class="see">one color.</span></li>
+<li><em>Format</em> menu, <em>Lines</em>. Set Grid Lines to None. <em>Format</em> menu, <em>Borders</em>, and set Row Divider to None.</li>
+<li>Click <em>Show Mark Labels</em> in the toolbar. Right-click the Profit axis and uncheck <em>Show Header</em>.</li>
+<li>Right-click a label, <em>Format</em>, and set the number to Currency (Custom) with 0 decimals. <span class="see">a clean list of bars with round labels.</span></li>
+</ol>
+<h3>Part 3: Gray, plus one color, with a rule</h3>
+<ol class="steps">
+<li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Profit KPI</strong>: <code>IF SUM([Profit]) &lt; 0 THEN "Losing money" ELSE "Making money" END</code>.</li>
+<li>Drag Profit KPI to Color. Click Color, Edit Colors: gray for Making money, a strong color for Losing money. <span class="see">the money-losers jump out.</span></li>
+<li>Hide the legend (click it on the sheet's right side, then the X or <em>Hide Card</em>). The title will do its job.</li>
+</ol>
+<h3>Part 4: A takeaway title</h3>
+<ol class="steps">
+<li>Double-click the title. Replace it with your point as a sentence, like "Three sub-categories lose money; Tables loses the most."</li>
+<li>Add a second, smaller line: "Profit by sub-category, all years." Make it gray.</li>
+<li>Flip between your original sheet and Clean. Which one shows the point in one second?</li>
+</ol>
+<h3>Part 5: Find the outliers</h3>
+<ol class="steps">
+<li>New sheet. <em>Order Date</em> to Columns (second <em>Month</em>), <em>Profit</em> to Rows. Change the mark type to <em>Circle</em>.</li>
+<li>From the Analytics pane, drag <em>Distribution Band</em> onto the view and drop it on <em>Table</em>. Set the value to <em>Standard Deviation</em>, factors <strong>-2, 2</strong>, and click OK. <span class="see">a shaded band; most months sit inside it.</span></li>
+<li>Right-click any month outside the band, <em>Annotate</em>, <em>Mark</em>. For each one, decide: error, noise, or story? Write one line on each.</li>
+</ol>
+<div class="callout"><strong>Turn in (complete/incomplete)</strong><p>Nothing separate to turn in: this week's case is the assignment. Use these skills on your team's
+Cedar Ridge dashboard.</p></div>
 
 <h2 id="case"><span class="num">13</span>Case competition 2: Cedar Ridge Outfitters</h2>
-<p><strong>This week there's no lab.</strong> Monday: standup, lecture, then your team gets the case.
+<p class="eyebrow">Part 2 of this week's assignment &middot; Monday kickoff, Wednesday pitches</p>
+<p><strong>This week your own analysis is a team case.</strong> Use everything from the tutorial: declutter, color with a rule, takeaway titles, outliers. Monday: standup, lecture, then your team gets the case.
 Wednesday: finish, then every team presents, with guests from industry helping judge. The case is this
 week's assignment. New teams of about five, mixing EV and ER students, and different from your Case 1
 team.</p>
