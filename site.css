@@ -233,3 +233,30 @@ a.card:hover{border-color:var(--pink)}
 .chaphead .concepts span{background:transparent;border-color:#3A414B;color:#E8EAED}
 .chaphead .concepts .clabel{color:var(--teal)}
 h2 .num{color:var(--accent)}
+
+/* ---------- light / dark toggle ---------- */
+.theme-btn{margin-left:.4rem;width:40px;height:40px;border-radius:50%;border:1px solid var(--rule);background:#fff;color:var(--muted);font-size:18px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.theme-btn:hover{color:var(--accent);border-color:var(--accent)}
+.theme-btn .ico-sun{display:none}
+html[data-theme=dark] .theme-btn .ico-sun{display:inline}
+html[data-theme=dark] .theme-btn .ico-moon{display:none}
+html[data-theme=dark]{
+  color-scheme:dark;
+  --bg:#0E1116; --white:#0E1116; --off:#161A20; --card:#161A20;
+  --ink:#E8EAED; --ink-soft:#C9CED6; --muted:#AEB4BD; --light:#8A919B; --gray:#6B727C;
+  --border:#2A3038; --rule:#2A3038;
+  --accent:#FF5C9D; --accent-dark:#FF7FB2; --accent-pale:#2A1520;
+  --warn-pale:#2A1614; --good-pale:#12241C;
+}
+html[data-theme=dark] body{background:var(--bg)}
+html[data-theme=dark] .chaphead,html[data-theme=dark] .hero{--dark:#06080B;background:#06080B;box-shadow:0 0 0 100vmax #06080B}
+html[data-theme=dark] .hero{box-shadow:none}
+html[data-theme=dark] .topnav{background:#0E1116}
+html[data-theme=dark] .dd-btn,html[data-theme=dark] .topnav a.dd-btn,html[data-theme=dark] .theme-btn,
+html[data-theme=dark] .dd-btn:hover,html[data-theme=dark] .dd-btn:focus-visible{background:var(--card)}
+html[data-theme=dark] .dd-menu,html[data-theme=dark] .card,html[data-theme=dark] .kc,html[data-theme=dark] .takeaways,
+html[data-theme=dark] .prompt,html[data-theme=dark] .stat,html[data-theme=dark] .vocab div,html[data-theme=dark] .steps6 li,
+html[data-theme=dark] .printbox button,html[data-theme=dark] .q button{background:var(--card);color:var(--ink)}
+html[data-theme=dark] .tocbtn,html[data-theme=dark] .tryit-head,html[data-theme=dark] .deliver li::before,html[data-theme=dark] .skiplink{background:#2A3038;color:#fff}
+html[data-theme=dark] figure img{border-color:var(--border);border-radius:6px}
+html[data-theme=dark] .chaphead h1,html[data-theme=dark] .hero h1{color:#fff}

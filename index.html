@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
+<script>(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Data Visualization &amp; Storytelling in an AI World</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -58,6 +59,7 @@
       <a href="data/cedar-ridge-returns.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters returns, 2023 to 2025 (.csv)</a>
       </div>
     </div>
+    <button class="theme-btn" id="themebtn" type="button" aria-label="Switch to dark mode" title="Light or dark"><span class="ico-moon" aria-hidden="true">&#9790;</span><span class="ico-sun" aria-hidden="true">&#9788;</span></button>
   </div>
 </nav>
 <header class="hero">
@@ -128,6 +130,9 @@ Brooks analysts in class on Monday, January 11. Apply early, then come with ques
   function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
   btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
   document.addEventListener('click',closeAll);
+  var th=document.getElementById('themebtn');
+  if(th){var setLbl=function(){var d=document.documentElement.getAttribute('data-theme')==='dark';th.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');};setLbl();
+    th.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',d);try{localStorage.setItem('theme',d);}catch(e){}setLbl();});}
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
   var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
   if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
