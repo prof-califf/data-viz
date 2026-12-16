@@ -277,7 +277,7 @@ the point, add a performance rule (a KPI), write a takeaway title, and find the 
 </ol>
 <h3>Part 3: Gray, plus one color, with a rule</h3>
 <ol class="steps">
-<li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Profit KPI</strong>: <code>IF SUM([Profit]) &lt; 0 THEN "Losing money" ELSE "Making money" END</code>.</li>
+<li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Profit KPI</strong>: <code>IF SUM([Profit]) &lt; 0 THEN "Losing money" ELSE "Making money" END</code>. <span class="means">A rule for each mark: if its total profit is below zero, label it "Losing money". Otherwise, "Making money". Put it on Color, and you get exactly two colors, with a meaning you chose.</span></li>
 <li>Drag Profit KPI to Color. Click Color, Edit Colors: gray for Making money, a strong color for Losing money. <span class="see">the money-losers jump out.</span></li>
 <li>Hide the legend (click it on the sheet's right side, then the X or <em>Hide Card</em>). The title will do its job.</li>
 </ol>

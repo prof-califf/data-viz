@@ -398,13 +398,13 @@ best.</p>
 <h3>Part A, step 2: Check the types</h3>
 <ol class="steps">
 <li>Look at the small icon above each column: <strong>#</strong> number, <strong>Abc</strong> text, a calendar for dates. <span class="see"><em>sales</em> shows Abc, because of the "$" and commas.</span></li>
-<li>Click <em>Sheet 1</em>. From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Sales ($)</strong> and type: <code>FLOAT(REPLACE(REPLACE([Sales], "$", ""), ",", ""))</code>. <span class="see">Sales ($) in the Data pane with a # icon.</span></li>
-<li>Make another calculated field called <strong>Month (date)</strong>: <code>DATEPARSE("yyyy-MM", [Month])</code>. <span class="see">a calendar icon next to it.</span></li>
+<li>Click <em>Sheet 1</em>. From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Sales ($)</strong> and type: <code>FLOAT(REPLACE(REPLACE([Sales], "$", ""), ",", ""))</code>. <span class="see">Sales ($) in the Data pane with a # icon.</span> <span class="means">Your Sales column is text like "$1,240", so Tableau can't add it up. Read it from the inside out: the inner REPLACE swaps every "$" for nothing, the outer REPLACE does the same for every comma, and FLOAT turns what's left, "1240", into a real number.</span></li>
+<li>Make another calculated field called <strong>Month (date)</strong>: <code>DATEPARSE("yyyy-MM", [Month])</code>. <span class="see">a calendar icon next to it.</span> <span class="means">Month is stored as text like "2025-03". DATEPARSE tells Tableau the pattern of that text: four digits for the year (yyyy), a dash, then two for the month (MM). Now Tableau treats it as a real date and can put the months in order on a time axis.</span></li>
 </ol>
 <h3>Part A, step 3: Check the ranges</h3>
 <ol class="steps">
 <li>In the Data pane, click <em>Wait Minutes</em>. Open <em>Show Me</em> (top right) and click the histogram. <span class="see">most bars between about 8 and 16, and a lonely bar way out at 999.</span></li>
-<li>No coffee shop has a 16-hour wait. Blank out just the bad values, keeping the rows' sales. Create a calculated field called <strong>Wait (clean)</strong>: <code>IF [Wait Minutes] &gt;= 300 THEN NULL ELSE [Wait Minutes] END</code>. Make the histogram again with it. <span class="see">the 999 bar is gone.</span></li>
+<li>No coffee shop has a 16-hour wait. Blank out just the bad values, keeping the rows' sales. Create a calculated field called <strong>Wait (clean)</strong>: <code>IF [Wait Minutes] &gt;= 300 THEN NULL ELSE [Wait Minutes] END</code>. Make the histogram again with it. <span class="see">the 999 bar is gone.</span> <span class="means">A rule, row by row: if the wait is 300 minutes or more (impossible for a coffee shop), leave it blank (NULL). Otherwise keep the wait as it is. Blanks are skipped in averages, so one bad entry can't drag your numbers. Every IF needs an END.</span></li>
 </ol>
 <h3>Part A, step 4: Check the categories</h3>
 <ol class="steps">
@@ -424,7 +424,7 @@ best.</p>
 <li>Connect to <em>Sample - Superstore</em> (start page, under Saved Data Sources). Make each chart on its own sheet and name the sheet for its question.</li>
 <li><strong>"Which sub-categories sell the most?"</strong> (ranking): <em>Sub-Category</em> to Rows, <em>Sales</em> to Columns, sort descending.</li>
 <li><strong>"How have sales changed over time?"</strong> (change): <em>Order Date</em> to Columns, right-click, choose the second <em>Month</em>. <em>Sales</em> to Rows.</li>
-<li><strong>"What share of sales comes from each customer segment?"</strong> (parts of a whole): <em>Sales</em> to Columns, <em>Segment</em> to Color. Drag <em>Sales</em> onto Label, right-click it, Quick Table Calculation, <em>Percent of Total</em>. <span class="see">one bar split into three labeled shares.</span></li>
+<li><strong>"What share of sales comes from each customer segment?"</strong> (parts of a whole): <em>Sales</em> to Columns, <em>Segment</em> to Color. Drag <em>Sales</em> onto Label, right-click it, Quick Table Calculation, <em>Percent of Total</em>. <span class="see">one bar split into three labeled shares.</span> <span class="means">A quick table calculation does math on the numbers already in your chart. Percent of Total divides each segment's sales by the total of all segments, so the pieces add to 100%.</span></li>
 <li><strong>"How big is a typical order?"</strong> (distribution): click <em>Sales</em>, Show Me, histogram. Then on a new sheet drag <em>Sales</em> to Text, right-click, <em>Measure</em>, <em>Average</em>; do it again with <em>Median</em>. <span class="see">the average is much bigger than the median. A few huge orders pull it up.</span></li>
 <li><strong>"Do customers who buy more also bring more profit?"</strong> (relationship): <em>Sales</em> to Columns, <em>Profit</em> to Rows, <em>Customer Name</em> to Detail. <span class="see">a cloud of dots, one per customer.</span></li>
 <li><strong>"What were total sales?"</strong> (one number): <em>Sales</em> to Text. Click Text on the Marks card and make the font large. Give it a title that says what the number is.</li>

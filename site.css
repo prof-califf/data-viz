@@ -322,3 +322,6 @@ html[data-theme=dark] .ifig-try{color:var(--teal)}
 .ifig-legend{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem;font-size:13.5px;color:#5A626C}
 .ifig-legend button{border:1px solid #C9CED6;border-radius:999px}
 .ifig-legend button.on{border-color:#FF3D8A;background:#FFE9F2}
+.steps .means{display:block;margin-top:.45rem;padding:.55rem .8rem;background:var(--card,#fff);border-left:3px solid var(--teal);border-radius:4px;font-size:15.5px;line-height:1.55;color:var(--muted)}
+.steps .means::before{content:"What this means: ";font-weight:700;color:var(--teal-dark)}
+html[data-theme=dark] .steps .means::before{color:var(--teal)}

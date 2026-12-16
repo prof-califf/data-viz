@@ -296,18 +296,18 @@ fairly, and test whether the trend is real.</p>
 <h3>Part 3: Year over year growth</h3>
 <ol class="steps">
 <li>Duplicate the Years Compared sheet (right-click its tab, <em>Duplicate</em>).</li>
-<li>Right-click <em>SUM(Sales)</em> on Rows, <em>Quick Table Calculation</em>, <em>Year over Year Growth</em>. If the numbers look wrong, right-click it again, <em>Edit Table Calculation</em>, <em>Specific Dimensions</em>, and check only <em>Year of Order Date</em>. <span class="see">each month's growth vs. the same month last year.</span></li>
+<li>Right-click <em>SUM(Sales)</em> on Rows, <em>Quick Table Calculation</em>, <em>Year over Year Growth</em>. If the numbers look wrong, right-click it again, <em>Edit Table Calculation</em>, <em>Specific Dimensions</em>, and check only <em>Year of Order Date</em>. <span class="see">each month's growth vs. the same month last year.</span> <span class="means">Year over Year Growth compares each month with the same month one year earlier, so January is compared to last January, not to December. That takes the seasons out. Specific Dimensions tells Tableau to step through years, not through months.</span></li>
 <li>Is January usually up or down compared to the January before?</li>
 </ol>
 <h3>Part 4: Smooth it</h3>
 <ol class="steps">
-<li>Duplicate Monthly Sales. Right-click <em>SUM(Sales)</em>, <em>Quick Table Calculation</em>, <em>Moving Average</em>. <span class="see">a smoother line.</span></li>
+<li>Duplicate Monthly Sales. Right-click <em>SUM(Sales)</em>, <em>Quick Table Calculation</em>, <em>Moving Average</em>. <span class="see">a smoother line.</span> <span class="means">A moving average replaces each month with the average of it and the months just before it (by default, the two before). Single odd months matter less, so the trend underneath is easier to see.</span></li>
 <li>Right-click it, <em>Edit Table Calculation</em>, and set it to average the 3 previous values. What's the long-run direction?</li>
 </ol>
 <h3>Part 5: Index the categories</h3>
 <ol class="steps">
 <li>New sheet. <em>Order Date</em> to Columns (as YEAR), <em>Sales</em> to Rows, <em>Category</em> to Color. <span class="see">three lines of different sizes.</span></li>
-<li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Index</strong>: <code>SUM([Sales]) / LOOKUP(SUM([Sales]), FIRST()) * 100</code>.</li>
+<li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Index</strong>: <code>SUM([Sales]) / LOOKUP(SUM([Sales]), FIRST()) * 100</code>. <span class="means">LOOKUP(SUM([Sales]), FIRST()) grabs the sales from the first month in the chart. Dividing each month by that first month and multiplying by 100 makes every line start at 100. A category at 130 has grown 30% since the start, whatever its size, so big and small categories are compared fairly.</span></li>
 <li>Replace <em>Sales</em> on Rows with <em>Index</em>. Right-click it, <em>Compute Using</em>, <em>Order Date</em>. <span class="see">every line starts at 100. Which category grew fastest?</span></li>
 <li>Rename the sheet <strong>Indexed Growth</strong>.</li>
 </ol>

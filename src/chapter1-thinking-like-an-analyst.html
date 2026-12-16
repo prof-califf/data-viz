@@ -364,6 +364,16 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <tr><td><strong>Racing</strong></td><td>Lightweight, snug shoes for races and fast workouts, often with a carbon plate in the sole. The most expensive.</td></tr>
 </table>
 <p>Channels: <em>Running stores</em> are independent shops that carry Fernway; <em>Online</em> is Fernway's website; <em>Fernway stores</em> are the brand's own stores.</p>
+<div class="callout"><strong>How to read a formula</strong>
+<p>You'll write your first calculated field today. Five things to know:</p>
+<ul>
+<li><code>[Square brackets]</code> hold a field name, spelled exactly as it is in the Data pane.</li>
+<li><code>SUM( )</code> adds up all the rows in each mark (each bar or dot). <code>COUNTD( )</code> counts how many <em>different</em> values there are.</li>
+<li><code>"Quotes"</code> mean text. Numbers have no quotes.</li>
+<li><code>IF ... THEN ... ELSE ... END</code> is a rule: if this is true, use that, otherwise use the other. Every IF needs an END.</li>
+<li>Tableau runs the formula separately for each mark in your chart, so one formula gives each region, month, or product its own answer.</li>
+</ul>
+<p>Every formula in this book has a "What this means" note under it. Read it before you move on.</p></div>
 <h3>Part 1: Connect and meet the data</h3>
 <ol class="steps">
 <li>Download fernway-running.csv. Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose the file. <span class="see">the Data Source page, with a grid of rows at the bottom.</span></li>
@@ -396,7 +406,7 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 </ol>
 <h3>Part 5: Is anything odd? (if you have time)</h3>
 <ol class="steps">
-<li>From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Return Rate</strong> and type: <code>SUM([Pairs Returned]) / SUM([Pairs Sold])</code>. Click OK. <span class="see">Return Rate in the Data pane.</span></li>
+<li>From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Return Rate</strong> and type: <code>SUM([Pairs Returned]) / SUM([Pairs Sold])</code>. Click OK. <span class="see">Return Rate in the Data pane.</span> <span class="means">Add up every pair returned, then divide by every pair sold. The answer is the share of pairs that came back, so 0.08 means 8 out of 100. Tableau does this for each mark in your chart, so each shoe line gets its own rate.</span></li>
 <li>Right-click Return Rate in the Data pane, choose <em>Default Properties</em>, <em>Number Format</em>, then <em>Percentage</em> with 1 decimal.</li>
 <li>New worksheet. Drag <em>Shoe Line</em> to Rows, <em>Channel</em> to Columns, and <em>Return Rate</em> to Text. <span class="see">a small table of return rates. One cell is much higher than the rest.</span></li>
 <li>Drag <em>Return Rate</em> to Color too, so the odd cell stands out. Rename the sheet <strong>Returns</strong>.</li>
@@ -421,18 +431,3 @@ question. Keep your answer in mind when our guests talk.</p></div>
 </ul>
 <p>Write down one question of your own before they arrive.</p></div>
 
-<details class="srcbox">
-<summary><h3 id="sources">Sources and further reading</h3></summary>
-<ul>
-<li>Nancy Duarte, <em>Resonate: Present Visual Stories That Transform Audiences</em> (Wiley, 2010), on the audience as the hero of a presentation.</li>
-<li>L. Frank Baum, <em>The Wonderful Wizard of Oz</em> (1900).</li>
-<li>Brent Dykes, <em>Effective Data Storytelling: How to Drive Change with Data, Narrative, and Visuals</em> (Wiley, 2019). Source of the "last mile of analytics" framing in section 2.</li>
-<li>Cole Nussbaumer Knaflic, <em>Storytelling with Data: A Data Visualization Guide for Business Professionals</em> (Wiley, 2015). Source of the exploring vs. explaining distinction and the Big Idea.</li>
-<li>storytelling with data, <a href="https://www.storytellingwithdata.com/ai-data-storytelling" target="_blank" rel="noopener">AI and data storytelling</a>: a free primer, a five-part blog series, and an Analytics Power Hour podcast episode on using AI in data storytelling.</li>
-<li>Tamara Munzner, <em>Visualization Analysis and Design</em> (CRC Press, 2014). Source of the What, Why, How approach behind the requirements questions in section 7.</li>
-<li>Electric car sales: IEA (2026), <em>Global EV Outlook 2026</em>, licence CC BY 4.0, as processed by <a href="https://ourworldindata.org/grapher/electric-car-sales" target="_blank" rel="noopener">Our World in Data</a>. "Electric" includes fully battery-electric cars and plug-in hybrids.</li>
-<li>NorthStar Retail, Maya, and the self-checkout example are fictional, made up for teaching.</li>
-</ul>
-</details>
-
-<nav class="pn" aria-label="Chapters"><a class="pn-next" href="chapter2-choosing-the-right-visual.html"><span class="pn-k">Chapter 2 &rarr;</span><span class="pn-t">Choosing the Right Visual</span></a></nav>

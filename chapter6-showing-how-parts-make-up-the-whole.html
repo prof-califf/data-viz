@@ -308,13 +308,13 @@ it?"</strong> You'll show the parts five ways and decide which one answers her b
 <h3>Part 2: Shares that add up</h3>
 <ol class="steps">
 <li>New sheet. <em>Category</em> to Rows, <em>Sales</em> to Columns, sort.</li>
-<li>Drag <em>Sales</em> onto Label. Right-click that label pill, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. <span class="see">three shares that add to 100%.</span></li>
+<li>Drag <em>Sales</em> onto Label. Right-click that label pill, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. <span class="see">three shares that add to 100%.</span> <span class="means">Percent of Total divides each piece by the total of all the pieces in the chart, so the shares add to 100%.</span></li>
 <li>Rename the sheet <strong>Category Share</strong>.</li>
 </ol>
 <h3>Part 3: The mix by region (100% stacked bar)</h3>
 <ol class="steps">
 <li>New sheet. <em>Region</em> to Rows, <em>Sales</em> to Columns, <em>Segment</em> to Color.</li>
-<li>Right-click <em>SUM(Sales)</em> on Columns, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. Right-click it again, <em>Compute Using</em>, <em>Segment</em>. <span class="see">every bar is now 100%, split by segment.</span></li>
+<li>Right-click <em>SUM(Sales)</em> on Columns, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. Right-click it again, <em>Compute Using</em>, <em>Segment</em>. <span class="see">every bar is now 100%, split by segment.</span> <span class="means">Compute Using tells Tableau what "total" means. Computing by Segment means: within each region's bar, divide each segment by that region's total. So every bar adds to 100%, and you compare the mix, not the size.</span></li>
 <li>Drag <em>Sales</em> onto Label and repeat the Percent of Total steps so each piece is labeled. Does the mix differ by region? Rename the sheet <strong>Mix by Region</strong>.</li>
 </ol>
 <h3>Part 4: A fair map</h3>
@@ -326,9 +326,9 @@ it?"</strong> You'll show the parts five ways and decide which one answers her b
 <h3>Part 5 (stretch): A waterfall</h3>
 <ol class="steps">
 <li>New sheet. <em>Sub-Category</em> to Columns, <em>Profit</em> to Rows. Sort by profit, descending.</li>
-<li>Right-click <em>SUM(Profit)</em>, <em>Quick Table Calculation</em>, <em>Running Total</em>.</li>
+<li>Right-click <em>SUM(Profit)</em>, <em>Quick Table Calculation</em>, <em>Running Total</em>. <span class="means">A running total adds each bar to everything before it, so each bar shows where the total stands after that step.</span></li>
 <li>On the Marks card, change the mark type from Automatic to <em>Gantt Bar</em>.</li>
-<li>Create a calculated field called <strong>Negative Profit</strong>: <code>-[Profit]</code>. Drag it to Size. <span class="see">floating bars that step up and down.</span></li>
+<li>Create a calculated field called <strong>Negative Profit</strong>: <code>-[Profit]</code>. Drag it to Size. <span class="see">floating bars that step up and down.</span> <span class="means">The minus sign flips each profit. Used as Size on a Gantt bar, it draws each bar downward from the running total by that step's profit, which is what makes the bars float.</span></li>
 <li>Drag <em>Profit</em> to Color, then from the <em>Analysis</em> menu choose <em>Totals</em>, <em>Show Row Grand Totals</em>. <span class="see">a waterfall from zero to total profit, with each sub-category's push up or pull down.</span></li>
 </ol>
 <div class="callout"><strong>Turn in (complete/incomplete)</strong><p>A screenshot of the one chart you'd show the CEO, plus three sentences:</p>

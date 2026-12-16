@@ -444,11 +444,65 @@ def render(num, sid, t):
         out.append(f"<h3>{ptitle}</h3>")
         out.append('<ol class="steps">')
         for st in steps:
+            means = ""
+            if " MEANS: " in st:
+                st, m = st.split(" MEANS: ", 1)
+                means = f' <span class="means">{m}</span>'
             if " SEE: " in st:
                 a, b = st.split(" SEE: ", 1)
-                out.append(f'<li>{a} <span class="see">{b}</span></li>')
+                out.append(f'<li>{a} <span class="see">{b}</span>{means}</li>')
             else:
-                out.append(f"<li>{st}</li>")
+                out.append(f"<li>{st}{means}</li>")
         out.append("</ol>")
     out.append('<div class="callout"><strong>Turn in (complete/incomplete)</strong>' + t["turnin"] + "</div>")
     return "\n".join(out) + "\n\n"
+
+
+COMBINE = dict(
+ title="Tutorial: combine tables",
+ when="Before Project Milestone 1 &middot; Homework, assigned Wednesday Jan 13, finish before class Wednesday Jan 20 &middot; about 25 minutes",
+ situation='''Superstore's VP of Sales wants to know: <strong>"Which region has the most returns, and who's the
+manager there?"</strong> The answer lives in three tables: Orders, Returns, and People. You'll see how Tableau
+connects them, break the connection on purpose, and practice a union. Do this before your team combines its
+own data for Milestone 1.''',
+ need=["Tableau","Data: Sample - Superstore (comes with Tableau; it has Orders, People, and Returns tables)",
+       'Two small practice files: <a href="data/coffee-q1.csv">coffee-q1.csv</a> and <a href="data/coffee-q2.csv">coffee-q2.csv</a>'],
+ able=["Read a relationship: which tables, and which key connects them","Explain inner vs. left joins, and spot the inner-join trap",
+       "Union two files and merge mismatched columns","Check any combination with a row count and a known total",
+       "Tell AI exactly how to combine files, and check what it gives you"],
+ extra="",
+ parts=[
+  ("Part 1: See how the tables connect (5 minutes)",[
+   "Connect to <em>Sample - Superstore</em> and open the <em>Data Source</em> tab. SEE: Orders on the left, with curved lines to People and Returns. MEANS: Tableau already connected the three tables for you. Each curved line (Tableau calls it a noodle) is a <strong>relationship</strong>: a note that says how two tables match up. Orders is the main table, one row per product in an order. Returns lists only the orders that came back. People lists one manager per region.",
+   "Click the line between Orders and Returns. SEE: <em>Order ID</em> = <em>Order ID (Returns)</em>. MEANS: this is the <strong>key</strong>, the column both tables share. An order in Orders matches a row in Returns when the Order IDs are the same. When two tables have a column with the same name, Tableau adds the table name in parentheses so you can tell them apart.",
+   "Click the line between Orders and People. SEE: <em>Region</em> = <em>Region (People)</em>. MEANS: each order's region is matched to the manager of that region.",
+   "Click <em>Orders</em> and look at the row count above the data grid. SEE: about 10,194 rows. Write it down. MEANS: this is your before number. Any time you combine tables, compare against it.",
+  ]),
+  ("Part 2: Return rate by region (7 minutes)",[
+   "Go to <em>Sheet 1</em>. Drag <em>Sales</em> to Text. SEE: about $2.33M. Write it down. MEANS: your known total. With relationships, Tableau still counts each order once, so this matches Orders on its own.",
+   "Create a calculated field <strong>Return Rate</strong>: <code>COUNTD(IF [Returned] = \"Yes\" THEN [Order ID] END) / COUNTD([Order ID])</code>. Format it as a percentage. MEANS: an order can have several rows (one per product), so we count orders with <code>COUNTD</code>, which counts each different Order ID once. The top half counts only orders marked \"Yes\" in Returns; for every other order the IF gives a blank, and COUNTD skips blanks. The bottom half counts all orders. Top divided by bottom: the share of orders that came back.",
+   "Put <em>Region</em> and <em>Regional Manager</em> on Rows and <em>Return Rate</em> on Columns. Sort. SEE: Central about 3.3% (Roxanne Rodriguez), East about 3.0% (Chuck Magee), South about 2.9% (Fred Suzuki), and West about 11.5% (Sadie Pawthorne). West stands out: nearly four times the others. Title the sheet with the answer, like \"West's return rate is nearly four times the rest.\" MEANS: Tableau used both noodles at once: Returns to mark the returned orders, People to add the managers.",
+  ]),
+  ("Part 3: Break it on purpose: inner vs. left (7 minutes)",[
+   "Back on the <em>Data Source</em> tab, double-click <em>Orders</em>. A new box opens. Drag <em>Returns</em> from the left pane into that box, next to Orders. SEE: a Venn diagram icon between them. MEANS: this is an old-style <strong>join</strong>. Unlike a relationship, a join glues the two tables into one big table before you build anything, so its type matters a lot.",
+   "Click the Venn icon and choose <em>Inner</em>. Look at the row count. SEE: it falls from about 10,194 to a small fraction. MEANS: an inner join keeps only rows that match in <em>both</em> tables. Returns only lists returned orders, so every order that wasn't returned just disappeared.",
+   "Go back to your Return Rate sheet. SEE: every region shows 100% instead of about 3% to 12%, and total sales collapsed. MEANS: nothing errored. Tableau did exactly what you asked. This is why you always check the row count and a known total.",
+   "Switch the join to <em>Left</em>. SEE: about 10,194 rows again, about $2.33M again, and normal return rates. MEANS: a left join keeps every row from the left table (Orders) and adds the return info where it exists. That's what you want for a rate.",
+   "Drag <em>Returns</em> back out of the Orders box, so it's a relationship again. MEANS: relationships decide this for you, chart by chart, which is why they're Tableau's default. Now you know what can go wrong underneath.",
+  ]),
+  ("Part 4: Union two files (5 minutes)",[
+   "Choose <em>Data</em>, <em>New Data Source</em>, <em>Text file</em>, and pick <em>coffee-q1.csv</em>. Note: 9 rows.",
+   "In the left pane, drag <em>coffee-q2.csv</em> onto the canvas, directly under coffee-q1, onto <em>Drag table to union</em>. SEE: 18 rows, plus a <em>Table Name</em> column showing which file each row came from. MEANS: a <strong>union</strong> stacks files with the same columns on top of each other: more rows, same columns. Use it when data comes in pieces by time or place.",
+   "Look at the columns. SEE: two money columns, <em>Sales</em> and <em>Revenue $</em>, each half empty. Select both, right-click, <em>Merge Mismatched Fields</em>. SEE: one column, no gaps. MEANS: the two files called the same thing by different names, so Tableau couldn't tell they were the same. Merging tells it they are.",
+  ]),
+  ("Part 5: Have AI do it, then check (3 minutes)",[
+   'Read <a href="#yours">section 7</a>. Copy the AI prompt and fill in the blanks for coffee-q1 and coffee-q2: key, level of detail, and "keep every row."',
+   "Run it in Claude or ChatGPT with the two files attached. Compare its row count and total sales with what Tableau gave you in Part 4. MEANS: AI can do the work, but you're the one who signs off. If its numbers don't match Tableau's, find out why before you use its file.",
+  ]),
+ ],
+ turnin='''<p>A screenshot of your Return Rate by region chart (with managers), plus three lines:</p>
+<ul>
+<li>Row count and total sales before and after the inner join. What would you have told the VP if you hadn't checked?</li>
+<li>Did the AI's union match Tableau's? If not, what was different?</li>
+<li>Your team's plan: which files you'll combine for the project, on what key, and at what level of detail.</li>
+</ul>''')
