@@ -46,8 +46,17 @@ stores are doing.</p>
 <p>You could build eight dashboards. Then a ninth for Sarah, who wants the whole chain. Then you'd
 update all nine every month, forever. Or you could build one dashboard where each manager picks a region
 and sees their own stores:</p>
-<figure class="wide">
-<img src="img/ch4-interactive.png" alt="A dashboard titled Northwest: app sign-ups nearly doubled in six months. At the top left is a dropdown that reads Pick your region: Northwest. Below it, a sorted bar chart of the eight Northwest stores, from Portland Pearl at 31 percent of shoppers signed up down to Salem at 21 percent. Portland Pearl is highlighted in blue, and a tooltip box beside it reads: Portland Pearl, 31 percent of shoppers signed up in month 6, up from 15 percent in month 1, 1st of 8 in Northwest. Orange notes point out the filter and the tooltip.">
+<figure class="ifig" id="ifig-filter">
+<p class="ifig-try">Try it: pick a region, then hover or tap a bar.</p>
+<div class="ifig-card">
+<p class="ifig-title"></p>
+<label class="ifig-ctl">Pick your region:
+<select><option>Northwest</option><option>Southeast</option><option>Midwest</option><option>Northeast</option></select></label>
+<p class="ifig-sub">Share of shoppers who signed up, by store, in the sixth month after launch</p>
+<svg role="group" aria-label="Bar chart of app sign-ups by store for the chosen region"></svg>
+<div class="ifig-tip" hidden></div>
+<noscript><img src="img/ch4-interactive.png" alt="NorthStar dashboard with a region filter and a tooltip."></noscript>
+</div>
 <figcaption>One dashboard, eight views. The filter picks the region. The tooltip adds detail for anyone
 who hovers. NorthStar's data is fictional.</figcaption>
 </figure>
@@ -148,10 +157,18 @@ so it must tell your story on its own. Interaction is extra.</p></div>
 <h2 id="groups"><span class="num">6</span>Averages hide groups</h2>
 <p>Here's a strong argument for letting people filter by group. Sarah's chain-wide report says 18% of
 shoppers signed up for the app, month after month. Flat. Nothing to see. Then someone splits it by region:</p>
-<figure class="wide">
-<img src="img/ch4-segments.png" alt="Two line charts of the share of shoppers who signed up for the app over six months. On the left, the chain average is flat at about 18 percent. On the right, the same data by region: Northwest rises from 14 to 26 percent, Southeast falls from 22 to 11 percent, and Midwest and Northeast stay near 18 percent.">
-<figcaption>The flat line on the left is real. So are the two big moves on the right. The average hides
-them by adding them together. Fictional data.</figcaption>
+<figure class="ifig" id="ifig-groups">
+<p class="ifig-try">Try it: switch the view, then click a region to highlight it.</p>
+<div class="ifig-card">
+<div class="ifig-toggle" role="group" aria-label="Choose a view"><button type="button" data-mode="avg" class="on" aria-pressed="true">Chain average</button><button type="button" data-mode="reg" aria-pressed="false">By region</button></div>
+<p class="ifig-title"></p>
+<p class="ifig-sub">Shoppers who signed up for the app (%), first six months after launch</p>
+<svg viewBox="0 0 720 285" role="img" aria-label="Line chart of app sign-ups over six months"></svg>
+<div class="ifig-legend"></div>
+<noscript><img src="img/ch4-segments.png" alt="Chain average flat, regions moving in opposite directions."></noscript>
+</div>
+<figcaption>The flat chain average is real. So are the two big moves under it. The average hides them by
+adding them together. Fictional data.</figcaption>
 </figure>
 <p>Northwest is surging. Southeast is collapsing. The two cancel out, so the average looks calm. If
 Sarah only saw the average, she'd miss both the region to learn from and the region in trouble. The
@@ -433,3 +450,5 @@ filter by?</li>
 </details>
 
 <nav class="pn" aria-label="Chapters"><a href="chapter3-building-dashboards-that-tell-a-story.html"><span class="pn-k">&larr; Chapter 3</span><span class="pn-t">Building Dashboards That Tell a Story</span></a><a class="pn-next" href="chapter5-seeing-change-over-time.html"><span class="pn-k">Chapter 5 &rarr;</span><span class="pn-t">Seeing Change Over Time</span></a></nav>
+
+<script src="js/ch4.js" defer></script>
