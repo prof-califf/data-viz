@@ -229,7 +229,7 @@ Make the histogram again with Wait (clean). The 999 bar is gone.</li>
 <li><strong>Two spellings, one store.</strong> In the Data pane, right-click <em>store</em>, choose <em>Create</em>, then <em>Group</em>. Ctrl-click (Cmd-click on a Mac) <em>Pier St.</em> and <em>Pier Street</em>, click <em>Group</em>, and name the group <strong>Pier Street</strong>. Click OK. Use the new field, <strong>store (group)</strong>, from now on.</li>
 <li><strong>A test store.</strong> Drag store (group) to the Filters shelf and uncheck <em>TEST</em>. Then right-click the filter and choose <em>Apply to Worksheets</em>, then <em>All Using This Data Source</em>, so it's gone everywhere.</li>
 <li><strong>Duplicates.</strong> Drag <em>Month (date)</em> to Rows next to the store. Choose the month level from its menu (right-click, <em>Month</em>, the second one). Then drag the count field at the bottom of the Data pane (called <em>practice-messy-coffee.csv (Count)</em>) to Text. Every row should show 1. Two show <strong>2</strong>: Market Square in March and May are in the file twice.</li>
-<li>Tableau Desktop can't delete a single row, so fix duplicates at the source. Open the CSV in Excel. On the <em>Data</em> tab, click <em>Remove Duplicates</em>, leave every column checked, and click OK. Excel should say it removed 2. Save the file (keep it as CSV). Back in Tableau, choose <em>Data</em> menu, then <em>Refresh</em>. The 2s are now 1s.</li>
+<li>Tableau Desktop can't delete a single row, so fix duplicates at the source. Open the CSV in a plain text editor (Notepad on Windows, TextEdit on a Mac). Find the two lines that appear twice in a row (Market Square, 2025-03 and Market Square, 2025-05) and delete one copy of each. Save. Back in Tableau, choose the <em>Data</em> menu, then <em>Refresh</em>. The 2s are now 1s. (With big files, use Tableau Prep or Excel's <em>Remove Duplicates</em> instead. Careful with Excel: it likes to turn text like "2025-01" into dates and change them when it saves.)</li>
 </ol>
 
 <p><strong>Step 5. Check your work, and log it.</strong></p>
@@ -244,7 +244,7 @@ Make the histogram again with Wait (clean). The 999 bar is gone.</li>
 <tr><td>Wait times of 999</td><td>2</td><td>Excluded the values (set to blank), kept the rows</td><td>Impossible; likely a code for "unknown"</td></tr>
 <tr><td>"Pier St." and "Pier Street"</td><td>4</td><td>Fixed: grouped as Pier Street</td><td>Same store, two spellings</td></tr>
 <tr><td>TEST store</td><td>2</td><td>Excluded with a filter</td><td>Not a real store</td></tr>
-<tr><td>Duplicate rows</td><td>2</td><td>Fixed: removed in Excel, refreshed Tableau</td><td>Would double count sales</td></tr>
+<tr><td>Duplicate rows</td><td>2</td><td>Fixed: deleted the extra copies in the source file, refreshed Tableau</td><td>Would double count sales</td></tr>
 <tr><td>Blank sales</td><td>2</td><td>Flagged: left blank, noted in write-up</td><td>True value unknown</td></tr>
 </table>
 <p>That's the whole routine. On your track data, the problems will be different, but the five steps are
