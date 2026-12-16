@@ -38,7 +38,7 @@ COURSE = [
 
 AI_PAGES = [
     ("primer.html", "Read first", "Student AI primer"),
-    (None, "Week 2 on", "AI Client: meet your boss"),
+    ("clients.html", "Week 2 on", "Meet your clients: Valerie and Camille"),
 ]
 
 DATA = [
@@ -65,6 +65,7 @@ PAGES = [
     ("schedule.html", "Schedule", "page"),
     ("data.html", "Data Dictionary", "page"),
     ("cleaning.html", "Cleaning Your Data", "page"),
+    ("clients.html", "Meet Your Clients", "page"),
     ("project.html", "The Client Project", "page"),
     ("first-day.html", "First day", "page"),
     ("speaking.html", "Talking data", "page"),
