@@ -50,6 +50,7 @@
       <a href="cleaning.html"><span class="lbl">Every dataset</span>Cleaning your data: extract, transform, load</a>
       <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
       <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/practice-messy-coffee.csv"><span class="lbl">Ch. 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
       <a href="data/fernway-running.csv"><span class="lbl">Ch. 1 mini-case</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
       <a href="data/harbor-lane-2023-2024.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, old system, 2023 to 2024 (.csv)</a>
       <a href="data/harbor-lane-2025.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, new system, 2025 (.csv)</a>
@@ -73,7 +74,7 @@
 <a href="#familiar"><span class="tnum">3.</span> Use familiar charts (mostly)</a>
 <a href="#zero"><span class="tnum">4.</span> Bars start at zero</a>
 <a href="#typical"><span class="tnum">5.</span> Typical vs. average: mean, median, and distributions</a>
-<a href="#clean"><span class="tnum">6.</span> Before you chart: check and clean your data</a>
+<a href="#clean"><span class="tnum">6.</span> Before you chart: check and clean your data (with a tutorial)</a>
 <a href="#labels"><span class="tnum">7.</span> Label everything</a>
 <a href="#tryit"><span class="tnum">8.</span> Try it: pick the chart</a>
 <a href="#ai"><span class="tnum">9.</span> Using AI well: options and tradeoffs</a>
@@ -251,6 +252,67 @@ blank. Charted as-is, this table would invent a third store, ignore the sales co
 when you can't trust it, or <strong>flag</strong> it when you keep it but your audience should know. Never
 change data silently. An odd value isn't always an error: before you exclude it, ask whether it's
 impossible or just surprising. Surprising might be your story.</p></div>
+<h3 id="tutorial">Tutorial: clean a messy file, step by step</h3>
+<p>Do this along with the class demo on Wednesday, or on your own. It takes about 20 minutes. Download
+<a href="data/practice-messy-coffee.csv">practice-messy-coffee.csv</a>: monthly sales and average wait
+times for a small coffee chain with three stores, January to August 2025. It has the same problems as the
+table above, and a few more.</p>
+
+<p><strong>Step 1. Connect and find out what one row is.</strong></p>
+<ol>
+<li>Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose practice-messy-coffee.csv.</li>
+<li>You're now on the <strong>Data Source page</strong>. Look at the grid of rows at the bottom. Each row is one store in one month.</li>
+<li>Do the math: 3 stores &times; 8 months = <strong>24 rows</strong> expected. Look just above the grid: Tableau says <strong>28 rows</strong>. Four rows are extra. Write that down; you'll find them.</li>
+</ol>
+
+<p><strong>Step 2. Check the types.</strong></p>
+<ol>
+<li>Look at the small icon above each column name. <strong>#</strong> means number, <strong>Abc</strong> means text, a calendar means date.</li>
+<li><em>sales</em> shows <strong>Abc</strong>. It's text because of the "$" and commas, so Tableau can't add it up.</li>
+<li>Fix it with a calculated field. Click <em>Sheet 1</em> at the bottom. From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Sales ($)</strong> and type:
+<div class="prompt">FLOAT(REPLACE(REPLACE([sales], "$", ""), ",", ""))</div>
+Click OK. You should see Sales ($) in the Data pane with a <strong>#</strong> icon. That's the field you'll use from now on.</li>
+<li><em>month</em> is also text ("2025-01"). Make another calculated field called <strong>Month (date)</strong>:
+<div class="prompt">DATEPARSE("yyyy-MM", [month])</div>
+You should see a calendar icon next to it.</li>
+</ol>
+
+<p><strong>Step 3. Check the ranges.</strong></p>
+<ol>
+<li>In the Data pane, click <em>wait_minutes</em>. Open <em>Show Me</em> (top right) and click the histogram.</li>
+<li>You should see most bars between about 8 and 16 minutes, and a lonely bar way out at <strong>999</strong>. No coffee shop has a 16-hour wait. It's almost certainly a code for "unknown."</li>
+<li>Don't delete those rows: their sales numbers are fine. Instead, blank out just the bad wait times. Create a calculated field called <strong>Wait (clean)</strong>:
+<div class="prompt">IF [wait_minutes] &gt;= 300 THEN NULL ELSE [wait_minutes] END</div>
+Make the histogram again with Wait (clean). The 999 bar is gone.</li>
+</ol>
+
+<p><strong>Step 4. Check the categories.</strong></p>
+<ol>
+<li>New sheet. Drag <em>store</em> to Rows. You should see five names: College Way, Market Square, Pier St., Pier Street, and TEST.</li>
+<li><strong>Two spellings, one store.</strong> In the Data pane, right-click <em>store</em>, choose <em>Create</em>, then <em>Group</em>. Ctrl-click (Cmd-click on a Mac) <em>Pier St.</em> and <em>Pier Street</em>, click <em>Group</em>, and name the group <strong>Pier Street</strong>. Click OK. Use the new field, <strong>store (group)</strong>, from now on.</li>
+<li><strong>A test store.</strong> Drag store (group) to the Filters shelf and uncheck <em>TEST</em>. Then right-click the filter and choose <em>Apply to Worksheets</em>, then <em>All Using This Data Source</em>, so it's gone everywhere.</li>
+<li><strong>Duplicates.</strong> Drag <em>Month (date)</em> to Rows next to the store. Choose the month level from its menu (right-click, <em>Month</em>, the second one). Then drag the count field at the bottom of the Data pane (called <em>practice-messy-coffee.csv (Count)</em>) to Text. Every row should show 1. Two show <strong>2</strong>: Market Square in March and May are in the file twice.</li>
+<li>Tableau Desktop can't delete a single row, so fix duplicates at the source. Open the CSV in Excel. On the <em>Data</em> tab, click <em>Remove Duplicates</em>, leave every column checked, and click OK. Excel should say it removed 2. Save the file (keep it as CSV). Back in Tableau, choose <em>Data</em> menu, then <em>Refresh</em>. The 2s are now 1s.</li>
+</ol>
+
+<p><strong>Step 5. Check your work, and log it.</strong></p>
+<ol>
+<li>On the duplicates sheet, every store-month should show 1, and you should count <strong>3 stores &times; 8 months = 24</strong> rows. That matches what you expected in Step 1.</li>
+<li>Make a quick bar chart: store (group) on Rows, Sales ($) on Columns. Look at the bottom right of the view: Tableau shows a small note like <strong>"2 nulls."</strong> Two months have no sales recorded. Don't guess them. <strong>Flag</strong> them: say so in your notes, and know that those two store-months are missing from the totals.</li>
+<li>Fill in your cleaning log:</li>
+</ol>
+<table class="sumtable">
+<tr><th>Problem found</th><th>Rows</th><th>What I did</th><th>Why</th></tr>
+<tr><td>Sales stored as text</td><td>All</td><td>Fixed: calculated field Sales ($)</td><td>Text can't be added up</td></tr>
+<tr><td>Wait times of 999</td><td>2</td><td>Excluded the values (set to blank), kept the rows</td><td>Impossible; likely a code for "unknown"</td></tr>
+<tr><td>"Pier St." and "Pier Street"</td><td>4</td><td>Fixed: grouped as Pier Street</td><td>Same store, two spellings</td></tr>
+<tr><td>TEST store</td><td>2</td><td>Excluded with a filter</td><td>Not a real store</td></tr>
+<tr><td>Duplicate rows</td><td>2</td><td>Fixed: removed in Excel, refreshed Tableau</td><td>Would double count sales</td></tr>
+<tr><td>Blank sales</td><td>2</td><td>Flagged: left blank, noted in write-up</td><td>True value unknown</td></tr>
+</table>
+<p>That's the whole routine. On your track data, the problems will be different, but the five steps are
+the same.</p>
+
 <p>The <a href="cleaning.html">cleaning guide</a> goes further: the ten most common fixes, combining
 files, and a cleaning log template. You'll use it in this week's lab, and both case competitions start
 with messy files you'll need to clean.</p>

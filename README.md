@@ -29,6 +29,7 @@ cards in `src/index.html`.
 - `data/electric-car-sales.csv` EV track. IEA Global EV Outlook 2026 (CC BY 4.0) via Our World in Data.
   Mixes countries with regional totals (World, Europe, European Union (27), Rest of World).
 - `data/cedar-ridge-sales.csv`, `data/cedar-ridge-returns.csv` Case competition 2. Messy files to join, built by `tools/make_cedar_ridge.py` then `tools/make_messy_cases.py`. Clean answer key in `tools/answer-keys/`.
+- `data/practice-messy-coffee.csv` Chapter 2 cleaning tutorial. Built by `tools/make_practice_messy.py`.
 - `data/fernway-running.csv` Chapter 1 mini-case. Synthetic, built by `tools/make_fernway.py`.
 - `data/harbor-lane-2023-2024.csv`, `data/harbor-lane-2025.csv` Case competition 1. Messy files to union, built by `tools/make_harbor_lane.py` then `tools/make_messy_cases.py`. Clean answer key in `tools/answer-keys/`.
 - `data/cascade-valley-er.csv` ER track. Fictional, adapted from the Real World Fake Data hospital ER dataset.

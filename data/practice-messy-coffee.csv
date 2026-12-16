@@ -1,0 +1,29 @@
+store,month,sales,wait_minutes
+Pier Street,2025-01,"$5,295",13
+Market Square,2025-01,"$5,708",16
+College Way,2025-01,"$3,870",15
+TEST,2025-01,$1,0
+Pier St.,2025-02,"$5,662",11
+Market Square,2025-02,"$5,358",999
+College Way,2025-02,"$4,072",15
+Pier Street,2025-03,"$5,884",14
+Market Square,2025-03,"$5,105",11
+Market Square,2025-03,"$5,105",11
+College Way,2025-03,"$3,831",11
+Pier St.,2025-04,"$4,780",10
+TEST,2025-04,$1,0
+Market Square,2025-04,,14
+College Way,2025-04,"$4,183",9
+Pier Street,2025-05,"$4,133",15
+Market Square,2025-05,"$4,104",8
+Market Square,2025-05,"$4,104",8
+College Way,2025-05,"$6,134",8
+Pier St.,2025-06,"$4,303",11
+Market Square,2025-06,"$6,104",10
+College Way,2025-06,"$5,894",999
+Pier Street,2025-07,"$4,553",11
+Market Square,2025-07,"$5,094",11
+College Way,2025-07,,11
+Pier St.,2025-08,"$6,120",14
+Market Square,2025-08,"$4,517",13
+College Way,2025-08,"$4,796",10
