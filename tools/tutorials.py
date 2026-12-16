@@ -139,10 +139,11 @@ three tiles, a trend, a comparison, and the ask. Every piece matches one ingredi
           "Build big-number tiles that show the change, not only the total",
           "Use color to point at the one region that matters",
           "Assemble a dashboard with a takeaway title and an ask"],
-    extra="""<div class="callout"><strong>Your data's years</strong>
-<p>Tableau moves Superstore's dates forward in each new version, so your years may differ from a
-classmate's. That's fine. The formulas below always use the latest year in your data and the year
-before it. The numbers in "You should see" are rounded.</p></div>""",
+    extra="""<div class="callout"><strong>Check your version</strong>
+<p>This tutorial uses the Superstore that comes with current Tableau (2025 and later): orders from 2023
+to 2026, and a <em>Customer Name</em> field but no Customer ID. Older versions shift the years and some
+numbers a little. The formulas always use the latest year in your data, so they work either way. The
+numbers in "You should see" are rounded.</p></div>""",
     parts=[
         ("Part 1: Storyboard with the recipe (5 minutes, no Tableau)", [
             "On paper, write five lines: <strong>A</strong> who it's for (the VP of Sales), <strong>B</strong> leave blank for your Big Idea, <strong>C</strong> what you'll compare to (last year, other regions), <strong>D</strong> which region you'll color (blank for now), <strong>E</strong> leave blank for the ask.",
@@ -152,15 +153,15 @@ before it. The numbers in "You should see" are rounded.</p></div>""",
             "Connect to <em>Sample - Superstore</em>. Choose <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Latest Year</strong> and type <code>{ FIXED : MAX(YEAR([Order Date])) }</code>. Click OK. SEE: a new field in the Data pane. This finds the last year in your data, whatever it is.",
             "Make four more the same way:<br><strong>This Year Sales</strong>: <code>IF YEAR([Order Date]) = [Latest Year] THEN [Sales] END</code><br><strong>Last Year Sales</strong>: <code>IF YEAR([Order Date]) = [Latest Year] - 1 THEN [Sales] END</code><br><strong>This Year Profit</strong>: <code>IF YEAR([Order Date]) = [Latest Year] THEN [Profit] END</code><br><strong>Last Year Profit</strong>: <code>IF YEAR([Order Date]) = [Latest Year] - 1 THEN [Profit] END</code>",
             "Now the comparisons:<br><strong>Sales Growth</strong>: <code>SUM([This Year Sales]) / SUM([Last Year Sales]) - 1</code><br><strong>This Year Profit Ratio</strong>: <code>SUM([This Year Profit]) / SUM([This Year Sales])</code><br><strong>Profit Ratio Change</strong>: <code>(SUM([This Year Profit]) / SUM([This Year Sales]) - SUM([Last Year Profit]) / SUM([Last Year Sales])) * 100</code>",
-            "And customers:<br><strong>This Year Customers</strong>: <code>COUNTD(IF YEAR([Order Date]) = [Latest Year] THEN [Customer ID] END)</code><br><strong>Customer Growth</strong>: <code>COUNTD(IF YEAR([Order Date]) = [Latest Year] THEN [Customer ID] END) / COUNTD(IF YEAR([Order Date]) = [Latest Year] - 1 THEN [Customer ID] END) - 1</code>",
+            "And customers:<br><strong>This Year Customers</strong>: <code>COUNTD(IF YEAR([Order Date]) = [Latest Year] THEN [Customer Name] END)</code><br><strong>Customer Growth</strong>: <code>COUNTD(IF YEAR([Order Date]) = [Latest Year] THEN [Customer Name] END) / COUNTD(IF YEAR([Order Date]) = [Latest Year] - 1 THEN [Customer Name] END) - 1</code>",
             "Typo check: if a field shows a red error at the bottom of the box, compare it letter by letter with the formula above. Brackets and capital letters matter.",
         ]),
         ("Part 3: Three tiles (10 minutes)", [
-            "New sheet. Drag <em>This Year Sales</em> to <em>Text</em> on the Marks card. Then drag <em>Sales Growth</em> to <em>Text</em> too. SEE: two numbers, about $733K and 0.2.",
-            "Right-click <em>Sales Growth</em> in the Data pane, <em>Default Properties</em>, <em>Number Format</em>, <em>Custom</em>, and type <code>+0%;-0%</code>. Do the same for <em>Customer Growth</em>. For <em>Profit Ratio Change</em>, type <code>+0.0 \"pts\";-0.0 \"pts\"</code>. For <em>This Year Profit Ratio</em>, choose <em>Percentage</em>, 1 decimal. SEE: the tile now reads about $733K and +20%.",
-            "Click <em>Text</em> on the Marks card, then the <em>...</em> button. Put a small gray line on top, \"Revenue vs. last year.\" Make the dollar amount big (about 24 pt) and the +20% bold and teal. Rename the sheet <strong>Tile Sales</strong>.",
-            "Right-click the sheet tab, <em>Duplicate</em>. Swap the two fields for <em>This Year Profit Ratio</em> and <em>Profit Ratio Change</em>, change the top line to \"Profit ratio vs. last year,\" and make the change <strong>pink</strong>, because it went down. Rename it <strong>Tile Profit</strong>. SEE: about 12.7% and -0.7 pts.",
-            "Duplicate again for <em>This Year Customers</em> and <em>Customer Growth</em>, \"Customers vs. last year,\" in teal. Rename it <strong>Tile Customers</strong>. SEE: about 693 and +9%.",
+            "New sheet. Drag <em>This Year Sales</em> to <em>Text</em> on the Marks card. Then drag <em>Sales Growth</em> to <em>Text</em> too. SEE: two numbers, about $746K and 0.21.",
+            "Right-click <em>Sales Growth</em> in the Data pane, <em>Default Properties</em>, <em>Number Format</em>, <em>Custom</em>, and type <code>+0%;-0%</code>. Do the same for <em>Customer Growth</em>. For <em>Profit Ratio Change</em>, type <code>+0.0 \"pts\";-0.0 \"pts\"</code>. For <em>This Year Profit Ratio</em>, choose <em>Percentage</em>, 1 decimal. SEE: the tile now reads about $746K and +21%.",
+            "Click <em>Text</em> on the Marks card, then the <em>...</em> button. Put a small gray line on top, \"Revenue vs. last year.\" Make the dollar amount big (about 24 pt) and the +21% bold and teal. Rename the sheet <strong>Tile Sales</strong>.",
+            "Right-click the sheet tab, <em>Duplicate</em>. Swap the two fields for <em>This Year Profit Ratio</em> and <em>Profit Ratio Change</em>, change the top line to \"Profit ratio vs. last year,\" and make the change <strong>pink</strong>, because it went down. Rename it <strong>Tile Profit</strong>. SEE: about 12.9% and -0.6 pts.",
+            "Duplicate again for <em>This Year Customers</em> and <em>Customer Growth</em>, \"Customers vs. last year,\" in teal. Rename it <strong>Tile Customers</strong>. SEE: about 700 and +8%.",
         ]),
         ("Part 4: The trend, with one region in color (10 minutes)", [
             "New sheet. Drag <em>Order Date</em> to Columns (it shows as YEAR). Drag <em>Profit Ratio</em> to Rows. Drag <em>Region</em> to <em>Color</em>. SEE: four lines, one per region. If your data has no <em>Profit Ratio</em> field, create it: <code>SUM([Profit]) / SUM([Sales])</code>.",
@@ -169,7 +170,7 @@ before it. The numbers in "You should see" are rounded.</p></div>""",
             "Click <em>Label</em> on the Marks card, check <em>Show mark labels</em>, and choose <em>Line Ends</em>. Double-click the title and write what it shows, like \"Central's margin fell to 5% last year.\" Rename the sheet <strong>Trend</strong>.",
         ]),
         ("Part 5: Growth by region (5 minutes)", [
-            "New sheet. <em>Region</em> to Rows, <em>Sales Growth</em> to Columns. Click the sort-descending button in the toolbar. SEE: West and South near +30%, East near +18%, Central at about 0%.",
+            "New sheet. <em>Region</em> to Rows, <em>Sales Growth</em> to Columns. Click the sort-descending button in the toolbar. SEE: West near +37%, South near +31%, East near +19%, and Central about -1%: no growth at all.",
             "Drag <em>Region</em> to <em>Color</em>. SEE: Tableau reuses the colors you picked in Part 4, so Central is pink and West is teal on both charts.",
             "Turn on mark labels. Title it \"Growth by region.\" Rename the sheet <strong>Growth</strong>.",
         ]),
@@ -186,7 +187,7 @@ before it. The numbers in "You should see" are rounded.</p></div>""",
         ]),
         ("Stretch, if you finish early: the why", [
             "Create <strong>Discount Band</strong>: <code>IF [Discount] = 0 THEN \"No discount\" ELSEIF [Discount] <= 0.2 THEN \"Up to 20%\" ELSE \"Over 20%\" END</code>.",
-            "New sheet. <em>Discount Band</em> to Rows, <em>This Year Profit</em> to Columns. Drag <em>Region</em> to Filters and keep only Central. SEE: Central's orders discounted over 20% lost about $19.5K last year. That's the why, and it sharpens your ask: \"Cap Central's discounts at 20%.\"",
+            "New sheet. <em>Discount Band</em> to Rows, <em>This Year Profit</em> to Columns. Drag <em>Region</em> to Filters and keep only Central. SEE: Central's orders discounted over 20% lost about $19.6K last year. That's the why, and it sharpens your ask: \"Cap Central's discounts at 20%.\"",
         ]),
     ],
     turnin="""<p>A screenshot of your dashboard, plus five lines, one per ingredient:</p>

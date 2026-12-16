@@ -7,9 +7,9 @@ def poly(xs,ys): return ' '.join(f'{x:.1f},{y:.1f}' for x,y in zip(xs,ys))
 def beat(L,x,y): return (f'<g class="beat"><circle cx="{x}" cy="{y}" r="10" fill="{PINK}"/>'
     f'<text x="{x}" y="{y+4}" text-anchor="middle" fill="#fff" style="{F};font-size:11px;font-weight:700">{L}</text></g>')
 # Profit ratio (%) by region, four years, and sales growth in the latest year (Sample - Superstore)
-PR={'East':[13.3,13.5,11.1,15.6],'South':[11.4,11.7,18.9,7.2],'West':[13.6,14.6,12.8,17.5],'Central':[0.5,11.4,13.5,5.1]}
-GROWTH=[('West',33,TEALD,'+33%'),('South',31,'#C9CED6','+31%'),('East',18,'#C9CED6','+18%'),('Central',0,PINK,'0%')]
-KPIS=[('Revenue vs. last year','$733K','+20%',TEALD),('Profit ratio vs. last year','12.7%','-0.7 pts',PINKT),('Customers vs. last year','693','+9%',TEALD)]
+PR={'East':[14.0,13.5,11.3,15.7],'South':[11.4,11.7,18.9,7.2],'West':[13.4,14.7,12.9,17.6],'Central':[0.5,11.4,13.5,5.1]}
+GROWTH=[('West',37,TEALD,'+37%'),('South',31,'#C9CED6','+31%'),('East',19,'#C9CED6','+19%'),('Central',0,PINK,'-1%')]
+KPIS=[('Revenue vs. last year','$746K','+21%',TEALD),('Profit ratio vs. last year','12.9%','-0.6 pts',PINKT),('Customers vs. last year','700','+8%',TEALD)]
 W,H=800,340; g=''
 g+=f'<rect x="10" y="10" width="600" height="314" rx="10" fill="#FCFCFA"/>'
 g+=f'<text x="40" y="36" fill="{LG}" style="{F};font-size:11px">For: VP of Sales &#183; latest year vs. the year before</text>'
@@ -31,7 +31,7 @@ for r in ['East','South','West','Central']:
     g+=f'<polyline{cls} points="{poly(xs,[yv(v) for v in vals])}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
 g+=f'<circle class="dot" cx="{xs[-1]}" cy="{yv(5.1):.1f}" r="4" fill="{PINK}"/>'
 g+=f'<text x="{xs[-1]+9}" y="{yv(5.1)+4:.1f}" fill="{PINKT}" style="{F};font-size:10.5px;font-weight:700">Central</text>'
-g+=f'<text x="{xs[-1]+9}" y="{yv(17.5)+4:.1f}" fill="{TEALD}" style="{F};font-size:10.5px;font-weight:700">West</text>'
+g+=f'<text x="{xs[-1]+9}" y="{yv(17.6)+4:.1f}" fill="{TEALD}" style="{F};font-size:10.5px;font-weight:700">West</text>'
 g+=f'<text x="{xs[0]}" y="302" text-anchor="middle" fill="{LG}" style="{F};font-size:10px">4 yrs ago</text><text x="{xs[-1]}" y="302" text-anchor="middle" fill="{LG}" style="{F};font-size:10px">Last year</text>'
 # growth panel
 g+=f'<rect x="344" y="148" width="246" height="160" rx="6" fill="#fff" stroke="{RULE}"/><text x="358" y="168" fill="{GRAY}" style="{F};font-size:11px">Sales growth by region, last year</text>'
@@ -52,7 +52,7 @@ for k,(L,t) in enumerate([('A','Audience framing'),('B','Big Idea'),('C','Contex
     y=54+k*26
     g+=f'<circle cx="638" cy="{y-4}" r="8" fill="{PINK}"/><text x="638" y="{y}" text-anchor="middle" fill="#fff" style="{F};font-size:10px;font-weight:700">{L}</text><text x="654" y="{y}" fill="#C9CED6" style="{F};font-size:12px">{t}</text>'
 svg=(f'<svg class="herochart" viewBox="0 0 {W} {H}" role="img" aria-label="A sales dashboard built on Tableau\'s Sample Superstore data, titled West is growing, Central is slipping. '
-     f'Revenue is up 20 percent, profit ratio is 12.7 percent, down 0.7 points, and customers are up 9 percent. Central\'s profit ratio fell to 5.1 percent last year while West rose to 17.5 percent. '
-     f'Sales grew 33 percent in West and about 0 percent in Central. Pink markers A to E show the five ingredients of a data story. The ask: move Q1 growth budget to West and cap Central discounts at 20 percent.">{g}</svg>')
+     f'Revenue is up 21 percent, profit ratio is 12.9 percent, down 0.6 points, and customers are up 8 percent. Central\'s profit ratio fell to 5.1 percent last year while West rose to 17.6 percent. '
+     f'Sales grew 37 percent in West and fell 1 percent in Central. Pink markers A to E show the five ingredients of a data story. The ask: move Q1 growth budget to West and cap Central discounts at 20 percent.">{g}</svg>')
 open('src/hero-dashboard.svg.inc','w').write(svg)
 print(len(svg))
