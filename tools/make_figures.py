@@ -486,6 +486,195 @@ def ch4_interactive():
     save(fig, "ch4-interactive.png")
 
 
+# ---------------------------------------------------------------- Chapter 5
+NS_SALES_Y1 = [402, 410, 431, 438, 445, 452, 449, 455, 447, 470, 492, 541]  # $K per store, fictional
+NS_SALES_Y2 = [431, 437, 457, 466, 470, 481, 478, 484, 476, 498, 521, 572]
+
+
+def ch5_january():
+    fig, axs = plt.subplots(1, 2, figsize=(11.5, 4.2))
+    m = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    ax = axs[0]
+    x = list(range(13))
+    seq = NS_SALES_Y1[-1:] + NS_SALES_Y2[:12]
+    ax.plot(range(2), seq[:2], color="#c0392b", linewidth=3)
+    ax.plot(range(1, 13), seq[1:], color=GRAY, linewidth=2)
+    ax.set_xticks(range(13))
+    ax.set_xticklabels(["Dec"] + m, fontsize=8)
+    ax.set_ylim(0, 620)
+    ax.text(0.3, 590, "Jan vs. Dec: -20%", color="#c0392b", fontsize=10, fontweight="bold")
+    ax.set_title("Compared to last month: panic", fontsize=12, fontweight="bold", color=INK, loc="left")
+    ax.set_ylabel("Avg. monthly sales per store ($K)", fontsize=9)
+    ax = axs[1]
+    ax.plot(range(12), NS_SALES_Y1, color=LIGHT, linewidth=2.5)
+    ax.plot(range(12), NS_SALES_Y2, color=ACCENT, linewidth=3)
+    ax.text(11.2, NS_SALES_Y2[-1], "This year", color=ACCENT, fontsize=10, fontweight="bold", va="center")
+    ax.text(11.2, NS_SALES_Y1[-1] - 25, "Last year", color=GRAY, fontsize=10, va="center")
+    ax.set_xticks(range(12))
+    ax.set_xticklabels(m, fontsize=8)
+    ax.set_xlim(-0.3, 13.2)
+    ax.set_ylim(0, 620)
+    ax.text(0, 575, "Jan vs. last Jan: +7%", color=ACCENT, fontsize=10, fontweight="bold")
+    ax.set_title("Compared to the same month last year: fine", fontsize=12, fontweight="bold", color=INK, loc="left")
+    fig.text(0.125, -0.03, "NorthStar Retail, two years of monthly sales. Fictional data.", fontsize=8.5, color=MUTED)
+    fig.subplots_adjust(wspace=0.25)
+    save(fig, "ch5-january.png")
+
+
+def ch5_index():
+    fig, axs = plt.subplots(1, 2, figsize=(11.5, 4.2))
+    yrs = list(range(2020, 2027))
+    big = [5200, 5350, 5500, 5650, 5800, 5950, 6100]   # members, fictional
+    small = [400, 480, 590, 720, 880, 1060, 1290]
+    ax = axs[0]
+    ax.plot(yrs, big, color=GRAY, linewidth=2.5)
+    ax.plot(yrs, small, color=ACCENT, linewidth=3)
+    ax.text(2026.15, big[-1], "Portland", color=GRAY, fontsize=10, va="center")
+    ax.text(2026.15, small[-1], "Boise", color=ACCENT, fontsize=10, va="center", fontweight="bold")
+    ax.set_xlim(2019.7, 2027.3)
+    ax.set_ylim(0, 7000)
+    ax.set_ylabel("App members", fontsize=9)
+    ax.set_title("Raw numbers: Portland looks like the story", fontsize=12, fontweight="bold", color=INK, loc="left")
+    ax = axs[1]
+    ib = [v / big[0] * 100 for v in big]
+    isml = [v / small[0] * 100 for v in small]
+    ax.plot(yrs, ib, color=GRAY, linewidth=2.5)
+    ax.plot(yrs, isml, color=ACCENT, linewidth=3)
+    ax.axhline(100, color="#bbbbbb", linewidth=0.8, linestyle=":")
+    ax.text(2026.15, ib[-1], f"Portland\n{ib[-1]:.0f}", color=GRAY, fontsize=10, va="center")
+    ax.text(2026.15, isml[-1], f"Boise\n{isml[-1]:.0f}", color=ACCENT, fontsize=10, va="center", fontweight="bold")
+    ax.set_xlim(2019.7, 2027.3)
+    ax.set_ylabel("Index (2020 = 100)", fontsize=9)
+    ax.set_title("Indexed to 2020: Boise is the story", fontsize=12, fontweight="bold", color=INK, loc="left")
+    fig.text(0.125, -0.03, "NorthStar Retail app members in two stores. Fictional data.", fontsize=8.5, color=MUTED)
+    fig.subplots_adjust(wspace=0.3)
+    save(fig, "ch5-index.png")
+
+
+def ch5_ci():
+    fig, ax = plt.subplots(figsize=(9, 3.4))
+    rows = [("Sales growth: staff stores\nvs. comparison stores", 1.8, 0.4, 3.2, ACCENT),
+            ("Basket size growth: staff stores\nvs. comparison stores", 0.7, -1.0, 2.4, GRAY)]
+    for i, (lab, est, lo, hi, col) in enumerate(rows):
+        y = 1 - i
+        ax.plot([lo, hi], [y, y], color=col, linewidth=3, solid_capstyle="round")
+        ax.plot(est, y, "o", color=col, markersize=11)
+        ax.text(hi + 0.15, y, f"{est:+.1f} pts  (range {lo:+.1f} to {hi:+.1f})", va="center", fontsize=10, color=col)
+    ax.axvline(0, color="#888888", linewidth=1, linestyle="--")
+    ax.text(0.05, 1.45, "No difference", fontsize=9, color=MUTED)
+    ax.set_yticks([1, 0])
+    ax.set_yticklabels([r[0] for r in rows], fontsize=10)
+    ax.set_ylim(-0.6, 1.7)
+    ax.set_xlim(-2, 6.5)
+    ax.set_xlabel("Difference, in percentage points (dot = best estimate, line = 95% confidence interval)", fontsize=9)
+    save(fig, "ch5-ci.png")
+
+
+# ---------------------------------------------------------------- Chapter 6
+NS_CATS = [("Grocery", 31), ("Home", 19), ("Apparel", 15), ("Electronics", 12), ("Beauty", 9),
+           ("Toys", 8), ("Garden", 6)]
+
+
+def ch6_pie_bar():
+    fig, axs = plt.subplots(1, 2, figsize=(11, 4.2), gridspec_kw={"width_ratios": [1, 1.2]})
+    pal = ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1"]
+    axs[0].pie([v for _, v in NS_CATS], labels=[n for n, _ in NS_CATS], colors=pal, startangle=90,
+               counterclock=False, textprops={"fontsize": 9})
+    axs[0].set_title("Which is bigger: Apparel or Electronics?", fontsize=11.5, color=INK, fontweight="bold")
+    ax = axs[1]
+    names = [n for n, _ in NS_CATS][::-1]
+    vals = [v for _, v in NS_CATS][::-1]
+    ax.barh(names, vals, color=[ACCENT if n == "Grocery" else LIGHT for n in names])
+    for i, v in enumerate(vals):
+        ax.text(v + 0.5, i, f"{v}%", va="center", fontsize=9.5, color=MUTED)
+    ax.set_xlim(0, 36)
+    ax.set_xticks([])
+    ax.spines["bottom"].set_visible(False)
+    ax.set_title("Same data, sorted bars: easy", fontsize=11.5, color=INK, fontweight="bold", loc="left")
+    fig.text(0.125, -0.02, "NorthStar Retail, share of sales by category. Fictional data.", fontsize=8.5, color=MUTED)
+    save(fig, "ch6-pie-bar.png")
+
+
+def ch6_mix():
+    import numpy as np
+    fig, ax = plt.subplots(figsize=(10, 3.8))
+    yrs = ["2023", "2024", "2025", "2026"]
+    instore = [88, 85, 82, 79]
+    pickup = [7, 8, 8, 8]
+    online = [5, 7, 10, 13]
+    left = np.zeros(4)
+    for vals, lab, col in [(instore, "In-store", LIGHT), (pickup, "Curbside pickup", "#9fb8d6"),
+                           (online, "Delivery", ACCENT)]:
+        ax.barh(yrs, vals, left=left, color=col, edgecolor="white")
+        for i, v in enumerate(vals):
+            ax.text(left[i] + v / 2, i, f"{v}%", ha="center", va="center", fontsize=9,
+                    color="white" if col == ACCENT else INK)
+        left += vals
+    ax.set_xlim(0, 100)
+    ax.set_xticks([])
+    ax.spines["bottom"].set_visible(False)
+    ax.invert_yaxis()
+    ax.set_ylim(3.5, -0.9)
+    ax.set_title("Total sales grew 3% a year. Delivery's share nearly tripled.", fontsize=12,
+                 fontweight="bold", color=INK, loc="left", pad=26)
+    for x, t, c in [(0.0, "In-store", MUTED), (0.12, "Curbside pickup", "#6f8fb8"), (0.32, "Delivery", ACCENT)]:
+        ax.text(x, 1.02, t, transform=ax.transAxes, fontsize=10, color=c, fontweight="bold")
+    fig.text(0.125, -0.02, "NorthStar Retail, share of sales by channel. Fictional data.", fontsize=8.5, color=MUTED)
+    save(fig, "ch6-mix.png")
+
+
+def ch6_waterfall():
+    fig, ax = plt.subplots(figsize=(10, 4.4))
+    steps = [("Profit\n2025", 52.0, "total"), ("More\ndelivery\norders", 6.5, "up"),
+             ("Higher\nwages", -4.0, "down"), ("Delivery\nfees", -3.5, "down"),
+             ("Fewer\nmarkdowns", 2.0, "up"), ("Profit\n2026", 53.0, "total")]
+    run = 0
+    for i, (lab, v, kind) in enumerate(steps):
+        if kind == "total":
+            ax.bar(i, v, color=GRAY, width=0.6)
+            ax.text(i, v + 0.8, f"${v:.0f}M", ha="center", fontsize=10, color=INK, fontweight="bold")
+            run = v
+        else:
+            bottom = run if v > 0 else run + v
+            ax.bar(i, abs(v), bottom=bottom, color=ACCENT if v > 0 else "#c0392b", width=0.6)
+            ax.text(i, run + max(v, 0) + 0.8, f"{v:+.1f}", ha="center", fontsize=10,
+                    color=ACCENT if v > 0 else "#c0392b")
+            run += v
+    ax.set_xticks(range(len(steps)))
+    ax.set_xticklabels([s[0] for s in steps], fontsize=9)
+    ax.set_ylim(0, 64)
+    ax.set_ylabel("Profit ($M)", fontsize=9)
+    ax.set_title("Profit barely moved, but a lot happened underneath", fontsize=12, fontweight="bold",
+                 color=INK, loc="left")
+    fig.text(0.125, -0.08, "NorthStar Retail. Fictional data.", fontsize=8.5, color=MUTED)
+    save(fig, "ch6-waterfall.png")
+
+
+def ch6_percapita():
+    fig, axs = plt.subplots(1, 2, figsize=(11, 3.8), sharey=True)
+    st = ["Washington", "Oregon", "Idaho", "Montana"]
+    members = [41000, 22000, 9500, 6800]          # fictional
+    pop = [7.9, 4.3, 2.0, 1.1]                   # millions, rounded
+    per = [m / p / 1000 for m, p in zip(members, pop)]
+    axs[0].barh(st[::-1], members[::-1], color=LIGHT)
+    for i, v in enumerate(members[::-1]):
+        axs[0].text(v + 600, i, f"{v:,}", va="center", fontsize=9, color=MUTED)
+    axs[0].set_title("Total app members", fontsize=11.5, color=INK, fontweight="bold", loc="left")
+    axs[0].set_xlim(0, 50000)
+    axs[0].set_xticks([])
+    order = per[::-1]
+    axs[1].barh(st[::-1], order, color=[ACCENT if v == max(per) else LIGHT for v in order])
+    for i, v in enumerate(order):
+        axs[1].text(v + 0.1, i, f"{v:.1f}", va="center", fontsize=9, color=MUTED)
+    axs[1].set_title("Members per 1,000 residents", fontsize=11.5, color=INK, fontweight="bold", loc="left")
+    axs[1].set_xlim(0, 8)
+    axs[1].set_xticks([])
+    for ax in axs:
+        ax.spines["bottom"].set_visible(False)
+    fig.text(0.125, -0.03, "NorthStar Retail app members by state (fictional). Populations rounded.", fontsize=8.5, color=MUTED)
+    save(fig, "ch6-percapita.png")
+
+
 if __name__ == "__main__":
     os.makedirs(IMG, exist_ok=True)
     ch1_northstar()
@@ -501,4 +690,11 @@ if __name__ == "__main__":
     ch3_layout()
     ch4_segments()
     ch4_interactive()
+    ch5_january()
+    ch5_index()
+    ch5_ci()
+    ch6_pie_bar()
+    ch6_mix()
+    ch6_waterfall()
+    ch6_percapita()
     print("figures written to", IMG)

@@ -1,0 +1,349 @@
+<header class="chaphead">
+<p class="eyebrow">Chapter 5 &middot; Week 5</p>
+<h1>Seeing Change Over Time</h1>
+<p class="anchor">Running example: <strong>NorthStar Retail</strong>, the January scare and the sign-up staff test</p>
+<div class="concepts"><span class="clabel">Key concepts</span><span>Line charts for time</span><span>Seasonality</span><span>Year over year</span><span>Indexing</span><span>Signal vs. noise</span><span>Confidence intervals</span><span>p-values</span></div>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#scare"><span class="tnum">1.</span> The January scare</a>
+<a href="#lines"><span class="tnum">2.</span> Charts for time</a>
+<a href="#like"><span class="tnum">3.</span> Compare like with like</a>
+<a href="#index"><span class="tnum">4.</span> Different sizes? Index them</a>
+<a href="#events"><span class="tnum">5.</span> Mark what happened</a>
+<a href="#noise"><span class="tnum">6.</span> Is it real, or just noise?</a>
+<a href="#tryit"><span class="tnum">7.</span> Try it: real change or noise?</a>
+<a href="#ai"><span class="tnum">8.</span> Using AI well: a statistics tutor, not a calculator</a>
+<a href="#vocab"><span class="tnum">9.</span> Vocabulary</a>
+<a href="#discussion"><span class="tnum">10.</span> Discussion questions</a>
+<a href="#minicase"><span class="tnum">11.</span> Mini-case: should we worry about January?</a>
+<a href="#lab"><span class="tnum">12.</span> Lab 5: what's changing, and is it real?</a>
+</div>
+<p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
+
+<p class="lede">"Up 12%!" "Down 20%!" Most business news is about change. But a change only means
+something when you know what it's compared to, what normally happens this time of year, and whether it's
+bigger than the usual wiggle. This chapter is about telling real change from noise, and showing it
+honestly.</p>
+
+<div class="callout callout-ai"><strong>The Data Story Recipe &middot; This week: C and D</strong><p>Context and guardrails for anything that changes over time (baselines, seasons, and "is it real?"), and design choices for showing time. See the full <a href="recipe.html">recipe, A to E</a>.</p></div>
+<div class="objectives"><span class="obj-tag">Learning objectives</span>
+<p>By the end of this chapter you should be able to:</p>
+<ol>
+<li>Choose a line or bar chart for time, and design it so the change is easy to see.</li>
+<li>Spot seasonality and compare like with like: same month last year, not last month.</li>
+<li>Index series of different sizes to compare how fast they grow.</li>
+<li>Mark events on a timeline so readers know what happened when.</li>
+<li>Explain a confidence interval and a p-value in plain words, and say what each does and doesn't tell you.</li>
+<li>Use AI to check your interpretation of a statistic, without letting it make up numbers.</li>
+</ol>
+</div>
+
+<h2 id="scare"><span class="num">1</span>The January scare</h2>
+<p>It's early February. Sarah Chen forwards you an email from NorthStar's CFO with one line: "January
+sales fell 20%. What happened?" She wants an answer by lunch.</p>
+<p>Here's the chart the CFO was looking at, and the one you send back:</p>
+<figure class="wide">
+<img src="img/ch5-january.png" alt="Two line charts of NorthStar's average monthly sales per store. Left: thirteen months from December to December, with the drop from December to January highlighted in red and labeled minus 20 percent. Right: this year and last year as two lines, January to December. Both follow the same shape, low in January and high in December, and this year sits above last year all the way across. January this year versus last January is labeled plus 7 percent.">
+<figcaption>The same January, two comparisons. NorthStar's data is fictional.</figcaption>
+</figure>
+<p>Nothing went wrong in January. Retail sales drop every January, because December is the holidays.
+Compared to last month, January looks like a disaster. Compared to last January, it's up 7%. The CFO
+compared to the wrong thing.</p>
+<p>That's the whole chapter in one example. Time makes the "compared to what?" question from Chapter 3
+even more important, because there are so many wrong things to compare to.</p>
+
+<h2 id="lines"><span class="num">2</span>Charts for time</h2>
+<p>Time runs left to right. Readers expect it, so put time on the horizontal axis.</p>
+<table class="sumtable">
+<tr><th>Use</th><th>When</th><th>Example</th></tr>
+<tr><td><strong>Line chart</strong></td><td>Many time points, and the shape of the trend matters</td><td>Monthly sales over three years</td></tr>
+<tr><td><strong>Bar chart</strong></td><td>A few separate periods you want to compare one by one</td><td>Sales in each of the last four quarters</td></tr>
+<tr><td><strong>Two or three lines</strong></td><td>Comparing groups over the same time</td><td>Pilot stores vs. similar stores</td></tr>
+<tr><td><strong>Small multiples</strong></td><td>More than three or four groups</td><td>One small line chart per region, same scale</td></tr>
+</table>
+<p>A few design rules that matter more for time:</p>
+<ul>
+<li><strong>Lines don't have to start at zero.</strong> In Chapter 2, bars had to start at zero because
+readers compare their lengths. A line chart is about shape and change, so you can zoom in. Just don't
+zoom so far that a tiny wiggle looks like a cliff, and label the axis clearly.</li>
+<li><strong>Keep the spacing honest.</strong> If you have data for 2015, 2020, 2021, and 2022, a chart that
+spaces them evenly hides a five-year gap. Tableau's continuous dates handle this for you.</li>
+<li><strong>Too many lines make spaghetti.</strong> Highlight the one or two lines that matter in color
+and put the rest in light gray, or split them into small multiples.</li>
+<li><strong>Label the lines directly,</strong> at the end of each line, instead of using a legend.</li>
+</ul>
+
+<h2 id="like"><span class="num">3</span>Compare like with like</h2>
+<p>Most business data has <strong>seasonality</strong>: patterns that repeat on a calendar. Retail peaks
+in December. Ice cream peaks in July. Campus coffee shops empty out in the summer. Emergency rooms have
+busy hours and busy days. If you compare a busy period to a quiet one, you'll "find" changes that are
+just the calendar.</p>
+<p>Ways to compare fairly:</p>
+<table class="sumtable">
+<tr><th>Method</th><th>What it does</th><th>Good for</th></tr>
+<tr><td><strong>Year over year</strong></td><td>Compares each period to the same period last year</td><td>Anything seasonal. The most common fix.</td></tr>
+<tr><td><strong>One line per year</strong></td><td>Puts the years on top of each other, January to December</td><td>Seeing whether this year has the same shape as last year</td></tr>
+<tr><td><strong>Moving average</strong></td><td>Averages each point with the few before it, smoothing out wiggles</td><td>Daily or weekly data that bounces around</td></tr>
+<tr><td><strong>Same weekday, same hour</strong></td><td>Compares Mondays to Mondays, mornings to mornings</td><td>Anything with a weekly or daily rhythm</td></tr>
+</table>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Seasonality</span>
+<p>A pattern that repeats on a calendar: by month, week, day, or hour. Before you call something a
+change, check whether it happens at the same time every year. Compare to the same period last year, not
+the period right before.</p></div>
+
+<h2 id="index"><span class="num">4</span>Different sizes? Index them</h2>
+<p>Sarah wants to know which stores' app membership is growing fastest. Portland has thousands of
+members. Boise has a few hundred. On a regular chart, Portland's line towers over Boise's, and Boise looks
+flat. But is it?</p>
+<figure class="wide">
+<img src="img/ch5-index.png" alt="Two line charts of app members in two NorthStar stores from 2020 to 2026. Left, raw numbers: Portland rises gently from about 5,200 to 6,100 while Boise grows from 400 to about 1,300 near the bottom of the chart and looks small. Right, indexed so 2020 equals 100: Boise climbs steeply to 322 while Portland reaches only 117.">
+<figcaption>Same data. On the left, size hides growth. On the right, every line starts at 100. Fictional data.</figcaption>
+</figure>
+<p><strong>Indexing</strong> sets every series to 100 at the same starting point. After that, each line
+shows growth relative to where it started. An index of 322 means "3.2 times the starting value." Boise
+more than tripled; Portland grew 17%.</p>
+<p>Indexing answers "who's growing fastest?" It hides "who's biggest?" Sometimes you need both: show the
+index for growth, and put the raw numbers in the tooltip or a small table. A big percentage on a tiny base
+is still small. Watch for this on the EV track: a country that went from 50 cars to 500 grew 900%, and
+still sold 500 cars.</p>
+
+<h2 id="events"><span class="num">5</span>Mark what happened</h2>
+<p>When a line jumps, the first question is always "what happened then?" Answer it on the chart. A thin
+vertical line and a few words, like "App launches" or "New triage process starts," turn a wiggle into a
+story. You saw this on the NorthStar dashboard in Chapter 3.</p>
+<ul>
+<li>Mark only the events that matter to your story. Five annotations is a cluttered chart.</li>
+<li>Be careful with cause. A line that changes right after an event is a clue, not proof. Remember
+Chapter 1: what else changed at the same time?</li>
+</ul>
+
+<h2 id="noise"><span class="num">6</span>Is it real, or just noise?</h2>
+<p>Every number wiggles. Sales go up one week and down the next for no reason anyone could name. So when
+you see a change, you have to ask: is this bigger than the usual wiggle? Statisticians call the real
+pattern the <strong>signal</strong> and the random wiggle the <strong>noise</strong>.</p>
+<p>Back to NorthStar. In Chapter 3 you recommended a fair test: sign-up staff in 20 randomly chosen
+stores, compared to 20 that didn't get them. The results are in:</p>
+<figure>
+<img src="img/ch5-ci.png" alt="Two estimates shown as dots with horizontal lines. Sales growth, staff stores versus comparison stores: plus 1.8 points, with a range from plus 0.4 to plus 3.2, entirely to the right of a dashed line marking no difference. Basket size growth: plus 0.7 points, with a range from minus 1.0 to plus 2.4, crossing the no-difference line.">
+<figcaption>Each dot is the best estimate. Each line is a 95% confidence interval. Fictional data.</figcaption>
+</figure>
+
+<h3 id="ci">Confidence intervals: a range, not just a number</h3>
+<p>The test says staff stores grew 1.8 points faster. But that's from 40 stores. Run the same test with 40
+other stores and you'd get a slightly different number. A <strong>confidence interval</strong> gives the
+range of values the true difference could reasonably be, given the noise in your data.</p>
+<p>Read the chart this way:</p>
+<ul>
+<li><strong>Sales growth:</strong> best guess +1.8 points, plausibly anywhere from +0.4 to +3.2. The whole
+range is above zero. Even the worst case is a gain. That's a signal.</li>
+<li><strong>Basket size growth:</strong> best guess +0.7, but the range runs from -1.0 to +2.4. It crosses
+zero. The staff might help basket size, might not, might even hurt it a little. You can't tell yet.</li>
+</ul>
+<p>A narrow interval means you know a lot. A wide one means you don't. More data usually narrows it.</p>
+
+<h3 id="pvalue">p-values: how surprising is this?</h3>
+<p>You'll also see <strong>p-values</strong>, in Tableau's trend lines, in research, and in news stories.
+Here's the plain-words version. Start by assuming the change is just noise: the staff did nothing. Then ask,
+"If that were true, how often would we see a difference this big by luck alone?" That's the p-value.</p>
+<ul>
+<li>For sales growth, p is about 0.01. If the staff did nothing, a gap this big would show up by luck only
+about 1 time in 100. That's hard to believe, so we doubt the "it did nothing" assumption.</li>
+<li>For basket size, p is about 0.4. A gap this big would show up by luck 4 times in 10. Not surprising at
+all. The staff might have done nothing.</li>
+</ul>
+<p>By convention, a p-value below 0.05 is called "statistically significant." That's a useful line, not a
+magic one.</p>
+<div class="callout callout-warn"><strong>Three things a p-value does not tell you</strong>
+<ul>
+<li><strong>It doesn't tell you how big the effect is.</strong> With enough data, a tiny, useless difference
+can have a very small p-value. Always report the size of the change too.</li>
+<li><strong>It doesn't prove cause.</strong> A random test like NorthStar's helps a lot with cause. A
+trend in data you just found, like a line that rises over time, doesn't.</li>
+<li><strong>A big p-value doesn't prove "no effect."</strong> It means you can't tell. The basket size
+result says "we don't know yet," not "staff don't matter."</li>
+</ul></div>
+<p>For your audience, the confidence interval is usually the better tool. "Staff added somewhere between
+0.4 and 3.2 points of growth, most likely about 1.8" is something Sarah can decide with. "p equals 0.01"
+is not.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Confidence interval and p-value</span>
+<p>A <strong>confidence interval</strong> is the range the true value could reasonably be in, given the
+noise. A <strong>p-value</strong> is how often you'd see a result this big by luck alone if nothing were
+really going on. Small p and an interval that stays away from zero both point to a real signal. Neither
+tells you the effect is big enough to matter. That's a business call.</p></div>
+<div class="stats">
+<div class="stat"><b>+1.8 pts</b><span>staff stores' extra sales growth</span></div>
+<div class="stat"><b>+0.4 to +3.2</b><span>95% confidence interval</span></div>
+<div class="stat"><b>p &asymp; 0.01</b><span>unlikely to be luck</span></div>
+</div>
+
+<h2 id="tryit"><span class="num">7</span>Try it: real change or noise?</h2>
+<div class="tryit" id="quiz">
+<div class="tryit-head">Try it &middot; What would you check?</div>
+<p class="tryit-intro">Each claim comes from a meeting. What's the first thing you'd do before believing it?</p>
+<div id="quizbox"></div>
+<noscript><p class="tryit-intro">This quiz needs JavaScript. Sections 3 to 6 cover the same ideas.</p></noscript>
+</div>
+<script>
+(function(){
+  var Q=[
+    ["\"Ice cream sales jumped 60% from April to July!\"","Compare to last year",["Compare to last year","Index the series","Check the p-value"],"Summer always beats spring for ice cream. Compare July to last July before calling it growth."],
+    ["\"Our small Spokane store's sales are flat compared to Seattle's.\" Seattle is ten times bigger.","Index the series",["Compare to last year","Index the series","Check the p-value"],"Size hides growth. Index both to 100 at the same start and see who's really growing faster."],
+    ["\"Customer satisfaction rose from 8.1 to 8.3 this quarter.\" It bounces between 7.9 and 8.4 most quarters.","Probably noise",["Real change","Probably noise","Compare to last month"],"A change inside the usual range is likely just the normal wiggle. Wait for more data before telling a story about it."],
+    ["\"The new layout raised sales 2 points. 95% confidence interval: -0.5 to +4.5.\"","We can't tell yet",["It worked","It failed","We can't tell yet"],"The interval crosses zero, so the true effect could be nothing, or even negative. Say 'promising, not proven' and suggest more data."],
+    ["\"The trend line has p = 0.0001, so this is a huge effect.\"","Ask about size",["Agree","Ask about size","Reject it"],"A tiny p-value says the trend probably isn't luck. It says nothing about whether the trend is big enough to matter."],
+    ["\"Wait times spiked in March, right after we hired three new nurses.\"","Ask what else changed",["The nurses caused it","Ask what else changed","Ignore it"],"Timing is a clue, not proof. Was March busier? Was there a flu wave? Check the same month last year too."]
+  ];
+  var box=document.getElementById('quizbox'); if(!box) return;
+  var right=0, done=0;
+  var score=document.createElement('p'); score.className='score';
+  Q.forEach(function(q){
+    var d=document.createElement('div'); d.className='q';
+    var p=document.createElement('p'); p.textContent=q[0]; d.appendChild(p);
+    var o=document.createElement('div'); o.className='opts'; d.appendChild(o);
+    var fb=document.createElement('div'); fb.className='fb'; fb.setAttribute('aria-live','polite');
+    q[2].forEach(function(opt){
+      var b=document.createElement('button'); b.type='button'; b.textContent=opt;
+      b.addEventListener('click',function(){
+        if(d.dataset.done) return; d.dataset.done='1'; done++;
+        var ok=opt===q[1]; if(ok) right++;
+        b.className=ok?'right':'wrong';
+        [].forEach.call(o.children,function(x){ if(x.textContent===q[1]) x.className='right'; x.disabled=true; });
+        fb.textContent=(ok?'Yes. ':'Not quite. ')+q[3];
+        score.textContent=done===Q.length?('You got '+right+' of '+Q.length+'.'):'';
+      });
+      o.appendChild(b);
+    });
+    d.appendChild(fb); box.appendChild(d);
+  });
+  box.appendChild(score);
+})();
+</script>
+
+<h2 id="ai"><span class="num">8</span>Using AI well: a statistics tutor, not a calculator</h2>
+<p>Statistics is where AI is most useful and most dangerous. It's very good at explaining what a
+confidence interval means. It's also willing to make up a p-value for data it has never seen, in a calm,
+confident tone.</p>
+<p>The rule: <strong>Tableau calculates. AI explains and checks your explanation.</strong> Once you have a
+real number from Tableau, write your own one-sentence interpretation, then check it:</p>
+<div class="prompt">I'm explaining a result to [who], who isn't a statistician. Tableau's trend line for [what] over [time period] shows [the slope or change] with a p-value of [number]. Here's my one-sentence interpretation: "[your sentence]." Is it accurate? Does it claim more than the number supports, like cause or size? Suggest a plainer version, but keep it honest.</div>
+<ul>
+<li><strong>Never ask AI for a statistic on data it hasn't seen.</strong> "What's the p-value for wait times
+rising?" will get you a number. It will be invented.</li>
+<li><strong>Watch for cause creeping in.</strong> AI often turns "rose after" into "rose because of."
+Change it back.</li>
+<li><strong>Ask it to argue the other side:</strong> "Give me two reasons this trend might not be real."
+Then check those reasons in your data.</li>
+</ul>
+<div class="callout callout-ai"><strong>Using AI well &middot; Week 5</strong>
+<p>This week's AI skill: <strong>checking your interpretation</strong>. Get the number from Tableau, write
+your own sentence, then have AI check it for overclaiming. Log what it caught and what you changed.</p></div>
+
+<div class="takeaways"><span class="obj-tag">Key takeaways</span>
+<ul>
+<li>Put time left to right. Use lines for trends, bars for a few separate periods.</li>
+<li>Check for seasonality. Compare to the same period last year, not the period right before.</li>
+<li>Index series of different sizes to compare growth, and keep the raw size in view.</li>
+<li>Mark the events that matter on the timeline, and remember timing isn't proof.</li>
+<li>Every number wiggles. A confidence interval shows how much; if it crosses zero, you can't tell yet.</li>
+<li>A small p-value means "probably not luck." It doesn't mean big, and it doesn't mean cause.</li>
+<li>Tableau calculates. AI explains and checks your explanation.</li>
+</ul></div>
+
+<h2 id="vocab"><span class="num">9</span>Vocabulary</h2>
+<dl class="vocab">
+<div><dt>Seasonality</dt><dd>A pattern that repeats on a calendar: by month, week, day, or hour.</dd></div>
+<div><dt>Year over year (YoY)</dt><dd>Comparing a period to the same period one year earlier.</dd></div>
+<div><dt>Moving average</dt><dd>The average of each point and the few before it, used to smooth out wiggles.</dd></div>
+<div><dt>Index</dt><dd>A series rescaled so its starting value is 100, used to compare growth across different sizes.</dd></div>
+<div><dt>Small multiples</dt><dd>A grid of small charts with the same scale, one per group.</dd></div>
+<div><dt>Signal</dt><dd>A real pattern in the data.</dd></div>
+<div><dt>Noise</dt><dd>Random variation that comes and goes for no lasting reason.</dd></div>
+<div><dt>Confidence interval</dt><dd>The range the true value could reasonably be in, given the noise in the data.</dd></div>
+<div><dt>p-value</dt><dd>How often you'd see a result this big by luck alone if nothing were really going on.</dd></div>
+<div><dt>Statistically significant</dt><dd>By convention, a result with a p-value below 0.05. A useful line, not proof of importance.</dd></div>
+</dl>
+
+<h2 id="discussion"><span class="num">10</span>Discussion questions</h2>
+<ol class="dq">
+<li>Name a business you know well, like a job you've had. What's its seasonality? What would a careless analyst mistake for a real change?</li>
+<li>When is comparing to last month the right choice, even though it ignores seasons?</li>
+<li>A manager says, "I don't care about confidence intervals, just tell me if it worked." How do you answer in one sentence?</li>
+<li>Find a news headline about something rising or falling. What was it compared to? Would a different comparison change the story?</li>
+<li>Why might a p-value of 0.06 and a p-value of 0.04 lead to very different headlines, even though the evidence is almost the same?</li>
+</ol>
+
+<h2 id="minicase"><span class="num">11</span>Mini-case: should we worry about January?</h2>
+<p class="eyebrow">In class &middot; Monday Feb 1, after project pitches and the lecture &middot; about 40 minutes</p>
+<p><strong>The situation.</strong> Superstore's CFO looks at a monthly sales report and sees January fell
+hard from December. "Is something wrong with the business?" Your job: compare like with like, check the
+trend, and answer in two sentences.</p>
+<table class="sumtable">
+<tr><th>Step</th><th>In Tableau (Sample - Superstore)</th></tr>
+<tr><td><strong>1. The scary chart</strong></td><td>Drag <em>Order Date</em> to Columns, right-click it, and choose the second (continuous) <em>Month</em>. Drag <em>Sales</em> to Rows. Find the December-to-January drops.</td></tr>
+<tr><td><strong>2. One line per year</strong></td><td>New sheet. Drag <em>Order Date</em> to Columns and choose the first (discrete) <em>Month</em>. Drag <em>Order Date</em> again to Color; it shows as YEAR. Drag <em>Sales</em> to Rows. Do the years have the same shape?</td></tr>
+<tr><td><strong>3. Year over year</strong></td><td>On the sheet from step 2, right-click <em>SUM(Sales)</em> on Rows, choose Quick Table Calculation, then <em>Year over Year Growth</em>. Is January usually up or down compared to the January before?</td></tr>
+<tr><td><strong>4. Smooth it</strong></td><td>Back on the step 1 chart, drag <em>Sales</em> to Rows again, then Quick Table Calculation, <em>Moving Average</em>. What does the smoothed line say about the long-run direction?</td></tr>
+<tr><td><strong>5. Is the trend real?</strong></td><td>On the step 1 chart, open the Analytics pane (next to the Data pane) and drag <em>Trend Line</em> onto the view. Hover over the trend line to see its p-value. Is the upward trend likely real, or could it be noise?</td></tr>
+</table>
+<div class="callout"><strong>Turn in before you leave (complete/incomplete)</strong>
+<p>A screenshot of your one-line-per-year chart, plus three sentences:</p>
+<ul>
+<li><strong>B.</strong> Your answer to the CFO, in one sentence.</li>
+<li><strong>C.</strong> The comparison that supports it, with a number.</li>
+<li><strong>C.</strong> What the trend line's p-value tells you, in plain words, and what it doesn't.</li>
+</ul></div>
+
+<h2 id="lab"><span class="num">12</span>Lab 5: what's changing, and is it real?</h2>
+<p><strong>Wednesday:</strong> start with your pod's <a href="speaking.html">story standup</a>, then work
+on the lab. Finish as homework.</p>
+<ol class="deliver">
+<li><strong>Interview your AI Client.</strong> This week your client asks about change over time. Use Who,
+What, Why, How, and What if. Ask what period matters to them, what they'd compare it to, and what events
+they already know about. Save the transcript.</li>
+<li><strong>Explore, no AI.</strong> Make at least three exploring charts of your data over time: by year,
+month, week, or hour, whichever your data allows. Look for seasons, jumps, and slow trends.</li>
+<li><strong>Story card.</strong> Write your A to E before you build. Your C must say what you're comparing
+to (last year, an index start, a group) and whether you think the change is real.</li>
+<li><strong>Build one time chart that tells your story.</strong> It must use at least one of: year over
+year, one line per year, a moving average, or an index. Mark at least one event or period that matters.
+Label lines directly.</li>
+<li><strong>Test it.</strong> Add a trend line (and check its p-value) or, if you're comparing averages,
+drag <em>Average with 95% CI</em> from the Analytics pane. Use what you find in your C: real signal, or
+can't tell yet?</li>
+<li><strong>Check your sentence with AI.</strong> Use the prompt in section 8. Fix anything that
+overclaims.</li>
+<li><strong>Publish and write.</strong> Publish to Tableau Public, write your client email, and put it all
+in your weekly write-up.</li>
+</ol>
+<div class="callout"><strong>What to submit in Canvas: your weekly write-up</strong>
+<p>One document, organized by the <a href="recipe.html#writeup">recipe</a>:</p>
+<ol>
+<li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. Add 2 or 3 lines on what you learned from your AI Client.</li>
+<li><strong>B. Big Idea:</strong> one sentence. Your chart title should say the same thing.</li>
+<li><strong>C. Context and guardrails:</strong> what you compared to and why, whether the change looks real (with your trend line or confidence interval), and one thing that could also explain it.</li>
+<li><strong>D. Design:</strong> your Tableau Public link, and why you chose that way of showing time.</li>
+<li><strong>E. The ask:</strong> your client email (about 150 words), ending with the ask.</li>
+<li><strong>Reflection:</strong> your AI decision log (including what the AI check caught), your standup note, and one resume bullet.</li>
+</ol>
+<p><strong>Attach:</strong> your AI Client transcript.</p>
+<p><strong>Due:</strong> Sunday of Week 5 at 11:59 pm.</p></div>
+<div class="callout callout-warn"><strong>Data notes</strong>
+<ul>
+<li><strong>EV track:</strong> your data is yearly, so there's no monthly seasonality to worry about. Growth from tiny starting numbers is your trap. Index countries to the same start year, and keep raw sales in a tooltip. Remember to filter out groups like "World" and "Europe."</li>
+<li><strong>ER track:</strong> each row is one visit, so you'll count visits or average wait times by week, month, day of week, or hour. Pick one level and compare like with like: a winter month to the same month last year, a Monday to other Mondays.</li>
+</ul></div>
+
+<details class="srcbox">
+<summary><h3 id="sources">Sources and further reading</h3></summary>
+<ul>
+<li>Cole Nussbaumer Knaflic, <em>Storytelling with Data</em> (Wiley, 2015), on line charts, direct labels, and avoiding spaghetti.</li>
+<li>Edward Tufte, <em>The Visual Display of Quantitative Information</em> (Graphics Press, 1983), on small multiples.</li>
+<li>Ronald L. Wasserstein and Nicole A. Lazar, "The ASA Statement on p-Values: Context, Process, and Purpose," <em>The American Statistician</em> 70, no. 2 (2016), on what p-values do and don't mean.</li>
+<li>Karina Samsonova's framing of the statistics every analyst needs inspired how this book places concepts like confidence intervals and p-values.</li>
+<li>Joshua N. Milligan, <em>Learning Tableau 2025</em> (Packt, 2025), on date fields, table calculations, and the Analytics pane.</li>
+<li>NorthStar Retail and all its numbers are fictional, made up for teaching.</li>
+</ul>
+</details>
+
+<nav class="pn" aria-label="Chapters"><a href="chapter4-designing-interactive-dashboards.html"><span class="pn-k">&larr; Chapter 4</span><span class="pn-t">Designing Interactive Dashboards</span></a><a class="pn-next" href="#" aria-disabled="true"><span class="pn-k">Chapter 6 &rarr;</span><span class="pn-t">Showing How Parts Make Up the Whole (coming soon)</span></a></nav>
