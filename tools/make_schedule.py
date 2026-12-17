@@ -52,7 +52,7 @@ out=['''<header class="chaphead schedhead">
 <p class="eyebrow">Western Washington University &middot; MIS 435 &middot; Winter 2027</p>
 <h1>The <span class="hl">Schedule</span></h1>
 <p class="anchor">One chapter a week, one rhythm all quarter. Mondays and Wednesdays, 12:00 to 1:50 pm, PH 045.
-Canvas has the final due dates.</p>
+Canvas has the final due dates. Grading and policies are in the <a href="syllabus.html">syllabus</a>.</p>
 <p class="factline">First class Wed Jan 6 &middot; Brooks guests Mon Jan 11 &middot; case competitions weeks 4 and 8 &middot; midterm due Tue Feb 16 &middot; final pitches Mar 8 and 10</p>
 </header>
 
