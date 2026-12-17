@@ -17,7 +17,7 @@ WEEKS=[
  (3,'Building Dashboards That Tell a Story','Jan 18 &ndash; 24','m1',[
   ('quiet','Monday','No class','Martin Luther King Jr. Day.'),
   ('','Wednesday &middot; lecture + tutorial',f'<a href="{C3}">Chapter 3</a>','Standup, lecture, and the tutorial: build the dashboard from the front of this book, on Superstore. Last 15 minutes: project work time. Combine and check your team&rsquo;s data (the combine tables tutorial is due before class), then finish Milestone 1. Your own analysis is homework.'),
-  ('due','Sunday &middot; 11:59','Weekly write-up and Project Milestone 1<span class="tag">due</span>','Milestone 1: your project brief, story card, client interview, and data check. See <a href="project.html">The Client Project</a>.')]),
+  ('due','Sunday &middot; 11:59','Weekly write-up and Project Milestone 1<span class="tag">due</span>','Milestone 1: your project brief, story card, team charter, and data check. See <a href="project.html">The Client Project</a>.')]),
  (4,'Designing Interactive Dashboards','Jan 25 &ndash; 31','case',[
   ('','Monday &middot; lecture + case',f'<a href="{C4}">Chapter 4</a> &middot; Case Competition 1 kickoff',f'Standup, lecture, then teams get the case: <a href="{C4}#case-brief">Harbor Lane Coffee</a>. Clean the data, find the story, build. The <a href="{C4}#tutorial">Chapter 4 tutorial</a> is homework before Wednesday; your team needs its skills.'),
   ('','Wednesday &middot; presentations','Case Competition 1 pitches<span class="tag">due</span>','Every team presents a five-minute pitch. The case is this week\'s assignment, due before presentations start.'),
