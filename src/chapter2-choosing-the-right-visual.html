@@ -127,29 +127,30 @@ slope, so the axis can start elsewhere if it's labeled and honest.</p></div>
 a difference more dramatic. Now you'll recognize it.</p>
 
 <h2 id="typical"><span class="num">5</span>Typical vs. average: mean, median, and distributions</h2>
-<p>Suppose your boss asks, "How many EVs does a typical country sell?" You could answer with the
+<p>Suppose Superstore's manager asks, "How big is a typical order?" You could answer with the
 <strong>mean</strong> (add them up and divide) or the <strong>median</strong> (line them up and take
-the middle one). For 59 countries in 2025, those two answers are very far apart.</p>
+the middle one). For Superstore's 5,111 orders, those two answers are far apart.</p>
 <figure>
-<img src="img/ch2-mean-median.png" alt="Histogram of 2025 EV sales across 59 countries. Most countries sold under 50 thousand. A blue line marks the median at 43 thousand. A dashed line marks the mean at 353 thousand, pulled up by a few very large countries.">
-<figcaption>The mean is more than eight times the median. A few huge markets pull the mean up; the
-median ignores how big they are.</figcaption>
+<img src="img/ch2-mean-median.png" alt="Histogram of Superstore order sizes. Most orders are under $250. A blue line marks the median at $149. A dashed line marks the mean at $455, pulled up by a few very large orders.">
+<figcaption>The mean is about three times the median. A few huge orders pull the mean up; the median
+ignores how big they are. Data: Superstore, as it ships with current Tableau.</figcaption>
 </figure>
 <div class="stats">
-<div class="stat"><b>353K</b><span>mean EV sales per country, 2025</span></div>
-<div class="stat"><b>43K</b><span>median EV sales per country, 2025</span></div>
-<div class="stat"><b>13.3M</b><span>China alone, the biggest of the 59</span></div>
+<div class="stat"><b>$455</b><span>mean order size</span></div>
+<div class="stat"><b>$149</b><span>median order size</span></div>
+<div class="stat"><b>$23.7K</b><span>the single biggest order</span></div>
 </div>
 <p>Which one is "right"? Both are correct math. They answer different questions. The median tells you
-what a typical country looks like: half sold more, half sold fewer. The mean tells you the total spread
-evenly, which is useful for some planning but describes almost no actual country here. Only a handful
-of countries sold anywhere near 353K.</p>
+what a typical order looks like: half were bigger, half were smaller. The mean tells you the total spread
+evenly, which is useful for some planning (total sales divided by orders) but describes few real orders.
+Only about 1 in 4 orders is as big as the mean.</p>
 <p>The general rule: when a few values are much bigger than the rest, the mean gets pulled toward them
-and the median doesn't. Income, home prices, wait times, and company sizes all behave this way. When
+and the median doesn't. Income, home prices, wait times, and market sizes all behave this way. When
 you report a "typical" value for data like this, use the median, or show both.</p>
 <p>Better still, show the <strong>distribution</strong>: how all the values are spread out. The
-histogram above shows it at a glance. Most countries sit in the first bar, and a few sit far to the
-right. A single number can't tell you that. A distribution chart can.</p>
+histogram above shows it at a glance. Most orders sit in the first few bars, and a few sit far to the
+right. A single number can't tell you that. A distribution chart can. You'll build this kind of chart in
+the tutorial.</p>
 <div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Mean vs. median</span>
 <p>The <strong>mean</strong> is the sum divided by the count. The <strong>median</strong> is the middle
 value. When data has a few very large values, the mean is pulled up and the median better describes a
@@ -270,7 +271,7 @@ That sentence goes in your AI decision log (see the lab below).</p>
 <li><strong>AI often reaches for something fancy.</strong> If it suggests a radial chart or a dual-axis
 combo, ask yourself the section 3 question: is the extra reading cost worth it?</li>
 <li><strong>AI can't see your data the way you can.</strong> It doesn't know that the EV data mixes
-countries with regions, or that a few countries dwarf the rest. You do, because you explored it first.
+countries with regions, or that the ER data has waits no real ER could have. You do, because you explored it first.
 That's why we explore before we ask.</li>
 </ul>
 <div class="callout callout-ai"><strong>Using AI well &middot; Week 2</strong>
@@ -398,7 +399,7 @@ NorthStar story in 90 seconds. Then the tutorial above, then pick your track and
 </ol>
 
 <div class="callout"><strong>What to submit in Canvas: your weekly write-up</strong>
-<p>One document, organized by the <a href="recipe.html#writeup">recipe</a>. Each piece of your work goes under the ingredient it serves.</p>
+<p>One document, organized by the <a href="recipe.html#writeup">recipe</a> (see <a href="recipe.html#example-writeup">a strong example</a>). Each piece of your work goes under the ingredient it serves.</p>
 <ol>
 <li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. Add 2 or 3 lines on what you learned from your AI Client that you didn't know going in.</li>
 <li><strong>B. Big Idea:</strong> one sentence. Your dashboard title should say the same thing.</li>
@@ -447,8 +448,9 @@ names below are what Tableau calls each column once it's loaded (it turns <em>ev
 <li>Cole Nussbaumer Knaflic, <em>Storytelling with Data: A Data Visualization Guide for Business Professionals</em> (Wiley, 2015), on choosing effective visuals and the case for familiar charts.</li>
 <li>Cole Nussbaumer Knaflic, Mike Cisneros, and Alex Velez, <em>storytelling with data: before &amp; after</em> (Wiley, 2025), on titling and labeling every graph.</li>
 <li>storytelling with data, <a href="https://www.storytellingwithdata.com/chart-guide" target="_blank" rel="noopener">chart guide</a>.</li>
-<li>Electric car sales: IEA (2026), <em>Global EV Outlook 2026</em>, licence CC BY 4.0, as processed by <a href="https://ourworldindata.org/grapher/electric-car-sales" target="_blank" rel="noopener">Our World in Data</a>. Mean and median computed from 59 countries with 2025 data, excluding regional totals.</li>
+<li>Electric car sales: IEA (2026), <em>Global EV Outlook 2026</em>, licence CC BY 4.0, as processed by <a href="https://ourworldindata.org/grapher/electric-car-sales" target="_blank" rel="noopener">Our World in Data</a>.</li>
 <li>Cascade Valley Medical Center is fictional. The ER dataset is adapted from the Real World Fake Data hospital emergency room dataset.</li>
+<li>Order sizes in section 5: Sample - Superstore as it ships with current Tableau (orders from 2023 to 2026), summed by Order ID.</li>
 <li>NorthStar Retail is fictional, made up for teaching.</li>
 </ul>
 </details>

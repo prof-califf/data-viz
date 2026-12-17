@@ -195,24 +195,31 @@ def ch2_gallery():
 
 
 def ch2_mean_median():
-    y25 = EV[(EV.year == 2025) & (~EV.entity.isin(AGG))].sort_values("ev_sales")
-    mean, med = y25.ev_sales.mean(), y25.ev_sales.median()
+    # Superstore isn't stored in this repo (it ships with Tableau). Point SUPERSTORE at the
+    # Orders CSV to rebuild this figure; otherwise the existing image is kept.
+    path = os.environ.get("SUPERSTORE")
+    if not path:
+        print("skip ch2-mean-median.png (set SUPERSTORE=path/to/Orders.csv)")
+        return
+    o = pd.read_csv(path, encoding="utf-8-sig")
+    t = o.groupby("Order ID").Sales.sum()
+    mean, med = t.mean(), t.median()
     fig, ax = plt.subplots(figsize=(8, 4.4))
-    vals = y25.ev_sales.clip(upper=1_000_000) / 1e3
-    ax.hist(vals, bins=range(0, 1051, 25), color=LIGHT, edgecolor="white")
-    ax.axvline(med / 1e3, color=ACCENT, linewidth=2.5)
-    ax.axvline(mean / 1e3, color=INK, linewidth=2, linestyle="--")
-    ax.set_ylim(0, 30)
-    ax.text(med / 1e3 + 12, 27, f"Median: {med/1e3:.0f}K\nhalf the countries\nsold fewer", color=ACCENT,
-            fontsize=10, fontweight="bold", va="top")
-    ax.text(mean / 1e3 + 12, 20, f"Mean: {mean/1e3:.0f}K\npulled up by China,\nthe U.S., and Germany",
+    ax.hist(t.clip(upper=2000), bins=range(0, 2051, 50), color=LIGHT, edgecolor="white")
+    ax.axvline(med, color=ACCENT, linewidth=2.5)
+    ax.axvline(mean, color=INK, linewidth=2, linestyle="--")
+    top = ax.get_ylim()[1]
+    ax.text(med + 25, top * 0.92, f"Median: \\${med:,.0f}\nhalf were\nsmaller", color=ACCENT,
+            fontsize=10, fontweight="bold", va="top", zorder=5,
+            bbox=dict(facecolor="white", edgecolor="none", pad=2))
+    ax.text(mean + 25, top * 0.62, f"Mean: \\${mean:,.0f}\npulled up by a few\nvery big orders",
             color=INK, fontsize=10, va="top")
-    ax.set_xlabel("EVs sold per country, 2025 (thousands; last bar = 1,000+)", fontsize=9.5)
-    ax.set_ylabel("Number of countries", fontsize=9.5)
-    ax.set_title("The typical country sold 43K EVs, not 353K", fontsize=13, fontweight="bold",
+    ax.set_xlabel("Dollars per order (last bar = \\$2,000 or more)", fontsize=9.5)
+    ax.set_ylabel("Number of orders", fontsize=9.5)
+    ax.set_title(f"The typical order is \\${med:,.0f}, not \\${mean:,.0f}", fontsize=13, fontweight="bold",
                  color=INK, pad=22)
-    ax.text(0, 1.03, "EV sales in 2025 across 59 countries", transform=ax.transAxes, fontsize=9.5,
-            color=MUTED)
+    ax.text(0, 1.03, f"Superstore, all {len(t):,} orders, 2023 to 2026", transform=ax.transAxes,
+            fontsize=9.5, color=MUTED)
     save(fig, "ch2-mean-median.png")
 
 

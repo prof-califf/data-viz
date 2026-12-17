@@ -24,7 +24,7 @@ WEEKS=[
   ('quiet','Sunday','Nothing due','Rest up.')]),
  (5,'Seeing Change Over Time','Feb 1 &ndash; 7','pitch',[
   ('','Monday &middot; pitches + tutorial',f'Milestone 1 pitches &middot; <a href="{C5}">Chapter 5</a>','Three-minute project pitches, then the lecture and the tutorial.'),
-  ('','Wednesday &middot; lab','Your own analysis &middot; project work time','Work on your own analysis. Last 35 minutes: project work time to plan your rough cut and your client check-in.'),
+  ('','Wednesday &middot; lab','Your own analysis &middot; project work time','Work on your own analysis. Last 35 minutes: project work time to plan your rough cut and your outside check.'),
   ('due','Sunday &middot; 11:59',WU,WUP)]),
  (6,'Midterm','Feb 8 &ndash; 14','mid',[
   ('','Monday &middot; project work time','Midterm overview &middot; project work time','A 15-minute midterm overview, then about 90 minutes of project work time. Build a first draft of your dashboard for Milestone 2. The take-home midterm opens after class.'),

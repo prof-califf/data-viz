@@ -147,7 +147,7 @@ saves hours later.</p>
 <tr><td><strong>2. Same thing, different labels</strong></td><td>"Pier Street," "Pier St.," and "pier street"</td><td>Right-click a value in a view, choose <em>Edit Alias</em>, or select the variants and <em>Group</em> them.</td></tr>
 <tr><td><strong>3. Impossible values</strong></td><td>An age of 200, a 0-to-10 score of 100</td><td>Decide: fix (if the true value is obvious), exclude with a filter, or set to blank. Never guess silently.</td></tr>
 <tr><td><strong>4. Blanks (nulls)</strong></td><td>No satisfaction score for most visits</td><td>Don't treat blank as zero. Usually leave them out of averages, and report how many there were.</td></tr>
-<tr><td><strong>5. Duplicates</strong></td><td>The same week appears twice for one store</td><td>Find them with a count by key fields (store and week). Remove the extra rows with a filter, and note it.</td></tr>
+<tr><td><strong>5. Duplicates</strong></td><td>The same week appears twice for one store</td><td>Find them with a count by key fields (store and week). Tableau Desktop can't delete one row, so fix it at the source: delete the extra line in the file and refresh (Chapter 2's tutorial shows how). Note it in your log.</td></tr>
 <tr><td><strong>6. Totals mixed with details</strong></td><td>"World" listed next to countries</td><td>Filter out the total rows before you add things up.</td></tr>
 <tr><td><strong>7. Test or junk rows</strong></td><td>A store called "TEST STORE"</td><td>Filter them out.</td></tr>
 <tr><td><strong>8. One column holding two things</strong></td><td>"Bellingham, WA"</td><td>Column menu on the Data Source page, <em>Split</em>.</td></tr>
@@ -172,6 +172,16 @@ impossible or just surprising. Remove the impossible. Investigate the surprising
 <tr><td><strong>In Tableau</strong></td><td>On the Data Source page, drag the second file directly under the first, onto <em>Drag table to union</em></td><td>Drag the second file next to the first and set which fields match (for example, store and month)</td></tr>
 <tr><td><strong>Watch for</strong></td><td>Columns named differently in each file (select both, then <em>Merge Mismatched Fields</em>); overlapping dates (counted twice)</td><td>Fields that should match but don't ("Ski &amp; Snow" vs. "Ski/Snow", a stray space after a name, a month written two ways). Fix them with a join calculation, like TRIM([Store]). Check row counts after.</td></tr>
 </table>
+<h3 id="join-calc">How to make a join calculation</h3>
+<p>Use one when the key is spelled a little differently in each file, like "Ski &amp; Snow" in one and
+"Ski/Snow" in the other, or a name with a stray space.</p>
+<ol class="steps">
+<li>On the Data Source page, double-click the first table to open its join box, then drag the second file in next to it, as in the <a href="#combine-tutorial">combine tables tutorial</a>, Part 3. Click the Venn icon and pick the join type (usually <em>Left</em>).</li>
+<li>Under the Venn icons, you'll see a matching rule, like <em>Store = Store</em>. To match on more than one field, click <em>Add new join clause</em> and pick the next pair (for example month, then category).</li>
+<li>Click the field name on the side that needs fixing, and choose <em>Create Join Calculation</em> at the bottom of the list.</li>
+<li>Type the fix, like <code>TRIM([Store])</code> or <code>REPLACE([Category], "/", " &amp; ")</code>, and click OK. <span class="means">TRIM cuts spaces from the start and end of the text. REPLACE swaps one piece of text for another, here every "/" for " &amp; ". Tableau uses the fixed value only for matching; your file doesn't change.</span></li>
+<li>Check it: the row count and one total you know, before and after. Then look for nulls in the second file's columns. Each one is a row that still didn't match.</li>
+</ol>
 <p>After any union or join, check the row count and one total you know. If the total changed and you
 didn't expect it to, something didn't line up.</p>
 
