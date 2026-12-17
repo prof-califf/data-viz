@@ -19,7 +19,7 @@ WEEKS=[
   ('','Wednesday &middot; lecture + tutorial',f'<a href="{C3}">Chapter 3</a>','Standup, lecture, and the tutorial: build the dashboard from the front of this book, on Superstore. Last 15 minutes: project work time. Combine and check your team&rsquo;s data (the combine tables tutorial is due before class), then finish Milestone 1. Your own analysis is homework.'),
   ('due','Sunday &middot; 11:59','Weekly write-up and Project Milestone 1<span class="tag">due</span>','Milestone 1: your project brief, story card, client interview, and data check. See <a href="project.html">The Client Project</a>.')]),
  (4,'Designing Interactive Dashboards','Jan 25 &ndash; 31','case',[
-  ('','Monday &middot; lecture + case',f'<a href="{C4}">Chapter 4</a> &middot; Case Competition 1 kickoff','Lecture and the tutorial, then teams get the case: <a href="{C4}#case-brief">Harbor Lane Coffee</a>. Clean the data, find the story, build.'),
+  ('','Monday &middot; lecture + case',f'<a href="{C4}">Chapter 4</a> &middot; Case Competition 1 kickoff',f'Standup, lecture, then teams get the case: <a href="{C4}#case-brief">Harbor Lane Coffee</a>. Clean the data, find the story, build. The <a href="{C4}#tutorial">Chapter 4 tutorial</a> is homework before Wednesday; your team needs its skills.'),
   ('','Wednesday &middot; presentations','Case Competition 1 pitches<span class="tag">due</span>','Every team presents a five-minute pitch. The case is this week\'s assignment, due before presentations start.'),
   ('quiet','Sunday','Nothing due','Rest up.')]),
  (5,'Seeing Change Over Time','Feb 1 &ndash; 7','pitch',[
@@ -35,7 +35,7 @@ WEEKS=[
   ('','Wednesday &middot; rough cuts + tutorial',f'Milestone 2 rough-cut stories &middot; <a href="{C6}">Chapter 6</a>','Your team tells its rough-cut story to a partner team, and you trade feedback (about 40 minutes, in place of the standup). Then a shorter lecture and the tutorial. Your own analysis is homework.'),
   ('due','Sunday &middot; 11:59','Weekly write-up and Milestone 2 write-up<span class="tag">due</span>','See <a href="project.html">The Client Project</a> for what goes in Milestone 2.')]),
  (8,'Cut the Noise, Then Direct Attention','Feb 22 &ndash; 28','case',[
-  ('','Monday &middot; lecture + case',f'<a href="{C7}">Chapter 7</a> &middot; Case Competition 2 kickoff','Lecture and the tutorial, then new teams get the case: <a href="{C7}#case-brief">Cedar Ridge Outfitters</a>.'),
+  ('','Monday &middot; lecture + case',f'<a href="{C7}">Chapter 7</a> &middot; Case Competition 2 kickoff',f'Standup, lecture, then new teams get the case: <a href="{C7}#case-brief">Cedar Ridge Outfitters</a>. The <a href="{C7}#tutorial">Chapter 7 tutorial</a> is homework before Wednesday; your team needs its skills.'),
   ('','Wednesday &middot; presentations','Case Competition 2 pitches<span class="tag">due</span>','Every team presents, with guests from industry helping judge. Due before presentations start.'),
   ('quiet','Sunday','Nothing due','Your final pitch is two weeks out.')]),
  (9,'AI and the Data Storyteller','Mar 1 &ndash; 7',None,[

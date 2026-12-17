@@ -460,7 +460,7 @@ NorthStar story in 90 seconds. Then the tutorial above, then pick your track and
 <li><strong>Explore first, no AI.</strong> Open your track's data in Tableau. Make at least three rough exploring charts. Write down two things that surprised you and one thing that looks wrong or confusing.</li>
 <li><strong>Interview your AI Client.</strong> Your client has a business question for you this week. Use Who, What, Why, How, and What if to find out what they need. The link to the AI Client is in Canvas. Save the transcript.</li>
 <li><strong>Get chart options.</strong> Use the prompt in section 9 to ask Claude for two or three chart options. Pick one and write why.</li>
-<li><strong>Build and publish.</strong> Build one explaining chart that answers your client's question. Title it, label it, cite the source. Publish it to Tableau Public.</li>
+<li><strong>Build and publish.</strong> Build one explaining chart that answers your client's question. Title it, label it, cite the source. <a href="portfolio.html#publish">Publish to Tableau Public</a> (the first time, follow the steps on that page).</li>
 <li><strong>Write the client email.</strong> About 150 words to your client: your answer in the first sentence, the link, one or two numbers that back it up, and what you'd look at next.</li>
 <li><strong>Get ready to talk.</strong> Next week you'll present this chart at your pod's standup (on Wednesday, since Monday is MLK Day). Write your first line (your point) and your last line (your recommendation).</li>
 </ol>
@@ -478,6 +478,31 @@ NorthStar story in 90 seconds. Then the tutorial above, then pick your track and
 <p><strong>Attach:</strong> your AI Client transcript.</p>
 <p><strong>Due:</strong> Sunday of Week 2 at 11:59 pm.</p></div>
 
+<h3 id="moves">Tableau moves for your track</h3>
+<p>Your tutorial used Superstore. Your track's data needs a few clicks the tutorial didn't show, so here
+they are. They show you <em>how</em>, not what you'll find: which ones you use depends on your story. Field
+names below are what Tableau calls each column once it's loaded (it turns <em>ev_sales</em> into
+<em>Ev Sales</em>, for example).</p>
+<details class="moves"><summary>EV track: the clicks you may need</summary>
+<ol class="steps">
+<li><strong>Fix Year first.</strong> In the Data pane, right-click <em>Year</em> and choose <em>Convert to Dimension</em>. <span class="see">Year moves up into the dimensions.</span> <span class="means">Tableau reads a column of whole numbers as something to add up, so without this you get SUM(Year), a nonsense number around 32,000. As a dimension, each year is a label you can filter and sort.</span></li>
+<li><strong>Keep only countries.</strong> Drag <em>Entity</em> to Filters. Click <em>All</em>, then uncheck <em>World</em>, <em>Europe</em>, <em>European Union (27)</em>, and <em>Rest of World</em>. Click OK. Right-click the filter, <em>Apply to Worksheets</em>, <em>All Using This Data Source</em>. <span class="means">Those four rows are totals of other rows. Leave them in and every country gets counted twice.</span></li>
+<li><strong>Pick one year.</strong> Drag <em>Year</em> to Filters and check only the year you need. Apply it to all worksheets the same way.</li>
+<li><strong>Average and median, side by side.</strong> New sheet. Drag <em>Ev Sales</em> to Text, right-click it, <em>Measure</em>, <em>Average</em>. Drag <em>Ev Sales</em> to Text again and set that one to <em>Median</em>. <span class="see">two numbers. If they're far apart, ask why.</span></li>
+<li><strong>Every country as a bar.</strong> New sheet. <em>Entity</em> to Rows, <em>Ev Sales</em> to Columns, sort descending.</li>
+<li><strong>Mark the average and median on that chart.</strong> Open the <em>Analytics</em> pane (top left, next to Data). Drag <em>Reference Line</em> onto the view and drop it on <em>Table</em>. Set <em>Value</em> to Ev Sales, <em>Median</em>. Do it again for <em>Average</em>. <span class="means">A reference line draws one number across the whole chart, so readers can see which bars sit above it and which sit below.</span></li>
+<li><strong>The spread, as a histogram.</strong> Click <em>Ev Sales</em>, open <em>Show Me</em>, and click the histogram. To change the bar width, right-click <em>Ev Sales (bin)</em> in the Data pane, <em>Edit</em>, and set <em>Size of bins</em>. <span class="means">Each bar counts how many countries fall in one range of sales. Wider bins give fewer, fatter bars.</span></li>
+<li><strong>Readable numbers.</strong> Right-click <em>Ev Sales</em> in the Data pane, <em>Default Properties</em>, <em>Number Format</em>, <em>Number (Custom)</em>, then <em>Display Units</em>: Thousands (K) or Millions (M).</li>
+</ol></details>
+<details class="moves"><summary>ER track: the clicks you may need</summary>
+<ol class="steps">
+<li><strong>Blank out the impossible waits.</strong> <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Wait (clean)</strong>: <code>IF [Patient Waittime] &gt;= 300 THEN NULL ELSE [Patient Waittime] END</code>. <span class="means">Row by row: if the wait is 300 minutes or more, no real ER visit, leave it blank. Otherwise keep it. Blanks are skipped in averages and medians, so the bad entries can't move your numbers. Count how many you blanked for your cleaning log.</span></li>
+<li><strong>Average and median, side by side.</strong> New sheet. Drag <em>Wait (clean)</em> to Text, right-click it, <em>Measure</em>, <em>Average</em>. Drag it again and set that one to <em>Median</em>.</li>
+<li><strong>The spread, as a histogram.</strong> Click <em>Wait (clean)</em>, open <em>Show Me</em>, and click the histogram. Right-click <em>Wait (clean) (bin)</em> in the Data pane, <em>Edit</em>, and set <em>Size of bins</em> to 10. <span class="means">Each bar counts the visits whose wait fell in one 10-minute range: 0 to 9, 10 to 19, and so on. The long right side is the patients who waited longest.</span></li>
+<li><strong>Mark the target.</strong> Open the <em>Analytics</em> pane, drag <em>Reference Line</em> onto the histogram, drop it on <em>Table</em>, and set <em>Value</em> to a constant: the target your client named.</li>
+<li><strong>What share waited too long?</strong> Ask your client what "too long" means first. Then make a calculated field called <strong>Waited too long</strong>: <code>IF ISNULL([Wait (clean)]) THEN NULL ELSEIF [Wait (clean)] &gt; 30 THEN 1 ELSE 0 END</code>, and change 30 to your client's number. Drag it to Text, right-click, <em>Measure</em>, <em>Average</em>, and format it as a percentage. <span class="means">Every visit gets a 1 if the wait was over the line and a 0 if not. Blank waits stay blank. The average of a pile of 1s and 0s is the share that are 1s, so 0.25 means 1 in 4 visits waited too long.</span></li>
+<li><strong>Satisfaction, cleaned.</strong> Make <strong>Sat (clean)</strong>: <code>IF [Patient Sat Score] &gt;= 0 AND [Patient Sat Score] &lt;= 10 THEN [Patient Sat Score] END</code>. Use <em>Measure</em>, <em>Count</em> on it to see how many patients answered. <span class="means">Keep only scores on the real 0 to 10 scale; anything else becomes blank. Count skips blanks, so it tells you how many surveys you actually have.</span></li>
+</ol></details>
 <div class="callout callout-warn"><strong>Data notes before you start</strong>
 <ul>
 <li><strong>EV track:</strong> the file mixes single countries with groups like "World," "Europe," and "European Union (27)." Filter those out before you compare countries, or you'll count cars twice. "Electric" includes plug-in hybrids.</li>

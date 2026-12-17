@@ -479,8 +479,7 @@ matched to a chart or number. List at least one thing you cut. Take a photo.</li
 <li><strong>Red-team it.</strong> Use the prompt in section 8. Change your storyboard where the critique
 is right. Write down what you rejected and why.</li>
 <li><strong>Build and publish.</strong> Three or four views, laid out so the point sits at the top.
-Every key number has a comparison. Every chart has a title, labels, and a source. Publish to Tableau
-Public.</li>
+Every key number has a comparison. Every chart has a title, labels, and a source. <a href="portfolio.html#publish">Publish to Tableau Public</a>.</li>
 <li><strong>Write the client email.</strong> About 150 words: your answer first, the link, the one or
 two numbers that matter (with what they're compared to), and your recommendation.</li>
 </ol>
@@ -498,6 +497,30 @@ two numbers that matter (with what they're compared to), and your recommendation
 <p><strong>Attach:</strong> your AI Client transcript and a photo of your storyboard.</p>
 <p><strong>Due:</strong> Sunday of Week 3 at 11:59 pm.</p></div>
 
+<h3 id="moves">Tableau moves for your track</h3>
+<p>Your tutorial used Superstore. Your track's data needs a few clicks the tutorial didn't show, so here
+they are. They show you <em>how</em>, not what you'll find: which ones you use depends on your story. Field
+names below are what Tableau calls each column once it's loaded (it turns <em>ev_sales</em> into
+<em>Ev Sales</em>, for example).</p>
+<details class="moves"><summary>EV track: the clicks you may need</summary>
+<ol class="steps">
+<li><strong>Fix Year first.</strong> In the Data pane, right-click <em>Year</em> and choose <em>Convert to Dimension</em>. <span class="see">Year moves up into the dimensions.</span> <span class="means">Tableau reads a column of whole numbers as something to add up, so without this you get SUM(Year), a nonsense number around 32,000. As a dimension, each year is a label you can filter and sort.</span> (You did this last week. Each new workbook needs it again.)</li>
+<li><strong>Keep only countries.</strong> Drag <em>Entity</em> to Filters. Click <em>All</em>, then uncheck <em>World</em>, <em>Europe</em>, <em>European Union (27)</em>, and <em>Rest of World</em>. Click OK. Right-click the filter, <em>Apply to Worksheets</em>, <em>All Using This Data Source</em>. <span class="means">Those four rows are totals of other rows. Leave them in and every country gets counted twice.</span> Do this on country sheets only. Your World tile needs the World row, so on that sheet filter <em>Entity</em> to World instead.</li>
+<li><strong>This year vs. last year.</strong> Make <strong>Latest Year</strong>: <code>{ FIXED : MAX([Year]) }</code>. Then <strong>This Year Sales</strong>: <code>IF [Year] = [Latest Year] THEN [Ev Sales] END</code> and <strong>Last Year Sales</strong>: <code>IF [Year] = [Latest Year] - 1 THEN [Ev Sales] END</code>. Then <strong>Sales Growth</strong>: <code>SUM([This Year Sales]) / SUM([Last Year Sales]) - 1</code>, formatted <code>+0%;-0%</code> as in the tutorial. <span class="means">The same math as the Superstore tiles, with Year already a number instead of a date. Latest Year finds the newest year in the file, so the tiles update if the data does.</span></li>
+<li><strong>A country's share of the world.</strong> Make <strong>World Sales</strong>: <code>{ FIXED [Year] : SUM(IF [Entity] = "World" THEN [Ev Sales] END) }</code>. Then <strong>Share of World</strong>: <code>SUM([Ev Sales]) / MIN([World Sales])</code>, formatted as a percentage. <span class="means">World Sales finds the World row's number for each year and copies it onto every row of that year. FIXED calculations run before your Entity filter, so this still works on sheets where you filtered World out. Share of World divides a country's sales by that year's world total.</span></li>
+<li><strong>Show the size next to the growth.</strong> On a growth chart, drag <em>This Year Sales</em> to Label or Tooltip, so a big percentage on a tiny market is easy to spot.</li>
+<li><strong>Put it together.</strong> Tiles, one trend, one comparison, and the ask: follow Parts 3 to 6 of the tutorial.</li>
+</ol></details>
+<details class="moves"><summary>ER track: the clicks you may need</summary>
+<ol class="steps">
+<li><strong>Blank out the impossible waits.</strong> <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Wait (clean)</strong>: <code>IF [Patient Waittime] &gt;= 300 THEN NULL ELSE [Patient Waittime] END</code>. <span class="means">Row by row: if the wait is 300 minutes or more, no real ER visit, leave it blank. Otherwise keep it. Blanks are skipped in averages and medians, so the bad entries can't move your numbers. Count how many you blanked for your cleaning log.</span> (Each new workbook needs it again.)</li>
+<li><strong>A visit counter.</strong> Make <strong>Visits</strong>: <code>1</code>. Use <em>SUM(Visits)</em> anywhere you want a count. <span class="means">Each row is one visit, so giving every row a 1 and adding them up counts visits. It reads better on a chart than the built-in count field.</span></li>
+<li><strong>This year vs. last year.</strong> Make <strong>Latest Year</strong>: <code>{ FIXED : MAX(YEAR([Date])) }</code>. Then <strong>This Year Visits</strong>: <code>IF YEAR([Date]) = [Latest Year] THEN 1 END</code> and <strong>Last Year Visits</strong>: the same with <code>[Latest Year] - 1</code>. Growth is <code>SUM([This Year Visits]) / SUM([Last Year Visits]) - 1</code>. For waits, use <code>IF YEAR([Date]) = [Latest Year] THEN [Wait (clean)] END</code> and set it to Average or Median. <span class="means">The same this-year, last-year math as the Superstore tiles. A visit counts toward This Year only if its date falls in the newest year in the file.</span></li>
+<li><strong>Satisfaction, cleaned.</strong> Make <strong>Sat (clean)</strong>: <code>IF [Patient Sat Score] &gt;= 0 AND [Patient Sat Score] &lt;= 10 THEN [Patient Sat Score] END</code>, then use it as an Average. <span class="means">Only real 0 to 10 scores count; anything else is blank and skipped.</span></li>
+<li><strong>Month by month.</strong> <em>Date</em> to Columns, right-click, choose the second <em>Month</em> (month and year). <span class="see">one point per month across all three years.</span></li>
+<li><strong>Two measures, one timeline.</strong> On that sheet, drag a second measure (say, average <em>Sat (clean)</em>) onto Rows next to the first. <span class="see">two charts stacked, sharing the same months along the bottom.</span> <span class="means">Both charts line up month for month, so a reader can see whether one moved when the other did. This is not a two-axis chart; each measure keeps its own axis.</span></li>
+<li><strong>Mark a moment.</strong> Right-click a point, <em>Annotate</em>, <em>Point</em>, and write a few words about what happened then.</li>
+</ol></details>
 <div class="callout callout-warn"><strong>Data notes</strong>
 <ul>
 <li><strong>EV track:</strong> growth rates from tiny starting numbers look huge. A country that went from 100 EVs to 1,000 grew 900%, but it still sold 1,000 cars. Show the size next to the growth.</li>

@@ -33,7 +33,7 @@ doesn't match what you see in the file, that's worth a question.</p>
 <tr><th>Column</th><th>What it means</th></tr>
 <tr><td><strong>entity</strong></td><td>A country, or a group of countries. Groups: <em>World</em> (everything), <em>Europe</em>, <em>European Union (27)</em> (the 27 EU member countries), and <em>Rest of World</em> (everything outside China, Europe, and the U.S.). Never add groups to countries, or you'll count cars twice.</td></tr>
 <tr><td><strong>code</strong></td><td>A three-letter country code (USA, CHN). Groups have special codes or are blank.</td></tr>
-<tr><td><strong>year</strong></td><td>The calendar year of the sales.</td></tr>
+<tr><td><strong>year</strong></td><td>The calendar year of the sales. <strong>Watch out:</strong> Tableau reads a column of whole numbers as a measure, so if you drag <em>Year</em> onto a shelf you get SUM(Year), a meaningless number around 32,000. Fix it once, right after you connect: in the Data pane, right-click <em>Year</em> and choose <em>Convert to Dimension</em>. It moves up with the other dimensions, and now it sorts and filters like a label.</td></tr>
 <tr><td><strong>ev_sales</strong></td><td>New electric cars sold that year. "Electric" includes both <em>battery electric</em> cars (run only on a battery, like a Tesla Model 3) and <em>plug-in hybrids</em> (a battery plus a gas engine). It doesn't include regular hybrids that can't plug in.</td></tr>
 </table>
 
@@ -61,13 +61,15 @@ doesn't match what you see in the file, that's worth a question.</p>
 <tr><td><strong>Order Date, Ship Date</strong></td><td>When the order was placed and shipped. The years differ between Tableau versions.</td></tr>
 <tr><td><strong>Ship Mode</strong></td><td>How fast it shipped: Same Day, First Class, Second Class, or Standard Class.</td></tr>
 <tr><td><strong>Segment</strong></td><td>Who bought it. <em>Consumer</em> = individuals. <em>Corporate</em> = businesses. <em>Home Office</em> = people running a small business from home.</td></tr>
-<tr><td><strong>Region, State, City</strong></td><td>Where it shipped. Region is one of Central, East, South, or West.</td></tr>
+<tr><td><strong>Region, State/Province, City, Postal Code, Country/Region</strong></td><td>Where it shipped. Region is one of Central, East, South, or West. Country/Region is always United States. Older versions call it State and Country.</td></tr>
+<tr><td><strong>Order ID, Customer Name</strong></td><td>Labels. Order ID ties together the rows of one order. Current versions have Customer Name but no Customer ID.</td></tr>
+<tr><td><strong>Product Name, Manufacturer</strong></td><td>What exactly was sold, and who made it.</td></tr>
 <tr><td><strong>Category, Sub-Category</strong></td><td>What was sold. <em>Furniture</em> (chairs, tables, bookcases), <em>Office Supplies</em> (paper, binders, storage), and <em>Technology</em> (phones, copiers, machines). Sub-categories break these down.</td></tr>
 <tr><td><strong>Sales</strong></td><td>Dollars charged for that row, after any discount.</td></tr>
 <tr><td><strong>Quantity</strong></td><td>Number of units on that row.</td></tr>
 <tr><td><strong>Discount</strong></td><td>Share taken off the list price, from 0 (none) to 0.8 (80% off).</td></tr>
 <tr><td><strong>Profit</strong></td><td>Dollars made or lost on that row. Negative means it lost money.</td></tr>
-<tr><td><strong>Profit Ratio</strong></td><td>A calculated field: profit divided by sales. A rate, so it's fair to compare across big and small groups.</td></tr>
+<tr><td><strong>Profit Ratio</strong></td><td>A calculated field: profit divided by sales. A rate, so it's fair to compare across big and small groups. If your version doesn't have it, make it: <code>SUM([Profit]) / SUM([Sales])</code>.</td></tr>
 </table>
 
 <h2 id="fernway"><span class="num">5</span>Fernway Running Co. (Chapter 1 tutorial)</h2>

@@ -375,7 +375,7 @@ fairly, and test whether the trend is real.</p>
 <h3>Part 5: Index the categories</h3>
 <ol class="steps">
 <li>New sheet. <em>Order Date</em> to Columns (as YEAR), <em>Sales</em> to Rows, <em>Category</em> to Color. <span class="see">three lines of different sizes.</span></li>
-<li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Index</strong>: <code>SUM([Sales]) / LOOKUP(SUM([Sales]), FIRST()) * 100</code>. <span class="means">LOOKUP(SUM([Sales]), FIRST()) grabs the sales from the first month in the chart. Dividing each month by that first month and multiplying by 100 makes every line start at 100. A category at 130 has grown 30% since the start, whatever its size, so big and small categories are compared fairly.</span></li>
+<li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Index</strong>: <code>SUM([Sales]) / LOOKUP(SUM([Sales]), FIRST()) * 100</code>. <span class="means">LOOKUP(SUM([Sales]), FIRST()) grabs the sales from the first year in the chart. Dividing each year by that first year and multiplying by 100 makes every line start at 100. A category at 130 has grown 30% since the start, whatever its size, so big and small categories are compared fairly.</span></li>
 <li>Replace <em>Sales</em> on Rows with <em>Index</em>. Right-click it, <em>Compute Using</em>, <em>Order Date</em>. <span class="see">every line starts at 100. Which category grew fastest?</span></li>
 <li>Rename the sheet <strong>Indexed Growth</strong>.</li>
 </ol>
@@ -390,7 +390,7 @@ fairly, and test whether the trend is real.</p>
 </ol>
 <h3>Part 8: An average with its range</h3>
 <ol class="steps">
-<li>New sheet. <em>Category</em> to Rows. Drag <em>Sales</em> to Columns, right-click it, <em>Measure</em>, <em>Average</em>. <span class="see">average order line size per category.</span></li>
+<li>New sheet. <em>Category</em> to Rows. Drag <em>Sales</em> to Columns, right-click it, <em>Measure</em>, <em>Average</em>. <span class="see">the average sale per row (one product on one order) for each category.</span></li>
 <li>From the Analytics pane, drag <em>Average with 95% CI</em> onto the view and drop it on <em>Cell</em>. <span class="see">a shaded band around each average. Where do the bands overlap?</span></li>
 </ol>
 <div class="callout"><strong>Turn in (complete/incomplete)</strong><p>A screenshot of your Years Compared chart, plus three sentences:</p>
@@ -423,7 +423,7 @@ drag <em>Average with 95% CI</em> from the Analytics pane. Use what you find in 
 can't tell yet?</li>
 <li><strong>Check your sentence with AI.</strong> Use the prompt in section 8. Fix anything that
 overclaims.</li>
-<li><strong>Publish and write.</strong> Publish to Tableau Public, write your client email, and put it all
+<li><strong>Publish and write.</strong> <a href="portfolio.html#publish">Publish to Tableau Public</a>, write your client email, and put it all
 in your weekly write-up.</li>
 </ol>
 <div class="callout"><strong>What to submit in Canvas: your weekly write-up</strong>
@@ -438,6 +438,31 @@ in your weekly write-up.</li>
 </ol>
 <p><strong>Attach:</strong> your AI Client transcript.</p>
 <p><strong>Due:</strong> Sunday of Week 5 at 11:59 pm.</p></div>
+<h3 id="moves">Tableau moves for your track</h3>
+<p>Your tutorial used Superstore. Your track's data needs a few clicks the tutorial didn't show, so here
+they are. They show you <em>how</em>, not what you'll find: which ones you use depends on your story. Field
+names below are what Tableau calls each column once it's loaded (it turns <em>ev_sales</em> into
+<em>Ev Sales</em>, for example).</p>
+<details class="moves"><summary>EV track: the clicks you may need</summary>
+<ol class="steps">
+<li><strong>Fix Year first.</strong> In the Data pane, right-click <em>Year</em> and choose <em>Convert to Dimension</em>. <span class="see">Year moves up into the dimensions.</span> <span class="means">Tableau reads a column of whole numbers as something to add up, so without this you get SUM(Year), a nonsense number around 32,000. As a dimension, each year is a label you can filter and sort.</span></li>
+<li><strong>Keep only countries.</strong> Drag <em>Entity</em> to Filters. Click <em>All</em>, then uncheck <em>World</em>, <em>Europe</em>, <em>European Union (27)</em>, and <em>Rest of World</em>. Click OK. Right-click the filter, <em>Apply to Worksheets</em>, <em>All Using This Data Source</em>. <span class="means">Those four rows are totals of other rows. Leave them in and every country gets counted twice.</span></li>
+<li><strong>Growth each year.</strong> <em>Year</em> to Columns, <em>Ev Sales</em> to Rows. Right-click <em>SUM(Ev Sales)</em>, <em>Quick Table Calculation</em>, <em>Percent Difference</em>. Then right-click again, <em>Compute Using</em>, <em>Year</em>. <span class="means">Each year is compared with the year before it: (this year minus last year) divided by last year. Compute Using Year tells Tableau to step along the years, not across countries.</span></li>
+<li><strong>Slowing vs. shrinking.</strong> Duplicate that sheet and switch the calculation to <em>Difference</em>. <span class="means">Difference shows how many more (or fewer) cars sold than the year before. A smaller positive number means growth slowed. A negative number means sales actually fell. Headlines often mix the two up.</span></li>
+<li><strong>Just the big markets.</strong> Drag <em>Entity</em> to Filters again, open the <em>Top</em> tab, choose <em>By field</em>, Top 10 by <em>Ev Sales</em>, Sum. <span class="means">Keeps the ten countries with the most sales across the years in your view. Change 10 to whatever your story needs.</span></li>
+<li><strong>Index from a start year.</strong> Filter <em>Year</em> to start at a year when every country in your view already had real sales. Then use the tutorial's Index field with <code>[Ev Sales]</code> in place of <code>[Sales]</code>, and <em>Compute Using</em>, <em>Year</em>. <span class="means">Every country starts at 100 in your first year. Start in a year when a country sold almost nothing and its line shoots to the moon: dividing by a tiny number makes a huge one.</span></li>
+<li><strong>A trend line on yearly data.</strong> Right-click the <em>Year</em> pill on Columns and choose <em>Continuous</em>. <span class="see">the pill turns green and the years become an axis.</span> Now drag <em>Trend Line</em> from the Analytics pane. <span class="means">A trend line needs an axis, not a row of labels. Continuous turns the years into a number line.</span></li>
+</ol></details>
+<details class="moves"><summary>ER track: the clicks you may need</summary>
+<ol class="steps">
+<li><strong>Blank out the impossible waits.</strong> <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Wait (clean)</strong>: <code>IF [Patient Waittime] &gt;= 300 THEN NULL ELSE [Patient Waittime] END</code>. <span class="means">Row by row: if the wait is 300 minutes or more, no real ER visit, leave it blank. Otherwise keep it. Blanks are skipped in averages and medians, so the bad entries can't move your numbers. Count how many you blanked for your cleaning log.</span></li>
+<li><strong>A visit counter.</strong> Make <strong>Visits</strong>: <code>1</code>. Use <em>SUM(Visits)</em> anywhere you want a count. <span class="means">Each row is one visit, so giving every row a 1 and adding them up counts visits. It reads better on a chart than the built-in count field.</span></li>
+<li><strong>Same month, different years.</strong> <em>Date</em> to Columns, right-click, choose the first <em>Month</em> (just the month name). Drag <em>Date</em> to Color (it shows as YEAR). <em>Visits</em> to Rows. <span class="see">one line per year, January to December.</span></li>
+<li><strong>By weekday or hour.</strong> <em>Date</em> to Columns, right-click, <em>More</em>, then <em>Weekday</em> or <em>Hour</em>.</li>
+<li><strong>Before and after a date.</strong> Make <strong>Period</strong>: <code>IF [Date] &gt;= #2025-07-01# THEN "After July 2025" ELSE "Before" END</code>. <span class="means">Sorts every visit into one of two groups by its arrival date. The # signs tell Tableau that 2025-07-01 is a date, not a math problem.</span></li>
+<li><strong>Only a date range.</strong> Drag <em>Date</em> to Filters, choose <em>Range of Dates</em>, and set the start and end. <span class="means">Use this to compare like with like: the same months, or only the months when both groups existed.</span></li>
+<li><strong>Compare two groups fairly.</strong> <em>Triage Protocol</em> (or <em>Period</em>) to Rows, <em>Wait (clean)</em> to Columns, right-click, <em>Measure</em>, <em>Average</em>. From the Analytics pane drag <em>Average with 95% CI</em> onto <em>Cell</em>, as in the tutorial.</li>
+</ol></details>
 <div class="callout callout-warn"><strong>Data notes</strong>
 <ul>
 <li><strong>EV track:</strong> your data is yearly, so there's no monthly seasonality to worry about. Growth from tiny starting numbers is your trap. Index countries to the same start year, and keep raw sales in a tooltip. Remember to filter out groups like "World" and "Europe."</li>
