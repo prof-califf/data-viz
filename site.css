@@ -132,7 +132,7 @@ table.sumtable{width:100%;border-collapse:collapse;font-size:15.5px;margin:1.4re
 .lablink{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:.6rem 1.1rem;margin-top:.4rem}
 .lablink:hover{background:var(--accent-dark);color:#fff}
 .deliver{counter-reset:d;list-style:none;padding:0}
-.deliver li{counter-increment:d;position:relative;padding-left:2.4rem;margin:.8rem 0}
+.deliver li{position:relative;padding-left:2.4rem;margin:.8rem 0}
 .deliver li::before{content:counter(d);position:absolute;left:0;top:.05rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--ink);color:#fff;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center}
 .srcbox{border-top:1px solid var(--border);margin-top:2.5rem;padding-top:.5rem}
 .srcbox summary{cursor:pointer;list-style:none}
@@ -390,3 +390,8 @@ html[data-theme=dark] .todo .todo-h{color:var(--teal)}
 .dd-menu .lbl{font-size:13px;letter-spacing:.06em}
 .eyebrow{font-size:15px;letter-spacing:.1em}
 .card .lbl{font-size:13px;letter-spacing:.08em}
+.deliver>li{counter-increment:d}
+.deliver li li{counter-increment:none;padding-left:0;margin:.35rem 0}
+.deliver li li::before{content:none}
+.deliver ol{list-style:lower-alpha;padding-left:1.4rem}
+.deliver ul{list-style:disc;padding-left:1.4rem}
