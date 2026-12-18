@@ -1,35 +1,50 @@
 <header class="chaphead">
 <p class="eyebrow">Hands-on assignment 1 &middot; Week 1 &middot; due Sunday, Jan 10, 11:59 pm</p>
-<h1>HoA 1: Your Tableau Public profile, and your first data story</h1>
+<h1>HoA 1: Get set up, and your first data story</h1>
 <p class="anchor">Goes with <a href="chapter1-thinking-like-an-analyst.html">Chapter 1: Thinking Like an Analyst</a>. Read the chapter first; this is where you put it to work.</p>
 </header>
 
 <div class="todo" id="todo"><p class="todo-h">What you'll do</p>
 <p class="todo-meta"><strong>Due:</strong> Sunday, Jan 10, 11:59 pm &middot; <strong>Who:</strong> On your own</p>
 <ol>
-<li><span class="when">Week 1 &middot; on your own</span>Make your Tableau Public profile, find a viz you admire on Viz of the Day, and answer A to E about it. <a href="#hoa1-part1">Part 1</a></li>
-<li><span class="when">Week 1 &middot; on your own</span>Install Tableau and set up Claude, so you're ready for Monday.</li>
-<li><span class="when">By Sunday</span>Write your first data story about NorthStar's chart: steps 1 to 5. <a href="#hoa1-part2">Part 2</a></li>
+<li><span class="when">Wednesday, Jan 6 &middot; first day</span>Get set up: Tableau Desktop, your Tableau Public profile, and Claude. <a href="#hoa1-setup">Part 1</a></li>
+<li><span class="when">Wednesday, Jan 6 &middot; first day</span>Find a viz you admire on Viz of the Day and explain why it works, A to E. <a href="#hoa1-admire">Part 2</a></li>
+<li><span class="when">By Sunday, Jan 10</span>Read <a href="chapter1-thinking-like-an-analyst.html">Chapter 1</a>, then write your first data story about NorthStar's chart. <a href="#hoa1-northstar">Part 3</a></li>
 </ol>
 <p class="todo-h2">Turn in: one document in Canvas</p>
 <ul>
-<li><strong>Part 1:</strong> the viz link, a screenshot of it, your profile link, and your A to E answers.</li>
-<li><strong>Part 2:</strong> your answers to steps 1 to 5, and a short AI declaration.</li>
+<li><strong>Part 1:</strong> a screenshot of Tableau Desktop open on your computer (or a note that you'll use the lab computers), and the link to your Tableau Public profile.</li>
+<li><strong>Part 2:</strong> the viz link, a screenshot of it, and your A to E answers.</li>
+<li><strong>Part 3:</strong> your answers to steps 1 to 5, and a short AI declaration.</li>
 </ul>
 <p class="todo-foot">The full details for each part are below. Grading is on the <a href="assignments.html#grading">HoAs page</a>.</p>
 </div>
 
 <div class="toc" id="toc"><strong>Contents</strong>
-<a href="#hoa1-part1"><span class="tnum">1.</span> Part 1: Your Tableau Public profile, and a data story you admire</a>
-<a href="#hoa1-part2"><span class="tnum">2.</span> Part 2: Your first data story (NorthStar Retail)</a>
+<a href="#hoa1-setup"><span class="tnum">1.</span> Part 1: Get set up</a>
+<a href="#hoa1-admire"><span class="tnum">2.</span> Part 2: A data story you admire</a>
+<a href="#hoa1-northstar"><span class="tnum">3.</span> Part 3: Your first data story (NorthStar Retail)</a>
 </div>
 
-<p>Two parts. Part 1 gets you set up and gets you looking at good data stories made by other people.
-Part 2 is your first data story of your own. Neither part needs Tableau Desktop yet; you'll start using it in Week 2.</p>
-
-<h2 id="hoa1-part1"><span class="num">1</span>Part 1: Your Tableau Public profile, and a data story you admire</h2>
+<h2 id="hoa1-setup"><span class="num">1</span>Part 1: Get set up</h2>
+<p>Do this on the first day. By Monday's class, everything has to work.</p>
 <ol class="deliver">
-<li><strong>Make your profile.</strong> Create a free account at <a href="https://public.tableau.com" target="_blank" rel="noopener">Tableau Public</a>. Use a name you'd be happy for an employer to see, and add a one-line bio, like "Business Analytics student at WWU. I turn data into decisions." This is where your portfolio will live all quarter. (Rather not be public? See <a href="portfolio.html#private">your options</a>.)</li>
+<li><strong>Tableau Desktop.</strong> Tableau is already installed in the PH 047 and PH 210 labs, so you can skip this step if you'll work there. To put it on your own laptop:
+<ol>
+<li>Download it from <a href="https://www.tableau.com/products/desktop/download" target="_blank" rel="noopener">tableau.com/products/desktop/download</a> and install it.</li>
+<li>When Tableau asks you to activate, choose <strong>Activate with a product key</strong>.</li>
+<li>Enter this key: <code>TC75-F274-C950-5606-1891</code></li>
+<li>Open it once to make sure it launches. Take a screenshot.</li>
+</ol>
+Please keep the key to this class. If activation fails, start the free trial for now and post in the course Q&amp;A.</li>
+<li><strong>Tableau Public.</strong> Make a free account at <a href="https://public.tableau.com" target="_blank" rel="noopener">public.tableau.com</a>. Use a name you'd be happy for an employer to see, and add a one-line bio, like "Business Analytics student at WWU. I turn data into decisions." This is where <a href="portfolio.html">your portfolio</a> will live all quarter. (Rather not be public? See <a href="portfolio.html#private">your options</a>.)</li>
+<li><strong>Claude.</strong> Make a free account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a>, then skim the <a href="primer.html">student AI primer</a>. You'll use it from Week 2 on.</li>
+</ol>
+<div class="callout callout-warn"><strong>Stuck?</strong>
+<p>Post in the course Q&amp;A in Canvas with a screenshot of the error. Help a classmate if you can.</p></div>
+
+<h2 id="hoa1-admire"><span class="num">2</span>Part 2: A data story you admire</h2>
+<ol class="deliver">
 <li><strong>Explore.</strong> Spend 20 to 30 minutes on <a href="https://public.tableau.com/app/discover/viz-of-the-day" target="_blank" rel="noopener">Viz of the Day</a>, where Tableau features a new viz every weekday. Click into a few. Notice which ones you get right away and which ones you have to work at.</li>
 <li><strong>Pick one good data story.</strong> Choose one viz that you think tells a good data story: it has a point, and you got it quickly. Click the heart to add it to your favorites, so it shows on your profile.</li>
 <li><strong>Explain why it's good,</strong> one or two sentences for each, using the <a href="recipe.html">Data Story Recipe</a>:
@@ -41,17 +56,12 @@ Part 2 is your first data story of your own. Neither part needs Tableau Desktop 
 <li><strong>E. The ask:</strong> what does it want you to think or do?</li>
 <li><strong>Exploring or explaining?</strong> And one thing you'd change.</li>
 </ul></li>
-<li><strong>Turn in:</strong> the link to the viz, a screenshot of it, and the link to your own Tableau Public profile.</li>
+<li><strong>Turn in:</strong> the link to the viz, a screenshot of it, and your answers.</li>
 </ol>
-<p>No AI for Part 1. This is about your own eye. Don't worry about the "right" words yet; trust your gut about what was easy or hard to read, then try to say why.</p>
+<p>No AI for Part 2. This is about your own eye. Don't worry about the "right" words yet; trust your gut about what was easy or hard to read, then try to say why.</p>
 
-<h2 id="hoa1-part2"><span class="num">2</span>Part 2: Your first data story (NorthStar Retail)</h2>
-<div class="callout"><strong>Before you start: the rest of your setup</strong>
-<ol>
-<li>Install Tableau Desktop using the steps and key on the <a href="first-day.html">First Day</a> page, or plan to use the PH 047 and PH 210 labs. Open it once to make sure it launches. If it doesn't, post in the course Q&amp;A so we can fix it before Week 2.</li>
-<li>Sign up for a free Claude account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> and read the <a href="primer.html">student AI primer</a>.</li>
-</ol></div>
-
+<h2 id="hoa1-northstar"><span class="num">3</span>Part 3: Your first data story (NorthStar Retail)</h2>
+<p>Read <a href="chapter1-thinking-like-an-analyst.html">Chapter 1</a> first. It gives you the words for this part.</p>
 <p><strong>The scenario.</strong> You're a new analyst at NorthStar Retail, a fictional store chain.
 Sarah Chen, VP of Sales, forwards you this chart with one line: "Should we roll this out to all
 stores? Need your take by Monday." You'll get 90 seconds with her.</p>
@@ -68,7 +78,7 @@ stores? Need your take by Monday." You'll get 90 seconds with her.</p>
 <li><strong>Compare with AI (after steps 1 to 4 are done).</strong> Give Claude the chart and ask: "Should NorthStar roll out this app to all stores?" In 2 or 3 sentences, write what AI noticed that you didn't, what you noticed that it didn't, and whether it questioned the chart or took it at face value.</li>
 </ol>
 <div class="callout callout-ai"><strong>AI rules for this assignment</strong>
-<p>Part 1, and steps 1 to 4 of Part 2, are yours alone: no AI. Step 5 is where AI comes in. Add a short <a href="primer.html#log">AI declaration</a> at the end
+<p>Part 2, and steps 1 to 4 of Part 3, are yours alone: no AI. Step 5 is where AI comes in. Add a short <a href="primer.html#log">AI declaration</a> at the end
 naming the tool you used and what you asked it. When in doubt, just tell me what you did.</p></div>
 <p><strong>Grading:</strong> complete/incomplete. I'm looking for real thinking, not polish.</p>
 <div class="callout"><strong>Next Monday: our first day in the room</strong>

@@ -13,7 +13,7 @@ TUTORIALS["chapter1-thinking-like-an-analyst.html"] = dict(
     situation="""Today two analysts from Brooks Running visit class, so your first time in Tableau is about running
 shoes too. Fernway Running Co. sells three lines of shoes. Its VP of sales has budget to push one line harder next
 season. Her question: <strong>"Which shoe line should we bet on, and where?"</strong> Work with the person next to you.""",
-    need=["Tableau (on the lab computers, or your own laptop: see the <a href=\"first-day.html\">First Day</a> page)",
+    need=["Tableau (on the lab computers, or your own laptop: see <a href=\"hoa-1.html#hoa1-setup\">HoA 1, Part 1</a>)",
           "Data: <a href=\"data/fernway-running.csv\">fernway-running.csv</a> (fictional; not Brooks data). Every column is explained in the <a href=\"data.html#fernway\">Data Dictionary</a>."],
     able=["Connect Tableau to a file", "Tell dimensions from measures", "Build and sort a bar chart, and a line chart over time",
           "Use a filter", "Write a simple calculated field"],
