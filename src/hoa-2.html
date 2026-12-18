@@ -8,7 +8,7 @@
 <div class="todo" id="todo"><p class="todo-h">What you'll do</p>
 <p class="todo-meta"><strong>Due:</strong> Sunday, Jan 17, 11:59 pm &middot; <strong>Who:</strong> On your own</p>
 <ol>
-<li><span class="when">Monday, Jan 11 &middot; in class</span>Tutorial: your first look at Tableau, with Fernway Running data. Finish Parts 4 and 5 at home. <a href="#fernway">Part 1a</a></li>
+<li><span class="when">Monday, Jan 11 &middot; in class</span>Tutorial: your first look at Tableau, with Fernway Running data. Finish Steps 4 and 5 at home. <a href="#fernway">Part 1a</a></li>
 <li><span class="when">Wednesday, Jan 13 &middot; in class</span>Tutorial: clean a messy file, then make six charts. <a href="#tutorial">Part 1b</a></li>
 <li><span class="when">Wednesday, then homework</span>Your workday: interview Camille in the AI Client, build your chart from the ER data, and write it up A to E. <a href="#lab">Part 2</a></li>
 </ol>
@@ -22,23 +22,17 @@
 <p class="todo-foot">The full details for each part are below. Grading is on the <a href="assignments.html#grading">HoAs page</a>.</p>
 </div>
 
-<div class="toc" id="toc"><strong>Contents</strong>
-<a href="#fernway"><span class="tnum">1.</span> Part 1a: Your first look at data in Tableau (Fernway Running)</a>
-<a href="#tutorial"><span class="tnum">2.</span> Part 1b: Clean the data, then six questions, six charts</a>
-<a href="#lab"><span class="tnum">3.</span> Part 2: Meet your manager</a>
-<a href="#upload"><span class="tnum">4.</span> What to upload to Canvas</a>
-</div>
 
 <h2 id="fernway"><span class="num">1</span>Part 1a: Your first look at data in Tableau (Fernway Running)</h2>
 <p class="eyebrow">Chapter practice &middot; Monday, Jan 11, in class</p>
-<p>We'll do Parts 1 to 3 together in class. Finish Parts 4 and 5 on your own.</p>
+<p>We'll do Steps 1 to 3 together in class. Finish Steps 4 and 5 on your own.</p>
 <div class="tut-head">
 <p><strong>The situation.</strong> Today two analysts from Brooks Running visit class, so your first time in Tableau is about running
 shoes too. Fernway Running Co. sells three lines of shoes. Its VP of sales has budget to push one line harder next
 season. Her question: <strong>"Which shoe line should we bet on, and where?"</strong> Work with the person next to you.</p>
 <p><strong>You will need:</strong></p><ul><li>Tableau (on the lab computers, or your own laptop: see <a href="hoa-1.html#hoa1-setup">HoA 1, Part 1</a>)</li><li>Data: <a href="data/fernway-running.csv">fernway-running.csv</a> (fictional; not Brooks data). Every column is explained in the <a href="data.html#fernway">Data Dictionary</a>.</li></ul>
-<p><strong>When you finish, you will be able to:</strong></p><ul><li>Connect Tableau to a file</li><li>Tell dimensions from measures</li><li>Build and sort a bar chart, and a line chart over time</li><li>Use a filter</li><li>Write a simple calculated field</li></ul>
 </div>
+<details class="moves"><summary>What the shoe lines and channels mean</summary>
 <table class="sumtable">
 <tr><th>Shoe line</th><th>What it is</th></tr>
 <tr><td><strong>Road</strong></td><td>Everyday running shoes for pavement. The most common kind.</td></tr>
@@ -46,17 +40,9 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <tr><td><strong>Racing</strong></td><td>Lightweight, snug shoes for races and fast workouts, often with a carbon plate in the sole. The most expensive.</td></tr>
 </table>
 <p>Channels: <em>Running stores</em> are independent shops that carry Fernway; <em>Online</em> is Fernway's website; <em>Fernway stores</em> are the brand's own stores.</p>
-<div class="callout"><strong>How to read a formula</strong>
-<p>You'll write your first calculated field today. Five things to know:</p>
-<ul>
-<li><code>[Square brackets]</code> hold a field name, spelled exactly as it is in the Data pane.</li>
-<li><code>SUM( )</code> adds up all the rows in each mark (each bar or dot). <code>COUNTD( )</code> counts how many <em>different</em> values there are.</li>
-<li><code>"Quotes"</code> mean text. Numbers have no quotes.</li>
-<li><code>IF ... THEN ... ELSE ... END</code> is a rule: if this is true, use that, otherwise use the other. Every IF needs an END.</li>
-<li>Tableau runs the formula separately for each mark in your chart, so one formula gives each region, month, or product its own answer.</li>
-</ul>
-<p>Every formula in this book has a "What this means" note under it. Read it before you move on.</p></div>
-<div class="callout"><strong>Tableau's screen in 60 seconds</strong>
+</details>
+
+<details class="moves"><summary>New to Tableau? The screen in 60 seconds</summary>
 <p>First time in Tableau? These are the parts every tutorial in this book names:</p>
 <ul>
 <li><strong>Data pane</strong> (left side): every column in your file, listed as a field. You drag fields from here.</li>
@@ -66,15 +52,15 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li><strong>Show Me</strong> (button at the top right): Tableau's menu of chart types. Click fields first, then a chart.</li>
 <li><strong>Sheet tabs</strong> (along the bottom): each tab is one chart. The small icons next to them add a new worksheet, dashboard, or story.</li>
 </ul>
-<p>A field on a shelf is called a <strong>pill</strong>. Blue pills are categories; green pills are continuous numbers or dates. Right-click any pill for its options. Made a mess? Ctrl+Z (Cmd+Z on a Mac) undoes it.</p></div>
-<h3>Part 1: Connect and meet the data</h3>
+<p>A field on a shelf is called a <strong>pill</strong>. Blue pills are categories; green pills are continuous numbers or dates. Right-click any pill for its options. Made a mess? Ctrl+Z (Cmd+Z on a Mac) undoes it.</p></details>
+<h3>Step 1: Connect and meet the data</h3>
 <ol class="steps">
-<li>Download fernway-running.csv. Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose the file. <span class="see">the Data Source page, with a grid of rows at the bottom.</span></li>
+<li>Download <a href="data/fernway-running.csv" download>fernway-running.csv</a>. Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose the file. <span class="see">the Data Source page, with a grid of rows at the bottom.</span></li>
 <li>Read the first few rows. Each row is one shoe model, in one region, through one channel, in one month.</li>
 <li>Click <em>Sheet 1</em> at the bottom. <span class="see">the Data pane on the left, listing the fields. Tableau turns column names like <em>shoe_line</em> into friendlier ones like <em>Shoe Line</em>.</span></li>
 <li>Notice the two groups of fields. <strong>Dimensions</strong> (like Region and Shoe Line) are categories you slice the data by. <strong>Measures</strong> (like Sales and Pairs Sold) are the numbers you measure.</li>
 </ol>
-<h3>Part 2: What sells the most?</h3>
+<h3>Step 2: What sells the most?</h3>
 <ol class="steps">
 <li>Drag <em>Sales</em> to the Columns shelf. <span class="see">one long bar, total sales for the year.</span></li>
 <li>Drag <em>Shoe Line</em> to the Rows shelf. <span class="see">three bars, one per line.</span></li>
@@ -83,22 +69,32 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li>Right-click the <em>Sheet 1</em> tab, choose <em>Rename</em>, and call it <strong>Sales by Line</strong>.</li>
 <li>Easy answer: Road. But is the biggest line the best bet for next season? Keep going.</li>
 </ol>
-<h3>Part 3: What's growing?</h3>
+<h3>Step 3: What's growing?</h3>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon (next to the sheet tabs).</li>
 <li>Drag <em>Month</em> to Columns. Right-click it and choose the second <em>Month</em> in the list (the one that shows a month and year, like May 2026). <span class="see">the pill turns green.</span></li>
 <li>Drag <em>Sales</em> to Rows and <em>Shoe Line</em> to Color on the Marks card. <span class="see">three lines, one per shoe line.</span></li>
 <li>Which line is climbing? Which is flat? Rename the sheet <strong>Sales over Time</strong>.</li>
 </ol>
-<p><em>Out of time? Stop here in class and finish Parts 4 and 5 as homework. It goes in HoA 2, due Sunday. Our guests are more important than Part 5.</em></p>
-<h3>Part 4: Where?</h3>
+<p><em>Out of time? Stop here in class and finish Steps 4 and 5 as homework. It goes in HoA 2, due Sunday. Our guests are more important than Step 5.</em></p>
+<h3>Step 4: Where?</h3>
 <ol class="steps">
 <li>New worksheet. Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Sort descending.</li>
-<li>Drag <em>Shoe Line</em> to the Filters shelf. Uncheck everything except the line you're most interested in from Part 3, and click OK.</li>
+<li>Drag <em>Shoe Line</em> to the Filters shelf. Uncheck everything except the line you're most interested in from Step 3, and click OK.</li>
 <li>Right-click the Shoe Line filter and choose <em>Show Filter</em>. <span class="see">a filter box on the right. Try switching lines.</span></li>
 <li>Rename the sheet <strong>Line by Region</strong>.</li>
 </ol>
-<h3>Part 5: Is anything odd? (if you have time)</h3>
+<details class="moves"><summary>How to read a formula</summary>
+<p>You'll write your first calculated field today. Five things to know:</p>
+<ul>
+<li><code>[Square brackets]</code> hold a field name, spelled exactly as it is in the Data pane.</li>
+<li><code>SUM( )</code> adds up all the rows in each mark (each bar or dot). <code>COUNTD( )</code> counts how many <em>different</em> values there are.</li>
+<li><code>"Quotes"</code> mean text. Numbers have no quotes.</li>
+<li><code>IF ... THEN ... ELSE ... END</code> is a rule: if this is true, use that, otherwise use the other. Every IF needs an END.</li>
+<li>Tableau runs the formula separately for each mark in your chart, so one formula gives each region, month, or product its own answer.</li>
+</ul>
+<p>Every formula in this book has a "What this means" note under it. Read it before you move on.</p></details>
+<h3>Step 5: Is anything odd? (if you have time)</h3>
 <ol class="steps">
 <li>From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Return Rate</strong> and type: <code>SUM([Pairs Returned]) / SUM([Pairs Sold])</code>. Click OK. <span class="see">Return Rate in the Data pane.</span> <span class="means">Add up every pair returned, then divide by every pair sold. The answer is the share of pairs that came back, so 0.08 means 8 out of 100. Tableau does this for each mark in your chart, so each shoe line gets its own rate.</span></li>
 <li>Right-click Return Rate in the Data pane, choose <em>Default Properties</em>, <em>Number Format</em>, then <em>Percentage</em> with 1 decimal.</li>
