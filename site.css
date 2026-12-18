@@ -406,3 +406,13 @@ h2 .num{min-width:0;margin-right:.75rem}
 .chaphead a:hover{color:#FFB3D1}
 .hoa-card .hoa-tut,p.hoa-tut{font-weight:600;margin-top:.6rem}
 .hoa-card .hoa-tut a,p.hoa-tut a{display:inline;color:var(--pink)}
+/* friendlier tutorial steps */
+.steps{list-style:none;counter-reset:st;margin:.6rem 0 1.6rem;padding:0}
+.steps>li{counter-increment:st;position:relative;padding:.75rem .9rem .8rem 3rem;margin:.6rem 0;border:1px solid var(--border);border-radius:10px;background:#fff;line-height:1.6}
+.steps>li::before{content:counter(st);position:absolute;left:.85rem;top:.8rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.see{display:block;font-size:15px;color:var(--muted);margin-top:.5rem;padding:.4rem .7rem;background:var(--off);border-radius:6px}
+.see::before{content:"\2713  You should see: ";font-weight:700;color:var(--teal-dark)}
+.chapwrap h3:has(+ ol.steps){margin-top:2.4rem;padding-bottom:.35rem;border-bottom:2px solid var(--border)}
+html[data-theme=dark] .steps>li{background:#1b1f25;border-color:#2c323a}
+html[data-theme=dark] .steps>li::before{background:#3a414b}
+html[data-theme=dark] .see{background:#22272e}
