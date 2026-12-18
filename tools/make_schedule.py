@@ -20,8 +20,8 @@ WEEKS=[
   ('due','Sunday &middot; 11:59','HoA 3 and Project Milestone 1<span class="tag">due</span>','Milestone 1: your project brief, story card, team charter, and data check. See <a href="project.html">The Client Project</a>.')]),
  (4,'Designing Interactive Dashboards','Jan 25 &ndash; 31','case',[
   ('','Monday &middot; lecture + case',f'<a href="{C4}">Chapter 4</a> &middot; Case Competition 1 kickoff',f'Story recap, lecture, then teams get the case: <a href="hoa-4.html#case-brief">Harbor Lane Coffee</a>. Clean the data, find the story, build. The <a href="hoa-4.html#tutorial">HoA 4, Part 1</a> tutorial is homework before Wednesday; your team needs its skills.'),
-  ('','Wednesday &middot; presentations','HoA 4: Case Competition 1 pitches<span class="tag">due</span>','Every team presents a five-minute pitch. The case is this week\'s HoA, due before presentations start.'),
-  ('quiet','Sunday','Nothing due','Rest up.')]),
+  ('','Wednesday &middot; presentations','Case Competition 1 pitches','Every team presents a five-minute pitch.'),
+  ('due','Sunday &middot; 11:59','HoA 4: Case 1 team write-up<span class="tag">due</span>','One write-up per team, A to E. See <a href="hoa-4.html">HoA 4</a>.')]),
  (5,'Seeing Change Over Time','Feb 1 &ndash; 7','pitch',[
   ('','Monday &middot; pitches + HoA',f'Milestone 1 pitches &middot; <a href="{C5}">Chapter 5</a>','Three-minute project pitches, then the lecture and HoA 5, Part 1 (practice).'),
   ('','Wednesday &middot; lab','Your own analysis &middot; project work time','Your workday: HoA 5, Part 2, for Camille. Last 35 minutes: project work time to plan your rough cut and your outside check.'),
@@ -36,8 +36,8 @@ WEEKS=[
   ('due','Sunday &middot; 11:59','HoA 6 and Milestone 2 write-up<span class="tag">due</span>','See <a href="project.html">The Client Project</a> for what goes in Milestone 2.')]),
  (8,'Cut the Noise, Then Direct Attention','Feb 22 &ndash; 28','case',[
   ('','Monday &middot; lecture + case',f'<a href="{C7}">Chapter 7</a> &middot; Case Competition 2 kickoff',f'Story recap, lecture, then new teams get the case: <a href="hoa-7.html#case-brief">Cedar Ridge Outfitters</a>. The <a href="hoa-7.html#tutorial">HoA 7, Part 1</a> tutorial is homework before Wednesday; your team needs its skills.'),
-  ('','Wednesday &middot; presentations','HoA 7: Case Competition 2 pitches<span class="tag">due</span>','Every team presents, with guests from industry helping judge. Due before presentations start.'),
-  ('quiet','Sunday','Nothing due','Your final pitch is two weeks out.')]),
+  ('','Wednesday &middot; presentations','Case Competition 2 pitches','Every team presents, with guests from industry helping judge.'),
+  ('due','Sunday &middot; 11:59','HoA 7: Case 2 team write-up<span class="tag">due</span>','One write-up per team, A to E. See <a href="hoa-7.html">HoA 7</a>.')]),
  (9,'AI and the Data Storyteller','Mar 1 &ndash; 7',None,[
   ('','Monday &middot; lecture + tutorial',f'<a href="{C8}">Chapter 8</a>','Story recap, lecture, then HoA 8: Part 1, fact-check an AI summary of Superstore; then Part 2: fact-check your own team&rsquo;s project story before Milestone 3.'),
   ('','Wednesday &middot; project work time','Project work time &middot; dress rehearsal','The whole class period is for your project. It ends with a dress rehearsal with your week 7 partner team.'),
