@@ -45,10 +45,10 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 
 <h3 class="sh"><span class="badge">Step 1</span><span class="ttl">Connect and meet the data</span></h3>
 <ol class="steps">
-<li>Download <a href="data/fernway-running.csv" download>fernway-running.csv</a>. Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose the file. <span class="see">the Data Source page, with a grid of rows at the bottom.</span></li>
+<li>Download <a href="data/fernway-running.csv" download>fernway-running.csv</a>. Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose the <strong>fernway-running.csv</strong> file you downloaded (it's probably in your Downloads folder). <span class="see">the Data Source page, with a grid of rows at the bottom.</span></li>
 <li>Read the first few rows. Each row is one shoe model, in one region, through one channel, in one month.</li>
-<li>Click <em>Sheet 1</em> at the bottom. <span class="see">the Data pane on the left, listing the fields. Tableau turns column names like <em>shoe_line</em> into friendlier ones like <em>Shoe Line</em>.</span></li>
-<li>Notice the two groups of fields. <strong>Dimensions</strong> (like Region and Shoe Line) are categories you slice the data by. <strong>Measures</strong> (like Sales and Pairs Sold) are the numbers you measure.</li>
+<li>Click <em>Sheet 1</em> at the bottom. <span class="see">the Data pane on the left, listing the fields under <em>Tables</em>: Channel, Model, Month, Region, Shoe Line, then Pairs Returned, Pairs Sold, Price, and Sales. Tableau turns column names like <em>shoe_line</em> into friendlier ones like <em>Shoe Line</em>.</span></li>
+<li>Notice the thin gray line that splits the list in two. Above it are <strong>dimensions</strong>, with an <em>Abc</em> or calendar icon (like Region, Shoe Line, and Month): categories you slice the data by. Below it are <strong>measures</strong>, with a <em>#</em> icon (like Sales and Pairs Sold): the numbers you measure. Ignore the fields in <em>italics</em> for now; Tableau adds those itself.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 2</span><span class="ttl">What sells the most?</span></h3>
 <ol class="steps">
