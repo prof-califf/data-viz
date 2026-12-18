@@ -369,3 +369,12 @@ html[data-theme=dark] .figtag-explore{background:#3a3a44;color:#ddd}
 .hoa-card .hoa-k{display:block;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
 .hoa-card .hoa-t{display:block;font-family:Fraunces,Georgia,serif;font-size:1.35rem;font-weight:600;margin:.2rem 0 .3rem;text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:4px}
 .hoa-card p{margin:.3rem 0 0}
+.todo{border:2px solid var(--teal);border-radius:12px;padding:1.1rem 1.3rem;margin:1.5rem 0 2rem;background:rgba(47,211,181,.07)}
+.todo .todo-h{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-dark);margin:0 0 .3rem}
+.todo .todo-h2{font-weight:700;margin:1rem 0 .3rem}
+.todo .todo-meta{margin:0 0 .6rem}
+.todo ol{margin:.3rem 0;padding-left:1.4rem}
+.todo ol li{margin:.55rem 0}
+.todo .when{display:block;font-size:13px;font-weight:700;color:var(--pink)}
+.todo .todo-foot{font-size:15px;color:var(--light);margin:.8rem 0 0}
+html[data-theme=dark] .todo .todo-h{color:var(--teal)}
