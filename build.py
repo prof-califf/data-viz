@@ -34,7 +34,7 @@ COURSE = [
     ("syllabus.html", "Winter 2027", "Syllabus"),
     ("schedule.html", "Winter 2027", "Schedule"),
     ("project.html", "Weeks 2 to 10", "The Client Project (team)"),
-    ("speaking.html", "Every week", "Talking data: standups and spotlights"),
+    ("speaking.html", "Every week", "Talking data: story recaps and spotlights"),
 ]
 
 AI_PAGES = [
