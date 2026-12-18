@@ -387,3 +387,6 @@ html[data-theme=dark] .todo .todo-h{color:var(--teal)}
 .todo ol li::before{background:var(--teal-dark)}
 .todo .when{color:inherit}
 .todo .todo-upload{background:var(--teal-dark);color:#fff;font-weight:700;font-size:1.05rem;padding:.6rem .9rem;border-radius:8px;margin:1.1rem 0 .4rem}
+.dd-menu .lbl{font-size:13px;letter-spacing:.06em}
+.eyebrow{font-size:15px;letter-spacing:.1em}
+.card .lbl{font-size:13px;letter-spacing:.08em}
