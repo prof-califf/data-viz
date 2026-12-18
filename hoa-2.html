@@ -108,6 +108,7 @@
 <h2 id="fernway">Part 1a: Chapter practice</h2>
 <p class="partsub"><strong>Your first look at data in Tableau (Fernway Running)</strong><span>Monday, Jan 11, in class</span></p>
 <p>We'll do Steps 1 to 3 together in class, and I'll show you around Tableau's screen as we go. Finish Steps 4 and 5 on your own.</p>
+<p>Steps 2 to 5 each start with a business question in quotes: the kind of thing the VP would ask you. Answer it with a chart.</p>
 <p><strong>What you're practicing:</strong> Chapter 1's exploring vs. explaining. You'll explore the data to find the real story, which isn't the easy answer, and then turn one chart into something the VP can read in five seconds.</p>
 <div class="tut-head">
 <p><strong>The situation.</strong> Today two analysts from Brooks Running visit class, so your first time in Tableau is about running
@@ -133,7 +134,7 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li>Click <em>Sheet 1</em> at the bottom. <span class="see">the Data pane on the left, listing the fields under <em>Tables</em>: Channel, Model, Month, Region, Shoe Line, then Pairs Returned, Pairs Sold, Price, and Sales. Tableau turns column names like <em>shoe_line</em> into friendlier ones like <em>Shoe Line</em>.</span></li>
 <li>Notice the thin gray line that splits the list in two. Above it are <strong>dimensions</strong>, with an <em>Abc</em> or calendar icon (like Region, Shoe Line, and Month): categories you slice the data by. Below it are <strong>measures</strong>, with a <em>#</em> icon (like Sales and Pairs Sold): the numbers you measure. Ignore the fields in <em>italics</em> for now; Tableau adds those itself.</li>
 </ol>
-<h3 class="sh"><span class="badge">Step 2</span><span class="ttl"><span class="bq-label">Business question</span><span class="bq-q">What sells the most?</span></span></h3>
+<h3 class="sh"><span class="badge">Step 2</span><span class="ttl">&ldquo;What sells the most?&rdquo;</span></h3>
 <ol class="steps">
 <li>Drag <em>Sales</em> to the Columns shelf. <span class="see">one long bar, total sales for the year.</span></li>
 <li>Drag <em>Shoe Line</em> to the Rows shelf. <span class="see">three bars, one per line.</span></li>
@@ -144,7 +145,7 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li>Right-click the <em>Sheet 1</em> tab at the bottom of the screen, choose <em>Rename</em>, and call it <strong>Sales by Line</strong>.</li>
 <li>Back to the VP's question: <em>"Which shoe line should we bet on, and where?"</em> The easy answer is Road, because it sells the most. But is the biggest line the best bet for <em>next</em> season? Keep going.</li>
 </ol>
-<h3 class="sh"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Business question</span><span class="bq-q">What's growing?</span></span></h3>
+<h3 class="sh"><span class="badge">Step 3</span><span class="ttl">&ldquo;What's growing?&rdquo;</span></h3>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon (next to the sheet tabs). Right-click the new tab and rename it <strong>Sales over Time</strong>.</li>
 <li>Drag <em>Month</em> to Columns. Tableau shows it as <em>YEAR(Month)</em>, one column for the whole year. Right-click the pill to open its menu.</li>
@@ -159,7 +160,7 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li>Point to what matters. Right-click the last point on the Trail line (December), choose <em>Annotate</em>, then <em>Point</em>. Delete the text Tableau fills in and type: <strong>Trail more than doubled, January to December</strong>. Click OK, then drag the note to an empty spot. <span class="see">a note with a thin line pointing to Trail's December point.</span> <span class="means">An <strong>annotation</strong> tells the reader where to look and what it means. Without it, they might stare at Road, the biggest line, and miss the line that's actually growing.</span></li>
 <li>Say the point in the title. Double-click the title at the top of the chart (it says <em>Sales over Time</em>), delete it, and type: <strong>Road sells the most, but Trail is growing the fastest</strong>. <span class="see">a title that tells the VP what to notice.</span> <span class="means">That's your <strong>Big Idea</strong> from Chapter 1, in one sentence. A title that states the point does the reader's work for them.</span></li>
 </ol>
-<h3 class="sh"><span class="badge">Step 4</span><span class="ttl"><span class="bq-label">Business question</span><span class="bq-q">Where is it selling?</span></span></h3>
+<h3 class="sh"><span class="badge">Step 4</span><span class="ttl">&ldquo;Where is it selling?&rdquo;</span></h3>
 <ol class="steps">
 <li>New worksheet. Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Sort it largest to smallest with the sort icon, like in Step 2.</li>
 <li>Drag <em>Shoe Line</em> to the Filters shelf. Uncheck everything except the line you're most interested in from Step 3, and click OK.</li>
@@ -176,7 +177,7 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li>Tableau runs the formula separately for each mark in your chart, so one formula gives each region, month, or product its own answer.</li>
 </ul>
 <p>Every formula in this book has a "What this means" note under it. Read it before you move on.</p></details>
-<h3 class="sh"><span class="badge">Step 5</span><span class="ttl"><span class="bq-label">Business question</span><span class="bq-q">Is anything odd? (if you have time)</span></span></h3>
+<h3 class="sh"><span class="badge">Step 5</span><span class="ttl">&ldquo;Is anything odd?&rdquo; (if you have time)</span></h3>
 <ol class="steps">
 <li>From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Return Rate</strong> and type: <code>SUM([Pairs Returned]) / SUM([Pairs Sold])</code>. Click OK. <span class="see">Return Rate in the Data pane.</span> <span class="means">Add up every pair returned, then divide by every pair sold. The answer is the share of pairs that came back, so 0.08 means 8 out of 100. Tableau does this for each mark in your chart, so each shoe line gets its own rate.</span></li>
 <li>Right-click Return Rate in the Data pane, choose <em>Default Properties</em>, <em>Number Format</em>, then <em>Percentage</em> with 1 decimal.</li>
