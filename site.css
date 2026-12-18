@@ -397,3 +397,7 @@ html[data-theme=dark] .todo .todo-h{color:var(--teal)}
 .deliver ul{list-style:disc;padding-left:1.4rem}
 h3 .num{color:var(--pink);font-weight:700;margin-right:.55rem}
 .deliver ul.plain{list-style:none;padding-left:.2rem}
+.upload-bar{background:var(--teal-dark);color:#fff;font-weight:700;padding:.7rem 1rem;border-radius:8px}
+ul.checklist{list-style:none;padding-left:.2rem}
+ul.checklist li{position:relative;padding-left:1.8rem;margin:.5rem 0}
+ul.checklist li::before{content:"\2610";position:absolute;left:0;top:-.05rem;font-size:1.2rem;color:var(--teal-dark)}
