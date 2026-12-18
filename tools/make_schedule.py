@@ -12,7 +12,7 @@ WEEKS=[
   ('due','Sunday &middot; 11:59','Your first data story<span class="tag">due</span>','The Chapter 1 assignment, in Canvas.')]),
  (2,'Choosing the Right Visual','Jan 11 &ndash; 17','guests',[
   ('','Monday &middot; guests',f'First day in the room &middot; <a href="{C1}#tutorial">Chapter 1 tutorial</a>','Course intro and how analysts think. Then your first 25 minutes in Tableau, with running shoe data. Then guests from Brooks Running: "Thinking Like an Analyst at Brooks Running," with time for your questions. No story recap this week. Brooks internship applications close Jan 22.'),
-  ('','Wednesday &middot; tutorial + lab',f'<a href="{C2}">Chapter 2</a> &middot; meet your pod and your client','Meet your pod, the Chapter 2 tutorial, a short demo of the five-step data check, then pick your track and meet your AI Client. <a href="project.html">Project</a> teams form. Whatever you don&rsquo;t finish in class is homework. Also this week: the <a href="cleaning.html#combine-tutorial">combine tables tutorial</a> (about 25 minutes), due Sunday with your write-up.'),
+  ('','Wednesday &middot; tutorial + lab',f'<a href="{C2}">Chapter 2</a> &middot; meet your pod and your client','Meet your pod, the Chapter 2 tutorial, a short demo of the five-step data check, then meet Camille, your manager, in the AI Client. <a href="project.html">Project</a> teams form. Whatever you don&rsquo;t finish in class is homework. Also this week: the <a href="cleaning.html#combine-tutorial">combine tables tutorial</a> (about 25 minutes), due Sunday with your write-up.'),
   ('due','Sunday &middot; 11:59',WU,WUP)]),
  (3,'Building Dashboards That Tell a Story','Jan 18 &ndash; 24','m1',[
   ('quiet','Monday','No class','Martin Luther King Jr. Day.'),
@@ -58,13 +58,13 @@ Canvas has the final due dates. Grading and policies are in the <a href="syllabu
 
 <div class="rhythm"><div class="label">The weekly rhythm &middot; every week unless marked</div>
 <p><b>Monday:</b> a <a href="speaking.html">story recap</a> in your pod, the lecture, then <b>Part 1, the tutorial</b>: the week's skill step by step, in class, on practice data.</p>
-<p><b>Wednesday:</b> <b>Part 2, your own analysis</b>: the same skills on your track's data, answering your client's real business question. Think of it as a workday: you're a junior analyst, and your manager has this week's task waiting for you (see <a href="#wednesday">how Wednesday works</a>). Finish it as homework.</p>
+<p><b>Wednesday:</b> <b>Part 2, your own analysis</b>: the same skills on Cascade Valley's ER data, answering Camille's real business question. Think of it as a workday: you're a junior analyst, and your manager has this week's task waiting for you (see <a href="#wednesday">how Wednesday works</a>). Finish it as homework.</p>
 <p><b>Sunday, 11:59 pm:</b> your weekly write-up, organized by the <a href="recipe.html">recipe</a>, A to E.</p>
 <p><b>Case weeks (4 and 8):</b> the case is your analysis. Teams get it Monday and pitch Wednesday.</p>
 </div>
 
 <div class="callout" id="wednesday"><strong>How Wednesday works: your workday</strong>
-<p>On Wednesdays you're a junior analyst on your client's team. You sit down, your manager (Valerie at Ampere or Camille at Cascade Valley) has a new task waiting for you, and your job is to get it done well.</p>
+<p>On Wednesdays you're a junior analyst on the emergency services team at Cascade Valley Medical Center. You sit down, your manager, Camille, has a new task waiting for you, and your job is to get it done well. Everyone in the room has the same task, so when you're stuck, ask a coworker. That's what coworkers are for.</p>
 <p><strong>12:00, team huddle (about 10 minutes).</strong> We fix the most common snags from Monday's tutorial, then read this week's task out loud. Save your work to OneDrive or a USB drive all day: lab computers erase your files when you log out.</p>
 <p><strong>Then, at your own pace, like a real workday:</strong></p>
 <ol>

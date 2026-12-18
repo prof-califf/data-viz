@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <script>(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Meet Your Clients | Data Viz &amp; Storytelling</title>
+<title>Meet Your Manager | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
@@ -42,7 +42,7 @@
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="dda">
       <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
-      <a class="current" href="clients.html"><span class="lbl">Week 2 on</span>Meet your clients: Valerie and Camille</a>
+      <a class="current" href="clients.html"><span class="lbl">Week 2 on</span>Meet your manager: Camille at Cascade Valley</a>
       </div>
     </div>
     <div class="dd">
@@ -50,8 +50,8 @@
       <div class="dd-menu" id="ddd">
       <a href="data.html"><span class="lbl">Read first</span>Data dictionary: what every column and category means</a>
       <a href="cleaning.html"><span class="lbl">Every dataset</span>Cleaning your data: extract, transform, load</a>
-      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
-      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/electric-car-sales.csv"><span class="lbl">Chapter examples</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">Your Wednesday data</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
       <a href="data/practice-messy-coffee.csv"><span class="lbl">Ch. 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
       <a href="data/coffee-q1.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Jan to Mar, for practicing a union (.csv)</a>
       <a href="data/coffee-q2.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Apr to Jun, with one column named differently (.csv)</a>
@@ -67,43 +67,48 @@
 </nav>
 <main class="chapwrap" id="main">
 <header class="chaphead">
-<p class="eyebrow">Week 2 on &middot; Your two clients</p>
-<h1>Meet Your Clients</h1>
-<p class="anchor">Every lab week starts with a request from your client. Here's who they are, and how to work with them.</p>
+<p class="eyebrow">Week 2 on &middot; Your Wednesday job</p>
+<h1>Meet Your Manager</h1>
+<p class="anchor">Every lab week starts with a request from your manager. Here's who she is, the business problems she'll bring you, and how to work with her.</p>
 </header>
 
 <p class="lede">Real analysts don't get assignments. They get requests: a message from someone busy who needs to
-make a decision, and who usually hasn't said everything they need. That's what you'll get this quarter. Your
-client is an AI, playing a manager at a made-up company, and they have more to tell you than their first message
-lets on.</p>
+make a decision, and who usually hasn't said everything they need. That's what you'll get this quarter. On
+Wednesdays you're a junior analyst at a hospital, and your manager is an AI playing the director of its
+emergency room. She has more to tell you than her first message lets on.</p>
 
-<h2 id="who"><span class="num">1</span>Who they are</h2>
+<h2 id="who"><span class="num">1</span>Who she is</h2>
 <table class="sumtable">
-<tr><th></th><th>EV track</th><th>ER track</th></tr>
-<tr><td><strong>Your client</strong></td><td>Valerie Lindqvist, VP of Strategy</td><td>Camille Hartley, Director of Emergency Services</td></tr>
-<tr><td><strong>The company</strong></td><td>Ampere Charging, which builds EV charging networks and is deciding which countries to expand into next</td><td>Cascade Valley Medical Center, a regional hospital whose emergency room is getting busier</td></tr>
-<tr><td><strong>The data</strong></td><td><a href="data/electric-car-sales.csv">Electric car sales</a> by country, 2010 to 2025 (real data from the IEA)</td><td><a href="data/cascade-valley-er.csv">ER visits</a>, 2023 to 2025 (fictional patients)</td></tr>
-<tr><td><strong>What they care about</strong></td><td>Putting money where the growth will be, and not getting fooled by headlines</td><td>Shorter waits, happier patients, and a board that funds the right fix</td></tr>
+<tr><td><strong>Your manager</strong></td><td>Camille Hartley, Director of Emergency Services</td></tr>
+<tr><td><strong>The company</strong></td><td>Cascade Valley Medical Center, a regional hospital whose emergency room is getting busier</td></tr>
+<tr><td><strong>The data</strong></td><td><a href="data/cascade-valley-er.csv">ER visits</a>, 2023 to 2025: about 17,000 visits with wait times, satisfaction scores, and referrals (fictional patients)</td></tr>
+<tr><td><strong>What she cares about</strong></td><td>Shorter waits, happier patients, spending money on the right fix, and a board that trusts her numbers</td></tr>
 </table>
-<p>Both companies are made up for this course. The EV numbers are real; the ER patients are not. Before you start,
-read your track's section of the <a href="data.html">Data Dictionary</a>.</p>
+<p>The hospital and its patients are made up for this course. Before you start, read the ER section of the
+<a href="data.html#er">Data Dictionary</a>. Everyone in class works for Camille, so when you're stuck, ask a
+coworker.</p>
 
-<h2 id="quarter"><span class="num">2</span>The quarter at a glance</h2>
-<p>One request per lab week. Each one lines up with that week's chapter.</p>
+<h2 id="quarter"><span class="num">2</span>The quarter at a glance: four business problems</h2>
+<p>One request per lab week, lined up with that week's chapter. The data is from a hospital, but the problems
+are ones every company has. That matters later: in an interview, "I analyzed hospital data in Tableau" gets a
+nod. "I tested whether a service KPI was hiding a customer problem" gets a follow-up question.</p>
 <table class="sumtable">
-<tr><th>Week</th><th>Valerie (EV)</th><th>Camille (ER)</th></tr>
-<tr><td><a href="chapter2-choosing-the-right-visual.html#business-question">2</a></td><td>What does a typical market actually look like?</td><td>Is a 39-minute average wait really fine?</td></tr>
-<tr><td><a href="chapter3-building-dashboards-that-tell-a-story.html#business-question">3</a></td><td>A one-page update on the EV market for the CEO</td><td>A one-page health check on the ER for the board</td></tr>
-<tr><td>4</td><td colspan="2">Case competition 1: Harbor Lane Coffee (teams, no client request)</td></tr>
-<tr><td><a href="chapter5-seeing-change-over-time.html#business-question">5</a></td><td>Is the EV boom really slowing down? Where?</td><td>Is the ER really busier? Did the fast track work?</td></tr>
+<tr><th>Week</th><th>Camille asks</th><th>The business problem, at any company</th></tr>
+<tr><td><a href="chapter2-choosing-the-right-visual.html#business-question">2</a></td><td>Is a 39-minute average wait really fine?</td><td>Is the number we manage to hiding a customer problem? (Average hold time, average delivery time, average delay.)</td></tr>
+<tr><td><a href="chapter3-building-dashboards-that-tell-a-story.html#business-question">3</a></td><td>A one-page health check on the ER for the board</td><td>Build an executive scorecard, and test a powerful person's theory about what's wrong.</td></tr>
+<tr><td>4</td><td colspan="2">Case competition 1: Harbor Lane Coffee (teams, no request from Camille)</td></tr>
+<tr><td><a href="chapter5-seeing-change-over-time.html#business-question">5</a></td><td>Is the ER really busier? Did the fast track work?</td><td>Is demand really growing or just seasonal? Did the pilot program work, and is it worth paying for?</td></tr>
 <tr><td>6</td><td colspan="2">Midterm</td></tr>
-<tr><td><a href="chapter6-showing-how-parts-make-up-the-whole.html#business-question">7</a></td><td>Which region gets next year's expansion budget?</td><td>Which department gets the new specialist?</td></tr>
+<tr><td><a href="chapter6-showing-how-parts-make-up-the-whole.html#business-question">7</a></td><td>Which department gets the new specialist?</td><td>Where should a limited budget go when every team wants it? (A sales rep, a marketing budget, a remodel.)</td></tr>
 <tr><td>8</td><td colspan="2">Case competition 2: Cedar Ridge Outfitters</td></tr>
 </table>
+<p>Each chapter's "Your analysis" section explains the week's business problem in plain words, and gives you a
+resume bullet and an interview answer to fill in once you know your answer. See
+<a href="portfolio.html#say-it">how to talk about your work</a>.</p>
 
 <h2 id="interview"><span class="num">3</span>How to work with your client</h2>
 <p>Open the AI Client from the link in Canvas. It looks like a work chat app, because that's where these
-requests usually show up. Your client's first message is the request. Your job is to find out what's behind it
+requests usually show up. Camille's first message is the request. Your job is to find out what's behind it
 before you build anything.</p>
 <p>Ask about these five things. You'll see them all quarter, as a checklist beside the chat:</p>
 <table class="sumtable">

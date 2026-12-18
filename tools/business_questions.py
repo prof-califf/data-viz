@@ -1,3 +1,4 @@
+# LEGACY one-time script (Dec 2026). The course is now ER only; edit the chapters directly. Do not rerun.
 """This week's business question, one per lab week per track. Inserted at the top of each chapter's Part 2."""
 VAL = 'Valerie Lindqvist, VP of Strategy, Ampere Charging'
 CAM = 'Camille Hartley, Director of Emergency Services, Cascade Valley'

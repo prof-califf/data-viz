@@ -18,7 +18,7 @@
 <a href="#vocab"><span class="tnum">10.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">11.</span> Discussion questions</a>
 <a href="#tutorial"><span class="tnum">12.</span> Tutorial: clean the data, then six questions, six charts</a>
-<a href="#lab"><span class="tnum">13.</span> Your analysis: meet your client</a>
+<a href="#lab"><span class="tnum">13.</span> Your analysis: meet your manager</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -370,27 +370,38 @@ section 7 (title, axis labels with units, readable numbers), and submit a screen
 <li><strong>D.</strong> Why that chart type fits her question better than the others you made.</li>
 </ul></div>
 
-<h2 id="lab"><span class="num">13</span>Your analysis: meet your client</h2>
+<h2 id="lab"><span class="num">13</span>Your analysis: meet your manager</h2>
 <p class="eyebrow">Part 2 of this week's assignment &middot; Wednesday, finish as homework</p>
-<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (the five-step data check, and picking the chart that fits the question) on your own track's data, for your own client's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
+<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (the five-step data check, and picking the chart that fits the question) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
 
-<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 2</p><div class="bq-tracks"><div class="bq-card"><p class="bq-who"><b>EV track</b><span>Valerie Lindqvist, VP of Strategy, Ampere Charging</span></p><p class="bq-msg">Welcome to Ampere! Quick one to start. Our board deck says the average country sold about 350,000 EVs last year, so we've been planning every new market around that number. Can you check it? I want to know what a typical market actually looks like before we pick our next three.</p><p><strong>The decision:</strong> How big to plan each new market, and which few countries deserve a closer look.</p><p><strong>Listen for:</strong> what Valerie means by "typical." The average market and the typical market are not always the same thing.</p></div><div class="bq-card"><p class="bq-who"><b>ER track</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Welcome! Good news, I think. The quarterly report says our average wait is 39 minutes. Our target is under 45, so leadership is happy. Before I tell them we're fine, can you check? I want to know what waiting here is actually like for patients.</p><p><strong>The decision:</strong> Whether Camille tells leadership "we're fine," or asks for changes.</p><p><strong>Listen for:</strong> what patients actually live through, not just the middle number. Ask her what "too long" means.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
-<p><strong>Start in class Wednesday, finish as homework.</strong> This week you pick your track. You'll
-work with the same dataset all quarter, so choose the one you'd rather spend ten weeks with. No switching
-later.</p>
+<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 2</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Welcome! Good news, I think. The quarterly report says our average wait is 39 minutes. Our target is under 45, so leadership is happy. Before I tell them we're fine, can you check? I want to know what waiting here is actually like for patients.</p><p><strong>The decision:</strong> Whether Camille tells leadership "we're fine," or asks for changes.</p><p><strong>Listen for:</strong> what patients actually live through, not just the middle number. Ask her what "too long" means.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="callout" id="business-problem"><strong>The business problem: Is the average hiding the real problem?</strong>
+<p>The hospital manages to one number, average wait, and that number is on target. Your job is to check whether the number the team watches matches what patients actually go through. Underneath, this is a question about whether a business is measuring the right thing.</p>
+<p><strong>Where you'd see this at any company:</strong> A call center's average hold time. An airline's average delay. A delivery company's average shipping time. A software team's average response to support tickets. Any business that measures service with an average has this question.</p>
+<p><strong>What you're practicing:</strong> checking a KPI against what customers experience, mean vs. median, distributions, and cleaning bad records.</p>
+<p><strong>How to talk about it later.</strong> Don't say "I analyzed hospital data in Tableau." Say what business problem you helped solve. Fill in the brackets once you know your answer:</p>
+<ul>
+<li><strong>Resume bullet:</strong> Tested whether a service KPI was hiding a customer problem, using Tableau and distribution analysis on 17,000 records; found [what you found] and recommended [your ask].</li>
+<li><strong>In an interview:</strong> "My manager's report said we were on target. Before she told leadership, I checked whether that average matched what customers actually experienced. I found [...], so I recommended [...]."</li>
+</ul></div>
+
+<p><strong>Start in class Wednesday, finish as homework.</strong> Starting this week, Wednesdays are your
+workday. You're a junior analyst on the emergency services team at Cascade Valley Medical Center, a
+(fictional) regional hospital. Your manager is Camille Hartley, Director of Emergency Services. Every lab
+week she gives you a new business problem, and you work with the same data all quarter, so you get to know
+it the way a real analyst knows their company's data.</p>
 <table class="sumtable">
-<tr><th>Track</th><th>Data</th><th>Your client</th></tr>
-<tr><td><strong>EV</strong></td><td><a href="data/electric-car-sales.csv">Electric car sales</a> by country and region, 2010 to 2025</td><td>Valerie Lindqvist, VP of Strategy at Ampere Charging, a company that builds EV charging networks and is deciding where to expand next</td></tr>
-<tr><td><strong>ER</strong></td><td><a href="data/cascade-valley-er.csv">Cascade Valley Medical Center</a> emergency room visits, 2023 to 2025 (fictional patients)</td><td>Camille Hartley, Director of Emergency Services at Cascade Valley Medical Center</td></tr>
+<tr><th>Your data</th><th>Your manager</th></tr>
+<tr><td><a href="data/cascade-valley-er.csv">Cascade Valley Medical Center</a> emergency room visits, 2023 to 2025 (fictional patients)</td><td>Camille Hartley, Director of Emergency Services</td></tr>
 </table>
-<p>Before you open your file, read your track's section of the <a href="data.html">Data Dictionary</a>: what one row is, and what every column and category means.</p>
+<p>Before you open the file, read the ER section of the <a href="data.html#er">Data Dictionary</a>: what one row is, and what every column and category means.</p>
 <p><strong>How this week runs.</strong> Monday Jan 11 is our first day in the room, with guests from Brooks
 Running. Wednesday starts with your pod's first <a href="speaking.html">story recap</a>: tell your
-NorthStar story in 90 seconds. Then the tutorial above, then pick your track and start your analysis.</p>
-<h3 id="track">Then: your track</h3>
+NorthStar story in 90 seconds. Then the tutorial above, then meet Camille and start your analysis.</p>
+<h3 id="track">Then: your task for Camille</h3>
 <ol class="deliver">
-<li><strong>Check and clean (about 15 minutes).</strong> Run the five-step check from section 6 on your track's data: one row, types, ranges, categories, then decide and log. Both track files have problems to find. Start your cleaning log; it goes in your write-up.</li>
-<li><strong>Explore first, no AI.</strong> Open your track's data in Tableau. Make at least three rough exploring charts. Write down two things that surprised you and one thing that looks wrong or confusing.</li>
+<li><strong>Check and clean (about 15 minutes).</strong> Run the five-step check from section 6 on the ER data: one row, types, ranges, categories, then decide and log. The file has problems to find. Start your cleaning log; it goes in your write-up.</li>
+<li><strong>Explore first, no AI.</strong> Open the ER data in Tableau. Make at least three rough exploring charts. Write down two things that surprised you and one thing that looks wrong or confusing.</li>
 <li><strong>Interview your AI Client.</strong> Your client has a business question for you this week. Use Who, What, Why, How, and What if to find out what they need. The link to the AI Client is in Canvas. Save the transcript.</li>
 <li><strong>Get chart options.</strong> Use the prompt in section 9 to ask Claude for two or three chart options. Pick one and write why.</li>
 <li><strong>Build and publish.</strong> Build one explaining chart that answers your client's question. Title it, label it, cite the source. <a href="portfolio.html#publish">Publish to Tableau Public</a> (the first time, follow the steps on that page).</li>
@@ -411,23 +422,12 @@ NorthStar story in 90 seconds. Then the tutorial above, then pick your track and
 <p><strong>Attach:</strong> your AI Client transcript.</p>
 <p><strong>Due:</strong> Sunday of Week 2 at 11:59 pm.</p></div>
 
-<h3 id="moves">Tableau moves for your track</h3>
-<p>Your tutorial used Superstore. Your track's data needs a few clicks the tutorial didn't show, so here
+<h3 id="moves">Tableau moves you'll need</h3>
+<p>Your tutorial used Superstore. Camille's ER data needs a few clicks the tutorial didn't show, so here
 they are. They show you <em>how</em>, not what you'll find: which ones you use depends on your story. Field
-names below are what Tableau calls each column once it's loaded (it turns <em>ev_sales</em> into
-<em>Ev Sales</em>, for example).</p>
-<details class="moves"><summary>EV track: the clicks you may need</summary>
-<ol class="steps">
-<li><strong>Fix Year first.</strong> In the Data pane, right-click <em>Year</em> and choose <em>Convert to Dimension</em>. <span class="see">Year moves up into the dimensions.</span> <span class="means">Tableau reads a column of whole numbers as something to add up, so without this you get SUM(Year), a nonsense number around 32,000. As a dimension, each year is a label you can filter and sort.</span></li>
-<li><strong>Keep only countries.</strong> Drag <em>Entity</em> to Filters. Click <em>All</em>, then uncheck <em>World</em>, <em>Europe</em>, <em>European Union (27)</em>, and <em>Rest of World</em>. Click OK. Right-click the filter, <em>Apply to Worksheets</em>, <em>All Using This Data Source</em>. <span class="means">Those four rows are totals of other rows. Leave them in and every country gets counted twice.</span></li>
-<li><strong>Pick one year.</strong> Drag <em>Year</em> to Filters and check only the year you need. Apply it to all worksheets the same way.</li>
-<li><strong>Average and median, side by side.</strong> New sheet. Drag <em>Ev Sales</em> to Text, right-click it, <em>Measure</em>, <em>Average</em>. Drag <em>Ev Sales</em> to Text again and set that one to <em>Median</em>. <span class="see">two numbers. If they're far apart, ask why.</span></li>
-<li><strong>Every country as a bar.</strong> New sheet. <em>Entity</em> to Rows, <em>Ev Sales</em> to Columns, sort descending.</li>
-<li><strong>Mark the average and median on that chart.</strong> Open the <em>Analytics</em> pane (top left, next to Data). Drag <em>Reference Line</em> onto the view and drop it on <em>Table</em>. Set <em>Value</em> to Ev Sales, <em>Median</em>. Do it again for <em>Average</em>. <span class="means">A reference line draws one number across the whole chart, so readers can see which bars sit above it and which sit below.</span></li>
-<li><strong>The spread, as a histogram.</strong> Click <em>Ev Sales</em>, open <em>Show Me</em>, and click the histogram. To change the bar width, right-click <em>Ev Sales (bin)</em> in the Data pane, <em>Edit</em>, and set <em>Size of bins</em>. <span class="means">Each bar counts how many countries fall in one range of sales. Wider bins give fewer, fatter bars.</span></li>
-<li><strong>Readable numbers.</strong> Right-click <em>Ev Sales</em> in the Data pane, <em>Default Properties</em>, <em>Number Format</em>, <em>Number (Custom)</em>, then <em>Display Units</em>: Thousands (K) or Millions (M).</li>
-</ol></details>
-<details class="moves"><summary>ER track: the clicks you may need</summary>
+names below are what Tableau calls each column once it's loaded (it turns <em>patient_waittime</em> into
+<em>Patient Waittime</em>, for example).</p>
+<details class="moves"><summary>The clicks you may need</summary>
 <ol class="steps">
 <li><strong>Blank out the impossible waits.</strong> <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Wait (clean)</strong>: <code>IF [Patient Waittime] &gt;= 300 THEN NULL ELSE [Patient Waittime] END</code>. <span class="means">Row by row: if the wait is 300 minutes or more, no real ER visit, leave it blank. Otherwise keep it. Blanks are skipped in averages and medians, so the bad entries can't move your numbers. Count how many you blanked for your cleaning log.</span></li>
 <li><strong>Average and median, side by side.</strong> New sheet. Drag <em>Wait (clean)</em> to Text, right-click it, <em>Measure</em>, <em>Average</em>. Drag it again and set that one to <em>Median</em>.</li>
@@ -438,8 +438,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>ev
 </ol></details>
 <div class="callout callout-warn"><strong>Data notes before you start</strong>
 <ul>
-<li><strong>EV track:</strong> the file mixes single countries with groups like "World," "Europe," and "European Union (27)." Filter those out before you compare countries, or you'll count cars twice. "Electric" includes plug-in hybrids.</li>
-<li><strong>ER track:</strong> each row is one visit. Not every patient filled out a satisfaction survey, so that column has blanks. At least three columns also have values no real ER could have. Find them before you average anything.</li>
+<li>each row is one visit. Not every patient filled out a satisfaction survey, so that column has blanks. At least three columns also have values no real ER could have. Find them before you average anything.</li>
 </ul></div>
 
 <details class="srcbox">

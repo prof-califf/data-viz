@@ -359,3 +359,4 @@ html[data-theme=dark] .bq-who b{color:var(--teal)}
 .moves summary::before{content:'+ ';color:var(--teal-dark,var(--accent));font-weight:700}
 .moves[open] summary::before{content:'\2212  '}
 .moves ol.steps{margin-top:.8rem}
+.bq-tracks.bq-one{grid-template-columns:1fr}

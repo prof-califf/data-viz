@@ -393,13 +393,23 @@ numbers in "You should see" are rounded.</p></div>
 
 <h2 id="lab"><span class="num">12</span>Your analysis: your first story dashboard</h2>
 <p class="eyebrow">Part 2 of this week's assignment &middot; Wednesday, finish as homework</p>
-<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (storyboarding with the recipe, this year vs. last year calculations, tiles that show the change, one color for the one thing that matters, and the ask) on your own track's data, for your own client's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
+<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (storyboarding with the recipe, this year vs. last year calculations, tiles that show the change, one color for the one thing that matters, and the ask) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
 
-<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 3</p><div class="bq-tracks"><div class="bq-card"><p class="bq-who"><b>EV track</b><span>Valerie Lindqvist, VP of Strategy, Ampere Charging</span></p><p class="bq-msg">Our CEO wants a five-minute update on Friday: where does the EV market stand right now, and what should we be watching? One page. She'll read the title and the top left, so make those count.</p><p><strong>The decision:</strong> What the CEO walks away believing about the market, and where Ampere pays attention next.</p><p><strong>Listen for:</strong> what the CEO will ask first. Whatever that is goes in the top left.</p></div><div class="bq-card"><p class="bq-who"><b>ER track</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">I get five minutes at Thursday's board meeting. They always ask, "How is the ER doing?" I need one page I can stand behind. Heads up: one board member is convinced the new parking garage is what's hurting our satisfaction scores.</p><p><strong>The decision:</strong> What the board believes about the ER, and whether they go after the right problem.</p><p><strong>Listen for:</strong> when things changed. A good dashboard lets the board see the timing for themselves.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 3</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">I get five minutes at Thursday's board meeting. They always ask, "How is the ER doing?" I need one page I can stand behind. Heads up: one board member is convinced the new parking garage is what's hurting our satisfaction scores.</p><p><strong>The decision:</strong> What the board believes about the ER, and whether they go after the right problem.</p><p><strong>Listen for:</strong> when things changed. A good dashboard lets the board see the timing for themselves.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="callout" id="business-problem"><strong>The business problem: One page for the board, and a loud theory to test</strong>
+<p>Leaders want a one-page answer to "How are we doing?", and someone powerful already has a theory about what's wrong. You build an executive scorecard where every number is compared to something, and you let the data's timing test the theory.</p>
+<p><strong>Where you'd see this at any company:</strong> A monthly business review for a retail chain. A VP who blames the website redesign for falling sales. A nonprofit's quarterly scorecard for its board. Any time a leader asks "how are we doing?" and someone has already decided why.</p>
+<p><strong>What you're practicing:</strong> executive dashboards, KPIs with comparisons, this year vs. last year, and testing a stakeholder's explanation.</p>
+<p><strong>How to talk about it later.</strong> Don't say "I analyzed hospital data in Tableau." Say what business problem you helped solve. Fill in the brackets once you know your answer:</p>
+<ul>
+<li><strong>Resume bullet:</strong> Built a one-page executive dashboard of [3 or 4 KPIs] for a hospital board and tested a board member's explanation against the data, showing [what you found].</li>
+<li><strong>In an interview:</strong> "The board kept asking how we were doing, and one member was sure he knew the cause. I built a one-page dashboard that compared each number to last year, and showed the timing, which [supported or didn't support] his theory."</li>
+</ul></div>
+
 <p><strong>No class Monday (Martin Luther King Jr. Day).</strong> Wednesday runs: your pod's
 <a href="speaking.html">story recap</a> (present last week's chart in 90 seconds, point first,
 recommendation last), then the lecture, then the tutorial above. Your analysis is homework this week.</p>
-<h3 id="track">Then: your track</h3>
+<h3 id="track">Then: your task for Camille</h3>
 <ol class="deliver">
 <li><strong>Interview your AI Client.</strong> Your client has a new question this week, and it needs
 more than one chart. Use Who, What, Why, How, and What if. Ask what decision they're facing and what
@@ -429,21 +439,12 @@ two numbers that matter (with what they're compared to), and your recommendation
 <p><strong>Attach:</strong> your AI Client transcript and a photo of your storyboard.</p>
 <p><strong>Due:</strong> Sunday of Week 3 at 11:59 pm.</p></div>
 
-<h3 id="moves">Tableau moves for your track</h3>
-<p>Your tutorial used Superstore. Your track's data needs a few clicks the tutorial didn't show, so here
+<h3 id="moves">Tableau moves you'll need</h3>
+<p>Your tutorial used Superstore. Camille's ER data needs a few clicks the tutorial didn't show, so here
 they are. They show you <em>how</em>, not what you'll find: which ones you use depends on your story. Field
-names below are what Tableau calls each column once it's loaded (it turns <em>ev_sales</em> into
-<em>Ev Sales</em>, for example).</p>
-<details class="moves"><summary>EV track: the clicks you may need</summary>
-<ol class="steps">
-<li><strong>Fix Year first.</strong> In the Data pane, right-click <em>Year</em> and choose <em>Convert to Dimension</em>. <span class="see">Year moves up into the dimensions.</span> <span class="means">Tableau reads a column of whole numbers as something to add up, so without this you get SUM(Year), a nonsense number around 32,000. As a dimension, each year is a label you can filter and sort.</span> (You did this last week. Each new workbook needs it again.)</li>
-<li><strong>Keep only countries.</strong> Drag <em>Entity</em> to Filters. Click <em>All</em>, then uncheck <em>World</em>, <em>Europe</em>, <em>European Union (27)</em>, and <em>Rest of World</em>. Click OK. Right-click the filter, <em>Apply to Worksheets</em>, <em>All Using This Data Source</em>. <span class="means">Those four rows are totals of other rows. Leave them in and every country gets counted twice.</span> Do this on country sheets only. Your World tile needs the World row, so on that sheet filter <em>Entity</em> to World instead.</li>
-<li><strong>This year vs. last year.</strong> Make <strong>Latest Year</strong>: <code>{ FIXED : MAX([Year]) }</code>. Then <strong>This Year Sales</strong>: <code>IF [Year] = [Latest Year] THEN [Ev Sales] END</code> and <strong>Last Year Sales</strong>: <code>IF [Year] = [Latest Year] - 1 THEN [Ev Sales] END</code>. Then <strong>Sales Growth</strong>: <code>SUM([This Year Sales]) / SUM([Last Year Sales]) - 1</code>, formatted <code>+0%;-0%</code> as in the tutorial. <span class="means">The same math as the Superstore tiles, with Year already a number instead of a date. Latest Year finds the newest year in the file, so the tiles update if the data does.</span></li>
-<li><strong>A country's share of the world.</strong> Make <strong>World Sales</strong>: <code>{ FIXED [Year] : SUM(IF [Entity] = "World" THEN [Ev Sales] END) }</code>. Then <strong>Share of World</strong>: <code>SUM([Ev Sales]) / MIN([World Sales])</code>, formatted as a percentage. <span class="means">World Sales finds the World row's number for each year and copies it onto every row of that year. FIXED calculations run before your Entity filter, so this still works on sheets where you filtered World out. Share of World divides a country's sales by that year's world total.</span></li>
-<li><strong>Show the size next to the growth.</strong> On a growth chart, drag <em>This Year Sales</em> to Label or Tooltip, so a big percentage on a tiny market is easy to spot.</li>
-<li><strong>Put it together.</strong> Tiles, one trend, one comparison, and the ask: follow Parts 3 to 6 of the tutorial.</li>
-</ol></details>
-<details class="moves"><summary>ER track: the clicks you may need</summary>
+names below are what Tableau calls each column once it's loaded (it turns <em>patient_waittime</em> into
+<em>Patient Waittime</em>, for example).</p>
+<details class="moves"><summary>The clicks you may need</summary>
 <ol class="steps">
 <li><strong>Blank out the impossible waits.</strong> <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Wait (clean)</strong>: <code>IF [Patient Waittime] &gt;= 300 THEN NULL ELSE [Patient Waittime] END</code>. <span class="means">Row by row: if the wait is 300 minutes or more, no real ER visit, leave it blank. Otherwise keep it. Blanks are skipped in averages and medians, so the bad entries can't move your numbers. Count how many you blanked for your cleaning log.</span> (Each new workbook needs it again.)</li>
 <li><strong>A visit counter.</strong> Make <strong>Visits</strong>: <code>1</code>. Use <em>SUM(Visits)</em> anywhere you want a count. <span class="means">Each row is one visit, so giving every row a 1 and adding them up counts visits. It reads better on a chart than the built-in count field.</span></li>
@@ -455,8 +456,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>ev
 </ol></details>
 <div class="callout callout-warn"><strong>Data notes</strong>
 <ul>
-<li><strong>EV track:</strong> growth rates from tiny starting numbers look huge. A country that went from 100 EVs to 1,000 grew 900%, but it still sold 1,000 cars. Show the size next to the growth.</li>
-<li><strong>ER track:</strong> the data covers three full years. When you compare to "last year," compare the same months, not a partial year to a full one.</li>
+<li>the data covers three full years. When you compare to "last year," compare the same months, not a partial year to a full one.</li>
 </ul></div>
 
 <details class="srcbox">

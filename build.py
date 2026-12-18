@@ -39,14 +39,14 @@ COURSE = [
 
 AI_PAGES = [
     ("primer.html", "Read first", "Student AI primer"),
-    ("clients.html", "Week 2 on", "Meet your clients: Valerie and Camille"),
+    ("clients.html", "Week 2 on", "Meet your manager: Camille at Cascade Valley"),
 ]
 
 DATA = [
     ("data.html", "Read first", "Data dictionary: what every column and category means"),
     ("cleaning.html", "Every dataset", "Cleaning your data: extract, transform, load"),
-    ("data/electric-car-sales.csv", "EV track", "Electric car sales by country, 2010 to 2025 (.csv)"),
-    ("data/cascade-valley-er.csv", "ER track", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
+    ("data/electric-car-sales.csv", "Chapter examples", "Electric car sales by country, 2010 to 2025 (.csv)"),
+    ("data/cascade-valley-er.csv", "Your Wednesday data", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
     ("data/practice-messy-coffee.csv", "Ch. 2 tutorial", "A small messy file for practicing the five-step data check (.csv)"),
     ("data/coffee-q1.csv", "Combine tutorial", "Coffee sales, Jan to Mar, for practicing a union (.csv)"),
     ("data/coffee-q2.csv", "Combine tutorial", "Coffee sales, Apr to Jun, with one column named differently (.csv)"),
@@ -67,7 +67,7 @@ PAGES = [
     ("schedule.html", "Schedule", "page"),
     ("data.html", "Data Dictionary", "page"),
     ("cleaning.html", "Cleaning Your Data", "page"),
-    ("clients.html", "Meet Your Clients", "page"),
+    ("clients.html", "Meet Your Manager", "page"),
     ("project.html", "The Client Project", "page"),
     ("first-day.html", "First day", "page"),
     ("speaking.html", "Talking data", "page"),

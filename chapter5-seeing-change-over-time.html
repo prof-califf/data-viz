@@ -42,7 +42,7 @@
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="dda">
       <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
-      <a href="clients.html"><span class="lbl">Week 2 on</span>Meet your clients: Valerie and Camille</a>
+      <a href="clients.html"><span class="lbl">Week 2 on</span>Meet your manager: Camille at Cascade Valley</a>
       </div>
     </div>
     <div class="dd">
@@ -50,8 +50,8 @@
       <div class="dd-menu" id="ddd">
       <a href="data.html"><span class="lbl">Read first</span>Data dictionary: what every column and category means</a>
       <a href="cleaning.html"><span class="lbl">Every dataset</span>Cleaning your data: extract, transform, load</a>
-      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
-      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/electric-car-sales.csv"><span class="lbl">Chapter examples</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">Your Wednesday data</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
       <a href="data/practice-messy-coffee.csv"><span class="lbl">Ch. 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
       <a href="data/coffee-q1.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Jan to Mar, for practicing a union (.csv)</a>
       <a href="data/coffee-q2.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Apr to Jun, with one column named differently (.csv)</a>
@@ -173,7 +173,7 @@ shows growth relative to where it started. An index of 322 means "3.2 times the 
 more than tripled; Portland grew 17%.</p>
 <p>Indexing answers "who's growing fastest?" It hides "who's biggest?" Sometimes you need both: show the
 index for growth, and put the raw numbers in the tooltip or a small table. A big percentage on a tiny base
-is still small. Watch for this on the EV track: a country that went from 50 cars to 500 grew 900%, and
+is still small. Watch for this with small starting numbers: a country that went from 50 cars to 500 grew 900%, and
 still sold 500 cars.</p>
 
 <h2 id="events"><span class="num">5</span>Mark what happened</h2>
@@ -402,9 +402,19 @@ fairly, and test whether the trend is real.</p>
 
 <h2 id="lab"><span class="num">12</span>Your analysis: what's changing, and is it real?</h2>
 <p class="eyebrow">Part 2 of this week's assignment &middot; Wednesday, finish as homework</p>
-<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (comparing years, year over year growth, moving averages, indexing, annotations, trend lines, and confidence intervals) on your own track's data, for your own client's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
+<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (comparing years, year over year growth, moving averages, indexing, annotations, trend lines, and confidence intervals) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
 
-<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 5</p><div class="bq-tracks"><div class="bq-card"><p class="bq-who"><b>EV track</b><span>Valerie Lindqvist, VP of Strategy, Ampere Charging</span></p><p class="bq-msg">Our CEO read a headline that says the EV boom is over, and now she wants to pause expansion. Is the market really slowing down? If it is, is it everywhere, or just in a few places?</p><p><strong>The decision:</strong> Pause, slow down, or keep expanding, and where.</p><p><strong>Listen for:</strong> the difference between "growing more slowly" and "shrinking." They're not the same thing, and headlines mix them up all the time.</p></div><div class="bq-card"><p class="bq-who"><b>ER track</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Two things. First, the ER feels busier every year. Is it really, or is that just winter talking? Second, we started a fast-track lane for minor cases in July 2025. I need to know if it actually cut waits before I ask for money to keep it.</p><p><strong>The decision:</strong> Whether to plan for more staff, and whether to keep paying for the fast track.</p><p><strong>Listen for:</strong> what Camille compares against. Busier than when? Faster than what? Chapter 5's confidence intervals were made for her second question.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 5</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Two things. First, the ER feels busier every year. Is it really, or is that just winter talking? Second, we started a fast-track lane for minor cases in July 2025. I need to know if it actually cut waits before I ask for money to keep it.</p><p><strong>The decision:</strong> Whether to plan for more staff, and whether to keep paying for the fast track.</p><p><strong>Listen for:</strong> what Camille compares against. Busier than when? Faster than what? Chapter 5's confidence intervals were made for her second question.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="callout" id="business-problem"><strong>The business problem: Is demand really growing, and did the new program work?</strong>
+<p>Two of the most common questions in business. First: is a trend real, or just the season? Second: a team tried something new; did it actually work, compared fairly, and is it worth paying for?</p>
+<p><strong>Where you'd see this at any company:</strong> Did the new checkout page raise sales? Did a training program cut errors? Are sales up, or is it just the holidays? Should we keep paying for the pilot? Every company runs pilots and has seasons.</p>
+<p><strong>What you're practicing:</strong> trends over time, fair before-and-after comparisons, seasonality, and saying what the data can and can't prove.</p>
+<p><strong>How to talk about it later.</strong> Don't say "I analyzed hospital data in Tableau." Say what business problem you helped solve. Fill in the brackets once you know your answer:</p>
+<ul>
+<li><strong>Resume bullet:</strong> Evaluated a pilot program's effect on service times with a fair before-and-after comparison, and separated real demand growth from seasonal swings, to inform a [staffing or budget] decision.</li>
+<li><strong>In an interview:</strong> "The hospital had started a new program and wanted to know whether to keep paying for it. I compared the groups fairly, separated the seasonal pattern from real growth, and was clear about what the data couldn't prove. My recommendation was [...]."</li>
+</ul></div>
+
 <p><strong>Wednesday:</strong> start with your pod's <a href="speaking.html">story recap</a>, then work
 on your analysis. The last 35 minutes are <a href="project.html#timeline">project work time</a> with your team.</p>
 <ol class="deliver">
@@ -438,22 +448,12 @@ in your weekly write-up.</li>
 </ol>
 <p><strong>Attach:</strong> your AI Client transcript.</p>
 <p><strong>Due:</strong> Sunday of Week 5 at 11:59 pm.</p></div>
-<h3 id="moves">Tableau moves for your track</h3>
-<p>Your tutorial used Superstore. Your track's data needs a few clicks the tutorial didn't show, so here
+<h3 id="moves">Tableau moves you'll need</h3>
+<p>Your tutorial used Superstore. Camille's ER data needs a few clicks the tutorial didn't show, so here
 they are. They show you <em>how</em>, not what you'll find: which ones you use depends on your story. Field
-names below are what Tableau calls each column once it's loaded (it turns <em>ev_sales</em> into
-<em>Ev Sales</em>, for example).</p>
-<details class="moves"><summary>EV track: the clicks you may need</summary>
-<ol class="steps">
-<li><strong>Fix Year first.</strong> In the Data pane, right-click <em>Year</em> and choose <em>Convert to Dimension</em>. <span class="see">Year moves up into the dimensions.</span> <span class="means">Tableau reads a column of whole numbers as something to add up, so without this you get SUM(Year), a nonsense number around 32,000. As a dimension, each year is a label you can filter and sort.</span></li>
-<li><strong>Keep only countries.</strong> Drag <em>Entity</em> to Filters. Click <em>All</em>, then uncheck <em>World</em>, <em>Europe</em>, <em>European Union (27)</em>, and <em>Rest of World</em>. Click OK. Right-click the filter, <em>Apply to Worksheets</em>, <em>All Using This Data Source</em>. <span class="means">Those four rows are totals of other rows. Leave them in and every country gets counted twice.</span></li>
-<li><strong>Growth each year.</strong> <em>Year</em> to Columns, <em>Ev Sales</em> to Rows. Right-click <em>SUM(Ev Sales)</em>, <em>Quick Table Calculation</em>, <em>Percent Difference</em>. Then right-click again, <em>Compute Using</em>, <em>Year</em>. <span class="means">Each year is compared with the year before it: (this year minus last year) divided by last year. Compute Using Year tells Tableau to step along the years, not across countries.</span></li>
-<li><strong>Slowing vs. shrinking.</strong> Duplicate that sheet and switch the calculation to <em>Difference</em>. <span class="means">Difference shows how many more (or fewer) cars sold than the year before. A smaller positive number means growth slowed. A negative number means sales actually fell. Headlines often mix the two up.</span></li>
-<li><strong>Just the big markets.</strong> Drag <em>Entity</em> to Filters again, open the <em>Top</em> tab, choose <em>By field</em>, Top 10 by <em>Ev Sales</em>, Sum. <span class="means">Keeps the ten countries with the most sales across the years in your view. Change 10 to whatever your story needs.</span></li>
-<li><strong>Index from a start year.</strong> Filter <em>Year</em> to start at a year when every country in your view already had real sales. Then use the tutorial's Index field with <code>[Ev Sales]</code> in place of <code>[Sales]</code>, and <em>Compute Using</em>, <em>Year</em>. <span class="means">Every country starts at 100 in your first year. Start in a year when a country sold almost nothing and its line shoots to the moon: dividing by a tiny number makes a huge one.</span></li>
-<li><strong>A trend line on yearly data.</strong> Right-click the <em>Year</em> pill on Columns and choose <em>Continuous</em>. <span class="see">the pill turns green and the years become an axis.</span> Now drag <em>Trend Line</em> from the Analytics pane. <span class="means">A trend line needs an axis, not a row of labels. Continuous turns the years into a number line.</span></li>
-</ol></details>
-<details class="moves"><summary>ER track: the clicks you may need</summary>
+names below are what Tableau calls each column once it's loaded (it turns <em>patient_waittime</em> into
+<em>Patient Waittime</em>, for example).</p>
+<details class="moves"><summary>The clicks you may need</summary>
 <ol class="steps">
 <li><strong>Blank out the impossible waits.</strong> <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Wait (clean)</strong>: <code>IF [Patient Waittime] &gt;= 300 THEN NULL ELSE [Patient Waittime] END</code>. <span class="means">Row by row: if the wait is 300 minutes or more, no real ER visit, leave it blank. Otherwise keep it. Blanks are skipped in averages and medians, so the bad entries can't move your numbers. Count how many you blanked for your cleaning log.</span></li>
 <li><strong>A visit counter.</strong> Make <strong>Visits</strong>: <code>1</code>. Use <em>SUM(Visits)</em> anywhere you want a count. <span class="means">Each row is one visit, so giving every row a 1 and adding them up counts visits. It reads better on a chart than the built-in count field.</span></li>
@@ -465,8 +465,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>ev
 </ol></details>
 <div class="callout callout-warn"><strong>Data notes</strong>
 <ul>
-<li><strong>EV track:</strong> your data is yearly, so there's no monthly seasonality to worry about. Growth from tiny starting numbers is your trap. Index countries to the same start year, and keep raw sales in a tooltip. Remember to filter out groups like "World" and "Europe."</li>
-<li><strong>ER track:</strong> each row is one visit, so you'll count visits or average wait times by week, month, day of week, or hour. Pick one level and compare like with like: a winter month to the same month last year, a Monday to other Mondays.</li>
+<li>each row is one visit, so you'll count visits or average wait times by week, month, day of week, or hour. Pick one level and compare like with like: a winter month to the same month last year, a Monday to other Mondays.</li>
 </ul></div>
 
 <details class="srcbox">

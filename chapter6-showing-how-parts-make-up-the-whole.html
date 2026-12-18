@@ -42,7 +42,7 @@
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="dda">
       <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
-      <a href="clients.html"><span class="lbl">Week 2 on</span>Meet your clients: Valerie and Camille</a>
+      <a href="clients.html"><span class="lbl">Week 2 on</span>Meet your manager: Camille at Cascade Valley</a>
       </div>
     </div>
     <div class="dd">
@@ -50,8 +50,8 @@
       <div class="dd-menu" id="ddd">
       <a href="data.html"><span class="lbl">Read first</span>Data dictionary: what every column and category means</a>
       <a href="cleaning.html"><span class="lbl">Every dataset</span>Cleaning your data: extract, transform, load</a>
-      <a href="data/electric-car-sales.csv"><span class="lbl">EV track</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
-      <a href="data/cascade-valley-er.csv"><span class="lbl">ER track</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/electric-car-sales.csv"><span class="lbl">Chapter examples</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">Your Wednesday data</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
       <a href="data/practice-messy-coffee.csv"><span class="lbl">Ch. 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
       <a href="data/coffee-q1.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Jan to Mar, for practicing a union (.csv)</a>
       <a href="data/coffee-q2.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Apr to Jun, with one column named differently (.csv)</a>
@@ -341,9 +341,19 @@ it?"</strong> You'll show the parts five ways and decide which one answers her b
 
 <h2 id="lab"><span class="num">12</span>Your analysis: what's the mix, and where is it moving?</h2>
 <p class="eyebrow">Part 2 of this week's assignment &middot; Wednesday, finish as homework</p>
-<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (treemaps, shares, 100% stacked bars, fair maps, and waterfalls) on your own track's data, for your own client's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
+<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (treemaps, shares, 100% stacked bars, fair maps, and waterfalls) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
 
-<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 7</p><div class="bq-tracks"><div class="bq-card"><p class="bq-who"><b>EV track</b><span>Valerie Lindqvist, VP of Strategy, Ampere Charging</span></p><p class="bq-msg">We have the budget to open one new region next year. Everyone keeps saying go where the market is biggest. I'm not so sure. Where is the growth actually coming from, and where is it heading?</p><p><strong>The decision:</strong> Which region gets next year's expansion budget.</p><p><strong>Listen for:</strong> whether Valerie cares more about size or about growth. They point to different answers. Your data has countries, not regions, so you'll group them yourself, and say how you did it.</p></div><div class="bq-card"><p class="bq-who"><b>ER track</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">I can hire one specialist next year, and every department head says it should be theirs. Which department's demand is really growing? And is that growth doing anything to our waits?</p><p><strong>The decision:</strong> Which department gets the new specialist.</p><p><strong>Listen for:</strong> counts vs. shares. A department can gain visits just because the whole ER got busier. Ask Camille which one she'd call "really growing."</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 7</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">I can hire one specialist next year, and every department head says it should be theirs. Which department's demand is really growing? And is that growth doing anything to our waits?</p><p><strong>The decision:</strong> Which department gets the new specialist.</p><p><strong>Listen for:</strong> counts vs. shares. A department can gain visits just because the whole ER got busier. Ask Camille which one she'd call "really growing."</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="callout" id="business-problem"><strong>The business problem: Where should one hire go?</strong>
+<p>There's money for one new hire, and every team says it should be theirs. You find where demand is really growing, by share and not just by count, and whether that growth is hurting service. Then you make a recommendation that looks fair to everyone at the table.</p>
+<p><strong>Where you'd see this at any company:</strong> Which region gets the new sales rep. Which product line gets next year's marketing budget. Which store gets the remodel. Any time a limited budget meets competing teams.</p>
+<p><strong>What you're practicing:</strong> parts of a whole, shares vs. counts, change in mix over time, and fair comparisons.</p>
+<p><strong>How to talk about it later.</strong> Don't say "I analyzed hospital data in Tableau." Say what business problem you helped solve. Fill in the brackets once you know your answer:</p>
+<ul>
+<li><strong>Resume bullet:</strong> Recommended where to place one new specialist by comparing each department's share of patient demand over time, not just raw counts, so the decision held up with competing department heads.</li>
+<li><strong>In an interview:</strong> "Every department head wanted the hire. Counts made the biggest department look like the obvious choice, but I compared each department's share of visits over time and found [...]. I recommended [...]."</li>
+</ul></div>
+
 <p><strong>No class Monday (Presidents' Day).</strong> Wednesday starts with your team's
 <a href="project.html#m2">rough-cut story</a> for a partner team (this replaces the story recap), then a shorter
 lecture and the tutorial above. Your analysis is homework, and the Milestone 2 write-up is due the same
@@ -376,21 +386,12 @@ in your weekly write-up.</li>
 </ol>
 <p><strong>Attach:</strong> your AI Client transcript.</p>
 <p><strong>Due:</strong> Sunday of Week 7 at 11:59 pm.</p></div>
-<h3 id="moves">Tableau moves for your track</h3>
-<p>Your tutorial used Superstore. Your track's data needs a few clicks the tutorial didn't show, so here
+<h3 id="moves">Tableau moves you'll need</h3>
+<p>Your tutorial used Superstore. Camille's ER data needs a few clicks the tutorial didn't show, so here
 they are. They show you <em>how</em>, not what you'll find: which ones you use depends on your story. Field
-names below are what Tableau calls each column once it's loaded (it turns <em>ev_sales</em> into
-<em>Ev Sales</em>, for example).</p>
-<details class="moves"><summary>EV track: the clicks you may need</summary>
-<ol class="steps">
-<li><strong>Fix Year first.</strong> In the Data pane, right-click <em>Year</em> and choose <em>Convert to Dimension</em>. <span class="see">Year moves up into the dimensions.</span> <span class="means">Tableau reads a column of whole numbers as something to add up, so without this you get SUM(Year), a nonsense number around 32,000. As a dimension, each year is a label you can filter and sort.</span></li>
-<li><strong>Keep only countries.</strong> Drag <em>Entity</em> to Filters. Click <em>All</em>, then uncheck <em>World</em>, <em>Europe</em>, <em>European Union (27)</em>, and <em>Rest of World</em>. Click OK. Right-click the filter, <em>Apply to Worksheets</em>, <em>All Using This Data Source</em>. <span class="means">Those four rows are totals of other rows. Leave them in and every country gets counted twice.</span></li>
-<li><strong>Build regions from countries.</strong> Ask your client which regions she means first. Then in the Data pane right-click <em>Entity</em>, <em>Create</em>, <em>Group</em>. Ctrl-click (Cmd on a Mac) the countries in one region, click <em>Group</em>, and type the region's name. Repeat for each region. Check <em>Include Other</em> to put everyone left over in one "Other" group. <span class="see">a new field, Entity (group). Use it like any dimension.</span> <span class="means">A group is a label you make: Tableau treats every country you put in it as one thing. Write your list of countries per region in your data notes, because someone else might group them differently.</span></li>
-<li><strong>Share of the countries in the file.</strong> <em>Year</em> to Columns, <em>Ev Sales</em> to Rows, <em>Entity (group)</em> to Color. Right-click <em>SUM(Ev Sales)</em>, <em>Quick Table Calculation</em>, <em>Percent of Total</em>, then <em>Compute Using</em>, <em>Entity (group)</em>. <span class="see">every year's bar adds to 100%.</span> <span class="means">Within each year, each region's sales are divided by that year's total. The total is the countries in your file. In recent years that's within a couple percent of the World row, not exactly equal. Say which total you used in your C.</span></li>
-<li><strong>Share of the whole world.</strong> Use <em>Share of World</em> from week 3 (<code>SUM([Ev Sales]) / MIN([World Sales])</code>) with <em>Entity (group)</em> on Color. The shares may not add to exactly 100%: the country numbers are rounded, so they come out a little over or under the World row in different years. Say so in your C.</li>
-<li><strong>Watch the mix move.</strong> Change the mark type to <em>Line</em> to see each region's share as its own line over time.</li>
-</ol></details>
-<details class="moves"><summary>ER track: the clicks you may need</summary>
+names below are what Tableau calls each column once it's loaded (it turns <em>patient_waittime</em> into
+<em>Patient Waittime</em>, for example).</p>
+<details class="moves"><summary>The clicks you may need</summary>
 <ol class="steps">
 <li><strong>Blank out the impossible waits.</strong> <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Wait (clean)</strong>: <code>IF [Patient Waittime] &gt;= 300 THEN NULL ELSE [Patient Waittime] END</code>. <span class="means">Row by row: if the wait is 300 minutes or more, no real ER visit, leave it blank. Otherwise keep it. Blanks are skipped in averages and medians, so the bad entries can't move your numbers. Count how many you blanked for your cleaning log.</span></li>
 <li><strong>A visit counter.</strong> Make <strong>Visits</strong>: <code>1</code>. Use <em>SUM(Visits)</em> anywhere you want a count. <span class="means">Each row is one visit, so giving every row a 1 and adding them up counts visits. It reads better on a chart than the built-in count field.</span></li>
@@ -402,8 +403,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>ev
 </ol></details>
 <div class="callout callout-warn"><strong>Data notes</strong>
 <ul>
-<li><strong>EV track:</strong> your client thinks in regions, and the file has countries, so you'll group them yourself (see the moves above). There's also a quick shortcut: the rows for China, Europe, the United States, and Rest of World split the world in four. Since 2015 those four cover about 92 to 95% of the World total (less in earlier years); the rest isn't broken out. Either show the gap as "Not broken out" or say so in your C. Never add "World," "Europe," or "European Union (27)" to single countries.</li>
-<li><strong>ER track:</strong> visits split cleanly by department referral (including "No Referral"), triage protocol, gender, and age group (you'll need to make age groups yourself). Each visit falls in exactly one category for each field. If you compare groups of different sizes, use percent of visits, not counts.</li>
+<li>visits split cleanly by department referral (including "No Referral"), triage protocol, gender, and age group (you'll need to make age groups yourself). Each visit falls in exactly one category for each field. If you compare groups of different sizes, use percent of visits, not counts.</li>
 </ul></div>
 
 <details class="srcbox">
