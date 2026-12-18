@@ -33,7 +33,7 @@ COURSE = [
     ("project.html", "", "Group Project"),
     ("portfolio.html", "", "Portfolio"),
     ("recipe.html", "", "Data Story Recipe"),
-    ("speaking.html", "", "Story Recaps"),
+    ("speaking.html", "", "Pod Meetings"),
     ("about.html", "", "About This Book"),
 ]
 
@@ -80,7 +80,7 @@ PAGES = [
     ("data.html", "Data Dictionary", "page"),
     ("cleaning.html", "Cleaning Your Data", "page"),
     ("clients.html", "Meet Your Manager", "page"),
-    ("project.html", "The Client Project", "page"),
+    ("project.html", "The Group Project", "page"),
     ("first-day.html", "First day", "page"),
     ("speaking.html", "Talking data", "page"),
     ("primer.html", "Student AI primer", "page"),

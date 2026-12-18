@@ -389,7 +389,7 @@ Cedar Ridge dashboard.</p>""",
 
 TUTORIALS["chapter8-ai-and-the-data-storyteller.html"] = dict(
     title="Tutorial: fact-check the AI",
-    when="Part 1 of this week's assignment &middot; In class, Monday Mar 1, after the story recap and lecture &middot; about 40 minutes",
+    when="Part 1 of this week's assignment &middot; In class, Monday Mar 1, after the pod meeting and lecture &middot; about 40 minutes",
     situation="""Superstore's VP of sales turned on an AI summary feature and forwarded you what it wrote. She's about to
 send it to the leadership team. Before she does, check every claim against the data.""",
     need=["Tableau", "Data: Sample - Superstore"],

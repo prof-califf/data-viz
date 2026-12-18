@@ -11,15 +11,15 @@ WEEKS=[
   ('','Wednesday &middot; self-guided',f'<a href="first-day.html">First day</a> &middot; <a href="{C1}">Chapter 1</a>','No class meeting. Watch the welcome video, and start HoA 1: get set up, then find a data story you admire. Read Chapter 1: what makes a data story, and the recipe.'),
   ('due','Sunday &middot; 11:59','HoA 1: get set up, and your first data story<span class="tag">due</span>','Part 1: setup. Part 2: a viz you admire, and why. Part 3: the NorthStar story. One document in Canvas.')]),
  (2,'Choosing the Right Visual','Jan 11 &ndash; 17','guests',[
-  ('','Monday &middot; guests',f'First day in the room &middot; <a href="hoa-2.html#fernway">HoA 2, Part 1a</a>','Course intro and how analysts think. Then your first 25 minutes in Tableau, with running shoe data. Then guests from Brooks Running: "Thinking Like an Analyst at Brooks Running," with time for your questions. No story recap this week. Brooks internship applications close Jan 22.'),
+  ('','Monday &middot; guests',f'First day in the room &middot; <a href="hoa-2.html#fernway">HoA 2, Part 1a</a>','Course intro and how analysts think. Then your first 25 minutes in Tableau, with running shoe data. Then guests from Brooks Running: "Thinking Like an Analyst at Brooks Running," with time for your questions. No pod meeting this week. Brooks internship applications close Jan 22.'),
   ('','Wednesday &middot; practice + workday',f'<a href="{C2}">Chapter 2</a> &middot; meet your pod and your client','Meet your pod, <a href="hoa-2.html#tutorial">HoA 2, Part 1b</a>, a short demo of the five-step data check, then meet Camille, your manager, in the AI Client. <a href="project.html">Project</a> teams form. Whatever you don&rsquo;t finish in class is homework.'),
   ('due','Sunday &middot; 11:59',WU(2),WUP)]),
  (3,'Building Dashboards That Tell a Story','Jan 18 &ndash; 24','m1',[
   ('quiet','Monday','No class','Martin Luther King Jr. Day.'),
-  ('','Wednesday &middot; lecture + HoA',f'<a href="{C3}">Chapter 3</a>','One class day this week, so: story recap, the lecture, then work on HoA 3 at your own pace (Part 1, build the dashboard from the front of this book; Part 2, Camille&rsquo;s board page). Last 15 minutes: project work time. Before your team combines its data, do the <a href="cleaning.html#combine-tutorial">combine tables tutorial</a>. Anything you don&rsquo;t finish in class is homework, due Sunday.'),
-  ('due','Sunday &middot; 11:59','HoA 3 and Project Milestone 1<span class="tag">due</span>','Milestone 1: your project brief, story card, team charter, and data check. See <a href="project.html">The Client Project</a>.')]),
+  ('','Wednesday &middot; lecture + HoA',f'<a href="{C3}">Chapter 3</a>','One class day this week, so: pod meeting, the lecture, then work on HoA 3 at your own pace (Part 1, build the dashboard from the front of this book; Part 2, Camille&rsquo;s board page). Last 15 minutes: project work time. Before your team combines its data, do the <a href="cleaning.html#combine-tutorial">combine tables tutorial</a>. Anything you don&rsquo;t finish in class is homework, due Sunday.'),
+  ('due','Sunday &middot; 11:59','HoA 3 and Project Milestone 1<span class="tag">due</span>','Milestone 1: your project brief, story card, team charter, and data check. See <a href="project.html">The Group Project</a>.')]),
  (4,'Designing Interactive Dashboards','Jan 25 &ndash; 31','case',[
-  ('','Monday &middot; lecture + case',f'<a href="{C4}">Chapter 4</a> &middot; Case Competition 1 kickoff',f'Story recap, lecture, then teams get the case: <a href="hoa-4.html#case-brief">Harbor Lane Coffee</a>. Clean the data, find the story, build. The <a href="hoa-4.html#tutorial">HoA 4, Part 1</a> tutorial is homework before Wednesday; your team needs its skills.'),
+  ('','Monday &middot; lecture + case',f'<a href="{C4}">Chapter 4</a> &middot; Case Competition 1 kickoff',f'Pod meeting, lecture, then teams get the case: <a href="hoa-4.html#case-brief">Harbor Lane Coffee</a>. Clean the data, find the story, build. The <a href="hoa-4.html#tutorial">HoA 4, Part 1</a> tutorial is homework before Wednesday; your team needs its skills.'),
   ('','Wednesday &middot; presentations','Case Competition 1 pitches','Every team presents a five-minute pitch.'),
   ('due','Sunday &middot; 11:59','HoA 4: Case 1 team write-up<span class="tag">due</span>','One write-up per team, A to E. See <a href="hoa-4.html">HoA 4</a>.')]),
  (5,'Seeing Change Over Time','Feb 1 &ndash; 7','pitch',[
@@ -32,14 +32,14 @@ WEEKS=[
   ('due','Tuesday Feb 16','Take-home midterm<span class="tag">due</span>','Also a <a href="portfolio.html#checkpoints">portfolio checkpoint</a>: pick and polish your best three.')]),
  (7,'Showing How Parts Make Up the Whole','Feb 15 &ndash; 21','m2',[
   ('quiet','Monday','No class',"Presidents' Day."),
-  ('','Wednesday &middot; rough cuts + HoA',f'Milestone 2 rough-cut stories &middot; <a href="{C6}">Chapter 6</a>','Your team tells its rough-cut story to a partner team, and you trade feedback (about 40 minutes, in place of the story recap). One class day this week, so then a shorter lecture and time to start HoA 6 at your own pace. Whatever you don&rsquo;t finish is homework.'),
-  ('due','Sunday &middot; 11:59','HoA 6 and Milestone 2 write-up<span class="tag">due</span>','See <a href="project.html">The Client Project</a> for what goes in Milestone 2.')]),
+  ('','Wednesday &middot; rough cuts + HoA',f'Milestone 2 rough-cut stories &middot; <a href="{C6}">Chapter 6</a>','Your team tells its rough-cut story to a partner team, and you trade feedback (about 40 minutes, in place of the pod meeting). One class day this week, so then a shorter lecture and time to start HoA 6 at your own pace. Whatever you don&rsquo;t finish is homework.'),
+  ('due','Sunday &middot; 11:59','HoA 6 and Milestone 2 write-up<span class="tag">due</span>','See <a href="project.html">The Group Project</a> for what goes in Milestone 2.')]),
  (8,'Cut the Noise, Then Direct Attention','Feb 22 &ndash; 28','case',[
-  ('','Monday &middot; lecture + case',f'<a href="{C7}">Chapter 7</a> &middot; Case Competition 2 kickoff',f'Story recap, lecture, then new teams get the case: <a href="hoa-7.html#case-brief">Cedar Ridge Outfitters</a>. The <a href="hoa-7.html#tutorial">HoA 7, Part 1</a> tutorial is homework before Wednesday; your team needs its skills.'),
+  ('','Monday &middot; lecture + case',f'<a href="{C7}">Chapter 7</a> &middot; Case Competition 2 kickoff',f'Pod meeting, lecture, then new teams get the case: <a href="hoa-7.html#case-brief">Cedar Ridge Outfitters</a>. The <a href="hoa-7.html#tutorial">HoA 7, Part 1</a> tutorial is homework before Wednesday; your team needs its skills.'),
   ('','Wednesday &middot; presentations','Case Competition 2 pitches','Every team presents, with guests from industry helping judge.'),
   ('due','Sunday &middot; 11:59','HoA 7: Case 2 team write-up<span class="tag">due</span>','One write-up per team, A to E. See <a href="hoa-7.html">HoA 7</a>.')]),
  (9,'AI and the Data Storyteller','Mar 1 &ndash; 7',None,[
-  ('','Monday &middot; lecture + tutorial',f'<a href="{C8}">Chapter 8</a>','Story recap, lecture, then HoA 8: Part 1, fact-check an AI summary of Superstore; then Part 2: fact-check your own team&rsquo;s project story before Milestone 3.'),
+  ('','Monday &middot; lecture + tutorial',f'<a href="{C8}">Chapter 8</a>','Pod meeting, lecture, then HoA 8: Part 1, fact-check an AI summary of Superstore; then Part 2: fact-check your own team&rsquo;s project story before Milestone 3.'),
   ('','Wednesday &middot; project work time','Project work time &middot; dress rehearsal','The whole class period is for your project. It ends with a dress rehearsal with your week 7 partner team.'),
   ('due','Sunday &middot; 11:59',WU(8),WUP)]),
  (10,'Project Presentations','Mar 8 &ndash; 12','final',[
@@ -57,7 +57,7 @@ Canvas has the final due dates. Grading and policies are in the <a href="syllabu
 </header>
 
 <div class="rhythm"><div class="label">The weekly rhythm &middot; every week unless marked</div>
-<p><b>Monday:</b> a <a href="speaking.html">story recap</a> in your pod, the lecture, then <b>Part 1 of the week's hands-on assignment (HoA)</b>: the practice tutorial, the week's skill step by step on practice data.</p>
+<p><b>Monday:</b> a <a href="speaking.html">pod meeting</a> in your pod, the lecture, then <b>Part 1 of the week's hands-on assignment (HoA)</b>: the practice tutorial, the week's skill step by step on practice data.</p>
 <p><b>Wednesday:</b> <b>Part 2 of the HoA, your own analysis</b>: the same skills on Cascade Valley's ER data, answering Camille's real business question. Think of it as a workday: you're a junior analyst, and your manager has this week's task waiting for you (see <a href="#wednesday">how Wednesday works</a>). Finish it as homework.</p>
 <p><b>Sunday, 11:59 pm:</b> the HoA is due, Parts 1 and 2 in one document. One assignment a week, always Sunday.</p>
 <p><b>One-day weeks (3 and 7):</b> the lecture, then time to work on your HoA.</p>
@@ -93,7 +93,7 @@ out.append('''
 <li><strong>C.</strong> Context and guardrails</li>
 <li><strong>D.</strong> Your Tableau Public link and why you chose that chart</li>
 <li><strong>E.</strong> Your client email, ending with the ask</li>
-<li><strong>Reflection:</strong> AI declaration, story recap note, resume bullet</li>
+<li><strong>Reflection:</strong> AI declaration, pod meeting note, resume bullet</li>
 </ul></div>
 ''')
 open('src/schedule.html','w').write('\n'.join(out))
