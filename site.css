@@ -506,3 +506,6 @@ html[data-theme=dark] .vp-q-label{color:#8fb4e6}
 h3.sh .ttl{font-size:1.4rem}
 h3.sh .badge{font-size:.82rem;padding:6px 11px}
 h3.sh .ttl .bq-label{font-size:.78em}
+h3.sh{flex-wrap:nowrap;align-items:flex-start}
+h3.sh .badge{flex:none;margin-top:.25rem}
+h3.sh .ttl{flex:1 1 auto;min-width:0}
