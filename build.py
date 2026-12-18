@@ -50,7 +50,7 @@ HOAS = [("assignments.html", "Start here", "All HoAs: how they work and how they
 ]]
 
 AI_PAGES = [
-    ("primer.html", "Read first", "Student AI primer"),
+    ("primer.html", "Read first", "How to use AI for data viz and storytelling"),
     ("clients.html", "Week 2 on", "Meet your manager: Camille at Cascade Valley"),
 ]
 
@@ -83,7 +83,7 @@ PAGES = [
     ("project.html", "The Group Project", "page"),
     ("first-day.html", "First day", "page"),
     ("speaking.html", "Talking data", "page"),
-    ("primer.html", "Student AI primer", "page"),
+    ("primer.html", "How to Use AI for Data Viz and Storytelling", "page"),
  ("assignments.html", "Hands-on Assignments", "page"),
 ] + [(f, t, "chapter") for f, _, t in CHAPTERS if f] + [(f, f"HoA {i}: {t}", "chapter") for i, (f, _, t) in enumerate(HOAS[1:], 1)]
 
