@@ -360,3 +360,7 @@ html[data-theme=dark] .bq-who b{color:var(--teal)}
 .moves[open] summary::before{content:'\2212  '}
 .moves ol.steps{margin-top:.8rem}
 .bq-tracks.bq-one{grid-template-columns:1fr}
+.figtag{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.25rem .7rem;border-radius:999px;margin:0 0 .5rem}
+.figtag-explore{background:#e9e9ec;color:#4a4a55}
+.figtag-explain{background:var(--pink);color:#fff}
+html[data-theme=dark] .figtag-explore{background:#3a3a44;color:#ddd}

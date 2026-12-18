@@ -87,7 +87,7 @@
 <a href="#tools"><span class="tnum">11.</span> Why Tableau, and why your work goes public</a>
 <a href="#vocab"><span class="tnum">12.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">13.</span> Discussion questions</a>
-<a href="#assignment"><span class="tnum">14.</span> This week: your first data story</a>
+<a href="#assignment"><span class="tnum">14.</span> HoA 1: your profile, and your first data story</a>
 <a href="#tutorial"><span class="tnum">15.</span> Tutorial: your first look at data in Tableau (Fernway Running)</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
@@ -145,6 +145,22 @@ matter. This course teaches the layer on top: judgment about what to show, how t
 say about it. Second, it tells you why this skill holds its value. Tools for the earlier steps keep
 getting faster and more automated. The last mile still needs a person who understands the business,
 the audience, and what is at stake.</p>
+<h3 id="why-ai">Why learn this when AI can build the chart?</h3>
+<p>Fair question. AI can make a chart in seconds, faster than you ever will. Ask it for a dashboard and
+you'll get one. But making the chart was never the hard part. The hard part is the last mile: deciding
+what your client needs to see, what it means, and what they should do about it. AI doesn't know your
+client, what's at stake, or which number they'll get grilled on in the meeting. You do, or you can find
+out.</p>
+<p>Writing works the same way. When you write something yourself, you find out what you actually think.
+Hand all of it to AI and you skip that step, and over time your thinking gets soft. Hunter Muse, a
+healthcare data founder, made this point in a <a href="https://lnkd.in/p/gvbrF-rc" target="_blank" rel="noopener">LinkedIn post</a> in December 2026: he still drafts his own
+posts and emails, and he planned to spend his holiday break getting better at telling stories with data, because
+building a visual and communicating with one aren't the same skill.</p>
+<p>Here's what that means for your job search. If AI can make the chart, a chart alone won't get you
+hired. What gets you hired is judgment: knowing what to show, what to leave out, and what to recommend,
+and being able to stand up and say it. That's what this course spends ten weeks on. You'll use AI all
+quarter too, as a helper and a critic (section 10). But you'll do the thinking first.</p>
+
 <div class="callout"><strong>Later this quarter</strong>
 <p>I'll show you a real data platform (Databricks) so you can see the earlier steps of the pipeline
 with your own eyes. You won't build anything in it. The point is to see where the data you'll use all
@@ -200,13 +216,15 @@ yourself, to find out what is in the data. The other is for <strong>explaining</
 for someone else, to show them one thing you found.</p>
 <p>Both are useful. The mistake is to hand someone an exploring chart and expect it to explain.</p>
 <figure>
+<p class="figtag figtag-explore">Exploring chart &middot; made for you</p>
 <img src="img/ch1-explore.png" alt="A line chart titled ev_sales by entity, with ten colored lines for ten countries, a legend, gridlines, and raw column names as labels.">
-<figcaption>An exploring chart: every country, default colors, a legend to decode, column names for labels.
+<figcaption><strong>Exploring:</strong> every country, default colors, a legend to decode, column names for labels.
 Great for finding patterns. Hard for anyone else to read.</figcaption>
 </figure>
 <figure>
+<p class="figtag figtag-explain">Explaining chart &middot; made for someone else</p>
 <img src="img/ch1-explain.png" alt="A line chart titled China now buys more than 6 in 10 new EVs sold worldwide. A thick blue line for China rises to 13.3 million in 2025. A gray line for the rest of the world rises to 7.9 million.">
-<figcaption>An explaining chart from the same data: one point, stated in the title, with color used only
+<figcaption><strong>Explaining,</strong> from the same data: one point, stated in the title, with color used only
 on what matters. Data: IEA Global EV Outlook 2026, via Our World in Data.</figcaption>
 </figure>
 <p>Look at how much the second chart leaves out. It drops nine countries. It drops the legend. It
@@ -314,17 +332,7 @@ others, and knowing the difference is a skill in itself.</p>
 <p>AI also has habits to watch for. It tends to state a cause when it sees a pattern. It fills gaps
 with confident guesses. And it usually agrees with you. Those are exactly the mistakes this chapter
 warned you about.</p>
-<div class="callout"><strong>"Why learn this when AI can build the dashboard?"</strong>
-<p>Fair question. AI can make a chart in seconds, faster than you ever will. But making the chart was
-never the hard part. The hard part is deciding what your client needs to see, what it means, and what
-they should do about it. That's thinking, and nobody can do it for you.</p>
-<p>Writing works the same way. When you write something yourself, you find out what you actually think.
-Hand all of it to AI and you skip that step, and over time your thinking gets soft. Hunter Muse, a
-healthcare data founder, made this point in a <a href="https://lnkd.in/p/gvbrF-rc">LinkedIn post</a> in December 2026: he still drafts his own
-posts and emails, and he planned to spend his holiday break getting better at telling stories with data, because
-building a visual and communicating with one aren't the same skill.</p>
-<p>That's why this course spends ten weeks on the part AI can't do.</p></div>
-<p>So this course follows one rule: <strong>first for you, then for AI</strong>. You do the thinking
+<p>(Why learn any of this when AI can make charts? See <a href="#why-ai">section 2</a>.) So this course follows one rule: <strong>first for you, then for AI</strong>. You do the thinking
 first: find the point, know the audience, question the pattern. Then you bring in AI to help you build,
 check, and push back on your work. If AI goes first, you end up polishing its ideas instead of testing
 your own. Knaflic has made <a href="https://www.storytellingwithdata.com/ai" target="_blank" rel="noopener">a similar point about AI</a>: it can lift the work of people who already know
@@ -339,7 +347,7 @@ in this class and what to paste in at the start of every chat.</p></div>
 <h2 id="tools"><span class="num">11</span>Why Tableau, and why your work goes public</h2>
 <p>We'll use Tableau all quarter. You'll hear that more companies use Microsoft Power BI, and in many
 places that's true. So why Tableau?</p>
-<p>The main reason is <strong>Tableau Public</strong>, a free site where you can publish your work for
+<p>The main reason is <strong><a href="https://public.tableau.com" target="_blank" rel="noopener">Tableau Public</a></strong>, a free site where you can publish your work for
 anyone to see. That means everything you build this quarter can go into a portfolio with a link you can
 put on a resume. Power BI makes free public sharing much harder.</p>
 <p>The second reason is that the skills transfer. This book is about thinking: picking the right chart,
@@ -350,7 +358,7 @@ part that takes years.</p>
 applicants list the same courses and the same certificates. A link to real work, with a clear story
 and a clean design, shows what you can do in a way a list can't. So from this week on:</p>
 <ul>
-<li><strong>Publish every lab</strong> to your Tableau Public profile.</li>
+<li><strong>Publish every lab</strong> to your Tableau Public profile. (You set it up in <a href="#assignment">HoA 1</a>. The <a href="portfolio.html#publish">portfolio page</a> shows how to publish.)</li>
 <li><strong>Write one resume bullet</strong> for each project, in the form "Did X with Y data to show Z."</li>
 <li><strong>At midterm</strong>, you'll pick your best three pieces and put them in order.</li>
 </ul>
@@ -390,16 +398,35 @@ and a clean design, shows what you can do in a way a list can't. So from this we
 <li>Is "we can't tell yet" a weak answer or a strong one? When would a boss be glad to hear it?</li>
 </ol>
 
-<h2 id="assignment"><span class="num">14</span>HoA 1: your first data story</h2>
+<h2 id="assignment"><span class="num">14</span>HoA 1: your profile, and your first data story</h2>
 <p class="eyebrow">Hands-on assignment 1 &middot; Week 1, on your own &middot; due Sunday, Jan 10, 11:59 pm</p>
-<div class="callout"><strong>Before you start: get set up</strong>
-<ol>
-<li>Create a free Tableau Public account at <a href="https://public.tableau.com" target="_blank" rel="noopener">public.tableau.com</a>. Your portfolio will live here all quarter.</li>
-<li>Download and install Tableau Desktop using the steps and key on the <a href="first-day.html">First Day</a> page. It's also installed in the PH 047 and PH 210 labs.</li>
-<li>Open Tableau once to make sure it launches. If it doesn't, post in the course Q&amp;A so we can fix it before Week 2's lab.</li>
-<li>Sign up for a free Claude account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> and read the <a href="primer.html">student AI primer</a>.</li>
+<p>Two parts. Part 1 gets you set up and gets you looking at good data stories made by other people.
+Part 2 is your first data story of your own. Neither part needs Tableau Desktop yet; you'll start using it in Week 2.</p>
+
+<h3 id="hoa1-part1">Part 1: Your Tableau Public profile, and a data story you admire</h3>
+<ol class="deliver">
+<li><strong>Make your profile.</strong> Create a free account at <a href="https://public.tableau.com" target="_blank" rel="noopener">Tableau Public</a>. Use a name you'd be happy for an employer to see, and add a one-line bio, like "Business Analytics student at WWU. I turn data into decisions." This is where your portfolio will live all quarter. (Rather not be public? See <a href="portfolio.html#private">your options</a>.)</li>
+<li><strong>Explore.</strong> Spend 20 to 30 minutes on <a href="https://public.tableau.com/app/discover/viz-of-the-day" target="_blank" rel="noopener">Viz of the Day</a>, where Tableau features a new viz every weekday. Click into a few. Notice which ones you get right away and which ones you have to work at.</li>
+<li><strong>Pick one good data story.</strong> Choose one viz that you think tells a good data story: it has a point, and you got it quickly. Click the heart to add it to your favorites, so it shows on your profile.</li>
+<li><strong>Explain why it's good,</strong> one or two sentences for each, using the <a href="recipe.html">Data Story Recipe</a>:
+<ul>
+<li><strong>A. Audience:</strong> who do you think it was made for?</li>
+<li><strong>B. Big Idea:</strong> what's its point, in one sentence? (If you can't say it, pick a different viz.)</li>
+<li><strong>C. Context:</strong> what does it compare its numbers to?</li>
+<li><strong>D. Design:</strong> what does the design do to point you at what matters?</li>
+<li><strong>E. The ask:</strong> what does it want you to think or do?</li>
+<li><strong>Exploring or explaining?</strong> And one thing you'd change.</li>
+</ul></li>
+<li><strong>Turn in:</strong> the link to the viz, a screenshot of it, and the link to your own Tableau Public profile.</li>
 </ol>
-<p>Nothing in this assignment needs Tableau yet. You'll start using it in Week 2.</p></div>
+<p>No AI for Part 1. This is about your own eye. Don't worry about the "right" words yet; trust your gut about what was easy or hard to read, then try to say why.</p>
+
+<h3 id="hoa1-part2">Part 2: Your first data story (NorthStar Retail)</h3>
+<div class="callout"><strong>Before you start: the rest of your setup</strong>
+<ol>
+<li>Install Tableau Desktop using the steps and key on the <a href="first-day.html">First Day</a> page, or plan to use the PH 047 and PH 210 labs. Open it once to make sure it launches. If it doesn't, post in the course Q&amp;A so we can fix it before Week 2.</li>
+<li>Sign up for a free Claude account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> and read the <a href="primer.html">student AI primer</a>.</li>
+</ol></div>
 
 <p><strong>The scenario.</strong> You're a new analyst at NorthStar Retail, a fictional store chain.
 Sarah Chen, VP of Sales, forwards you this chart with one line: "Should we roll this out to all
@@ -414,14 +441,14 @@ stores? Need your take by Monday." You'll get 90 seconds with her.</p>
 <li><strong>Interrogate (short answers).</strong> What information is missing that you'd want before deciding? Give at least one other explanation for the pattern besides "the app works." Look closely at the design: is anything about how the chart is built shaping your first impression?</li>
 <li><strong>Tell the story.</strong> First, fill in a <a href="recipe.html#card">story card</a>: one sentence for each ingredient, A to E. (Your D is about Sarah's chart: what would you change?) Then write what you'd actually say to Sarah in 90 seconds (about 200 words). Lead with your takeaway, use specific numbers, say why it matters to her, and end with a recommendation or an ask.</li>
 <li><strong>Face the skeptic.</strong> Sarah pushes back. What's the toughest question she'd ask, and how would you answer it?</li>
-<li><strong>Compare with AI (after Parts 1 to 4 are done).</strong> Give Claude the chart and ask: "Should NorthStar roll out this app to all stores?" In 2 or 3 sentences, write what AI noticed that you didn't, what you noticed that it didn't, and whether it questioned the chart or took it at face value.</li>
+<li><strong>Compare with AI (after steps 1 to 4 are done).</strong> Give Claude the chart and ask: "Should NorthStar roll out this app to all stores?" In 2 or 3 sentences, write what AI noticed that you didn't, what you noticed that it didn't, and whether it questioned the chart or took it at face value.</li>
 </ol>
 <div class="callout callout-ai"><strong>AI rules for this assignment</strong>
-<p>Parts 1 to 4 are yours alone: no AI. Part 5 is where AI comes in. Add a short AI note at the end
+<p>Part 1, and steps 1 to 4 of Part 2, are yours alone: no AI. Step 5 is where AI comes in. Add a short AI note at the end
 naming the tool you used and what you asked it. When in doubt, just tell me what you did.</p></div>
 <p><strong>Grading:</strong> complete/incomplete. I'm looking for real thinking, not polish.</p>
 <div class="callout"><strong>Next Monday: our first day in the room</strong>
-<p>Bring your Part 3 story. We'll talk about this chart together, you'll take your first steps in
+<p>Bring your NorthStar story (step 3). We'll talk about this chart together, you'll take your first steps in
 Tableau, and two analysts from Brooks Running will show how they think about data on the job. Your pod
 meets for the first time on Wednesday, where you'll tell your story out loud in 90 seconds. Read
 <a href="speaking.html">Talking Data</a> to see how story recaps work.</p></div>
