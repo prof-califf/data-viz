@@ -781,6 +781,90 @@ def ch7_outliers():
     return mean, sd, waits[-1]
 
 
+
+def ch4_before_after():
+    import numpy as np
+    from matplotlib.patches import Rectangle, FancyBboxPatch
+    rng = np.random.default_rng(4)
+    fig, axs = plt.subplots(1, 2, figsize=(12, 5.2))
+    for ax in axs:
+        ax.set_xlim(0, 10); ax.set_ylim(0, 10); ax.axis("off")
+        ax.add_patch(Rectangle((0, 0), 10, 10, fill=False, edgecolor="#bbbbbb", lw=1.2))
+    # before
+    ax = axs[0]
+    ax.text(0.3, 9.4, "Sales Dashboard", fontsize=11, color=INK)
+    for i, lab in enumerate(["Region", "State", "City", "Segment", "Category", "Sub-Cat.", "Ship Mode", "Year"]):
+        x = 0.3 + (i % 4) * 2.4; y = 8.35 - (i // 4) * 0.75
+        ax.add_patch(Rectangle((x, y), 2.2, 0.55, facecolor="#f2f2f2", edgecolor="#999999", lw=0.8))
+        ax.text(x + 0.1, y + 0.17, lab + " (All) \u25be", fontsize=7, color=MUTED)
+    pal = ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1"]
+    for k in range(6):
+        x0 = 0.3 + (k % 3) * 3.2; y0 = 3.9 - (k // 3) * 3.6
+        ax.add_patch(Rectangle((x0, y0), 3.0, 3.2, fill=False, edgecolor="#cccccc", lw=0.8))
+        vals = rng.uniform(0.4, 2.4, 6)
+        for j, v in enumerate(vals):
+            ax.add_patch(Rectangle((x0 + 0.25 + j * 0.45, y0 + 0.3), 0.35, v, color=pal[(j + k) % 7]))
+    ax.set_title("Before: everything, for everyone", fontsize=12, color=INK, fontweight="bold")
+    # after
+    ax = axs[1]
+    ax.text(0.3, 9.25, "Which region needs attention this quarter?", fontsize=11.5, color=INK, fontweight="bold")
+    ax.add_patch(Rectangle((7.4, 8.2), 2.3, 0.6, facecolor="#f2f2f2", edgecolor="#999999", lw=0.8))
+    ax.text(7.5, 8.38, "Region (All) \u25be", fontsize=8, color=MUTED)
+    for i, lab in enumerate(["Sales", "Profit", "Return rate"]):
+        x = 0.3 + i * 2.4
+        ax.add_patch(Rectangle((x, 7.0), 2.2, 1.2, facecolor="white", edgecolor="#cccccc", lw=0.8))
+        ax.text(x + 0.15, 7.75, lab, fontsize=8, color=MUTED)
+        ax.add_patch(Rectangle((x + 0.15, 7.25), 1.2, 0.3, color=LIGHT))
+    names = ["West", "East", "Central", "South"]
+    lens = [6.8, 5.9, 4.6, 2.4]
+    for i, (n, L) in enumerate(zip(names, lens)):
+        y = 5.6 - i * 1.3
+        ax.text(0.3, y + 0.25, n, fontsize=9, color=INK if n == "South" else MUTED,
+                fontweight="bold" if n == "South" else "normal")
+        ax.add_patch(Rectangle((1.6, y), L, 0.7, color=ACCENT if n == "South" else LIGHT))
+    ax.text(1.6 + 2.4 + 0.2, 1.7 + 0.22, "\u2190 the one to look at", fontsize=9, color=ACCENT)
+    ax.set_title("After: one question, one place to look", fontsize=12, color=INK, fontweight="bold")
+    fig.text(0.13, 0.01, "Sketches of a dashboard, not real data.", fontsize=8.5, color=MUTED)
+    fig.subplots_adjust(wspace=0.12)
+    save(fig, "ch4-before-after.png")
+
+
+def ch8_before_after():
+    import csv
+    rows = [r for r in csv.DictReader(open(os.path.join(ROOT, "data", "electric-car-sales.csv"))) if r["year"] == "2025"]
+    allrows = sorted(rows, key=lambda r: -float(r["ev_sales"]))[:10]
+    fig, axs = plt.subplots(1, 2, figsize=(12, 4.8))
+    ax = axs[0]
+    pal = ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#ff9da7", "#9c755f", "#bab0ac"]
+    names = [r["entity"] for r in allrows]
+    vals = [float(r["ev_sales"]) for r in allrows]
+    ax.bar(range(len(names)), vals, color=pal)
+    ax.set_xticks(range(len(names)))
+    ax.set_xticklabels(names, rotation=45, ha="right", fontsize=8)
+    ax.set_title("EV Sales by Entity (2025)", fontsize=12, color=INK)
+    ax.set_ylabel("ev_sales", fontsize=9)
+    ax.text(0.98, 0.97, "AI's first draft", transform=ax.transAxes, ha="right", va="top", fontsize=10,
+            color="#c0392b", fontweight="bold")
+    ax = axs[1]
+    countries = sorted([r for r in rows if r["code"] and not r["code"].startswith("OWID")],
+                       key=lambda r: -float(r["ev_sales"]))[:8][::-1]
+    n2 = [r["entity"] for r in countries]
+    v2 = [float(r["ev_sales"]) for r in countries]
+    ax.barh(n2, v2, color=[ACCENT if n == "China" else LIGHT for n in n2])
+    for i, v in enumerate(v2):
+        ax.text(v + 1.5e5, i, f"{v/1e6:.1f}M" if v >= 1e6 else f"{v/1e3:.0f}K", va="center", fontsize=9.5,
+                color=ACCENT if n2[i] == "China" else MUTED, fontweight="bold" if n2[i] == "China" else "normal")
+    ax.set_xticks([]); ax.spines["bottom"].set_visible(False)
+    ax.set_xlim(0, 15.5e6)
+    ax.set_title("China bought more than 8 times as many EVs\nas the U.S. in 2025", fontsize=12, color=INK,
+                 fontweight="bold", loc="left")
+    ax.text(0.98, 0.02, "After you fix it", transform=ax.transAxes, ha="right", fontsize=10, color=ACCENT,
+            fontweight="bold")
+    fig.text(0.13, -0.16, "New electric cars sold in 2025, top countries. Data: IEA Global EV Outlook 2026, via Our World in Data.",
+             fontsize=8.5, color=MUTED)
+    fig.subplots_adjust(wspace=0.3)
+    save(fig, "ch8-before-after.png")
+
 if __name__ == "__main__":
     os.makedirs(IMG, exist_ok=True)
     ch1_northstar()
@@ -804,6 +888,8 @@ if __name__ == "__main__":
     ch6_waterfall()
     ch6_percapita()
     ch7_before_after()
+    ch4_before_after()
+    ch8_before_after()
     ch7_preattentive()
     ch7_outliers()
     print("figures written to", IMG)

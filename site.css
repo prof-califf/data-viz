@@ -404,3 +404,5 @@ ul.checklist li::before{content:"\2610";position:absolute;left:0;top:-.05rem;fon
 h2 .num{min-width:0;margin-right:.75rem}
 .chaphead a{color:#fff;text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:3px;font-weight:600}
 .chaphead a:hover{color:#FFB3D1}
+.hoa-card .hoa-tut,p.hoa-tut{font-weight:600;margin-top:.6rem}
+.hoa-card .hoa-tut a,p.hoa-tut a{display:inline;color:var(--pink)}
