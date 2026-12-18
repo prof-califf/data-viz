@@ -67,7 +67,8 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <h3 class="sh"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What's growing?&rdquo;</span></h3>
 <p class="why-chart"><strong>Why a line chart?</strong> This question is about change over time. A line connects each month to the next, so you can see which way things are heading. See the <a href="chart-chooser.html">Chart Chooser</a>.</p>
 <ol class="steps">
-<li>Click the <em>New Worksheet</em> icon (next to the sheet tabs). Right-click the new tab and rename it <strong>Sales over Time</strong>.</li>
+<li>Click the <em>New Worksheet</em> icon (next to the sheet tabs at the bottom). <span class="see">a blank sheet called <em>Sheet 2</em>.</span></li>
+<li>Right-click the <em>Sheet 2</em> tab, choose <em>Rename</em>, and call it <strong>Sales over Time</strong>.</li>
 <li>Drag <em>Month</em> to Columns. Tableau shows it as <em>YEAR(Month)</em>, one column for the whole year. Right-click the pill to open its menu.</li>
 <li>The menu has two lists of Year, Quarter, Month, and so on. Click <em>Month</em> in the <strong>lower</strong> list, the one with a full date next to it, like <em>May 2015</em>. (That's just Tableau's example date, not your data.)</li>
 <li>Right-click the pill again and choose <em>Continuous</em>. <span class="see">the pill on the Columns shelf turns green and reads <em>MONTH(Month)</em>.</span> <span class="means">Green means <strong>continuous</strong>: Tableau treats the months as one unbroken timeline, so they can be joined by a line. Blue means <strong>discrete</strong>: separate, stand-alone categories, like the three shoe lines.</span></li>
@@ -85,8 +86,10 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li>Say the point in the title. Double-click the title at the top of the chart (it says <em>Sales over Time</em>), delete it, and type: <strong>Road sells the most, but Trail is growing the fastest</strong>. <span class="see">a title that tells the VP what to notice.</span> <span class="means">That's your <strong>Big Idea</strong> from Chapter 1, in one sentence. A title that states the point does the reader's work for them.</span></li>
 </ol>
 <h3 class="sh"><span class="badge">Step 5</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Where is it selling?&rdquo;</span></h3>
+<p>Now you know which line sells the most (Road) and which one is growing (Trail). The VP's question also asked <em>where</em>. Let's find out where the shoes are selling.</p>
 <ol class="steps">
-<li>New worksheet. Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Sort it largest to smallest with the sort icon, like in Step 2.</li>
+<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales by Region</strong>.</li>
+<li>Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Sort it largest to smallest with the sort icon, like in Step 2.</li>
 <li>Drag <em>Shoe Line</em> to the Filters shelf. Uncheck everything except the line you're most interested in from Step 3, and click OK.</li>
 <li>Right-click the Shoe Line filter and choose <em>Show Filter</em>. <span class="see">a filter box on the right. Try switching lines.</span></li>
 <li>Rename the sheet <strong>Line by Region</strong>.</li>

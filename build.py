@@ -56,18 +56,10 @@ AI_PAGES = [
 ]
 
 DATA = [
-    ("data.html", "Read first", "Data dictionary: what every column and category means"),
-    ("cleaning.html", "Every dataset", "Cleaning your data: extract, transform, load"),
-    ("data/electric-car-sales.csv", "Chapter examples", "Electric car sales by country, 2010 to 2025 (.csv)"),
-    ("data/cascade-valley-er.csv", "Your Wednesday data", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
-    ("data/practice-messy-coffee.csv", "Cleaning practice", "A small messy file for practicing the five-step data check (.csv)"),
-    ("data/coffee-q1.csv", "Combine tutorial", "Coffee sales, Jan to Mar, for practicing a union (.csv)"),
-    ("data/coffee-q2.csv", "Combine tutorial", "Coffee sales, Apr to Jun, with one column named differently (.csv)"),
-    ("data/fernway-running.csv", "HoA 2 tutorial", "Fernway Running Co. monthly shoe sales, 2026 (.csv)"),
-    ("data/harbor-lane-2023-2024.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee, old system, 2023 to 2024 (.csv)"),
-    ("data/harbor-lane-2025.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee, new system, 2025 (.csv)"),
-    ("data/cedar-ridge-sales.csv", "Case 2 &middot; Week 8", "Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)"),
-    ("data/cedar-ridge-returns.csv", "Case 2 &middot; Week 8", "Cedar Ridge Outfitters returns, 2023 to 2025 (.csv)"),
+    ("data.html", "", "Data Dictionary"),
+    ("cleaning.html", "", "Cleaning Your Data"),
+    ("data/cascade-valley-er.csv", "", "Cascade Valley ER data (.csv)"),
+    ("data/electric-car-sales.csv", "", "Electric car sales (.csv)"),
 ]
 
 # (src file, page title, kind)
