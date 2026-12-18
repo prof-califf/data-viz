@@ -492,3 +492,5 @@ html[data-theme=dark] .flow-start{background:#3a414b}
 .rf-letter{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;background:var(--pink);color:#fff;font-weight:800;font-size:1rem;margin:0 auto .3rem}
 .recipe-flow .flow-c{margin:0 0 .2rem}
 .recipe-flow .flow-q{min-height:0;font-weight:500;font-size:14px;margin-top:.2rem}
+h3.sh .ttl .bq-label{color:#1f4e8c;font-weight:700}
+html[data-theme=dark] h3.sh .ttl .bq-label{color:#8fb4e6}
