@@ -459,3 +459,6 @@ h3.sh .bq-label{font-family:inherit;font-size:1.2rem;font-weight:700;letter-spac
 h3.sh .bq-label::after{content:":";color:var(--pink);font-weight:800}
 h3.sh .bq-q{font-size:1.2rem;font-weight:600;margin-left:-4px}
 html[data-theme=dark] h3.sh .bq-label{color:#fff}
+/* business question label v3: quiet gray lead-in */
+h3.sh .ttl .bq-label{font-family:var(--sans,Inter,sans-serif);font-size:.82em;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted);background:none;border:none;padding:0;margin:0 .25rem 0 0;line-height:inherit;display:inline}
+h3.sh .ttl .bq-label::after{content:none}
