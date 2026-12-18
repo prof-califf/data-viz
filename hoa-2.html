@@ -188,7 +188,8 @@ she sends you this:</p>
 <li>Tableau runs the formula separately for each mark in your chart, so one formula gives each region, month, or product its own answer.</li>
 </ul>
 <p>Every formula in this book has a "What this means" note under it. Read it before you move on.</p></details>
-<h3 class="sh"><span class="badge">Step 6</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Are customers sending a lot of any shoes back?&rdquo;</span></h3>
+<h3 class="sh"><span class="badge">Step 6</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Before we bet on Trail, do any shoes come back a lot?&rdquo;</span></h3>
+<p>A good analyst checks for problems before recommending a bet. Sales only count what people bought. If a lot of those shoes get sent back, the company has to refund the money, so a line that sells well but gets returned a lot isn't as good as it looks. Let's check the <strong>return rate</strong>: the share of pairs that come back.</p>
 <ol class="steps">
 <li>From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Return Rate</strong> and type: <code>SUM([Pairs Returned]) / SUM([Pairs Sold])</code>. Click <em>Apply</em>, then <em>OK</em>. <span class="see">Return Rate in the Data pane, with a # icon.</span> <span class="means">Add up every pair returned, then divide by every pair sold. The answer is the share of pairs that came back, so 0.08 means 8 out of 100. Tableau does this for each mark in your chart, so each shoe line gets its own rate.</span></li>
 <li>Right-click Return Rate in the Data pane, choose <em>Default Properties</em>, <em>Number Format</em>, then <em>Percentage</em> with 1 decimal.</li>
@@ -196,6 +197,7 @@ she sends you this:</p>
 <li>Drag <em>Shoe Line</em> to Rows, <em>Channel</em> to Columns, and <em>Return Rate</em> to Text. (<strong>Channel</strong> is <em>where</em> the shoes were sold: <em>Running stores</em> are independent shops that carry Fernway, <em>Online</em> is Fernway's website, and <em>Fernway stores</em> are the brand's own stores.) <span class="see">a small table of return rates. One cell is much higher than the rest: Racing shoes bought online, at 21.8%. Everything else is between about 6% and 8%.</span></li>
 <li>Drag <em>Return Rate</em> to Color too, so the odd cell stands out. <span class="see">the Racing / Online cell in the darkest color.</span> <span class="means">More than 1 in 5 Racing shoes bought online come back. Racing shoes fit snug, so people who can't try them on often get the wrong size. That's worth telling your boss before she bets on Racing online.</span></li>
 </ol>
+<p class="why-chart"><strong>What this adds to your answer:</strong> Trail comes back about 7% of the time, the same as Road, so the bet on Trail is safe. But you found a second problem your boss didn't ask about: Racing shoes sold online come back three times as often as anything else. A good analyst mentions it, in one sentence, at the end.</p>
 <div class="callout"><strong>Part 1a check-off (complete/incomplete): goes in HoA 2</strong><p>A screenshot of the one chart that best supports your answer, plus three sentences:</p>
 <ul>
 <li><strong>B.</strong> Your Big Idea for the VP: which line, where, and why it matters.</li>
