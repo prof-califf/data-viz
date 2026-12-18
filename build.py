@@ -39,14 +39,14 @@ COURSE = [
 
 HOAS = [("assignments.html", "Start here", "All HoAs: how they work and how they're graded")] + [
     (f"hoa-{n}.html", f"HoA {n} &middot; {lbl}", t) for n, lbl, t in [
-    (1, "Week 1", "Get set up, and your first data story"),
-    (2, "Week 2", "Clean, chart, and meet your manager"),
-    (3, "Week 3", "Your first story dashboard"),
-    (4, "Week 4", "Case competition 1: Harbor Lane Coffee"),
-    (5, "Week 5", "What's changing, and is it real?"),
-    (6, "Week 7", "What's the mix, and where is it moving?"),
-    (7, "Week 8", "Case competition 2: Cedar Ridge Outfitters"),
-    (8, "Week 9", "Fact-check the AI, then your own story"),
+    (1, "Week 1 &middot; Due Sun Jan 10", "Get set up, and your first data story"),
+    (2, "Week 2 &middot; Due Sun Jan 17", "Clean, chart, and meet your manager"),
+    (3, "Week 3 &middot; Due Sun Jan 24", "Your first story dashboard"),
+    (4, "Week 4 &middot; Due Sun Jan 31", "Case competition 1: Harbor Lane Coffee"),
+    (5, "Week 5 &middot; Due Sun Feb 7", "What's changing, and is it real?"),
+    (6, "Week 7 &middot; Due Sun Feb 21", "What's the mix, and where is it moving?"),
+    (7, "Week 8 &middot; Due Sun Feb 28", "Case competition 2: Cedar Ridge Outfitters"),
+    (8, "Week 9 &middot; Due Sun Mar 7", "Fact-check the AI, then your own story"),
 ]]
 
 AI_PAGES = [
