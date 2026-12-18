@@ -225,19 +225,52 @@ she sends you this:</p>
 <p class="partsub"><strong>Six questions, six charts</strong><span>Wednesday, Jan 13, in class (about 30 minutes)</span></p>
 <p><strong>Didn't finish Part 1 on Monday?</strong> Finish it first, then come back here.</p>
 <div class="tut-head">
-<p><strong>The situation.</strong> Superstore's new regional manager, Dana, has six quick questions. Answer each one with the chart type that fits it best (Chapter 2, section 2).</p>
-<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore, which comes with Tableau. See the <a href="data.html#superstore">Data Dictionary</a> for what Superstore's fields mean.</li></ul>
+<p><strong>Your role.</strong> Superstore, an office-supply company, just hired a new regional manager, Dana. On her first day she sends you six quick questions. Each one is a different <em>kind</em> of question, so each needs a different kind of chart.</p>
+<p><strong>You will need:</strong> Tableau and <em>Sample - Superstore</em>, which comes with Tableau. The <a href="data.html#superstore">Data Dictionary</a> explains its fields.</p>
 </div>
-
+<p><strong>What you're practicing:</strong> the six question types from the <a href="chapter1-thinking-like-an-analyst.html#which-chart">chart flowchart</a> (also on the <a href="chart-chooser.html">Chart Chooser</a>). Keep it open. For each question, decide the type first, then build the chart.</p>
+<h3 class="sh"><span class="badge">Step 0</span><span class="ttl">Connect</span></h3>
 <ol class="steps">
-<li>Connect to <em>Sample - Superstore</em> (start page, under Saved Data Sources). Make each chart on its own sheet and name the sheet for its question.</li>
-<li><strong>"Which sub-categories sell the most?"</strong> (ranking): <em>Sub-Category</em> to Rows, <em>Sales</em> to Columns, sort descending.</li>
-<li><strong>"How have sales changed over time?"</strong> (change): <em>Order Date</em> to Columns, right-click, choose the second <em>Month</em>. <em>Sales</em> to Rows.</li>
-<li><strong>"What share of sales comes from each customer segment?"</strong> (parts of a whole): <em>Sales</em> to Columns, <em>Segment</em> to Color. Drag <em>Sales</em> onto Label, right-click it, Quick Table Calculation, <em>Percent of Total</em>. <span class="see">one bar split into three labeled shares.</span> <span class="means">A quick table calculation does math on the numbers already in your chart. Percent of Total divides each segment's sales by the total of all segments, so the pieces add to 100%.</span></li>
-<li><strong>"How big is a typical order?"</strong> (distribution): click <em>Sales</em>, Show Me, histogram. Then on a new sheet drag <em>Sales</em> to Text, right-click, <em>Measure</em>, <em>Average</em>; do it again with <em>Median</em>. <span class="see">the average is much bigger than the median. A few huge orders pull it up.</span></li>
-<li><strong>"Do customers who buy more also bring more profit?"</strong> (relationship): <em>Sales</em> to Columns, <em>Profit</em> to Rows, <em>Customer Name</em> to Detail. <span class="see">a cloud of dots, one per customer.</span></li>
-<li><strong>"What were total sales?"</strong> (one number): <em>Sales</em> to Text. Click Text on the Marks card and make the font large. Give it a title that says what the number is.</li>
+<li>On Tableau's start page, under <em>Saved Data Sources</em>, click <strong>Sample - Superstore</strong>. <span class="see">the Data pane with fields like Category, Segment, Order Date, Sales, and Profit.</span></li>
+<li>Make each chart on its own new worksheet, and rename each tab with a short version of its question (like <strong>Top Sub-Categories</strong>).</li>
 </ol>
+<h3 class="sh"><span class="badge">Step 1</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Which sub-categories sell the most?&rdquo;</span></h3>
+<p class="why-chart"><strong>Question type: compare categories &rarr; bar chart.</strong> You're comparing one number across many categories. A sorted bar chart lets Dana see the ranking in a second.</p>
+<ol class="steps">
+<li>Drag <em>Sub-Category</em> to Rows and <em>Sales</em> to Columns.</li>
+<li>Sort largest to smallest with the sort icon. <span class="see">Chairs on top at about $336K, just ahead of Phones at about $332K.</span></li>
+</ol>
+<h3 class="sh"><span class="badge">Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How have sales changed over time?&rdquo;</span></h3>
+<p class="why-chart"><strong>Question type: change over time &rarr; line chart.</strong> Time runs left to right, and a line connects each month to the next, so the trend is easy to follow.</p>
+<ol class="steps">
+<li>Drag <em>Order Date</em> to Columns. Right-click it, click <em>Month</em> in the <strong>lower</strong> list (the one like <em>May 2015</em>), then right-click again and choose <em>Continuous</em>. <span class="see">a green pill.</span></li>
+<li>Drag <em>Sales</em> to Rows. <span class="see">a jagged line that climbs over the years, with a big jump near the end of each year.</span></li>
+</ol>
+<h3 class="sh"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What share of sales comes from each customer segment?&rdquo;</span></h3>
+<p class="why-chart"><strong>Question type: parts of a whole &rarr; stacked bar.</strong> Dana wants shares that add up to 100%. One bar split into pieces shows that, and it's easier to read than a pie.</p>
+<ol class="steps">
+<li>Drag <em>Sales</em> to Columns and <em>Segment</em> to Color. <span class="see">one long bar in three colors.</span></li>
+<li>Drag <em>Sales</em> onto <em>Label</em>. Right-click that new label pill, choose <em>Quick Table Calculation</em>, then <em>Percent of Total</em>. <span class="see">Consumer 50.3%, Corporate 30.8%, Home Office 18.9%.</span> <span class="means">A quick table calculation does math on the numbers already in your chart. Percent of Total divides each segment's sales by the total, so the pieces add to 100%.</span></li>
+</ol>
+<h3 class="sh"><span class="badge">Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How big is a typical order line?&rdquo;</span></h3>
+<p class="why-chart"><strong>Question type: what's typical, how spread out &rarr; histogram.</strong> A histogram shows how many orders fall at each size, so you can see what's typical and how far the big ones stretch.</p>
+<ol class="steps">
+<li>Click <em>Sales</em> in the Data pane, open <em>Show Me</em>, and click the histogram. <span class="see">a tall bar of small amounts on the left and a long, thin tail to the right.</span></li>
+<li>On a new sheet, drag <em>Sales</em> to Text. Right-click it, choose <em>Measure</em>, then <em>Average</em>. Drag <em>Sales</em> to Text again and set that one to <em>Median</em>. <span class="see">an average of about $228 and a median of about $54.</span> <span class="means">The average is four times the median because a few huge orders pull it up. The median is the better answer to "what's typical?" (Chapter 2, section 5). Each row is one product line in an order, which is why these are smaller than whole orders.</span></li>
+</ol>
+<h3 class="sh"><span class="badge">Step 5</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Do customers who buy more also bring more profit?&rdquo;</span></h3>
+<p class="why-chart"><strong>Question type: do two things move together &rarr; scatterplot.</strong> You're asking about two numbers at once, sales and profit, for the same customers. A scatterplot puts one on each axis.</p>
+<ol class="steps">
+<li>Drag <em>Sales</em> to Columns and <em>Profit</em> to Rows. <span class="see">one dot: the total.</span></li>
+<li>Drag <em>Customer Name</em> onto <em>Detail</em> on the Marks card. <span class="see">a cloud of dots, one per customer. Most go up and to the right, but some big buyers lose money.</span></li>
+</ol>
+<h3 class="sh"><span class="badge">Step 6</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What were total sales?&rdquo;</span></h3>
+<p class="why-chart"><strong>Question type: one number that matters &rarr; big number.</strong> When the answer is one number, a chart only gets in the way. Show the number, big, and say what it is.</p>
+<ol class="steps">
+<li>Drag <em>Sales</em> onto <em>Text</em> on the Marks card.</li>
+<li>Click <em>Text</em>, then the <em>…</em> button, and make the font large. Double-click the title and type <strong>Total sales, all years: $2.3 million</strong>. <span class="see">$2,326,534.</span></li>
+</ol>
+<p class="why-chart"><strong>Look back:</strong> six questions, six different charts, one dataset. You didn't pick the charts by what looks cool. You picked them by what each question asked. That's the habit for the rest of the quarter.</p>
 <div class="callout"><strong>Part 2: Save your work, then publish it</strong>
 <p>Save it as a <strong>.twbx</strong> file named <strong>Lastname_Superstore</strong>, then publish it to Tableau Public the same way as Part 1. Name it exactly:<br><strong>Superstore: Six Questions, Six Charts</strong><br>Description: <em>Practice for MIS 435, Data Visualization, at Western Washington University. Six business questions about Tableau's Sample Superstore data, each answered with the chart type that fits it best.</em></p></div>
 
