@@ -438,3 +438,4 @@ h3.sh .bq-label{color:var(--teal-dark)}
 html[data-theme=dark] h3.sh .bq-label{color:var(--teal)}
 h3.sh .bq-label{color:var(--accent-dark,#C2185B)}
 html[data-theme=dark] h3.sh .bq-label{color:var(--pink)}
+h3.sh .bq-label{color:#C2185B}
