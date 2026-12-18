@@ -462,3 +462,6 @@ html[data-theme=dark] h3.sh .bq-label{color:#fff}
 /* business question label v3: quiet gray lead-in */
 h3.sh .ttl .bq-label{font-family:var(--sans,Inter,sans-serif);font-size:.82em;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted);background:none;border:none;padding:0;margin:0 .25rem 0 0;line-height:inherit;display:inline}
 h3.sh .ttl .bq-label::after{content:none}
+.why-chart{background:var(--off);border-left:3px solid var(--pink);padding:.6rem .9rem;border-radius:4px;font-size:15.5px;line-height:1.55;margin:.4rem 0 1rem}
+.chooser td{vertical-align:top;font-size:15px}
+.chooser .muted{color:var(--muted);font-size:13.5px}

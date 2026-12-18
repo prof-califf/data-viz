@@ -33,6 +33,7 @@ COURSE = [
     ("project.html", "", "Group Project"),
     ("portfolio.html", "", "Portfolio"),
     ("recipe.html", "", "Data Story Recipe"),
+    ("chart-chooser.html", "", "Chart Chooser"),
     ("speaking.html", "", "Pod Meetings"),
     ("about.html", "", "About This Book"),
 ]
@@ -75,6 +76,7 @@ PAGES = [
     ("about.html", "About this book", "page"),
     ("portfolio.html", "Your Data Viz Portfolio", "page"),
     ("recipe.html", "The Data Story Recipe", "page"),
+    ("chart-chooser.html", "Chart Chooser", "page"),
     ("syllabus.html", "Syllabus", "page"),
     ("schedule.html", "Schedule", "page"),
     ("data.html", "Data Dictionary", "page"),

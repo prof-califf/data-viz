@@ -5,7 +5,7 @@
 <title>HoA 2: Clean, chart, and meet your manager | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=abc56425">
+<link rel="stylesheet" href="site.css?v=14052b68">
 </head>
 <body>
 <a href="#main" class="skiplink">Skip to content</a>
@@ -21,6 +21,7 @@
       <a href="project.html">Group Project</a>
       <a href="portfolio.html">Portfolio</a>
       <a href="recipe.html">Data Story Recipe</a>
+      <a href="chart-chooser.html">Chart Chooser</a>
       <a href="speaking.html">Pod Meetings</a>
       <a href="about.html">About This Book</a>
       </div>
@@ -135,6 +136,7 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li>Notice the thin gray line that splits the list in two. Above it are <strong>dimensions</strong>, with an <em>Abc</em> or calendar icon (like Region, Shoe Line, and Month): categories you slice the data by. Below it are <strong>measures</strong>, with a <em>#</em> icon (like Sales and Pairs Sold): the numbers you measure. Ignore the fields in <em>italics</em> for now; Tableau adds those itself.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What sells the most?&rdquo;</span></h3>
+<p class="why-chart"><strong>Why a bar chart?</strong> This question compares categories: three shoe lines, one number each. Comparing categories is a bar chart's job. See the <a href="chart-chooser.html">Chart Chooser</a>.</p>
 <ol class="steps">
 <li>Drag <em>Sales</em> to the Columns shelf. <span class="see">one long bar, total sales for the year.</span></li>
 <li>Drag <em>Shoe Line</em> to the Rows shelf. <span class="see">three bars, one per line.</span></li>
@@ -146,6 +148,7 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li>Back to the VP's question: <em>"Which shoe line should we bet on, and where?"</em> The easy answer is Road, because it sells the most. But is the biggest line the best bet for <em>next</em> season? Keep going.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What's growing?&rdquo;</span></h3>
+<p class="why-chart"><strong>Why a line chart?</strong> This question is about change over time. A line connects each month to the next, so you can see which way things are heading. See the <a href="chart-chooser.html">Chart Chooser</a>.</p>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon (next to the sheet tabs). Right-click the new tab and rename it <strong>Sales over Time</strong>.</li>
 <li>Drag <em>Month</em> to Columns. Tableau shows it as <em>YEAR(Month)</em>, one column for the whole year. Right-click the pill to open its menu.</li>

@@ -1,0 +1,31 @@
+<header class="chaphead">
+<p class="eyebrow">Keep this open all quarter</p>
+<h1>Chart Chooser</h1>
+<p class="anchor">Start with the question. The question picks the chart.</p>
+</header>
+
+<p class="lede">Before you build anything, say the business question out loud. Then find its type below.
+Most business questions are one of these six, and each type has one or two charts that usually work.
+This is the same key as <a href="chapter2-choosing-the-right-visual.html#question">Chapter 2, section 2</a>,
+with the Tableau clicks added.</p>
+
+<table class="sumtable chooser">
+<tr><th>If the question is...</th><th>Use</th><th>In Tableau</th><th>Example</th></tr>
+<tr><td><strong>Which is biggest? How do these compare?</strong><br><span class="muted">compare categories</span></td><td><strong>Bar chart</strong>, sorted. Horizontal if the labels are long.</td><td>A category on Rows, a number on Columns, then sort.</td><td>"Which shoe line sells the most?" (Fernway, Step 2)</td></tr>
+<tr><td><strong>How did it change over time?</strong><br><span class="muted">a trend</span></td><td><strong>Line chart</strong></td><td>A date on Columns (green, continuous), a number on Rows.</td><td>"Which line is growing?" (Fernway, Step 3)</td></tr>
+<tr><td><strong>What is it made of?</strong><br><span class="muted">parts of a whole</span></td><td><strong>Stacked bar</strong>; a pie only with 2 or 3 slices</td><td>A number on Columns, a category on Color, then Quick Table Calculation, Percent of Total.</td><td>"What share of sales comes from each segment?"</td></tr>
+<tr><td><strong>What's typical? How spread out is it?</strong><br><span class="muted">a distribution</span></td><td><strong>Histogram</strong> or box plot</td><td>Click a number, then Show Me, histogram.</td><td>"How big is a typical order?"</td></tr>
+<tr><td><strong>Do two things move together?</strong><br><span class="muted">a relationship</span></td><td><strong>Scatterplot</strong></td><td>One number on Columns, another on Rows, a category on Detail.</td><td>"Do customers who buy more bring more profit?"</td></tr>
+<tr><td><strong>What's the one number that matters?</strong><br><span class="muted">a single value</span></td><td><strong>The number itself</strong>, big, with a sentence</td><td>A number on Text, then make the font large.</td><td>"What were total sales?"</td></tr>
+</table>
+
+<h2 id="tips"><span class="num">1</span>When you're not sure</h2>
+<ul>
+<li><strong>Try a bar chart first.</strong> Bars and lines answer most business questions. Use something unusual only when it shows something a bar or line can't.</li>
+<li><strong>Two questions? Two charts.</strong> "Which line is biggest, and is it growing?" is a bar chart <em>and</em> a line chart, not one chart that tries to do both.</li>
+<li><strong>Time goes left to right.</strong> If one of your fields is a date, you probably want a line.</li>
+<li><strong>Bars start at zero.</strong> A bar's length is the number, so a bar that starts above zero lies (<a href="chapter2-choosing-the-right-visual.html#zero">Chapter 2, section 4</a>).</li>
+<li><strong>Ask AI for options, then you decide.</strong> Describe your question and audience and ask for two or three chart ideas with tradeoffs. The choice is yours.</li>
+</ul>
+
+<p>For more chart types and examples, see the <a href="https://www.storytellingwithdata.com/chart-guide" target="_blank" rel="noopener">storytelling with data chart guide</a>.</p>
