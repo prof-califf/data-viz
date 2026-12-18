@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<script>(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);})();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HoA 8: Fact-check the AI, then your own story | Data Viz &amp; Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a href="portfolio.html"><span class="lbl">All quarter</span>Your Data Viz Portfolio</a>
+      <a href="recipe.html"><span class="lbl">Every week</span>The Data Story Recipe</a>
+      <a href="syllabus.html"><span class="lbl">Winter 2027</span>Syllabus</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="project.html"><span class="lbl">Weeks 2 to 10</span>The Client Project (team)</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: story recaps and spotlights</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
+      <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
+      <a href="chapter3-building-dashboards-that-tell-a-story.html"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story</a>
+      <a href="chapter4-designing-interactive-dashboards.html"><span class="lbl">Chapter 4 &middot; Week 4</span>Designing Interactive Dashboards</a>
+      <a href="chapter5-seeing-change-over-time.html"><span class="lbl">Chapter 5 &middot; Week 5</span>Seeing Change Over Time</a>
+      <a href="chapter6-showing-how-parts-make-up-the-whole.html"><span class="lbl">Chapter 6 &middot; Week 7</span>Showing How Parts Make Up the Whole</a>
+      <a href="chapter7-cut-the-noise-then-direct-attention.html"><span class="lbl">Chapter 7 &middot; Week 8</span>Cut the Noise, Then Direct Attention</a>
+      <a href="chapter8-ai-and-the-data-storyteller.html"><span class="lbl">Chapter 8 &middot; Week 9</span>AI and the Data Storyteller</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddh">HoAs<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddh">
+      <a href="assignments.html"><span class="lbl">Start here</span>All HoAs: how they work and how they're graded</a>
+      <a href="hoa-1.html"><span class="lbl">HoA 1 &middot; Week 1</span>Your Tableau Public profile, and your first data story</a>
+      <a href="hoa-2.html"><span class="lbl">HoA 2 &middot; Week 2</span>Clean, chart, and meet your manager</a>
+      <a href="hoa-3.html"><span class="lbl">HoA 3 &middot; Week 3</span>Your first story dashboard</a>
+      <a href="hoa-4.html"><span class="lbl">HoA 4 &middot; Week 4</span>Case competition 1: Harbor Lane Coffee</a>
+      <a href="hoa-5.html"><span class="lbl">HoA 5 &middot; Week 5</span>What's changing, and is it real?</a>
+      <a href="hoa-6.html"><span class="lbl">HoA 6 &middot; Week 7</span>What's the mix, and where is it moving?</a>
+      <a href="hoa-7.html"><span class="lbl">HoA 7 &middot; Week 8</span>Case competition 2: Cedar Ridge Outfitters</a>
+      <a class="current" href="hoa-8.html"><span class="lbl">HoA 8 &middot; Week 9</span>Fact-check the AI, then your own story</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
+      <a href="clients.html"><span class="lbl">Week 2 on</span>Meet your manager: Camille at Cascade Valley</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      <a href="data.html"><span class="lbl">Read first</span>Data dictionary: what every column and category means</a>
+      <a href="cleaning.html"><span class="lbl">Every dataset</span>Cleaning your data: extract, transform, load</a>
+      <a href="data/electric-car-sales.csv"><span class="lbl">Chapter examples</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">Your Wednesday data</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/practice-messy-coffee.csv"><span class="lbl">HoA 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
+      <a href="data/coffee-q1.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Jan to Mar, for practicing a union (.csv)</a>
+      <a href="data/coffee-q2.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Apr to Jun, with one column named differently (.csv)</a>
+      <a href="data/fernway-running.csv"><span class="lbl">HoA 2 tutorial</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
+      <a href="data/harbor-lane-2023-2024.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, old system, 2023 to 2024 (.csv)</a>
+      <a href="data/harbor-lane-2025.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, new system, 2025 (.csv)</a>
+      <a href="data/cedar-ridge-sales.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)</a>
+      <a href="data/cedar-ridge-returns.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters returns, 2023 to 2025 (.csv)</a>
+      </div>
+    </div>
+    <button class="theme-btn" id="themebtn" type="button" aria-label="Switch to dark mode" title="Light or dark"><span class="ico-moon" aria-hidden="true">&#9790;</span><span class="ico-sun" aria-hidden="true">&#9788;</span></button>
+  </div>
+</nav>
+<main class="chapwrap" id="main">
+<header class="chaphead">
+<p class="eyebrow">Hands-on assignment 8 &middot; Week 9 &middot; due Sunday, Mar 7, 11:59 pm</p>
+<h1>HoA 8: Fact-check the AI, then your own story</h1>
+<p class="anchor">Goes with <a href="chapter8-ai-and-the-data-storyteller.html">Chapter 8: AI and the Data Storyteller</a>. Read the chapter first; this is where you put it to work.</p>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#tutorial"><span class="tnum">1.</span> Part 1: Fact-check the AI</a>
+<a href="#lab"><span class="tnum">2.</span> Part 2: Fact-check your own team's story</a>
+</div>
+
+<p class="lede">Part 1 (Monday): fact-check the AI. Part 2: fact-check your own team's project, ahead of Milestone 3.</p>
+<p>Turn in both parts as <strong>one document in Canvas</strong> by Sunday, Mar 7, at 11:59 pm. See <a href="assignments.html">all HoAs</a> for how they're graded.</p>
+
+<h2 id="tutorial"><span class="num">1</span>Part 1: Fact-check the AI</h2>
+<p class="eyebrow">HoA 8, Part 1 (practice) &middot; In class, Monday Mar 1, after the story recap and lecture &middot; about 40 minutes</p>
+<div class="tut-head">
+<p><strong>The situation.</strong> Superstore's VP of sales turned on an AI summary feature and forwarded you what it wrote. She's about to
+send it to the leadership team. Before she does, check every claim against the data.</p>
+<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
+<p><strong>When you finish, you will be able to:</strong></p><ul><li>Turn a written claim into a chart that tests it</li><li>Mark a claim true, false, or misleading with evidence</li><li>Spot a correlation being sold as a cause</li><li>Rewrite an AI summary as an honest Big Idea and ask</li></ul>
+</div>
+<div class="callout"><p><em>"Superstore had a strong year across the board. (1) Technology leads all categories in
+sales. (2) Furniture is our most profitable category, with Tables as a star performer thanks to strong sales. (3)
+Heavy discounting is clearly driving profit by bringing in more volume. (4) The Central region is our biggest
+profit center. Recommendation: increase discounts on Furniture to grow profit further."</em></p></div>
+<h3>Part 1: Claim 1, Technology leads in sales</h3>
+<ol class="steps">
+<li>Connect to Sample - Superstore. <em>Category</em> to Rows, <em>Sales</em> to Columns, sort. <span class="see">which category is on top?</span></li>
+<li>Rename the sheet <strong>Claim 1</strong>. Write: true, false, or misleading, and one sentence of evidence.</li>
+</ol>
+<h3>Part 2: Claim 2, Furniture and Tables</h3>
+<ol class="steps">
+<li>Duplicate Claim 1. Swap <em>Sales</em> for <em>Profit</em>. <span class="see">is Furniture most profitable?</span></li>
+<li>New sheet. <em>Sub-Category</em> to Rows. Drag <em>Sales</em> to Columns, then drag <em>Profit</em> to Columns next to it. <span class="see">two bar charts side by side. Find Tables in both.</span></li>
+<li>Rename it <strong>Claim 2</strong>. Is "star performer" true, false, or misleading?</li>
+</ol>
+<h3>Part 3: Claim 3, discounts drive profit</h3>
+<ol class="steps">
+<li>New sheet. Right-click <em>Discount</em> in the Data pane and choose <em>Convert to Dimension</em>. Drag it to Columns.</li>
+<li>Drag <em>Profit</em> to Rows. <span class="see">what happens to profit as discounts grow?</span></li>
+<li>Even if the pattern went the other way, could the chart prove that discounts <em>cause</em> profit? What would you need? (Hint: section 4.) Rename it <strong>Claim 3</strong>.</li>
+</ol>
+<h3>Part 4: Claim 4, Central is the biggest profit center</h3>
+<ol class="steps">
+<li>New sheet. <em>Region</em> to Rows, <em>Profit</em> to Columns, sort. Rename it <strong>Claim 4</strong>.</li>
+</ol>
+<h3>Part 5: Rewrite it</h3>
+<ol class="steps">
+<li>Look at your four verdicts. Then write the summary the VP should actually send: a Big Idea (B) and a recommendation (E) that the data supports.</li>
+</ol>
+<div class="callout"><strong>Part 1 check-off (complete/incomplete): goes in HoA 8</strong><ul>
+<li>For each claim: <strong>true, false, or misleading</strong>, with one sentence of evidence.</li>
+<li>A screenshot of the one chart that most changes the story.</li>
+<li>Your rewrite of the summary as <strong>B</strong> (one sentence) and <strong>E</strong> (what the VP should actually recommend).</li>
+</ul></div>
+
+<h2 id="lab"><span class="num">2</span>Part 2: Fact-check your own team's story</h2>
+<p class="eyebrow">HoA 8, Part 2 &middot; Wednesday is project work time; finish as homework &middot; feeds Milestone 3</p>
+<p><strong>Now do it to yourselves.</strong> In the tutorial you fact-checked an AI's summary. This week, do the
+same to your own team's <a href="project.html">Client Project</a> before your client hears it. Your final pitch
+is Monday. Every claim in it should survive the check you just practiced.</p>
+
+<div class="callout" id="business-problem"><strong>The business problem: Can we trust this report before it goes to the decision maker?</strong>
+<p>Every report that reaches a leader should be checked first, whether AI wrote it or your own team did.
+Teams fall in love with their story and stop checking it. The analyst who catches the wrong number before
+the meeting saves everyone.</p>
+<p><strong>Where you'd see this at any company:</strong> a peer review before the board deck goes out, a QA
+check on a monthly report, a red-team review of a big recommendation.</p>
+<p><strong>How to talk about it later:</strong> "Before our final pitch, I fact-checked every claim in our
+team's report against the data, found [what you found], and we [what changed]."</p></div>
+
+<h3 id="track">Then: your task</h3>
+<ol class="deliver">
+<li><strong>List the claims.</strong> Pull five claims from your team's draft report or pitch: every number, every comparison, and every "because."</li>
+<li><strong>Test each one.</strong> For each, build or point to the chart that tests it. Mark it <strong>true</strong>, <strong>false</strong>, <strong>misleading</strong> (true numbers, wrong conclusion), or <strong>can't tell</strong> (the data can't answer it), with one sentence of evidence. Split the claims with your teammates so every claim gets checked.</li>
+<li><strong>Face your toughest audience.</strong> Have AI play the hardest person who'll be in the room:</li>
+</ol>
+<div class="prompt">You're [the client's role], and you're skeptical. Here is our team's story card and recommendation: [paste]. Ask us the five toughest questions you'd ask in a meeting, one at a time. After each of our answers, tell us whether it would convince you and why. Don't be nice.</div>
+<ol class="deliver" start="4">
+<li><strong>Fix it.</strong> Tell your team what has to change, and make the fix in your Milestone 3 report and pitch.</li>
+</ol>
+<p><strong>Wednesday:</strong> project work time for the whole class, ending with a dress rehearsal for your
+week 7 partner team, with a timer. They ask the toughest questions they can.</p>
+
+<div class="callout"><strong>What to submit in Canvas: HoA 8, one document (individual)</strong>
+<p><strong>Part 1:</strong> your practice check-off from the tutorial, graded complete or incomplete. <strong>Part 2:</strong></p>
+<ol>
+<li><strong>Your five claims</strong>, each with a verdict and one sentence of evidence.</li>
+<li><strong>The toughest question</strong> the AI asked, and your team's answer.</li>
+<li><strong>What changed</strong> in your Milestone 3 report or pitch because of your check. Add it to your team's AI decision log, too.</li>
+</ol>
+<p><strong>Due:</strong> Sunday of Week 9 at 11:59 pm, the night before Milestone 3.</p></div>
+
+<nav class="pn" aria-label="Assignments"><a href="hoa-7.html"><span class="pn-k">&larr; HoA 7</span><span class="pn-t">Case competition 2: Cedar Ridge Outfitters</span></a><a class="pn-next" href="assignments.html"><span class="pn-k">All HoAs &rarr;</span><span class="pn-t">Assignments</span></a></nav>
+
+</main>
+<a href="#toc" class="tocbtn" id="tocbtn" hidden>Contents &uarr;</a>
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.querySelectorAll('[data-expires]').forEach(function(el){if(new Date()>=new Date(el.getAttribute('data-expires')+'T00:00:00'))el.remove();});
+  var th=document.getElementById('themebtn');
+  if(th){var setLbl=function(){var d=document.documentElement.getAttribute('data-theme')==='dark';th.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');};setLbl();
+    th.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',d);try{localStorage.setItem('theme',d);}catch(e){}setLbl();});}
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>
+</body></html>

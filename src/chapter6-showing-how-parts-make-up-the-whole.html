@@ -16,8 +16,7 @@
 <a href="#ai"><span class="tnum">8.</span> Using AI well: an auditor for your categories</a>
 <a href="#vocab"><span class="tnum">9.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">10.</span> Discussion questions</a>
-<a href="#tutorial"><span class="tnum">11.</span> Tutorial: where does the money come from?</a>
-<a href="#lab"><span class="tnum">12.</span> Your analysis: what's the mix, and where is it moving?</a>
+<a href="#hoa"><span class="tnum">11.</span> This week's hands-on assignment</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -224,119 +223,9 @@ problems only, verify anything it flags, and log what you changed.</p></div>
 <li>Who decides what goes in "Other"? What could go wrong if the analyst decides alone?</li>
 </ol>
 
-<h2 id="tutorial"><span class="num">11</span>Tutorial: where does the money come from?</h2>
-<p class="eyebrow">HoA 6, Part 1 (practice) &middot; In class, Wednesday Feb 17, after the rough-cut stories &middot; about 35 minutes, finish on your own</p>
-<div class="tut-head">
-<p><strong>The situation.</strong> Superstore's new CEO asks: <strong>"Where does our money actually come from, and where are we losing
-it?"</strong> You'll show the parts five ways and decide which one answers her best.</p>
-<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
-<p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a treemap</li><li>Show shares with Percent of Total</li><li>Build a 100% stacked bar</li><li>Make a map that uses a rate, not a count</li><li>Build a waterfall chart (stretch)</li></ul>
-</div>
-<h3>Part 1: Treemap</h3>
-<ol class="steps">
-<li>Connect to Sample - Superstore. Click <em>Sub-Category</em>, then Ctrl-click (Cmd on a Mac) <em>Sales</em> and <em>Profit</em>. Open Show Me and click the treemap.</li>
-<li>Make sure <em>SUM(Sales)</em> is on Size and <em>SUM(Profit)</em> is on Color (drag them there if not). Click Color, Edit Colors, and pick a diverging palette. <span class="see">big boxes for big sellers, with money-losers in a different color.</span></li>
-<li>Rename the sheet <strong>Treemap</strong>. Which big boxes are losing money?</li>
-</ol>
-<h3>Part 2: Shares that add up</h3>
-<ol class="steps">
-<li>New sheet. <em>Category</em> to Rows, <em>Sales</em> to Columns, sort.</li>
-<li>Drag <em>Sales</em> onto Label. Right-click that label pill, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. <span class="see">three shares that add to 100%.</span> <span class="means">Percent of Total divides each piece by the total of all the pieces in the chart, so the shares add to 100%.</span></li>
-<li>Rename the sheet <strong>Category Share</strong>.</li>
-</ol>
-<h3>Part 3: The mix by region (100% stacked bar)</h3>
-<ol class="steps">
-<li>New sheet. <em>Region</em> to Rows, <em>Sales</em> to Columns, <em>Segment</em> to Color.</li>
-<li>Right-click <em>SUM(Sales)</em> on Columns, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. Right-click it again, <em>Compute Using</em>, <em>Segment</em>. <span class="see">every bar is now 100%, split by segment.</span> <span class="means">Compute Using tells Tableau what "total" means. Computing by Segment means: within each region's bar, divide each segment by that region's total. So every bar adds to 100%, and you compare the mix, not the size.</span></li>
-<li>Drag <em>Sales</em> onto Label and repeat the Percent of Total steps so each piece is labeled. Does the mix differ by region? Rename the sheet <strong>Mix by Region</strong>.</li>
-</ol>
-<h3>Part 4: A fair map</h3>
-<ol class="steps">
-<li>New sheet. Double-click <em>State/Province</em> (or <em>State</em>). Drag <em>Profit</em> to Color. <span class="see">big states look dramatic.</span></li>
-<li>Now drag <em>Profit Ratio</em> onto Color to replace Profit. <span class="see">the picture changes. A rate compares states fairly, whatever their size.</span></li>
-<li>Rename the sheet <strong>Profit Ratio Map</strong>.</li>
-</ol>
-<h3>Part 5 (stretch): A waterfall</h3>
-<ol class="steps">
-<li>New sheet. <em>Sub-Category</em> to Columns, <em>Profit</em> to Rows. Sort by profit, descending.</li>
-<li>Right-click <em>SUM(Profit)</em>, <em>Quick Table Calculation</em>, <em>Running Total</em>. <span class="means">A running total adds each bar to everything before it, so each bar shows where the total stands after that step.</span></li>
-<li>On the Marks card, change the mark type from Automatic to <em>Gantt Bar</em>.</li>
-<li>Create a calculated field called <strong>Negative Profit</strong>: <code>-[Profit]</code>. Drag it to Size. <span class="see">floating bars that step up and down.</span> <span class="means">The minus sign flips each profit. Used as Size on a Gantt bar, it draws each bar downward from the running total by that step's profit, which is what makes the bars float.</span></li>
-<li>Drag <em>Profit</em> to Color, then from the <em>Analysis</em> menu choose <em>Totals</em>, <em>Show Row Grand Totals</em>. <span class="see">a waterfall from zero to total profit, with each sub-category's push up or pull down.</span></li>
-</ol>
-<div class="callout"><strong>Part 1 check-off (complete/incomplete): goes in HoA 6</strong><p>A screenshot of the one chart you'd show the CEO, plus three sentences:</p>
-<ul>
-<li><strong>B.</strong> Where the money comes from (and where it leaks), in one sentence.</li>
-<li><strong>C.</strong> One guardrail: what a raw total would have made you get wrong, or what doesn't add up.</li>
-<li><strong>D.</strong> Why that chart type beats the others you made.</li>
-</ul></div>
-
-<h2 id="lab"><span class="num">12</span>Your analysis: what's the mix, and where is it moving?</h2>
-<p class="eyebrow">HoA 6, Part 2 &middot; Wednesday, finish as homework</p>
-<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (treemaps, shares, 100% stacked bars, fair maps, and waterfalls) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
-
-<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 7</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">I can hire one specialist next year, and every department head says it should be theirs. Which department's demand is really growing? And is that growth doing anything to our waits?</p><p><strong>The decision:</strong> Which department gets the new specialist.</p><p><strong>Listen for:</strong> counts vs. shares. A department can gain visits just because the whole ER got busier. Ask Camille which one she'd call "really growing."</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
-<div class="callout" id="business-problem"><strong>The business problem: Where should one hire go?</strong>
-<p>There's money for one new hire, and every team says it should be theirs. You find where demand is really growing, by share and not just by count, and whether that growth is hurting service. Then you make a recommendation that looks fair to everyone at the table.</p>
-<p><strong>Where you'd see this at any company:</strong> Which region gets the new sales rep. Which product line gets next year's marketing budget. Which store gets the remodel. Any time a limited budget meets competing teams.</p>
-<p><strong>What you're practicing:</strong> parts of a whole, shares vs. counts, change in mix over time, and fair comparisons.</p>
-<p><strong>How to talk about it later.</strong> Don't say "I analyzed hospital data in Tableau." Say what business problem you helped solve. Fill in the brackets once you know your answer:</p>
-<ul>
-<li><strong>Resume bullet:</strong> Recommended where to place one new specialist by comparing each department's share of patient demand over time, not just raw counts, so the decision held up with competing department heads.</li>
-<li><strong>In an interview:</strong> "Every department head wanted the hire. Counts made the biggest department look like the obvious choice, but I compared each department's share of visits over time and found [...]. I recommended [...]."</li>
-</ul></div>
-
-<p><strong>No class Monday (Presidents' Day).</strong> Wednesday starts with your team's
-<a href="project.html#m2">rough-cut story</a> for a partner team (this replaces the story recap), then a shorter
-lecture and the tutorial above. Your analysis is homework, and the Milestone 2 write-up is due the same
-Sunday, so keep it focused: one main chart, done well.</p>
-<ol class="deliver">
-<li><strong>Interview your AI Client.</strong> This week your client asks what their total is made of and
-how that's changing. Use Who, What, Why, How, and What if. Ask which parts they care about most and
-whether they think in counts or rates. Save the transcript.</li>
-<li><strong>Explore, no AI.</strong> Split your total at least three different ways. Look for a mix shift,
-or a part that's bigger or smaller than people would guess.</li>
-<li><strong>Story card.</strong> Write your A to E before you build. Your C must say whether you're using
-counts or rates, and why.</li>
-<li><strong>Build one part-to-whole chart</strong> that tells your story: sorted bar, 100% stacked bar,
-treemap, pie (two or three slices only), or waterfall. Label shares directly. If you compare groups of
-different sizes, use rates.</li>
-<li><strong>Audit it.</strong> Check that categories don't overlap and the parts add up. Use the AI prompt
-in section 8 on a summary table, and verify anything it flags.</li>
-<li><strong>Publish and write.</strong> <a href="portfolio.html#publish">Publish to Tableau Public</a>, write your client email, and put it all
-in your weekly write-up.</li>
-</ol>
-<div class="callout"><strong>What to submit in Canvas: HoA 6, one document</strong>
-<p><strong>Part 1:</strong> your practice check-off from the tutorial, graded complete or incomplete. <strong>Part 2:</strong> your analysis for Camille, organized by the <a href="recipe.html#writeup">recipe</a> (see <a href="recipe.html#example-writeup">a strong example</a>):</p>
-<ol>
-<li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. Add 2 or 3 lines on what you learned from your AI Client.</li>
-<li><strong>B. Big Idea:</strong> one sentence. Your chart title should say the same thing.</li>
-<li><strong>C. Context and guardrails:</strong> counts or rates and why, whether the parts add to 100% (and what's in "Other"), and one limit.</li>
-<li><strong>D. Design:</strong> your Tableau Public link, and why that part-to-whole chart fits your question.</li>
-<li><strong>E. The ask:</strong> your client email (about 150 words), ending with the ask.</li>
-<li><strong>Reflection:</strong> your AI decision log (what the audit caught), your story recap note, and one resume bullet.</li>
-</ol>
-<p><strong>Attach:</strong> your AI Client transcript.</p>
-<p><strong>Due:</strong> Sunday of Week 7 at 11:59 pm.</p></div>
-<h3 id="moves">Tableau moves you'll need</h3>
-<p>Your tutorial used Superstore. Camille's ER data needs a few clicks the tutorial didn't show, so here
-they are. They show you <em>how</em>, not what you'll find: which ones you use depends on your story. Field
-names below are what Tableau calls each column once it's loaded (it turns <em>patient_waittime</em> into
-<em>Patient Waittime</em>, for example).</p>
-<details class="moves"><summary>The clicks you may need</summary>
-<ol class="steps">
-<li><strong>Blank out the impossible waits.</strong> <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Wait (clean)</strong>: <code>IF [Patient Waittime] &gt;= 300 THEN NULL ELSE [Patient Waittime] END</code>. <span class="means">Row by row: if the wait is 300 minutes or more, no real ER visit, leave it blank. Otherwise keep it. Blanks are skipped in averages and medians, so the bad entries can't move your numbers. Count how many you blanked for your cleaning log.</span></li>
-<li><strong>A visit counter.</strong> Make <strong>Visits</strong>: <code>1</code>. Use <em>SUM(Visits)</em> anywhere you want a count. <span class="means">Each row is one visit, so giving every row a 1 and adding them up counts visits. It reads better on a chart than the built-in count field.</span></li>
-<li><strong>Decide your total.</strong> "No Referral" isn't a department. If it shouldn't compete, drag <em>Department Referral</em> to Filters and uncheck it. Then your shares are shares of <em>referred</em> visits. Say which total you used.</li>
-<li><strong>Each department's share, year by year.</strong> <em>Date</em> to Columns (as YEAR), <em>Visits</em> to Rows, <em>Department Referral</em> to Color. Right-click <em>SUM(Visits)</em>, <em>Quick Table Calculation</em>, <em>Percent of Total</em>, then <em>Compute Using</em>, <em>Department Referral</em>. <span class="see">every year's bar adds to 100%.</span> <span class="means">Within each year, each department's visits are divided by that year's total visits. Counts can grow just because the whole ER got busier. Shares only grow if a department takes a bigger slice.</span></li>
-<li><strong>Counts and shares together.</strong> Duplicate the sheet and remove the table calculation (right-click the pill, <em>Clear Table Calculation</em>) to see the raw counts next to the shares.</li>
-<li><strong>Waits by department.</strong> <em>Department Referral</em> to Rows, <em>Wait (clean)</em> to Columns as an Average, <em>Date</em> (as YEAR) to Color or Columns.</li>
-<li><strong>Age groups.</strong> Make <strong>Age (clean)</strong>: <code>IF [Patient Age] &lt;= 110 THEN [Patient Age] END</code>. Right-click it, <em>Create</em>, <em>Bins</em>, size 10. <span class="means">First blank out impossible ages. Then bins sort every patient into a 10-year group (0 to 9, 10 to 19, and so on), which you can use like any dimension.</span></li>
-</ol></details>
-<div class="callout callout-warn"><strong>Data notes</strong>
-<ul>
-<li>visits split cleanly by department referral (including "No Referral"), triage protocol, gender, and age group (you'll need to make age groups yourself). Each visit falls in exactly one category for each field. If you compare groups of different sizes, use percent of visits, not counts.</li>
-</ul></div>
+<h2 id="hoa"><span class="num">11</span>This week's hands-on assignment</h2>
+<div class="hoa-card"><a href="hoa-6.html"><span class="hoa-k">HoA 6 &middot; due Sunday, Feb 21</span><span class="hoa-t">What's the mix, and where is it moving?</span></a>
+<p>Part 1: where does the money come from? Part 2: what's the mix in the ER, and where is it moving?</p></div>
 
 <details class="srcbox">
 <summary><h3 id="sources">Sources and further reading</h3></summary>

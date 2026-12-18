@@ -1,0 +1,142 @@
+<header class="chaphead">
+<p class="eyebrow">Hands-on assignment 5 &middot; Week 5 &middot; due Sunday, Feb 7, 11:59 pm</p>
+<h1>HoA 5: What's changing, and is it real?</h1>
+<p class="anchor">Goes with <a href="chapter5-seeing-change-over-time.html">Chapter 5: Seeing Change Over Time</a>. Read the chapter first; this is where you put it to work.</p>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#tutorial"><span class="tnum">1.</span> Part 1: Should we worry about January?</a>
+<a href="#lab"><span class="tnum">2.</span> Part 2: What's changing, and is it real?</a>
+</div>
+
+<p class="lede">Part 1 (Monday): should we worry about January? Part 2 (Wednesday): what's changing in the ER, and is it real?</p>
+<p>Turn in both parts as <strong>one document in Canvas</strong> by Sunday, Feb 7, at 11:59 pm. See <a href="assignments.html">all HoAs</a> for how they're graded.</p>
+
+<h2 id="tutorial"><span class="num">1</span>Part 1: Should we worry about January?</h2>
+<p class="eyebrow">HoA 5, Part 1 (practice) &middot; In class, Monday Feb 1, after project pitches and the lecture &middot; about 40 minutes</p>
+<div class="tut-head">
+<p><strong>The situation.</strong> Superstore's CFO looks at a monthly sales report and sees January fell hard from December. <strong>"Is
+something wrong with the business?"</strong> You'll compare like with like, smooth out the wiggles, compare growth
+fairly, and test whether the trend is real.</p>
+<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
+<p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a time series</li><li>Show one line per year</li><li>Use year over year growth and moving averages</li><li>Index series to 100</li><li>Annotate an event</li><li>Add a trend line and read its p-value</li><li>Show an average with a 95% confidence interval</li></ul>
+</div>
+<h3>Part 1: The scary chart</h3>
+<ol class="steps">
+<li>Connect to Sample - Superstore. <em>Order Date</em> to Columns, right-click it, choose the second <em>Month</em>. <em>Sales</em> to Rows. <span class="see">a jagged line with a big drop every January.</span></li>
+<li>Rename the sheet <strong>Monthly Sales</strong>.</li>
+</ol>
+<h3>Part 2: One line per year</h3>
+<ol class="steps">
+<li>New sheet. Drag <em>Order Date</em> to Columns and choose the first <em>Month</em> (just the month name). <span class="see">January to December along the bottom.</span></li>
+<li>Drag <em>Order Date</em> again, this time to Color. <span class="see">it shows as YEAR(Order Date), one line per year.</span></li>
+<li>Drag <em>Sales</em> to Rows. Do the years have the same shape? Rename the sheet <strong>Years Compared</strong>.</li>
+</ol>
+<h3>Part 3: Year over year growth</h3>
+<ol class="steps">
+<li>Duplicate the Years Compared sheet (right-click its tab, <em>Duplicate</em>).</li>
+<li>Right-click <em>SUM(Sales)</em> on Rows, <em>Quick Table Calculation</em>, <em>Year over Year Growth</em>. If the numbers look wrong, right-click it again, <em>Edit Table Calculation</em>, <em>Specific Dimensions</em>, and check only <em>Year of Order Date</em>. <span class="see">each month's growth vs. the same month last year.</span> <span class="means">Year over Year Growth compares each month with the same month one year earlier, so January is compared to last January, not to December. That takes the seasons out. Specific Dimensions tells Tableau to step through years, not through months.</span></li>
+<li>Is January usually up or down compared to the January before?</li>
+</ol>
+<h3>Part 4: Smooth it</h3>
+<ol class="steps">
+<li>Duplicate Monthly Sales. Right-click <em>SUM(Sales)</em>, <em>Quick Table Calculation</em>, <em>Moving Average</em>. <span class="see">a smoother line.</span> <span class="means">A moving average replaces each month with the average of it and the months just before it (by default, the two before). Single odd months matter less, so the trend underneath is easier to see.</span></li>
+<li>Right-click it, <em>Edit Table Calculation</em>, and set it to average the 3 previous values. What's the long-run direction?</li>
+</ol>
+<h3>Part 5: Index the categories</h3>
+<ol class="steps">
+<li>New sheet. <em>Order Date</em> to Columns (as YEAR), <em>Sales</em> to Rows, <em>Category</em> to Color. <span class="see">three lines of different sizes.</span></li>
+<li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Index</strong>: <code>SUM([Sales]) / LOOKUP(SUM([Sales]), FIRST()) * 100</code>. <span class="means">LOOKUP(SUM([Sales]), FIRST()) grabs the sales from the first year in the chart. Dividing each year by that first year and multiplying by 100 makes every line start at 100. A category at 130 has grown 30% since the start, whatever its size, so big and small categories are compared fairly.</span></li>
+<li>Replace <em>Sales</em> on Rows with <em>Index</em>. Right-click it, <em>Compute Using</em>, <em>Order Date</em>. <span class="see">every line starts at 100. Which category grew fastest?</span></li>
+<li>Rename the sheet <strong>Indexed Growth</strong>.</li>
+</ol>
+<h3>Part 6: Mark what happened</h3>
+<ol class="steps">
+<li>On Monthly Sales, right-click the highest point, <em>Annotate</em>, <em>Point</em>, and type a short note, like "Holiday peak."</li>
+</ol>
+<h3>Part 7: Is the trend real?</h3>
+<ol class="steps">
+<li>On Monthly Sales, open the Analytics pane and drag <em>Trend Line</em> onto the view, dropping it on <em>Linear</em>. <span class="see">a straight line through the data.</span></li>
+<li>Hover over the trend line. <span class="see">an equation, R-squared, and a p-value. Write one sentence on what the p-value tells you, and one on what it doesn't (section 6).</span></li>
+</ol>
+<h3>Part 8: An average with its range</h3>
+<ol class="steps">
+<li>New sheet. <em>Category</em> to Rows. Drag <em>Sales</em> to Columns, right-click it, <em>Measure</em>, <em>Average</em>. <span class="see">the average sale per row (one product on one order) for each category.</span></li>
+<li>From the Analytics pane, drag <em>Average with 95% CI</em> onto the view and drop it on <em>Cell</em>. <span class="see">a shaded band around each average. Where do the bands overlap?</span></li>
+</ol>
+<div class="callout"><strong>Part 1 check-off (complete/incomplete): goes in HoA 5</strong><p>A screenshot of your Years Compared chart, plus three sentences:</p>
+<ul>
+<li><strong>B.</strong> Your answer to the CFO, in one sentence.</li>
+<li><strong>C.</strong> The comparison that supports it, with a number.</li>
+<li><strong>C.</strong> What the trend line's p-value tells you, in plain words, and what it doesn't.</li>
+</ul></div>
+
+<h2 id="lab"><span class="num">2</span>Part 2: What's changing, and is it real?</h2>
+<p class="eyebrow">HoA 5, Part 2 &middot; Wednesday, finish as homework</p>
+<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (comparing years, year over year growth, moving averages, indexing, annotations, trend lines, and confidence intervals) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
+
+<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 5</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Two things. First, the ER feels busier every year. Is it really, or is that just winter talking? Second, we started a fast-track lane for minor cases in July 2025. I need to know if it actually cut waits before I ask for money to keep it.</p><p><strong>The decision:</strong> Whether to plan for more staff, and whether to keep paying for the fast track.</p><p><strong>Listen for:</strong> what Camille compares against. Busier than when? Faster than what? Chapter 5's confidence intervals were made for her second question.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="callout" id="business-problem"><strong>The business problem: Is demand really growing, and did the new program work?</strong>
+<p>Two of the most common questions in business. First: is a trend real, or just the season? Second: a team tried something new; did it actually work, compared fairly, and is it worth paying for?</p>
+<p><strong>Where you'd see this at any company:</strong> Did the new checkout page raise sales? Did a training program cut errors? Are sales up, or is it just the holidays? Should we keep paying for the pilot? Every company runs pilots and has seasons.</p>
+<p><strong>What you're practicing:</strong> trends over time, fair before-and-after comparisons, seasonality, and saying what the data can and can't prove.</p>
+<p><strong>How to talk about it later.</strong> Don't say "I analyzed hospital data in Tableau." Say what business problem you helped solve. Fill in the brackets once you know your answer:</p>
+<ul>
+<li><strong>Resume bullet:</strong> Evaluated a pilot program's effect on service times with a fair before-and-after comparison, and separated real demand growth from seasonal swings, to inform a [staffing or budget] decision.</li>
+<li><strong>In an interview:</strong> "The hospital had started a new program and wanted to know whether to keep paying for it. I compared the groups fairly, separated the seasonal pattern from real growth, and was clear about what the data couldn't prove. My recommendation was [...]."</li>
+</ul></div>
+
+<p><strong>Wednesday:</strong> start with your pod's <a href="speaking.html">story recap</a>, then work
+on your analysis. The last 35 minutes are <a href="project.html#timeline">project work time</a> with your team.</p>
+<ol class="deliver">
+<li><strong>Interview your AI Client.</strong> This week your client asks about change over time. Use Who,
+What, Why, How, and What if. Ask what period matters to them, what they'd compare it to, and what events
+they already know about. Save the transcript.</li>
+<li><strong>Explore, no AI.</strong> Make at least three exploring charts of your data over time: by year,
+month, week, or hour, whichever your data allows. Look for seasons, jumps, and slow trends.</li>
+<li><strong>Story card.</strong> Write your A to E before you build. Your C must say what you're comparing
+to (last year, an index start, a group) and whether you think the change is real.</li>
+<li><strong>Build one time chart that tells your story.</strong> It must use at least one of: year over
+year, one line per year, a moving average, or an index. Mark at least one event or period that matters.
+Label lines directly.</li>
+<li><strong>Test it.</strong> Add a trend line (and check its p-value) or, if you're comparing averages,
+drag <em>Average with 95% CI</em> from the Analytics pane. Use what you find in your C: real signal, or
+can't tell yet?</li>
+<li><strong>Check your sentence with AI.</strong> Use the prompt in section 8. Fix anything that
+overclaims.</li>
+<li><strong>Publish and write.</strong> <a href="portfolio.html#publish">Publish to Tableau Public</a>, write your client email, and put it all
+in your weekly write-up.</li>
+</ol>
+<div class="callout"><strong>What to submit in Canvas: HoA 5, one document</strong>
+<p><strong>Part 1:</strong> your practice check-off from the tutorial, graded complete or incomplete. <strong>Part 2:</strong> your analysis for Camille, organized by the <a href="recipe.html#writeup">recipe</a> (see <a href="recipe.html#example-writeup">a strong example</a>):</p>
+<ol>
+<li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. Add 2 or 3 lines on what you learned from your AI Client.</li>
+<li><strong>B. Big Idea:</strong> one sentence. Your chart title should say the same thing.</li>
+<li><strong>C. Context and guardrails:</strong> what you compared to and why, whether the change looks real (with your trend line or confidence interval), and one thing that could also explain it.</li>
+<li><strong>D. Design:</strong> your Tableau Public link, and why you chose that way of showing time.</li>
+<li><strong>E. The ask:</strong> your client email (about 150 words), ending with the ask.</li>
+<li><strong>Reflection:</strong> your AI decision log (including what the AI check caught), your story recap note, and one resume bullet.</li>
+</ol>
+<p><strong>Attach:</strong> your AI Client transcript.</p>
+<p><strong>Due:</strong> Sunday of Week 5 at 11:59 pm.</p></div>
+<h3 id="moves">Tableau moves you'll need</h3>
+<p>Your tutorial used Superstore. Camille's ER data needs a few clicks the tutorial didn't show, so here
+they are. They show you <em>how</em>, not what you'll find: which ones you use depends on your story. Field
+names below are what Tableau calls each column once it's loaded (it turns <em>patient_waittime</em> into
+<em>Patient Waittime</em>, for example).</p>
+<details class="moves"><summary>The clicks you may need</summary>
+<ol class="steps">
+<li><strong>Blank out the impossible waits.</strong> <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Wait (clean)</strong>: <code>IF [Patient Waittime] &gt;= 300 THEN NULL ELSE [Patient Waittime] END</code>. <span class="means">Row by row: if the wait is 300 minutes or more, no real ER visit, leave it blank. Otherwise keep it. Blanks are skipped in averages and medians, so the bad entries can't move your numbers. Count how many you blanked for your cleaning log.</span></li>
+<li><strong>A visit counter.</strong> Make <strong>Visits</strong>: <code>1</code>. Use <em>SUM(Visits)</em> anywhere you want a count. <span class="means">Each row is one visit, so giving every row a 1 and adding them up counts visits. It reads better on a chart than the built-in count field.</span></li>
+<li><strong>Same month, different years.</strong> <em>Date</em> to Columns, right-click, choose the first <em>Month</em> (just the month name). Drag <em>Date</em> to Color (it shows as YEAR). <em>Visits</em> to Rows. <span class="see">one line per year, January to December.</span></li>
+<li><strong>By weekday or hour.</strong> <em>Date</em> to Columns, right-click, <em>More</em>, then <em>Weekday</em> or <em>Hour</em>.</li>
+<li><strong>Before and after a date.</strong> Make <strong>Period</strong>: <code>IF [Date] &gt;= #2025-07-01# THEN "After July 2025" ELSE "Before" END</code>. <span class="means">Sorts every visit into one of two groups by its arrival date. The # signs tell Tableau that 2025-07-01 is a date, not a math problem.</span></li>
+<li><strong>Only a date range.</strong> Drag <em>Date</em> to Filters, choose <em>Range of Dates</em>, and set the start and end. <span class="means">Use this to compare like with like: the same months, or only the months when both groups existed.</span></li>
+<li><strong>Compare two groups fairly.</strong> <em>Triage Protocol</em> (or <em>Period</em>) to Rows, <em>Wait (clean)</em> to Columns, right-click, <em>Measure</em>, <em>Average</em>. From the Analytics pane drag <em>Average with 95% CI</em> onto <em>Cell</em>, as in the tutorial.</li>
+</ol></details>
+<div class="callout callout-warn"><strong>Data notes</strong>
+<ul>
+<li>each row is one visit, so you'll count visits or average wait times by week, month, day of week, or hour. Pick one level and compare like with like: a winter month to the same month last year, a Monday to other Mondays.</li>
+</ul></div>
+
+<nav class="pn" aria-label="Assignments"><a href="hoa-4.html"><span class="pn-k">&larr; HoA 4</span><span class="pn-t">Case competition 1: Harbor Lane Coffee</span></a><a class="pn-next" href="hoa-6.html"><span class="pn-k">HoA 6 &rarr;</span><span class="pn-t">What's the mix, and where is it moving?</span></a></nav>

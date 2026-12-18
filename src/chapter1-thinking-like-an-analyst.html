@@ -19,8 +19,7 @@
 <a href="#tools"><span class="tnum">11.</span> Why Tableau, and why your work goes public</a>
 <a href="#vocab"><span class="tnum">12.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">13.</span> Discussion questions</a>
-<a href="#assignment"><span class="tnum">14.</span> HoA 1: your profile, and your first data story</a>
-<a href="#tutorial"><span class="tnum">15.</span> Tutorial: your first look at data in Tableau (Fernway Running)</a>
+<a href="#hoa"><span class="tnum">14.</span> This week's hands-on assignment</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -290,7 +289,7 @@ part that takes years.</p>
 applicants list the same courses and the same certificates. A link to real work, with a clear story
 and a clean design, shows what you can do in a way a list can't. So from this week on:</p>
 <ul>
-<li><strong>Publish every lab</strong> to your Tableau Public profile. (You set it up in <a href="#assignment">HoA 1</a>. The <a href="portfolio.html#publish">portfolio page</a> shows how to publish.)</li>
+<li><strong>Publish every lab</strong> to your Tableau Public profile. (You set it up in <a href="hoa-1.html#hoa1-part1">HoA 1</a>. The <a href="portfolio.html#publish">portfolio page</a> shows how to publish.)</li>
 <li><strong>Write one resume bullet</strong> for each project, in the form "Did X with Y data to show Z."</li>
 <li><strong>At midterm</strong>, you'll pick your best three pieces and put them in order.</li>
 </ul>
@@ -330,154 +329,8 @@ and a clean design, shows what you can do in a way a list can't. So from this we
 <li>Is "we can't tell yet" a weak answer or a strong one? When would a boss be glad to hear it?</li>
 </ol>
 
-<h2 id="assignment"><span class="num">14</span>HoA 1: your profile, and your first data story</h2>
-<p class="eyebrow">Hands-on assignment 1 &middot; Week 1, on your own &middot; due Sunday, Jan 10, 11:59 pm</p>
-<p>Two parts. Part 1 gets you set up and gets you looking at good data stories made by other people.
-Part 2 is your first data story of your own. Neither part needs Tableau Desktop yet; you'll start using it in Week 2.</p>
-
-<h3 id="hoa1-part1">Part 1: Your Tableau Public profile, and a data story you admire</h3>
-<ol class="deliver">
-<li><strong>Make your profile.</strong> Create a free account at <a href="https://public.tableau.com" target="_blank" rel="noopener">Tableau Public</a>. Use a name you'd be happy for an employer to see, and add a one-line bio, like "Business Analytics student at WWU. I turn data into decisions." This is where your portfolio will live all quarter. (Rather not be public? See <a href="portfolio.html#private">your options</a>.)</li>
-<li><strong>Explore.</strong> Spend 20 to 30 minutes on <a href="https://public.tableau.com/app/discover/viz-of-the-day" target="_blank" rel="noopener">Viz of the Day</a>, where Tableau features a new viz every weekday. Click into a few. Notice which ones you get right away and which ones you have to work at.</li>
-<li><strong>Pick one good data story.</strong> Choose one viz that you think tells a good data story: it has a point, and you got it quickly. Click the heart to add it to your favorites, so it shows on your profile.</li>
-<li><strong>Explain why it's good,</strong> one or two sentences for each, using the <a href="recipe.html">Data Story Recipe</a>:
-<ul>
-<li><strong>A. Audience:</strong> who do you think it was made for?</li>
-<li><strong>B. Big Idea:</strong> what's its point, in one sentence? (If you can't say it, pick a different viz.)</li>
-<li><strong>C. Context:</strong> what does it compare its numbers to?</li>
-<li><strong>D. Design:</strong> what does the design do to point you at what matters?</li>
-<li><strong>E. The ask:</strong> what does it want you to think or do?</li>
-<li><strong>Exploring or explaining?</strong> And one thing you'd change.</li>
-</ul></li>
-<li><strong>Turn in:</strong> the link to the viz, a screenshot of it, and the link to your own Tableau Public profile.</li>
-</ol>
-<p>No AI for Part 1. This is about your own eye. Don't worry about the "right" words yet; trust your gut about what was easy or hard to read, then try to say why.</p>
-
-<h3 id="hoa1-part2">Part 2: Your first data story (NorthStar Retail)</h3>
-<div class="callout"><strong>Before you start: the rest of your setup</strong>
-<ol>
-<li>Install Tableau Desktop using the steps and key on the <a href="first-day.html">First Day</a> page, or plan to use the PH 047 and PH 210 labs. Open it once to make sure it launches. If it doesn't, post in the course Q&amp;A so we can fix it before Week 2.</li>
-<li>Sign up for a free Claude account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> and read the <a href="primer.html">student AI primer</a>.</li>
-</ol></div>
-
-<p><strong>The scenario.</strong> You're a new analyst at NorthStar Retail, a fictional store chain.
-Sarah Chen, VP of Sales, forwards you this chart with one line: "Should we roll this out to all
-stores? Need your take by Monday." You'll get 90 seconds with her.</p>
-<figure>
-<img src="img/ch1-northstar-chart.png" alt="Bar chart titled Loyalty App Stores Outperform. NorthStar Retail, average monthly sales per store, October to December 2026. Loyalty app stores: 468 thousand dollars. Non-app stores: 441 thousand dollars. A small note says the app pilot launched in 12 stores in selected major metro markets, and the non-app group is 86 stores.">
-<figcaption>The chart Sarah sent you.</figcaption>
-</figure>
-
-<ol class="deliver">
-<li><strong>Observe (3 to 5 bullets).</strong> What does the chart literally show? Describe only what you see. No interpretation yet.</li>
-<li><strong>Interrogate (short answers).</strong> What information is missing that you'd want before deciding? Give at least one other explanation for the pattern besides "the app works." Look closely at the design: is anything about how the chart is built shaping your first impression?</li>
-<li><strong>Tell the story.</strong> First, fill in a <a href="recipe.html#card">story card</a>: one sentence for each ingredient, A to E. (Your D is about Sarah's chart: what would you change?) Then write what you'd actually say to Sarah in 90 seconds (about 200 words). Lead with your takeaway, use specific numbers, say why it matters to her, and end with a recommendation or an ask.</li>
-<li><strong>Face the skeptic.</strong> Sarah pushes back. What's the toughest question she'd ask, and how would you answer it?</li>
-<li><strong>Compare with AI (after steps 1 to 4 are done).</strong> Give Claude the chart and ask: "Should NorthStar roll out this app to all stores?" In 2 or 3 sentences, write what AI noticed that you didn't, what you noticed that it didn't, and whether it questioned the chart or took it at face value.</li>
-</ol>
-<div class="callout callout-ai"><strong>AI rules for this assignment</strong>
-<p>Part 1, and steps 1 to 4 of Part 2, are yours alone: no AI. Step 5 is where AI comes in. Add a short AI note at the end
-naming the tool you used and what you asked it. When in doubt, just tell me what you did.</p></div>
-<p><strong>Grading:</strong> complete/incomplete. I'm looking for real thinking, not polish.</p>
-<div class="callout"><strong>Next Monday: our first day in the room</strong>
-<p>Bring your NorthStar story (step 3). We'll talk about this chart together, you'll take your first steps in
-Tableau, and two analysts from Brooks Running will show how they think about data on the job. Your pod
-meets for the first time on Wednesday, where you'll tell your story out loud in 90 seconds. Read
-<a href="speaking.html">Talking Data</a> to see how story recaps work.</p></div>
-<p><strong>Due:</strong> Sunday of Week 1 at 11:59 pm. Submit in Canvas.</p>
-
-<h2 id="tutorial"><span class="num">15</span>Tutorial: your first look at data in Tableau (Fernway Running)</h2>
-<p class="eyebrow">HoA 2, Part 1a (practice) &middot; In class, Monday Jan 11, after the lecture &middot; about 30 minutes in class for Parts 1 to 3; finish Parts 4 and 5 on your own</p>
-<div class="tut-head">
-<p><strong>The situation.</strong> Today two analysts from Brooks Running visit class, so your first time in Tableau is about running
-shoes too. Fernway Running Co. sells three lines of shoes. Its VP of sales has budget to push one line harder next
-season. Her question: <strong>"Which shoe line should we bet on, and where?"</strong> Work with the person next to you.</p>
-<p><strong>You will need:</strong></p><ul><li>Tableau (on the lab computers, or your own laptop: see the <a href="first-day.html">First Day</a> page)</li><li>Data: <a href="data/fernway-running.csv">fernway-running.csv</a> (fictional; not Brooks data). Every column is explained in the <a href="data.html#fernway">Data Dictionary</a>.</li></ul>
-<p><strong>When you finish, you will be able to:</strong></p><ul><li>Connect Tableau to a file</li><li>Tell dimensions from measures</li><li>Build and sort a bar chart, and a line chart over time</li><li>Use a filter</li><li>Write a simple calculated field</li></ul>
-</div>
-<table class="sumtable">
-<tr><th>Shoe line</th><th>What it is</th></tr>
-<tr><td><strong>Road</strong></td><td>Everyday running shoes for pavement. The most common kind.</td></tr>
-<tr><td><strong>Trail</strong></td><td>Grippy, protective shoes for dirt and mountain trails.</td></tr>
-<tr><td><strong>Racing</strong></td><td>Lightweight, snug shoes for races and fast workouts, often with a carbon plate in the sole. The most expensive.</td></tr>
-</table>
-<p>Channels: <em>Running stores</em> are independent shops that carry Fernway; <em>Online</em> is Fernway's website; <em>Fernway stores</em> are the brand's own stores.</p>
-<div class="callout"><strong>How to read a formula</strong>
-<p>You'll write your first calculated field today. Five things to know:</p>
-<ul>
-<li><code>[Square brackets]</code> hold a field name, spelled exactly as it is in the Data pane.</li>
-<li><code>SUM( )</code> adds up all the rows in each mark (each bar or dot). <code>COUNTD( )</code> counts how many <em>different</em> values there are.</li>
-<li><code>"Quotes"</code> mean text. Numbers have no quotes.</li>
-<li><code>IF ... THEN ... ELSE ... END</code> is a rule: if this is true, use that, otherwise use the other. Every IF needs an END.</li>
-<li>Tableau runs the formula separately for each mark in your chart, so one formula gives each region, month, or product its own answer.</li>
-</ul>
-<p>Every formula in this book has a "What this means" note under it. Read it before you move on.</p></div>
-<div class="callout"><strong>Tableau's screen in 60 seconds</strong>
-<p>First time in Tableau? These are the parts every tutorial in this book names:</p>
-<ul>
-<li><strong>Data pane</strong> (left side): every column in your file, listed as a field. You drag fields from here.</li>
-<li><strong>Columns and Rows shelves</strong> (the two long strips across the top): drop a field on Columns to spread it left to right, on Rows to stack it top to bottom.</li>
-<li><strong>Marks card</strong> (left of the chart): Color, Size, Label, Detail, Tooltip, and Text. Drop a field here to change how each bar, line, or dot looks.</li>
-<li><strong>Filters shelf</strong> (just above the Marks card): drop a field here to keep only some of the data.</li>
-<li><strong>Show Me</strong> (button at the top right): Tableau's menu of chart types. Click fields first, then a chart.</li>
-<li><strong>Sheet tabs</strong> (along the bottom): each tab is one chart. The small icons next to them add a new worksheet, dashboard, or story.</li>
-</ul>
-<p>A field on a shelf is called a <strong>pill</strong>. Blue pills are categories; green pills are continuous numbers or dates. Right-click any pill for its options. Made a mess? Ctrl+Z (Cmd+Z on a Mac) undoes it.</p></div>
-<h3>Part 1: Connect and meet the data</h3>
-<ol class="steps">
-<li>Download fernway-running.csv. Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose the file. <span class="see">the Data Source page, with a grid of rows at the bottom.</span></li>
-<li>Read the first few rows. Each row is one shoe model, in one region, through one channel, in one month.</li>
-<li>Click <em>Sheet 1</em> at the bottom. <span class="see">the Data pane on the left, listing the fields. Tableau turns column names like <em>shoe_line</em> into friendlier ones like <em>Shoe Line</em>.</span></li>
-<li>Notice the two groups of fields. <strong>Dimensions</strong> (like Region and Shoe Line) are categories you slice the data by. <strong>Measures</strong> (like Sales and Pairs Sold) are the numbers you measure.</li>
-</ol>
-<h3>Part 2: What sells the most?</h3>
-<ol class="steps">
-<li>Drag <em>Sales</em> to the Columns shelf. <span class="see">one long bar, total sales for the year.</span></li>
-<li>Drag <em>Shoe Line</em> to the Rows shelf. <span class="see">three bars, one per line.</span></li>
-<li>Click the <em>Sort Descending</em> button in the toolbar. <span class="see">Road on top.</span></li>
-<li>Hover over a bar. <span class="see">a tooltip with the exact sales number.</span></li>
-<li>Right-click the <em>Sheet 1</em> tab, choose <em>Rename</em>, and call it <strong>Sales by Line</strong>.</li>
-<li>Easy answer: Road. But is the biggest line the best bet for next season? Keep going.</li>
-</ol>
-<h3>Part 3: What's growing?</h3>
-<ol class="steps">
-<li>Click the <em>New Worksheet</em> icon (next to the sheet tabs).</li>
-<li>Drag <em>Month</em> to Columns. Right-click it and choose the second <em>Month</em> in the list (the one that shows a month and year, like May 2026). <span class="see">the pill turns green.</span></li>
-<li>Drag <em>Sales</em> to Rows and <em>Shoe Line</em> to Color on the Marks card. <span class="see">three lines, one per shoe line.</span></li>
-<li>Which line is climbing? Which is flat? Rename the sheet <strong>Sales over Time</strong>.</li>
-</ol>
-<p><em>Out of time? Stop here in class and finish Parts 4 and 5 as homework. It goes in HoA 2, due Sunday. Our guests are more important than Part 5.</em></p>
-<h3>Part 4: Where?</h3>
-<ol class="steps">
-<li>New worksheet. Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Sort descending.</li>
-<li>Drag <em>Shoe Line</em> to the Filters shelf. Uncheck everything except the line you're most interested in from Part 3, and click OK.</li>
-<li>Right-click the Shoe Line filter and choose <em>Show Filter</em>. <span class="see">a filter box on the right. Try switching lines.</span></li>
-<li>Rename the sheet <strong>Line by Region</strong>.</li>
-</ol>
-<h3>Part 5: Is anything odd? (if you have time)</h3>
-<ol class="steps">
-<li>From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Return Rate</strong> and type: <code>SUM([Pairs Returned]) / SUM([Pairs Sold])</code>. Click OK. <span class="see">Return Rate in the Data pane.</span> <span class="means">Add up every pair returned, then divide by every pair sold. The answer is the share of pairs that came back, so 0.08 means 8 out of 100. Tableau does this for each mark in your chart, so each shoe line gets its own rate.</span></li>
-<li>Right-click Return Rate in the Data pane, choose <em>Default Properties</em>, <em>Number Format</em>, then <em>Percentage</em> with 1 decimal.</li>
-<li>New worksheet. Drag <em>Shoe Line</em> to Rows, <em>Channel</em> to Columns, and <em>Return Rate</em> to Text. <span class="see">a small table of return rates. One cell is much higher than the rest.</span></li>
-<li>Drag <em>Return Rate</em> to Color too, so the odd cell stands out. Rename the sheet <strong>Returns</strong>.</li>
-</ol>
-<div class="callout"><strong>Part 1a check-off (complete/incomplete): goes in HoA 2</strong><p>A screenshot of the one chart that best supports your answer, plus three sentences:</p>
-<ul>
-<li><strong>B.</strong> Your Big Idea for the VP: which line, where, and why it matters.</li>
-<li><strong>C.</strong> What you compared to get there, and one thing that makes you less sure.</li>
-<li><strong>E.</strong> What you'd ask her to do.</li>
-</ul>
-<p>Notice what happened: the first chart gave you an easy answer. Thinking like an analyst means asking the next
-question. Keep your answer in mind when our guests talk.</p></div>
-
-<div class="callout callout-ai"><strong>Questions you could ask our guests</strong>
-<ul>
-<li>How would you answer the Fernway question? What would you look at first?</li>
-<li>When someone asks you for "a dashboard," what do you ask them before you build anything?</li>
-<li>What's a time the data said one thing and the real answer was something else?</li>
-<li>How much of your week is cleaning and preparing data, versus building and presenting?</li>
-<li>How do you use AI in your work now, and where don't you trust it?</li>
-<li>What would make a student stand out when applying for an internship on your team?</li>
-</ul>
-<p>Write down one question of your own before they arrive.</p></div>
+<h2 id="hoa"><span class="num">14</span>This week's hands-on assignment</h2>
+<div class="hoa-card"><a href="hoa-1.html"><span class="hoa-k">HoA 1 &middot; due Sunday, Jan 10</span><span class="hoa-t">Your Tableau Public profile, and your first data story</span></a>
+<p>Part 1: set up your Tableau Public profile and explain a data story you admire. Part 2: your first data story, about NorthStar Retail.</p></div>
+<p>Next Monday in class you'll also start <a href="hoa-2.html#fernway">HoA 2, Part 1a</a>: your first look at data in Tableau, with the Fernway Running data.</p>
 

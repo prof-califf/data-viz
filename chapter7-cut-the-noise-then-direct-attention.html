@@ -39,6 +39,20 @@
       </div>
     </div>
     <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddh">HoAs<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddh">
+      <a href="assignments.html"><span class="lbl">Start here</span>All HoAs: how they work and how they're graded</a>
+      <a href="hoa-1.html"><span class="lbl">HoA 1 &middot; Week 1</span>Your Tableau Public profile, and your first data story</a>
+      <a href="hoa-2.html"><span class="lbl">HoA 2 &middot; Week 2</span>Clean, chart, and meet your manager</a>
+      <a href="hoa-3.html"><span class="lbl">HoA 3 &middot; Week 3</span>Your first story dashboard</a>
+      <a href="hoa-4.html"><span class="lbl">HoA 4 &middot; Week 4</span>Case competition 1: Harbor Lane Coffee</a>
+      <a href="hoa-5.html"><span class="lbl">HoA 5 &middot; Week 5</span>What's changing, and is it real?</a>
+      <a href="hoa-6.html"><span class="lbl">HoA 6 &middot; Week 7</span>What's the mix, and where is it moving?</a>
+      <a href="hoa-7.html"><span class="lbl">HoA 7 &middot; Week 8</span>Case competition 2: Cedar Ridge Outfitters</a>
+      <a href="hoa-8.html"><span class="lbl">HoA 8 &middot; Week 9</span>Fact-check the AI, then your own story</a>
+      </div>
+    </div>
+    <div class="dd">
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="dda">
       <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
@@ -52,10 +66,10 @@
       <a href="cleaning.html"><span class="lbl">Every dataset</span>Cleaning your data: extract, transform, load</a>
       <a href="data/electric-car-sales.csv"><span class="lbl">Chapter examples</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
       <a href="data/cascade-valley-er.csv"><span class="lbl">Your Wednesday data</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
-      <a href="data/practice-messy-coffee.csv"><span class="lbl">Ch. 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
+      <a href="data/practice-messy-coffee.csv"><span class="lbl">HoA 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
       <a href="data/coffee-q1.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Jan to Mar, for practicing a union (.csv)</a>
       <a href="data/coffee-q2.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Apr to Jun, with one column named differently (.csv)</a>
-      <a href="data/fernway-running.csv"><span class="lbl">Ch. 1 tutorial</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
+      <a href="data/fernway-running.csv"><span class="lbl">HoA 2 tutorial</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
       <a href="data/harbor-lane-2023-2024.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, old system, 2023 to 2024 (.csv)</a>
       <a href="data/harbor-lane-2025.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, new system, 2025 (.csv)</a>
       <a href="data/cedar-ridge-sales.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)</a>
@@ -85,8 +99,7 @@
 <a href="#ai"><span class="tnum">9.</span> Using AI well: a declutter critic</a>
 <a href="#vocab"><span class="tnum">10.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">11.</span> Discussion questions</a>
-<a href="#tutorial"><span class="tnum">12.</span> Tutorial: declutter, highlight, and find the outlier</a>
-<a href="#case"><span class="tnum">13.</span> Case competition 2: Cedar Ridge Outfitters</a>
+<a href="#hoa"><span class="tnum">12.</span> This week's hands-on assignment</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -323,134 +336,9 @@ In the case competition, your team decides how to use AI. Keep one shared AI dec
 <li>Is there such a thing as too clean? When might removing elements hurt?</li>
 </ol>
 
-<h2 id="tutorial"><span class="num">12</span>Tutorial: declutter, highlight, and find the outlier</h2>
-<p class="eyebrow">HoA 7, Part 1 (practice) &middot; On your own before Wednesday &middot; about 40 minutes. Your team will need these skills for the case.</p>
-<div class="tut-head">
-<p><strong>The situation.</strong> You'll take a default Superstore chart and make it client-ready: cut the clutter, use color only for
-the point, add a performance rule (a KPI), write a takeaway title, and find the months that don't fit.</p>
-<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
-<p><strong>When you finish, you will be able to:</strong></p><ul><li>Remove gridlines, borders, axes, and legends</li><li>Use gray plus one color with a calculated field</li><li>Set a KPI threshold and show it with color or shapes</li><li>Write a takeaway title</li><li>Find outliers with a standard deviation band</li></ul>
-</div>
-<h3>Part 1: Start with the default</h3>
-<ol class="steps">
-<li>Connect to Sample - Superstore. <em>Sub-Category</em> to Rows, <em>Profit</em> to Columns, <em>Category</em> to Color. <span class="see">a busy chart with three colors and a legend.</span></li>
-<li>Duplicate the sheet so you can compare before and after later. Rename the copy <strong>Clean</strong>.</li>
-</ol>
-<h3>Part 2: Cut the clutter</h3>
-<ol class="steps">
-<li>Sort descending. Drag <em>Category</em> off Color. <span class="see">one color.</span></li>
-<li><em>Format</em> menu, <em>Lines</em>. Set Grid Lines to None. <em>Format</em> menu, <em>Borders</em>, and set Row Divider to None.</li>
-<li>Click <em>Show Mark Labels</em> in the toolbar. Right-click the Profit axis and uncheck <em>Show Header</em>.</li>
-<li>Right-click the <em>SUM(Profit)</em> pill on Columns and choose <em>Format</em>. In the Format pane on the left, click the <em>Pane</em> tab, open the <em>Numbers</em> dropdown, and choose <em>Currency (Custom)</em> with 0 decimals. <span class="see">a clean list of bars with round labels.</span></li>
-</ol>
-<h3>Part 3: Gray, plus one color, with a rule</h3>
-<ol class="steps">
-<li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Profit KPI</strong>: <code>IF SUM([Profit]) &lt; 0 THEN "Losing money" ELSE "Making money" END</code>. <span class="means">A rule for each mark: if its total profit is below zero, label it "Losing money". Otherwise, "Making money". Put it on Color, and you get exactly two colors, with a meaning you chose.</span></li>
-<li>Drag Profit KPI to Color. Click Color, Edit Colors: gray for Making money, a strong color for Losing money. <span class="see">the money-losers jump out.</span></li>
-<li>Hide the legend (click it on the sheet's right side, then the X or <em>Hide Card</em>). The title will do its job.</li>
-</ol>
-<h3>Part 4: A takeaway title</h3>
-<ol class="steps">
-<li>Double-click the title. Replace it with your point as a sentence, like "Three sub-categories lose money; Tables loses the most."</li>
-<li>Add a second, smaller line: "Profit by sub-category, all years." Make it gray.</li>
-<li>Flip between your original sheet and Clean. Which one shows the point in one second?</li>
-</ol>
-<h3>Part 5: Find the outliers</h3>
-<ol class="steps">
-<li>New sheet. <em>Order Date</em> to Columns (second <em>Month</em>), <em>Profit</em> to Rows. Change the mark type to <em>Circle</em>.</li>
-<li>From the Analytics pane, drag <em>Distribution Band</em> onto the view and drop it on <em>Table</em>. Set the value to <em>Standard Deviation</em>, factors <strong>-2, 2</strong>, and click OK. <span class="see">a shaded band; most months sit inside it.</span></li>
-<li>Right-click any month outside the band, <em>Annotate</em>, <em>Mark</em>. For each one, decide: error, noise, or story? Write one line on each.</li>
-</ol>
-<div class="callout"><strong>Part 1 check-off (complete/incomplete): goes in HoA 7</strong><p>Nothing separate to turn in: this week's case is the assignment. Use these skills on your team's
-Cedar Ridge dashboard.</p></div>
-
-<h2 id="case"><span class="num">13</span>Case competition 2: Cedar Ridge Outfitters</h2>
-<p class="eyebrow">HoA 7, Part 2 &middot; Monday kickoff, Wednesday pitches</p>
-<p><strong>This week your own analysis is a team case.</strong> Use everything from the tutorial: declutter, color with a rule, takeaway titles, outliers. Monday: story recap, lecture, then your team gets the case.
-Wednesday: finish, then every team presents, with guests from industry helping judge. The case is this
-week's assignment. New teams of about five, different from your Case 1
-team.</p>
-
-<h3 id="case-brief">The case</h3>
-<p>Cedar Ridge Outfitters sells outdoor gear in ten stores across Washington, Oregon, and Idaho: city
-stores, suburban stores, and mountain-town stores. The CEO, Maren Holt, is about to set next season's
-buying budget and decide where to send her two regional managers.</p>
-<p><strong>Maren's request:</strong> "Every month I get a forty-page report, and I can't tell what
-matters. Total sales look fine. Show me the two or three things that actually need my attention, and
-what I should do about each."</p>
-<p><strong>Data:</strong> two raw files from two different teams.
-<a href="data/cedar-ridge-sales.csv">cedar-ridge-sales.csv</a> has monthly units sold and sales, and
-<a href="data/cedar-ridge-returns.csv">cedar-ridge-returns.csv</a> has monthly units returned, both by
-store and product category, 2023 to 2025. You'll need both, joined, to find a return rate. Cedar Ridge and its data are made up for this course. What each column, store type, and category means is in the <a href="data.html#cedar">Data Dictionary</a>.</p>
-<p><strong>Your deliverable:</strong> one decluttered dashboard (no more than four views) that directs
-Maren's attention to what matters, plus a five-minute pitch.</p>
-
-<div class="starter"><strong>Stuck? Questions to get you started</strong>
-<ol>
-<li>Total sales "look fine." Which stores, regions, or categories are hiding under that total? Break it apart before you decide.</li>
-<li>Which numbers changed the most from one year to the next, up or down? Look for anything that's way outside its normal range (Chapter 7's outlier band helps).</li>
-<li>Sales show what went out the door. What do returns tell you that sales can't? Compare return <em>rates</em>, not return counts.</li>
-<li>Do any stores look different from other stores of the same type? A city store should be compared to other city stores.</li>
-<li>For each thing you flag: is it an error, noise, or a real story? What should Maren do about it, and where should her two regional managers go?</li>
-</ol>
-<p>Maren asked for two or three things. If you find six, pick the ones that matter most for her budget, and cut the rest.</p></div>
-
-<h3 id="case-etl">Step 0: extract, transform, load</h3>
-<p>Use the <a href="cleaning.html">cleaning guide</a>, and keep a cleaning log.</p>
-<ul>
-<li><strong>Profile both files first.</strong> Do the store names, categories, and months match exactly
-between them? Any rows that aren't real stores? Any impossible values? Any duplicates?</li>
-<li><strong>Join</strong> sales and returns on month, store, and category. You'll probably need a join
-calculation to make the fields match.</li>
-<li><strong>Check it:</strong> ten stores, six categories, 36 months, one row each. If your row count or
-your total units returned changed after the join, find out why.</li>
-<li><strong>Then make a return rate:</strong> units returned divided by units sold.</li>
-</ul>
-<h3 id="case-think">Things to think about</h3>
-<ul>
-<li><strong>Most of this data is noise, on purpose.</strong> Your job is to find the few real signals and
-ignore the rest. More charts won't win.</li>
-<li><strong>Seasons.</strong> Ski gear and bikes sell at opposite times of year. Compare like with like
-(Chapter 5).</li>
-<li><strong>Rates, not counts.</strong> Stores are different sizes. A return rate means more than a
-return count (Chapter 6).</li>
-<li><strong>Outliers.</strong> If something sticks out, is it an error, noise, or the story? (Section 7.)</li>
-<li><strong>Prioritize.</strong> Maren wants two or three things, in order. Tell her which matters most and why.</li>
-</ul>
-
-<h3 id="case-run">How the two days run</h3>
-<table class="sumtable">
-<tr><th>When</th><th>Time</th><th>What happens</th></tr>
-<tr><td>Monday</td><td>About 35 min, after the lecture</td><td>Meet your team. Read the case. Two teammates take Step 0 (the join and cleaning); the rest explore the sales file by store type and category. Share what you find in the last 10 minutes.</td></tr>
-<tr><td>Between classes</td><td>As your team decides</td><td>Pick your two or three signals. Write your team's story card. Build and declutter.</td></tr>
-<tr><td>Wednesday</td><td>70 min</td><td>Finish, test your dashboard on someone from another team (where do their eyes go first?), and rehearse once.</td></tr>
-<tr><td>Wednesday</td><td>40 min</td><td>Five minutes per team, then judging and a class vote.</td></tr>
-</table>
-
-<h3 id="case-judging">How you're judged</h3>
-<table class="sumtable">
-<tr><th>Criterion</th><th>What strong looks like</th></tr>
-<tr><td><strong>Data prep</strong></td><td>A correct join of two messy files, checked with row counts and totals, with a cleaning log</td></tr>
-<tr><td><strong>The insight</strong></td><td>Finds the real signals, compares fairly (seasons, rates), and explains what each outlier is</td></tr>
-<tr><td><strong>Cut the noise</strong></td><td>Four views or fewer, no clutter, takeaway titles, and nothing that doesn't help Maren decide</td></tr>
-<tr><td><strong>Direct attention</strong></td><td>Color and position point at what matters, and eyes land on the most important thing first</td></tr>
-<tr><td><strong>Story</strong></td><td>All five <a href="recipe.html">ingredients</a>, A to E, told as plot, twist, and ending in five minutes</td></tr>
-<tr><td><strong>Recommendation</strong></td><td>Two or three specific actions, in priority order, each tied to evidence</td></tr>
-<tr><td><strong>Delivery</strong></td><td>Clear, confident, on time, and every teammate has a role</td></tr>
-</table>
-
-<div class="callout"><strong>What to submit in Canvas: HoA 7, one team document</strong>
-<p>One document per team, organized by the <a href="recipe.html#writeup">recipe</a>:</p>
-<ol>
-<li><strong>A. Audience:</strong> Maren's decisions, and what she cares about most.</li>
-<li><strong>B. Big Idea:</strong> one sentence. Your dashboard title should match it.</li>
-<li><strong>C. Context and guardrails:</strong> how you compared fairly (seasons, rates), what each outlier turned out to be, the main limit, and your <a href="cleaning.html#log">cleaning log</a>.</li>
-<li><strong>D. Design:</strong> your Tableau Public link, what you cut and what you highlighted, and one line each for plot, twist, and ending.</li>
-<li><strong>E. The ask:</strong> your two or three recommendations, in priority order.</li>
-<li><strong>Reflection:</strong> your team's AI decision log, and from each teammate a resume bullet and two sentences on what they contributed.</li>
-</ol>
-<p><strong>Attach:</strong> your slides, if you used any.</p>
-<p><strong>Due:</strong> Wednesday of Week 8, before presentations start.</p></div>
+<h2 id="hoa"><span class="num">12</span>This week's hands-on assignment</h2>
+<div class="hoa-card"><a href="hoa-7.html"><span class="hoa-k">HoA 7 &middot; due Sunday, Feb 28</span><span class="hoa-t">Case competition 2: Cedar Ridge Outfitters</span></a>
+<p>Part 1: declutter, highlight, and find the outlier, on your own before Wednesday. Part 2: the Cedar Ridge Outfitters case, with your team.</p></div>
 
 <details class="srcbox">
 <summary><h3 id="sources">Sources and further reading</h3></summary>

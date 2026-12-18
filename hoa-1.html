@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<script>(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);})();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HoA 1: Your Tableau Public profile, and your first data story | Data Viz &amp; Storytelling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skiplink">Skip to content</a>
+<nav class="topnav" aria-label="Site">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="index.html">Data Viz &amp; Storytelling</a>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddk">
+      <a href="about.html"><span class="lbl">Start here</span>About this book</a>
+      <a href="first-day.html"><span class="lbl">Week 1 &middot; Wed Jan 6</span>First day: self-guided</a>
+      <a href="portfolio.html"><span class="lbl">All quarter</span>Your Data Viz Portfolio</a>
+      <a href="recipe.html"><span class="lbl">Every week</span>The Data Story Recipe</a>
+      <a href="syllabus.html"><span class="lbl">Winter 2027</span>Syllabus</a>
+      <a href="schedule.html"><span class="lbl">Winter 2027</span>Schedule</a>
+      <a href="project.html"><span class="lbl">Weeks 2 to 10</span>The Client Project (team)</a>
+      <a href="speaking.html"><span class="lbl">Every week</span>Talking data: story recaps and spotlights</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddc">
+      <a href="chapter1-thinking-like-an-analyst.html"><span class="lbl">Chapter 1 &middot; Week 1</span>Thinking Like an Analyst</a>
+      <a href="chapter2-choosing-the-right-visual.html"><span class="lbl">Chapter 2 &middot; Week 2</span>Choosing the Right Visual</a>
+      <a href="chapter3-building-dashboards-that-tell-a-story.html"><span class="lbl">Chapter 3 &middot; Week 3</span>Building Dashboards That Tell a Story</a>
+      <a href="chapter4-designing-interactive-dashboards.html"><span class="lbl">Chapter 4 &middot; Week 4</span>Designing Interactive Dashboards</a>
+      <a href="chapter5-seeing-change-over-time.html"><span class="lbl">Chapter 5 &middot; Week 5</span>Seeing Change Over Time</a>
+      <a href="chapter6-showing-how-parts-make-up-the-whole.html"><span class="lbl">Chapter 6 &middot; Week 7</span>Showing How Parts Make Up the Whole</a>
+      <a href="chapter7-cut-the-noise-then-direct-attention.html"><span class="lbl">Chapter 7 &middot; Week 8</span>Cut the Noise, Then Direct Attention</a>
+      <a href="chapter8-ai-and-the-data-storyteller.html"><span class="lbl">Chapter 8 &middot; Week 9</span>AI and the Data Storyteller</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddh">HoAs<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddh">
+      <a href="assignments.html"><span class="lbl">Start here</span>All HoAs: how they work and how they're graded</a>
+      <a class="current" href="hoa-1.html"><span class="lbl">HoA 1 &middot; Week 1</span>Your Tableau Public profile, and your first data story</a>
+      <a href="hoa-2.html"><span class="lbl">HoA 2 &middot; Week 2</span>Clean, chart, and meet your manager</a>
+      <a href="hoa-3.html"><span class="lbl">HoA 3 &middot; Week 3</span>Your first story dashboard</a>
+      <a href="hoa-4.html"><span class="lbl">HoA 4 &middot; Week 4</span>Case competition 1: Harbor Lane Coffee</a>
+      <a href="hoa-5.html"><span class="lbl">HoA 5 &middot; Week 5</span>What's changing, and is it real?</a>
+      <a href="hoa-6.html"><span class="lbl">HoA 6 &middot; Week 7</span>What's the mix, and where is it moving?</a>
+      <a href="hoa-7.html"><span class="lbl">HoA 7 &middot; Week 8</span>Case competition 2: Cedar Ridge Outfitters</a>
+      <a href="hoa-8.html"><span class="lbl">HoA 8 &middot; Week 9</span>Fact-check the AI, then your own story</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="dda">AI<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="dda">
+      <a href="primer.html"><span class="lbl">Read first</span>Student AI primer</a>
+      <a href="clients.html"><span class="lbl">Week 2 on</span>Meet your manager: Camille at Cascade Valley</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddd">Data<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddd">
+      <a href="data.html"><span class="lbl">Read first</span>Data dictionary: what every column and category means</a>
+      <a href="cleaning.html"><span class="lbl">Every dataset</span>Cleaning your data: extract, transform, load</a>
+      <a href="data/electric-car-sales.csv"><span class="lbl">Chapter examples</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
+      <a href="data/cascade-valley-er.csv"><span class="lbl">Your Wednesday data</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
+      <a href="data/practice-messy-coffee.csv"><span class="lbl">HoA 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
+      <a href="data/coffee-q1.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Jan to Mar, for practicing a union (.csv)</a>
+      <a href="data/coffee-q2.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Apr to Jun, with one column named differently (.csv)</a>
+      <a href="data/fernway-running.csv"><span class="lbl">HoA 2 tutorial</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
+      <a href="data/harbor-lane-2023-2024.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, old system, 2023 to 2024 (.csv)</a>
+      <a href="data/harbor-lane-2025.csv"><span class="lbl">Case 1 &middot; Week 4</span>Harbor Lane Coffee, new system, 2025 (.csv)</a>
+      <a href="data/cedar-ridge-sales.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)</a>
+      <a href="data/cedar-ridge-returns.csv"><span class="lbl">Case 2 &middot; Week 8</span>Cedar Ridge Outfitters returns, 2023 to 2025 (.csv)</a>
+      </div>
+    </div>
+    <button class="theme-btn" id="themebtn" type="button" aria-label="Switch to dark mode" title="Light or dark"><span class="ico-moon" aria-hidden="true">&#9790;</span><span class="ico-sun" aria-hidden="true">&#9788;</span></button>
+  </div>
+</nav>
+<main class="chapwrap" id="main">
+<header class="chaphead">
+<p class="eyebrow">Hands-on assignment 1 &middot; Week 1 &middot; due Sunday, Jan 10, 11:59 pm</p>
+<h1>HoA 1: Your Tableau Public profile, and your first data story</h1>
+<p class="anchor">Goes with <a href="chapter1-thinking-like-an-analyst.html">Chapter 1: Thinking Like an Analyst</a>. Read the chapter first; this is where you put it to work.</p>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#hoa1-part1"><span class="tnum">1.</span> Part 1: Your Tableau Public profile, and a data story you admire</a>
+<a href="#hoa1-part2"><span class="tnum">2.</span> Part 2: Your first data story (NorthStar Retail)</a>
+</div>
+
+<p class="lede">Part 1: set up your Tableau Public profile and explain a data story you admire. Part 2: your first data story, about NorthStar Retail.</p>
+<p>Turn in both parts as <strong>one document in Canvas</strong> by Sunday, Jan 10, at 11:59 pm. See <a href="assignments.html">all HoAs</a> for how they're graded.</p>
+
+<p>Two parts. Part 1 gets you set up and gets you looking at good data stories made by other people.
+Part 2 is your first data story of your own. Neither part needs Tableau Desktop yet; you'll start using it in Week 2.</p>
+
+<h2 id="hoa1-part1"><span class="num">1</span>Part 1: Your Tableau Public profile, and a data story you admire</h2>
+<ol class="deliver">
+<li><strong>Make your profile.</strong> Create a free account at <a href="https://public.tableau.com" target="_blank" rel="noopener">Tableau Public</a>. Use a name you'd be happy for an employer to see, and add a one-line bio, like "Business Analytics student at WWU. I turn data into decisions." This is where your portfolio will live all quarter. (Rather not be public? See <a href="portfolio.html#private">your options</a>.)</li>
+<li><strong>Explore.</strong> Spend 20 to 30 minutes on <a href="https://public.tableau.com/app/discover/viz-of-the-day" target="_blank" rel="noopener">Viz of the Day</a>, where Tableau features a new viz every weekday. Click into a few. Notice which ones you get right away and which ones you have to work at.</li>
+<li><strong>Pick one good data story.</strong> Choose one viz that you think tells a good data story: it has a point, and you got it quickly. Click the heart to add it to your favorites, so it shows on your profile.</li>
+<li><strong>Explain why it's good,</strong> one or two sentences for each, using the <a href="recipe.html">Data Story Recipe</a>:
+<ul>
+<li><strong>A. Audience:</strong> who do you think it was made for?</li>
+<li><strong>B. Big Idea:</strong> what's its point, in one sentence? (If you can't say it, pick a different viz.)</li>
+<li><strong>C. Context:</strong> what does it compare its numbers to?</li>
+<li><strong>D. Design:</strong> what does the design do to point you at what matters?</li>
+<li><strong>E. The ask:</strong> what does it want you to think or do?</li>
+<li><strong>Exploring or explaining?</strong> And one thing you'd change.</li>
+</ul></li>
+<li><strong>Turn in:</strong> the link to the viz, a screenshot of it, and the link to your own Tableau Public profile.</li>
+</ol>
+<p>No AI for Part 1. This is about your own eye. Don't worry about the "right" words yet; trust your gut about what was easy or hard to read, then try to say why.</p>
+
+<h2 id="hoa1-part2"><span class="num">2</span>Part 2: Your first data story (NorthStar Retail)</h2>
+<div class="callout"><strong>Before you start: the rest of your setup</strong>
+<ol>
+<li>Install Tableau Desktop using the steps and key on the <a href="first-day.html">First Day</a> page, or plan to use the PH 047 and PH 210 labs. Open it once to make sure it launches. If it doesn't, post in the course Q&amp;A so we can fix it before Week 2.</li>
+<li>Sign up for a free Claude account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> and read the <a href="primer.html">student AI primer</a>.</li>
+</ol></div>
+
+<p><strong>The scenario.</strong> You're a new analyst at NorthStar Retail, a fictional store chain.
+Sarah Chen, VP of Sales, forwards you this chart with one line: "Should we roll this out to all
+stores? Need your take by Monday." You'll get 90 seconds with her.</p>
+<figure>
+<img src="img/ch1-northstar-chart.png" alt="Bar chart titled Loyalty App Stores Outperform. NorthStar Retail, average monthly sales per store, October to December 2026. Loyalty app stores: 468 thousand dollars. Non-app stores: 441 thousand dollars. A small note says the app pilot launched in 12 stores in selected major metro markets, and the non-app group is 86 stores.">
+<figcaption>The chart Sarah sent you.</figcaption>
+</figure>
+
+<ol class="deliver">
+<li><strong>Observe (3 to 5 bullets).</strong> What does the chart literally show? Describe only what you see. No interpretation yet.</li>
+<li><strong>Interrogate (short answers).</strong> What information is missing that you'd want before deciding? Give at least one other explanation for the pattern besides "the app works." Look closely at the design: is anything about how the chart is built shaping your first impression?</li>
+<li><strong>Tell the story.</strong> First, fill in a <a href="recipe.html#card">story card</a>: one sentence for each ingredient, A to E. (Your D is about Sarah's chart: what would you change?) Then write what you'd actually say to Sarah in 90 seconds (about 200 words). Lead with your takeaway, use specific numbers, say why it matters to her, and end with a recommendation or an ask.</li>
+<li><strong>Face the skeptic.</strong> Sarah pushes back. What's the toughest question she'd ask, and how would you answer it?</li>
+<li><strong>Compare with AI (after steps 1 to 4 are done).</strong> Give Claude the chart and ask: "Should NorthStar roll out this app to all stores?" In 2 or 3 sentences, write what AI noticed that you didn't, what you noticed that it didn't, and whether it questioned the chart or took it at face value.</li>
+</ol>
+<div class="callout callout-ai"><strong>AI rules for this assignment</strong>
+<p>Part 1, and steps 1 to 4 of Part 2, are yours alone: no AI. Step 5 is where AI comes in. Add a short AI note at the end
+naming the tool you used and what you asked it. When in doubt, just tell me what you did.</p></div>
+<p><strong>Grading:</strong> complete/incomplete. I'm looking for real thinking, not polish.</p>
+<div class="callout"><strong>Next Monday: our first day in the room</strong>
+<p>Bring your NorthStar story (step 3). We'll talk about this chart together, you'll take your first steps in
+Tableau, and two analysts from Brooks Running will show how they think about data on the job. Your pod
+meets for the first time on Wednesday, where you'll tell your story out loud in 90 seconds. Read
+<a href="speaking.html">Talking Data</a> to see how story recaps work.</p></div>
+<p><strong>Due:</strong> Sunday of Week 1 at 11:59 pm. Submit in Canvas.</p>
+
+<nav class="pn" aria-label="Assignments"><a href="assignments.html"><span class="pn-k">&larr; All HoAs</span><span class="pn-t">Assignments</span></a><a class="pn-next" href="hoa-2.html"><span class="pn-k">HoA 2 &rarr;</span><span class="pn-t">Clean, chart, and meet your manager</span></a></nav>
+
+</main>
+<a href="#toc" class="tocbtn" id="tocbtn" hidden>Contents &uarr;</a>
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.dd-btn[data-dd]'));
+  function closeAll(){btns.forEach(function(b){var m=document.getElementById(b.getAttribute('data-dd'));m.classList.remove('open');b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.getAttribute('data-dd'));var open=m.classList.contains('open');closeAll();if(!open){m.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.querySelectorAll('[data-expires]').forEach(function(el){if(new Date()>=new Date(el.getAttribute('data-expires')+'T00:00:00'))el.remove();});
+  var th=document.getElementById('themebtn');
+  if(th){var setLbl=function(){var d=document.documentElement.getAttribute('data-theme')==='dark';th.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');};setLbl();
+    th.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',d);try{localStorage.setItem('theme',d);}catch(e){}setLbl();});}
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
+  if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+})();
+</script>
+</body></html>

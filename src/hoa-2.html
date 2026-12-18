@@ -1,0 +1,238 @@
+<header class="chaphead">
+<p class="eyebrow">Hands-on assignment 2 &middot; Week 2 &middot; due Sunday, Jan 17, 11:59 pm</p>
+<h1>HoA 2: Clean, chart, and meet your manager</h1>
+<p class="anchor">Goes with <a href="chapter1-thinking-like-an-analyst.html">Chapter 1: Thinking Like an Analyst</a> and <a href="chapter2-choosing-the-right-visual.html">Chapter 2: Choosing the Right Visual</a>. Read the chapter first; this is where you put it to work.</p>
+</header>
+
+<div class="toc" id="toc"><strong>Contents</strong>
+<a href="#fernway"><span class="tnum">1.</span> Part 1a: Your first look at data in Tableau (Fernway Running)</a>
+<a href="#tutorial"><span class="tnum">2.</span> Part 1b: Clean the data, then six questions, six charts</a>
+<a href="#lab"><span class="tnum">3.</span> Part 2: Meet your manager</a>
+</div>
+
+<p class="lede">Part 1a (Monday): your first look at data in Tableau. Part 1b: clean the data, then six questions, six charts. Part 2 (Wednesday): meet Camille and answer her first question.</p>
+<p>Turn in both parts as <strong>one document in Canvas</strong> by Sunday, Jan 17, at 11:59 pm. See <a href="assignments.html">all HoAs</a> for how they're graded.</p>
+
+<h2 id="fernway"><span class="num">1</span>Part 1a: Your first look at data in Tableau (Fernway Running)</h2>
+<p class="eyebrow">HoA 2, Part 1a (practice) &middot; In class, Monday Jan 11, after the lecture &middot; about 30 minutes in class for Parts 1 to 3; finish Parts 4 and 5 on your own</p>
+<div class="tut-head">
+<p><strong>The situation.</strong> Today two analysts from Brooks Running visit class, so your first time in Tableau is about running
+shoes too. Fernway Running Co. sells three lines of shoes. Its VP of sales has budget to push one line harder next
+season. Her question: <strong>"Which shoe line should we bet on, and where?"</strong> Work with the person next to you.</p>
+<p><strong>You will need:</strong></p><ul><li>Tableau (on the lab computers, or your own laptop: see the <a href="first-day.html">First Day</a> page)</li><li>Data: <a href="data/fernway-running.csv">fernway-running.csv</a> (fictional; not Brooks data). Every column is explained in the <a href="data.html#fernway">Data Dictionary</a>.</li></ul>
+<p><strong>When you finish, you will be able to:</strong></p><ul><li>Connect Tableau to a file</li><li>Tell dimensions from measures</li><li>Build and sort a bar chart, and a line chart over time</li><li>Use a filter</li><li>Write a simple calculated field</li></ul>
+</div>
+<table class="sumtable">
+<tr><th>Shoe line</th><th>What it is</th></tr>
+<tr><td><strong>Road</strong></td><td>Everyday running shoes for pavement. The most common kind.</td></tr>
+<tr><td><strong>Trail</strong></td><td>Grippy, protective shoes for dirt and mountain trails.</td></tr>
+<tr><td><strong>Racing</strong></td><td>Lightweight, snug shoes for races and fast workouts, often with a carbon plate in the sole. The most expensive.</td></tr>
+</table>
+<p>Channels: <em>Running stores</em> are independent shops that carry Fernway; <em>Online</em> is Fernway's website; <em>Fernway stores</em> are the brand's own stores.</p>
+<div class="callout"><strong>How to read a formula</strong>
+<p>You'll write your first calculated field today. Five things to know:</p>
+<ul>
+<li><code>[Square brackets]</code> hold a field name, spelled exactly as it is in the Data pane.</li>
+<li><code>SUM( )</code> adds up all the rows in each mark (each bar or dot). <code>COUNTD( )</code> counts how many <em>different</em> values there are.</li>
+<li><code>"Quotes"</code> mean text. Numbers have no quotes.</li>
+<li><code>IF ... THEN ... ELSE ... END</code> is a rule: if this is true, use that, otherwise use the other. Every IF needs an END.</li>
+<li>Tableau runs the formula separately for each mark in your chart, so one formula gives each region, month, or product its own answer.</li>
+</ul>
+<p>Every formula in this book has a "What this means" note under it. Read it before you move on.</p></div>
+<div class="callout"><strong>Tableau's screen in 60 seconds</strong>
+<p>First time in Tableau? These are the parts every tutorial in this book names:</p>
+<ul>
+<li><strong>Data pane</strong> (left side): every column in your file, listed as a field. You drag fields from here.</li>
+<li><strong>Columns and Rows shelves</strong> (the two long strips across the top): drop a field on Columns to spread it left to right, on Rows to stack it top to bottom.</li>
+<li><strong>Marks card</strong> (left of the chart): Color, Size, Label, Detail, Tooltip, and Text. Drop a field here to change how each bar, line, or dot looks.</li>
+<li><strong>Filters shelf</strong> (just above the Marks card): drop a field here to keep only some of the data.</li>
+<li><strong>Show Me</strong> (button at the top right): Tableau's menu of chart types. Click fields first, then a chart.</li>
+<li><strong>Sheet tabs</strong> (along the bottom): each tab is one chart. The small icons next to them add a new worksheet, dashboard, or story.</li>
+</ul>
+<p>A field on a shelf is called a <strong>pill</strong>. Blue pills are categories; green pills are continuous numbers or dates. Right-click any pill for its options. Made a mess? Ctrl+Z (Cmd+Z on a Mac) undoes it.</p></div>
+<h3>Part 1: Connect and meet the data</h3>
+<ol class="steps">
+<li>Download fernway-running.csv. Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose the file. <span class="see">the Data Source page, with a grid of rows at the bottom.</span></li>
+<li>Read the first few rows. Each row is one shoe model, in one region, through one channel, in one month.</li>
+<li>Click <em>Sheet 1</em> at the bottom. <span class="see">the Data pane on the left, listing the fields. Tableau turns column names like <em>shoe_line</em> into friendlier ones like <em>Shoe Line</em>.</span></li>
+<li>Notice the two groups of fields. <strong>Dimensions</strong> (like Region and Shoe Line) are categories you slice the data by. <strong>Measures</strong> (like Sales and Pairs Sold) are the numbers you measure.</li>
+</ol>
+<h3>Part 2: What sells the most?</h3>
+<ol class="steps">
+<li>Drag <em>Sales</em> to the Columns shelf. <span class="see">one long bar, total sales for the year.</span></li>
+<li>Drag <em>Shoe Line</em> to the Rows shelf. <span class="see">three bars, one per line.</span></li>
+<li>Click the <em>Sort Descending</em> button in the toolbar. <span class="see">Road on top.</span></li>
+<li>Hover over a bar. <span class="see">a tooltip with the exact sales number.</span></li>
+<li>Right-click the <em>Sheet 1</em> tab, choose <em>Rename</em>, and call it <strong>Sales by Line</strong>.</li>
+<li>Easy answer: Road. But is the biggest line the best bet for next season? Keep going.</li>
+</ol>
+<h3>Part 3: What's growing?</h3>
+<ol class="steps">
+<li>Click the <em>New Worksheet</em> icon (next to the sheet tabs).</li>
+<li>Drag <em>Month</em> to Columns. Right-click it and choose the second <em>Month</em> in the list (the one that shows a month and year, like May 2026). <span class="see">the pill turns green.</span></li>
+<li>Drag <em>Sales</em> to Rows and <em>Shoe Line</em> to Color on the Marks card. <span class="see">three lines, one per shoe line.</span></li>
+<li>Which line is climbing? Which is flat? Rename the sheet <strong>Sales over Time</strong>.</li>
+</ol>
+<p><em>Out of time? Stop here in class and finish Parts 4 and 5 as homework. It goes in HoA 2, due Sunday. Our guests are more important than Part 5.</em></p>
+<h3>Part 4: Where?</h3>
+<ol class="steps">
+<li>New worksheet. Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Sort descending.</li>
+<li>Drag <em>Shoe Line</em> to the Filters shelf. Uncheck everything except the line you're most interested in from Part 3, and click OK.</li>
+<li>Right-click the Shoe Line filter and choose <em>Show Filter</em>. <span class="see">a filter box on the right. Try switching lines.</span></li>
+<li>Rename the sheet <strong>Line by Region</strong>.</li>
+</ol>
+<h3>Part 5: Is anything odd? (if you have time)</h3>
+<ol class="steps">
+<li>From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Return Rate</strong> and type: <code>SUM([Pairs Returned]) / SUM([Pairs Sold])</code>. Click OK. <span class="see">Return Rate in the Data pane.</span> <span class="means">Add up every pair returned, then divide by every pair sold. The answer is the share of pairs that came back, so 0.08 means 8 out of 100. Tableau does this for each mark in your chart, so each shoe line gets its own rate.</span></li>
+<li>Right-click Return Rate in the Data pane, choose <em>Default Properties</em>, <em>Number Format</em>, then <em>Percentage</em> with 1 decimal.</li>
+<li>New worksheet. Drag <em>Shoe Line</em> to Rows, <em>Channel</em> to Columns, and <em>Return Rate</em> to Text. <span class="see">a small table of return rates. One cell is much higher than the rest.</span></li>
+<li>Drag <em>Return Rate</em> to Color too, so the odd cell stands out. Rename the sheet <strong>Returns</strong>.</li>
+</ol>
+<div class="callout"><strong>Part 1a check-off (complete/incomplete): goes in HoA 2</strong><p>A screenshot of the one chart that best supports your answer, plus three sentences:</p>
+<ul>
+<li><strong>B.</strong> Your Big Idea for the VP: which line, where, and why it matters.</li>
+<li><strong>C.</strong> What you compared to get there, and one thing that makes you less sure.</li>
+<li><strong>E.</strong> What you'd ask her to do.</li>
+</ul>
+<p>Notice what happened: the first chart gave you an easy answer. Thinking like an analyst means asking the next
+question. Keep your answer in mind when our guests talk.</p></div>
+
+<div class="callout callout-ai"><strong>Questions you could ask our guests</strong>
+<ul>
+<li>How would you answer the Fernway question? What would you look at first?</li>
+<li>When someone asks you for "a dashboard," what do you ask them before you build anything?</li>
+<li>What's a time the data said one thing and the real answer was something else?</li>
+<li>How much of your week is cleaning and preparing data, versus building and presenting?</li>
+<li>How do you use AI in your work now, and where don't you trust it?</li>
+<li>What would make a student stand out when applying for an internship on your team?</li>
+</ul>
+<p>Write down one question of your own before they arrive.</p></div>
+
+<h2 id="tutorial"><span class="num">2</span>Part 1b: Clean the data, then six questions, six charts</h2>
+<p class="eyebrow">HoA 2, Part 1b (practice) &middot; In class, Wednesday Jan 13 &middot; about 50 minutes, finish on your own</p>
+<div class="tut-head">
+<p><strong>The situation.</strong> Two short tutorials. First, clean a small messy file using the five-step check from section 6. Then
+answer six quick questions from Superstore's new regional manager, Dana, each with the chart type that fits it
+best.</p>
+<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: <a href="data/practice-messy-coffee.csv">practice-messy-coffee.csv</a> (for Part A) and Sample - Superstore, which comes with Tableau (for Part B). See the <a href="data.html#superstore">Data Dictionary</a> for what Superstore's fields mean.</li></ul>
+<p><strong>When you finish, you will be able to:</strong></p><ul><li>Run the five-step data check and keep a cleaning log</li><li>Fix text numbers, impossible values, spellings, test rows, and duplicates</li><li>Build a bar, line, 100% stacked bar, histogram, scatterplot, and big-number chart</li><li>Compare a mean and a median</li></ul>
+</div>
+<h3>Part A, step 1: Connect and find out what one row is</h3>
+<ol class="steps">
+<li>Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose practice-messy-coffee.csv.</li>
+<li>On the Data Source page, read the grid at the bottom. Each row is one store in one month.</li>
+<li>Do the math: 3 stores &times; 8 months = 24 rows expected. <span class="see">Tableau shows 28 rows just above the grid. Four rows are extra. Write that down.</span></li>
+</ol>
+<h3>Part A, step 2: Check the types</h3>
+<ol class="steps">
+<li>Look at the small icon above each column: <strong>#</strong> number, <strong>Abc</strong> text, a calendar for dates. <span class="see"><em>sales</em> shows Abc, because of the "$" and commas.</span></li>
+<li>Click <em>Sheet 1</em>. From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Sales ($)</strong> and type: <code>FLOAT(REPLACE(REPLACE([Sales], "$", ""), ",", ""))</code>. <span class="see">Sales ($) in the Data pane with a # icon.</span> <span class="means">Your Sales column is text like "$1,240", so Tableau can't add it up. Read it from the inside out: the inner REPLACE swaps every "$" for nothing, the outer REPLACE does the same for every comma, and FLOAT turns what's left, "1240", into a real number.</span></li>
+<li>Make another calculated field called <strong>Month (date)</strong>: <code>DATEPARSE("yyyy-MM", [Month])</code>. <span class="see">a calendar icon next to it.</span> <span class="means">Month is stored as text like "2025-03". DATEPARSE tells Tableau the pattern of that text: four digits for the year (yyyy), a dash, then two for the month (MM). Now Tableau treats it as a real date and can put the months in order on a time axis.</span></li>
+</ol>
+<h3>Part A, step 3: Check the ranges</h3>
+<ol class="steps">
+<li>In the Data pane, click <em>Wait Minutes</em>. Open <em>Show Me</em> (top right) and click the histogram. <span class="see">most bars between about 8 and 16, and a lonely bar way out at 999.</span></li>
+<li>No coffee shop has a 16-hour wait. Blank out just the bad values, keeping the rows' sales. Create a calculated field called <strong>Wait (clean)</strong>: <code>IF [Wait Minutes] &gt;= 300 THEN NULL ELSE [Wait Minutes] END</code>. Make the histogram again with it. <span class="see">the 999 bar is gone.</span> <span class="means">A rule, row by row: if the wait is 300 minutes or more (impossible for a coffee shop), leave it blank (NULL). Otherwise keep the wait as it is. Blanks are skipped in averages, so one bad entry can't drag your numbers. Every IF needs an END.</span></li>
+</ol>
+<h3>Part A, step 4: Check the categories</h3>
+<ol class="steps">
+<li>New sheet. Drag <em>Store</em> to Rows. <span class="see">five names: College Way, Market Square, Pier St., Pier Street, and TEST.</span></li>
+<li>In the Data pane, right-click <em>Store</em>, choose <em>Create</em>, then <em>Group</em>. Ctrl-click (Cmd-click on a Mac) <em>Pier St.</em> and <em>Pier Street</em>, click <em>Group</em>, and name it <strong>Pier Street</strong>. Use <strong>Store (group)</strong> from now on.</li>
+<li>Drag Store (group) to Filters and uncheck <em>TEST</em>. Right-click the filter, choose <em>Apply to Worksheets</em>, then <em>All Using This Data Source</em>.</li>
+<li>Drag <em>Month (date)</em> to Rows next to the store, right-click it, and choose the second <em>Month</em>. Drag the count field at the bottom of the Data pane (<em>practice-messy-coffee.csv (Count)</em>) to Text. <span class="see">every row shows 1, except two that show 2: Market Square in March and May.</span></li>
+<li>Tableau Desktop can't delete one row, so fix it at the source. Open the CSV in Notepad (Windows) or TextEdit (Mac), delete one copy of each repeated line, and save. In Tableau, choose the <em>Data</em> menu, then <em>Refresh</em>. <span class="see">the 2s are now 1s, and there are 24 store-months.</span></li>
+</ol>
+<h3>Part A, step 5: Decide and log</h3>
+<ol class="steps">
+<li>Make a bar chart: Store (group) on Rows, Sales ($) on Columns. <span class="see">a small note at the bottom right of the view, like "2 nulls." Two months have no sales recorded. Flag them; don't guess.</span></li>
+<li>Write your cleaning log: for sales as text, the 999 waits, the two spellings, the TEST store, the duplicates, and the blanks, say what you did (fix, exclude, or flag) and why.</li>
+</ol>
+<h3>Part B: Six questions, six charts (Sample - Superstore)</h3>
+<ol class="steps">
+<li>Connect to <em>Sample - Superstore</em> (start page, under Saved Data Sources). Make each chart on its own sheet and name the sheet for its question.</li>
+<li><strong>"Which sub-categories sell the most?"</strong> (ranking): <em>Sub-Category</em> to Rows, <em>Sales</em> to Columns, sort descending.</li>
+<li><strong>"How have sales changed over time?"</strong> (change): <em>Order Date</em> to Columns, right-click, choose the second <em>Month</em>. <em>Sales</em> to Rows.</li>
+<li><strong>"What share of sales comes from each customer segment?"</strong> (parts of a whole): <em>Sales</em> to Columns, <em>Segment</em> to Color. Drag <em>Sales</em> onto Label, right-click it, Quick Table Calculation, <em>Percent of Total</em>. <span class="see">one bar split into three labeled shares.</span> <span class="means">A quick table calculation does math on the numbers already in your chart. Percent of Total divides each segment's sales by the total of all segments, so the pieces add to 100%.</span></li>
+<li><strong>"How big is a typical order?"</strong> (distribution): click <em>Sales</em>, Show Me, histogram. Then on a new sheet drag <em>Sales</em> to Text, right-click, <em>Measure</em>, <em>Average</em>; do it again with <em>Median</em>. <span class="see">the average is much bigger than the median. A few huge orders pull it up.</span></li>
+<li><strong>"Do customers who buy more also bring more profit?"</strong> (relationship): <em>Sales</em> to Columns, <em>Profit</em> to Rows, <em>Customer Name</em> to Detail. <span class="see">a cloud of dots, one per customer.</span></li>
+<li><strong>"What were total sales?"</strong> (one number): <em>Sales</em> to Text. Click Text on the Marks card and make the font large. Give it a title that says what the number is.</li>
+</ol>
+<div class="callout"><strong>Part 1b check-off (complete/incomplete): goes in HoA 2</strong><p>Your cleaning log from Part A. Then pick the one Part B chart Dana should see first, fix it up using
+section 7 (title, axis labels with units, readable numbers), and submit a screenshot with two sentences:</p>
+<ul>
+<li><strong>B.</strong> Your Big Idea for Dana, in one sentence.</li>
+<li><strong>D.</strong> Why that chart type fits her question better than the others you made.</li>
+</ul></div>
+
+<h2 id="lab"><span class="num">3</span>Part 2: Meet your manager</h2>
+<p class="eyebrow">HoA 2, Part 2 &middot; Wednesday, finish as homework</p>
+<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (the five-step data check, and picking the chart that fits the question) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
+
+<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 2</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Welcome! Good news, I think. The quarterly report says our average wait is 39 minutes. Our target is under 45, so leadership is happy. Before I tell them we're fine, can you check? I want to know what waiting here is actually like for patients.</p><p><strong>The decision:</strong> Whether Camille tells leadership "we're fine," or asks for changes.</p><p><strong>Listen for:</strong> what patients actually live through, not just the middle number. Ask her what "too long" means.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="callout" id="business-problem"><strong>The business problem: Is the average hiding the real problem?</strong>
+<p>The hospital manages to one number, average wait, and that number is on target. Your job is to check whether the number the team watches matches what patients actually go through. Underneath, this is a question about whether a business is measuring the right thing.</p>
+<p><strong>Where you'd see this at any company:</strong> A call center's average hold time. An airline's average delay. A delivery company's average shipping time. A software team's average response to support tickets. Any business that measures service with an average has this question.</p>
+<p><strong>What you're practicing:</strong> checking a KPI against what customers experience, mean vs. median, distributions, and cleaning bad records.</p>
+<p><strong>How to talk about it later.</strong> Don't say "I analyzed hospital data in Tableau." Say what business problem you helped solve. Fill in the brackets once you know your answer:</p>
+<ul>
+<li><strong>Resume bullet:</strong> Tested whether a service KPI was hiding a customer problem, using Tableau and distribution analysis on 17,000 records; found [what you found] and recommended [your ask].</li>
+<li><strong>In an interview:</strong> "My manager's report said we were on target. Before she told leadership, I checked whether that average matched what customers actually experienced. I found [...], so I recommended [...]."</li>
+</ul></div>
+
+<p><strong>Start in class Wednesday, finish as homework.</strong> Starting this week, Wednesdays are your
+workday. You're a junior analyst on the emergency services team at Cascade Valley Medical Center, a
+(fictional) regional hospital. Your manager is Camille Hartley, Director of Emergency Services. Every lab
+week she gives you a new business problem, and you work with the same data all quarter, so you get to know
+it the way a real analyst knows their company's data.</p>
+<table class="sumtable">
+<tr><th>Your data</th><th>Your manager</th></tr>
+<tr><td><a href="data/cascade-valley-er.csv">Cascade Valley Medical Center</a> emergency room visits, 2023 to 2025 (fictional patients)</td><td>Camille Hartley, Director of Emergency Services</td></tr>
+</table>
+<p>Before you open the file, read the ER section of the <a href="data.html#er">Data Dictionary</a>: what one row is, and what every column and category means.</p>
+<p><strong>How this week runs.</strong> Monday Jan 11 is our first day in the room, with guests from Brooks
+Running. Wednesday starts with your pod's first <a href="speaking.html">story recap</a>: tell your
+NorthStar story in 90 seconds. Then the tutorial above, then meet Camille and start your analysis.</p>
+<h3 id="track">Then: your task for Camille</h3>
+<ol class="deliver">
+<li><strong>Check and clean (about 15 minutes).</strong> Run the five-step check from section 6 on the ER data: one row, types, ranges, categories, then decide and log. The file has problems to find. Start your cleaning log; it goes in your write-up.</li>
+<li><strong>Explore first, no AI.</strong> Open the ER data in Tableau. Make at least three rough exploring charts. Write down two things that surprised you and one thing that looks wrong or confusing.</li>
+<li><strong>Interview your AI Client.</strong> Your client has a business question for you this week. Use Who, What, Why, How, and What if to find out what they need. The link to the AI Client is in Canvas. Save the transcript.</li>
+<li><strong>Get chart options.</strong> Use the prompt in section 9 to ask Claude for two or three chart options. Pick one and write why.</li>
+<li><strong>Build and publish.</strong> Build one explaining chart that answers your client's question. Title it, label it, cite the source. <a href="portfolio.html#publish">Publish to Tableau Public</a> (the first time, follow the steps on that page).</li>
+<li><strong>Write the client email.</strong> About 150 words to your client: your answer in the first sentence, the link, one or two numbers that back it up, and what you'd look at next.</li>
+<li><strong>Get ready to talk.</strong> Next week you'll present this chart at your pod's story recap (on Wednesday, since Monday is MLK Day). Write your first line (your point) and your last line (your recommendation).</li>
+</ol>
+
+<div class="callout"><strong>What to submit in Canvas: HoA 2, one document</strong>
+<p><strong>Part 1:</strong> your practice check-offs (1a and 1b) from the tutorial, graded complete or incomplete. <strong>Part 2:</strong> your analysis for Camille, organized by the <a href="recipe.html#writeup">recipe</a> (see <a href="recipe.html#example-writeup">a strong example</a>). Each piece of your work goes under the ingredient it serves.</p>
+<ol>
+<li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. Add 2 or 3 lines on what you learned from your AI Client that you didn't know going in.</li>
+<li><strong>B. Big Idea:</strong> one sentence. Your dashboard title should say the same thing.</li>
+<li><strong>C. Context and guardrails:</strong> your key number and what you compared it to, one other explanation, the main limit of the data, and your <a href="cleaning.html#log">cleaning log</a> (what you found, and whether you fixed, excluded, or flagged it).</li>
+<li><strong>D. Design:</strong> your Tableau Public link, and one or two sentences on why you chose that chart.</li>
+<li><strong>E. The ask:</strong> your client email (about 150 words), ending with the ask.</li>
+<li><strong>Reflection:</strong> your AI decision log (3 to 5 lines: what you asked, kept, rejected, and why), your story recap note (the question you got and the ingredient your pod said was weakest), and one resume bullet.</li>
+</ol>
+<p><strong>Attach:</strong> your AI Client transcript.</p>
+<p><strong>Due:</strong> Sunday of Week 2 at 11:59 pm.</p></div>
+
+<h3 id="moves">Tableau moves you'll need</h3>
+<p>Your tutorial used Superstore. Camille's ER data needs a few clicks the tutorial didn't show, so here
+they are. They show you <em>how</em>, not what you'll find: which ones you use depends on your story. Field
+names below are what Tableau calls each column once it's loaded (it turns <em>patient_waittime</em> into
+<em>Patient Waittime</em>, for example).</p>
+<details class="moves"><summary>The clicks you may need</summary>
+<ol class="steps">
+<li><strong>Blank out the impossible waits.</strong> <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Wait (clean)</strong>: <code>IF [Patient Waittime] &gt;= 300 THEN NULL ELSE [Patient Waittime] END</code>. <span class="means">Row by row: if the wait is 300 minutes or more, no real ER visit, leave it blank. Otherwise keep it. Blanks are skipped in averages and medians, so the bad entries can't move your numbers. Count how many you blanked for your cleaning log.</span></li>
+<li><strong>Average and median, side by side.</strong> New sheet. Drag <em>Wait (clean)</em> to Text, right-click it, <em>Measure</em>, <em>Average</em>. Drag it again and set that one to <em>Median</em>.</li>
+<li><strong>The spread, as a histogram.</strong> Click <em>Wait (clean)</em>, open <em>Show Me</em>, and click the histogram. Right-click <em>Wait (clean) (bin)</em> in the Data pane, <em>Edit</em>, and set <em>Size of bins</em> to 10. <span class="means">Each bar counts the visits whose wait fell in one 10-minute range: 0 to 9, 10 to 19, and so on. The long right side is the patients who waited longest.</span></li>
+<li><strong>Mark the target.</strong> Open the <em>Analytics</em> pane, drag <em>Reference Line</em> onto the histogram, drop it on <em>Table</em>, and set <em>Value</em> to a constant: the target your client named.</li>
+<li><strong>What share waited too long?</strong> Ask your client what "too long" means first. Then make a calculated field called <strong>Waited too long</strong>: <code>IF ISNULL([Wait (clean)]) THEN NULL ELSEIF [Wait (clean)] &gt; 30 THEN 1 ELSE 0 END</code>, and change 30 to your client's number. Drag it to Text, right-click, <em>Measure</em>, <em>Average</em>, and format it as a percentage. <span class="means">Every visit gets a 1 if the wait was over the line and a 0 if not. Blank waits stay blank. The average of a pile of 1s and 0s is the share that are 1s, so 0.25 means 1 in 4 visits waited too long.</span></li>
+<li><strong>Satisfaction, cleaned.</strong> Make <strong>Sat (clean)</strong>: <code>IF [Patient Sat Score] &gt;= 0 AND [Patient Sat Score] &lt;= 10 THEN [Patient Sat Score] END</code>. Use <em>Measure</em>, <em>Count</em> on it to see how many patients answered. <span class="means">Keep only scores on the real 0 to 10 scale; anything else becomes blank. Count skips blanks, so it tells you how many surveys you actually have.</span></li>
+</ol></details>
+<div class="callout callout-warn"><strong>Data notes before you start</strong>
+<ul>
+<li>each row is one visit. Not every patient filled out a satisfaction survey, so that column has blanks. At least three columns also have values no real ER could have. Find them before you average anything.</li>
+</ul></div>
+
+<nav class="pn" aria-label="Assignments"><a href="hoa-1.html"><span class="pn-k">&larr; HoA 1</span><span class="pn-t">Your Tableau Public profile, and your first data story</span></a><a class="pn-next" href="hoa-3.html"><span class="pn-k">HoA 3 &rarr;</span><span class="pn-t">Your first story dashboard</span></a></nav>

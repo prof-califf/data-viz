@@ -37,6 +37,18 @@ COURSE = [
     ("speaking.html", "Every week", "Talking data: story recaps and spotlights"),
 ]
 
+HOAS = [("assignments.html", "Start here", "All HoAs: how they work and how they're graded")] + [
+    (f"hoa-{n}.html", f"HoA {n} &middot; {lbl}", t) for n, lbl, t in [
+    (1, "Week 1", "Your Tableau Public profile, and your first data story"),
+    (2, "Week 2", "Clean, chart, and meet your manager"),
+    (3, "Week 3", "Your first story dashboard"),
+    (4, "Week 4", "Case competition 1: Harbor Lane Coffee"),
+    (5, "Week 5", "What's changing, and is it real?"),
+    (6, "Week 7", "What's the mix, and where is it moving?"),
+    (7, "Week 8", "Case competition 2: Cedar Ridge Outfitters"),
+    (8, "Week 9", "Fact-check the AI, then your own story"),
+]]
+
 AI_PAGES = [
     ("primer.html", "Read first", "Student AI primer"),
     ("clients.html", "Week 2 on", "Meet your manager: Camille at Cascade Valley"),
@@ -47,10 +59,10 @@ DATA = [
     ("cleaning.html", "Every dataset", "Cleaning your data: extract, transform, load"),
     ("data/electric-car-sales.csv", "Chapter examples", "Electric car sales by country, 2010 to 2025 (.csv)"),
     ("data/cascade-valley-er.csv", "Your Wednesday data", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
-    ("data/practice-messy-coffee.csv", "Ch. 2 tutorial", "A small messy file for practicing the five-step data check (.csv)"),
+    ("data/practice-messy-coffee.csv", "HoA 2 tutorial", "A small messy file for practicing the five-step data check (.csv)"),
     ("data/coffee-q1.csv", "Combine tutorial", "Coffee sales, Jan to Mar, for practicing a union (.csv)"),
     ("data/coffee-q2.csv", "Combine tutorial", "Coffee sales, Apr to Jun, with one column named differently (.csv)"),
-    ("data/fernway-running.csv", "Ch. 1 tutorial", "Fernway Running Co. monthly shoe sales, 2026 (.csv)"),
+    ("data/fernway-running.csv", "HoA 2 tutorial", "Fernway Running Co. monthly shoe sales, 2026 (.csv)"),
     ("data/harbor-lane-2023-2024.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee, old system, 2023 to 2024 (.csv)"),
     ("data/harbor-lane-2025.csv", "Case 1 &middot; Week 4", "Harbor Lane Coffee, new system, 2025 (.csv)"),
     ("data/cedar-ridge-sales.csv", "Case 2 &middot; Week 8", "Cedar Ridge Outfitters sales, 2023 to 2025 (.csv)"),
@@ -72,7 +84,8 @@ PAGES = [
     ("first-day.html", "First day", "page"),
     ("speaking.html", "Talking data", "page"),
     ("primer.html", "Student AI primer", "page"),
-] + [(f, t, "chapter") for f, _, t in CHAPTERS if f]
+ ("assignments.html", "Hands-on Assignments", "page"),
+] + [(f, t, "chapter") for f, _, t in CHAPTERS if f] + [(f, f"HoA {i}: {t}", "chapter") for i, (f, _, t) in enumerate(HOAS[1:], 1)]
 
 
 def menu(items, current):
@@ -100,6 +113,12 @@ def nav(current):
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddc">Chapters<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="ddc">
       {menu(CHAPTERS, current)}
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddh">HoAs<span class="caret">&#9660;</span></button>
+      <div class="dd-menu" id="ddh">
+      {menu(HOAS, current)}
       </div>
     </div>
     <div class="dd">
