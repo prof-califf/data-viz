@@ -500,3 +500,5 @@ html[data-theme=dark] h3.sh .ttl .bq-label{color:#8fb4e6}
 .vp-q-note{font-size:14.5px;color:var(--muted);margin:.4rem 0 0}
 html[data-theme=dark] .vp-q{background:#1d2633;border-left-color:#8fb4e6}
 html[data-theme=dark] .vp-q-label{color:#8fb4e6}
+.bigbtn{display:inline-block;background:#1f4e8c;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:1.05rem;padding:.7rem 1.3rem;border-radius:8px;margin:.2rem 0}
+.bigbtn:hover{background:#163a6a}
