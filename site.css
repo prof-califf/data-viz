@@ -416,3 +416,18 @@ h2 .num{min-width:0;margin-right:.75rem}
 html[data-theme=dark] .steps>li{background:#1b1f25;border-color:#2c323a}
 html[data-theme=dark] .steps>li::before{background:#3a414b}
 html[data-theme=dark] .see{background:#22272e}
+/* tutorial steps, intro-to-mis style */
+.steps{list-style:decimal;counter-reset:none;margin:.4rem 0 1.4rem 1.4rem;padding:0}
+.steps>li{counter-increment:none;position:static;padding:0 0 0 .2rem;margin:.55rem 0;border:none;border-radius:0;background:none;line-height:1.6}
+.steps>li::before{content:none}
+.steps>li::marker{font-weight:600;color:var(--muted)}
+.see{display:block;font-size:15px;color:var(--muted);margin-top:.2rem;padding:0;background:none}
+.see::before{content:"You should see: ";font-weight:600;color:var(--teal-dark)}
+.chapwrap h3:has(+ ol.steps){padding-bottom:0;border-bottom:none}
+h3.sh{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:2.6rem 0 .7rem;padding-top:.9rem;border-top:2px solid var(--ink)}
+h3.sh .badge{font-family:var(--sans,Inter,sans-serif);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--pink);color:#fff;padding:5px 9px;border-radius:3px}
+h3.sh .ttl{font-size:1.2rem;font-weight:600}
+h3.sh .num{display:none}
+html[data-theme=dark] .steps>li{background:none}
+html[data-theme=dark] .see{background:none}
+html[data-theme=dark] h3.sh{border-top-color:#555}

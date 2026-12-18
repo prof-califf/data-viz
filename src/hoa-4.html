@@ -32,45 +32,45 @@ dashboard they can all use: a map, a trend, and a breakdown, with a filter, clic
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Add a filter that changes every chart</li><li>Create a filter action and a highlight action</li><li>Rewrite a tooltip as a sentence</li><li>Make a title that changes with the filter</li><li>Test a dashboard as a first-time user</li></ul>
 </div>
-<h3>Step 1: Three sheets</h3>
+<h3 class="sh"><span class="badge">Step 1</span><span class="ttl">Three sheets</span></h3>
 <ol class="steps">
 <li><strong>Profit Map:</strong> double-click <em>State/Province</em> (called <em>State</em> in some versions). <span class="see">a map. Drag <em>Profit</em> to Color. Click Color, Edit Colors, and pick a diverging palette so losses and profits look different. Then drag <em>Region</em> to the Filters shelf, leave every region checked, and click OK. (A dashboard can only offer a filter for a field the sheet already uses, so this puts Region within reach.) Rename the sheet <strong>Profit Map</strong>.</span></li>
 <li><strong>Sales over Time:</strong> new sheet. <em>Order Date</em> to Columns (second <em>Month</em>), <em>Sales</em> to Rows. Rename it <strong>Sales over Time</strong>.</li>
 <li><strong>Sub-Category Profit:</strong> new sheet. <em>Sub-Category</em> to Rows, <em>Profit</em> to Columns, sort descending, <em>Profit</em> to Color. Rename it <strong>Sub-Category Profit</strong>.</li>
 </ol>
-<h3>Step 2: The dashboard</h3>
+<h3 class="sh"><span class="badge">Step 2</span><span class="ttl">The dashboard</span></h3>
 <ol class="steps">
 <li>New dashboard. Drag Profit Map to the top, and the other two side by side below it.</li>
 <li>Check <em>Show dashboard title</em> and title it "Where Superstore makes and loses money."</li>
 </ol>
-<h3>Step 3: A filter for everything</h3>
+<h3 class="sh"><span class="badge">Step 3</span><span class="ttl">A filter for everything</span></h3>
 <ol class="steps">
 <li>Click the map on the dashboard, then its small arrow, <em>Filters</em>, <em>Region</em>. <span class="see">a Region filter card.</span></li>
 <li>Click the filter card's arrow and choose <em>Single Value (dropdown)</em>. Then its arrow again, <em>Apply to Worksheets</em>, <em>All Using This Data Source</em>.</li>
 <li>Click the filter's arrow, <em>Edit Title</em>, and type "Pick a region." Try each region. <span class="see">all three charts change.</span></li>
 </ol>
-<h3>Step 4: Click a state to filter (a filter action)</h3>
+<h3 class="sh"><span class="badge">Step 4</span><span class="ttl">Click a state to filter (a filter action)</span></h3>
 <ol class="steps">
 <li>From the <em>Dashboard</em> menu, choose <em>Actions</em>, then <em>Add Action</em>, then <em>Filter</em>.</li>
 <li>Name it "State selection." Under <em>Source Sheets</em>, check only Profit Map. Under <em>Run action on</em>, choose <em>Select</em>. Under <em>Target Sheets</em>, check the other two. Click OK, then OK.</li>
 <li>Click a state on the map. <span class="see">the trend and the sub-categories change to that state. Click it again to clear.</span></li>
 </ol>
-<h3>Step 5: Hover to highlight (a highlight action)</h3>
+<h3 class="sh"><span class="badge">Step 5</span><span class="ttl">Hover to highlight (a highlight action)</span></h3>
 <ol class="steps">
 <li><em>Dashboard</em>, <em>Actions</em>, <em>Add Action</em>, <em>Highlight</em>. Source: Sub-Category Profit. Run action on: <em>Hover</em>. Click OK, then OK.</li>
 <li>Hover over a sub-category. <span class="see">matching marks light up elsewhere, and everything else fades.</span></li>
 </ol>
-<h3>Step 6: A tooltip that talks</h3>
+<h3 class="sh"><span class="badge">Step 6</span><span class="ttl">A tooltip that talks</span></h3>
 <ol class="steps">
 <li>Go to the Sub-Category Profit sheet. On the Marks card, click <em>Tooltip</em>. Delete what's there.</li>
 <li>Type a sentence, using <em>Insert</em> to add fields: "&lt;Sub-Category&gt; made &lt;SUM(Profit)&gt; in profit on &lt;SUM(Sales)&gt; in sales." Click OK. <span class="see">hovering shows a sentence, not a database readout.</span></li>
 </ol>
-<h3>Step 7: A title that keeps up, and instructions</h3>
+<h3 class="sh"><span class="badge">Step 7</span><span class="ttl">A title that keeps up, and instructions</span></h3>
 <ol class="steps">
 <li>Go to Sales over Time. Double-click its title, type "Sales over time: " and use <em>Insert</em> to add &lt;Region&gt;. <span class="see">the title changes when you change the region.</span></li>
 <li>Back on the dashboard, drag a <em>Text</em> object under the title: "Pick a region. Click a state to focus on it. Hover over a sub-category for details."</li>
 </ol>
-<h3>Step 8: Test it</h3>
+<h3 class="sh"><span class="badge">Step 8</span><span class="ttl">Test it</span></h3>
 <ol class="steps">
 <li>Try every region in the dropdown. Does any view go empty or look confusing? Fix it or remove that option.</li>
 <li>Ask someone who hasn't seen it to use it while you stay quiet. Where do they get stuck?</li>

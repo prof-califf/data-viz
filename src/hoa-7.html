@@ -32,31 +32,31 @@ the point, add a performance rule (a KPI), write a takeaway title, and find the 
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Remove gridlines, borders, axes, and legends</li><li>Use gray plus one color with a calculated field</li><li>Set a KPI threshold and show it with color or shapes</li><li>Write a takeaway title</li><li>Find outliers with a standard deviation band</li></ul>
 </div>
-<h3>Step 1: Start with the default</h3>
+<h3 class="sh"><span class="badge">Step 1</span><span class="ttl">Start with the default</span></h3>
 <ol class="steps">
 <li>Connect to Sample - Superstore. <em>Sub-Category</em> to Rows, <em>Profit</em> to Columns, <em>Category</em> to Color. <span class="see">a busy chart with three colors and a legend.</span></li>
 <li>Duplicate the sheet so you can compare before and after later. Rename the copy <strong>Clean</strong>.</li>
 </ol>
-<h3>Step 2: Cut the clutter</h3>
+<h3 class="sh"><span class="badge">Step 2</span><span class="ttl">Cut the clutter</span></h3>
 <ol class="steps">
 <li>Sort descending. Drag <em>Category</em> off Color. <span class="see">one color.</span></li>
 <li><em>Format</em> menu, <em>Lines</em>. Set Grid Lines to None. <em>Format</em> menu, <em>Borders</em>, and set Row Divider to None.</li>
 <li>Click <em>Show Mark Labels</em> in the toolbar. Right-click the Profit axis and uncheck <em>Show Header</em>.</li>
 <li>Right-click the <em>SUM(Profit)</em> pill on Columns and choose <em>Format</em>. In the Format pane on the left, click the <em>Pane</em> tab, open the <em>Numbers</em> dropdown, and choose <em>Currency (Custom)</em> with 0 decimals. <span class="see">a clean list of bars with round labels.</span></li>
 </ol>
-<h3>Step 3: Gray, plus one color, with a rule</h3>
+<h3 class="sh"><span class="badge">Step 3</span><span class="ttl">Gray, plus one color, with a rule</span></h3>
 <ol class="steps">
 <li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Profit KPI</strong>: <code>IF SUM([Profit]) &lt; 0 THEN "Losing money" ELSE "Making money" END</code>. <span class="means">A rule for each mark: if its total profit is below zero, label it "Losing money". Otherwise, "Making money". Put it on Color, and you get exactly two colors, with a meaning you chose.</span></li>
 <li>Drag Profit KPI to Color. Click Color, Edit Colors: gray for Making money, a strong color for Losing money. <span class="see">the money-losers jump out.</span></li>
 <li>Hide the legend (click it on the sheet's right side, then the X or <em>Hide Card</em>). The title will do its job.</li>
 </ol>
-<h3>Step 4: A takeaway title</h3>
+<h3 class="sh"><span class="badge">Step 4</span><span class="ttl">A takeaway title</span></h3>
 <ol class="steps">
 <li>Double-click the title. Replace it with your point as a sentence, like "Three sub-categories lose money; Tables loses the most."</li>
 <li>Add a second, smaller line: "Profit by sub-category, all years." Make it gray.</li>
 <li>Flip between your original sheet and Clean. Which one shows the point in one second?</li>
 </ol>
-<h3>Step 5: Find the outliers</h3>
+<h3 class="sh"><span class="badge">Step 5</span><span class="ttl">Find the outliers</span></h3>
 <ol class="steps">
 <li>New sheet. <em>Order Date</em> to Columns (second <em>Month</em>), <em>Profit</em> to Rows. Change the mark type to <em>Circle</em>.</li>
 <li>From the Analytics pane, drag <em>Distribution Band</em> onto the view and drop it on <em>Table</em>. Set the value to <em>Standard Deviation</em>, factors <strong>-2, 2</strong>, and click OK. <span class="see">a shaded band; most months sit inside it.</span></li>

@@ -125,14 +125,14 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 </details>
 
 
-<h3>Step 1: Connect and meet the data</h3>
+<h3 class="sh"><span class="badge">Step 1</span><span class="ttl">Connect and meet the data</span></h3>
 <ol class="steps">
 <li>Download <a href="data/fernway-running.csv" download>fernway-running.csv</a>. Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose the file. <span class="see">the Data Source page, with a grid of rows at the bottom.</span></li>
 <li>Read the first few rows. Each row is one shoe model, in one region, through one channel, in one month.</li>
 <li>Click <em>Sheet 1</em> at the bottom. <span class="see">the Data pane on the left, listing the fields. Tableau turns column names like <em>shoe_line</em> into friendlier ones like <em>Shoe Line</em>.</span></li>
 <li>Notice the two groups of fields. <strong>Dimensions</strong> (like Region and Shoe Line) are categories you slice the data by. <strong>Measures</strong> (like Sales and Pairs Sold) are the numbers you measure.</li>
 </ol>
-<h3>Step 2: What sells the most?</h3>
+<h3 class="sh"><span class="badge">Step 2</span><span class="ttl">What sells the most?</span></h3>
 <ol class="steps">
 <li>Drag <em>Sales</em> to the Columns shelf. <span class="see">one long bar, total sales for the year.</span></li>
 <li>Drag <em>Shoe Line</em> to the Rows shelf. <span class="see">three bars, one per line.</span></li>
@@ -141,7 +141,7 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li>Right-click the <em>Sheet 1</em> tab, choose <em>Rename</em>, and call it <strong>Sales by Line</strong>.</li>
 <li>Easy answer: Road. But is the biggest line the best bet for next season? Keep going.</li>
 </ol>
-<h3>Step 3: What's growing?</h3>
+<h3 class="sh"><span class="badge">Step 3</span><span class="ttl">What's growing?</span></h3>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon (next to the sheet tabs).</li>
 <li>Drag <em>Month</em> to Columns. Right-click it and choose the second <em>Month</em> in the list (the one that shows a month and year, like May 2026). <span class="see">the pill turns green.</span></li>
@@ -149,7 +149,7 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li>Which line is climbing? Which is flat? Rename the sheet <strong>Sales over Time</strong>.</li>
 </ol>
 <p><em>Out of time? Stop here in class and finish Steps 4 and 5 as homework. It goes in HoA 2, due Sunday. Our guests are more important than Step 5.</em></p>
-<h3>Step 4: Where?</h3>
+<h3 class="sh"><span class="badge">Step 4</span><span class="ttl">Where?</span></h3>
 <ol class="steps">
 <li>New worksheet. Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Sort descending.</li>
 <li>Drag <em>Shoe Line</em> to the Filters shelf. Uncheck everything except the line you're most interested in from Step 3, and click OK.</li>
@@ -166,7 +166,7 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
 <li>Tableau runs the formula separately for each mark in your chart, so one formula gives each region, month, or product its own answer.</li>
 </ul>
 <p>Every formula in this book has a "What this means" note under it. Read it before you move on.</p></details>
-<h3>Step 5: Is anything odd? (if you have time)</h3>
+<h3 class="sh"><span class="badge">Step 5</span><span class="ttl">Is anything odd? (if you have time)</span></h3>
 <ol class="steps">
 <li>From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Return Rate</strong> and type: <code>SUM([Pairs Returned]) / SUM([Pairs Sold])</code>. Click OK. <span class="see">Return Rate in the Data pane.</span> <span class="means">Add up every pair returned, then divide by every pair sold. The answer is the share of pairs that came back, so 0.08 means 8 out of 100. Tableau does this for each mark in your chart, so each shoe line gets its own rate.</span></li>
 <li>Right-click Return Rate in the Data pane, choose <em>Default Properties</em>, <em>Number Format</em>, then <em>Percentage</em> with 1 decimal.</li>
@@ -202,24 +202,24 @@ best.</p>
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: <a href="data/practice-messy-coffee.csv">practice-messy-coffee.csv</a> (for Part A) and Sample - Superstore, which comes with Tableau (for Part B). See the <a href="data.html#superstore">Data Dictionary</a> for what Superstore's fields mean.</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Run the five-step data check and keep a cleaning log</li><li>Fix text numbers, impossible values, spellings, test rows, and duplicates</li><li>Build a bar, line, 100% stacked bar, histogram, scatterplot, and big-number chart</li><li>Compare a mean and a median</li></ul>
 </div>
-<h3>Part A, step 1: Connect and find out what one row is</h3>
+<h3 class="sh"><span class="badge">Part A &middot; Step 1</span><span class="ttl">Connect and find out what one row is</span></h3>
 <ol class="steps">
 <li>Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose practice-messy-coffee.csv.</li>
 <li>On the Data Source page, read the grid at the bottom. Each row is one store in one month.</li>
 <li>Do the math: 3 stores &times; 8 months = 24 rows expected. <span class="see">Tableau shows 28 rows just above the grid. Four rows are extra. Write that down.</span></li>
 </ol>
-<h3>Part A, step 2: Check the types</h3>
+<h3 class="sh"><span class="badge">Part A &middot; Step 2</span><span class="ttl">Check the types</span></h3>
 <ol class="steps">
 <li>Look at the small icon above each column: <strong>#</strong> number, <strong>Abc</strong> text, a calendar for dates. <span class="see"><em>sales</em> shows Abc, because of the "$" and commas.</span></li>
 <li>Click <em>Sheet 1</em>. From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Sales ($)</strong> and type: <code>FLOAT(REPLACE(REPLACE([Sales], "$", ""), ",", ""))</code>. <span class="see">Sales ($) in the Data pane with a # icon.</span> <span class="means">Your Sales column is text like "$1,240", so Tableau can't add it up. Read it from the inside out: the inner REPLACE swaps every "$" for nothing, the outer REPLACE does the same for every comma, and FLOAT turns what's left, "1240", into a real number.</span></li>
 <li>Make another calculated field called <strong>Month (date)</strong>: <code>DATEPARSE("yyyy-MM", [Month])</code>. <span class="see">a calendar icon next to it.</span> <span class="means">Month is stored as text like "2025-03". DATEPARSE tells Tableau the pattern of that text: four digits for the year (yyyy), a dash, then two for the month (MM). Now Tableau treats it as a real date and can put the months in order on a time axis.</span></li>
 </ol>
-<h3>Part A, step 3: Check the ranges</h3>
+<h3 class="sh"><span class="badge">Part A &middot; Step 3</span><span class="ttl">Check the ranges</span></h3>
 <ol class="steps">
 <li>In the Data pane, click <em>Wait Minutes</em>. Open <em>Show Me</em> (top right) and click the histogram. <span class="see">most bars between about 8 and 16, and a lonely bar way out at 999.</span></li>
 <li>No coffee shop has a 16-hour wait. Blank out just the bad values, keeping the rows' sales. Create a calculated field called <strong>Wait (clean)</strong>: <code>IF [Wait Minutes] &gt;= 300 THEN NULL ELSE [Wait Minutes] END</code>. Make the histogram again with it. <span class="see">the 999 bar is gone.</span> <span class="means">A rule, row by row: if the wait is 300 minutes or more (impossible for a coffee shop), leave it blank (NULL). Otherwise keep the wait as it is. Blanks are skipped in averages, so one bad entry can't drag your numbers. Every IF needs an END.</span></li>
 </ol>
-<h3>Part A, step 4: Check the categories</h3>
+<h3 class="sh"><span class="badge">Part A &middot; Step 4</span><span class="ttl">Check the categories</span></h3>
 <ol class="steps">
 <li>New sheet. Drag <em>Store</em> to Rows. <span class="see">five names: College Way, Market Square, Pier St., Pier Street, and TEST.</span></li>
 <li>In the Data pane, right-click <em>Store</em>, choose <em>Create</em>, then <em>Group</em>. Ctrl-click (Cmd-click on a Mac) <em>Pier St.</em> and <em>Pier Street</em>, click <em>Group</em>, and name it <strong>Pier Street</strong>. Use <strong>Store (group)</strong> from now on.</li>
@@ -227,12 +227,12 @@ best.</p>
 <li>Drag <em>Month (date)</em> to Rows next to the store, right-click it, and choose the second <em>Month</em>. Drag the count field at the bottom of the Data pane (<em>practice-messy-coffee.csv (Count)</em>) to Text. <span class="see">every row shows 1, except two that show 2: Market Square in March and May.</span></li>
 <li>Tableau Desktop can't delete one row, so fix it at the source. Open the CSV in Notepad (Windows) or TextEdit (Mac), delete one copy of each repeated line, and save. In Tableau, choose the <em>Data</em> menu, then <em>Refresh</em>. <span class="see">the 2s are now 1s, and there are 24 store-months.</span></li>
 </ol>
-<h3>Part A, step 5: Decide and log</h3>
+<h3 class="sh"><span class="badge">Part A &middot; Step 5</span><span class="ttl">Decide and log</span></h3>
 <ol class="steps">
 <li>Make a bar chart: Store (group) on Rows, Sales ($) on Columns. <span class="see">a small note at the bottom right of the view, like "2 nulls." Two months have no sales recorded. Flag them; don't guess.</span></li>
 <li>Write your cleaning log: for sales as text, the 999 waits, the two spellings, the TEST store, the duplicates, and the blanks, say what you did (fix, exclude, or flag) and why.</li>
 </ol>
-<h3>Part B: Six questions, six charts (Sample - Superstore)</h3>
+<h3 class="sh"><span class="badge">Part B</span><span class="ttl">Six questions, six charts (Sample - Superstore)</span></h3>
 <ol class="steps">
 <li>Connect to <em>Sample - Superstore</em> (start page, under Saved Data Sources). Make each chart on its own sheet and name the sheet for its question.</li>
 <li><strong>"Which sub-categories sell the most?"</strong> (ranking): <em>Sub-Category</em> to Rows, <em>Sales</em> to Columns, sort descending.</li>
