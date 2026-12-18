@@ -27,7 +27,7 @@ WEEKS=[
   ('','Wednesday &middot; lab','Your own analysis &middot; project work time','Your workday: HoA 5, Part 2, for Camille. Last 35 minutes: project work time to plan your rough cut and your outside check.'),
   ('due','Sunday &middot; 11:59',WU(5),WUP)]),
  (6,'Midterm','Feb 8 &ndash; 14','mid',[
-  ('','Monday &middot; project work time','Midterm overview &middot; project work time','A 15-minute midterm overview, then about 90 minutes of project work time. Build a first draft of your dashboard for Milestone 2. The take-home midterm opens after class.'),
+  ('','Monday &middot; new tool + project time','Databricks demo &middot; midterm overview &middot; project work time','About 30 minutes on Databricks, a newer data platform with its own AI-powered dashboards (see <a href="chapter1-thinking-like-an-analyst.html#behind">Chapter 1, section 2.3</a>). Then a 15-minute midterm overview and about an hour of project work time. Build a first draft of your dashboard for Milestone 2. The take-home midterm opens after class.'),
   ('quiet','Wednesday','No class','Work on the midterm.'),
   ('due','Tuesday Feb 16','Take-home midterm<span class="tag">due</span>','Also a <a href="portfolio.html#checkpoints">portfolio checkpoint</a>: pick and polish your best three.')]),
  (7,'Showing How Parts Make Up the Whole','Feb 15 &ndash; 21','m2',[
