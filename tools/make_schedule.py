@@ -10,7 +10,7 @@ WEEKS=[
   ('quiet','Monday','No class','The quarter begins Wednesday.'),
   ('','Wednesday &middot; self-guided',f'<a href="first-day.html">First day</a> &middot; <a href="{C1}">Chapter 1</a>','No class meeting. Watch the welcome video, and start HoA 1: get set up, then find a data story you admire. Read Chapter 1: what makes a data story, and the recipe.'),
   ('due','Sunday &middot; 11:59','HoA 1: get set up, and your first data story<span class="tag">due</span>','Part 1: setup. Part 2: a viz you admire, and why. Part 3: the NorthStar story. One document in Canvas.')]),
- (2,'Choosing the Right Visual','Jan 11 &ndash; 17','guests',[
+ (2,'Match the Chart to the Question','Jan 11 &ndash; 17','guests',[
   ('','Monday &middot; guests',f'First day in the room &middot; <a href="hoa-2.html#fernway">HoA 2, Part 1a</a>','Course intro and how analysts think. Then your first 25 minutes in Tableau, with running shoe data. Then guests from Brooks Running: "Thinking Like an Analyst at Brooks Running," with time for your questions. No pod meeting this week. Brooks internship applications close Jan 22.'),
   ('','Wednesday &middot; practice + workday',f'<a href="{C2}">Chapter 2</a> &middot; meet your pod and your client','Meet your pod, <a href="hoa-2.html#tutorial">HoA 2, Part 1b</a>, a short demo of the five-step data check, then meet Camille, your manager, in the AI Client. <a href="project.html">Project</a> teams form. Whatever you don&rsquo;t finish in class is homework.'),
   ('due','Sunday &middot; 11:59',WU(2),WUP)]),
@@ -34,7 +34,7 @@ WEEKS=[
   ('quiet','Monday','No class',"Presidents' Day."),
   ('','Wednesday &middot; rough cuts + HoA',f'Milestone 2 rough-cut stories &middot; <a href="{C6}">Chapter 6</a>','Your team tells its rough-cut story to a partner team, and you trade feedback (about 40 minutes, in place of the pod meeting). One class day this week, so then a shorter lecture and time to start HoA 6 at your own pace. Whatever you don&rsquo;t finish is homework.'),
   ('due','Sunday &middot; 11:59','HoA 6 and Milestone 2 write-up<span class="tag">due</span>','See <a href="project.html">The Group Project</a> for what goes in Milestone 2.')]),
- (8,'Cut the Noise, Then Direct Attention','Feb 22 &ndash; 28','case',[
+ (8,'Make Your Point Obvious','Feb 22 &ndash; 28','case',[
   ('','Monday &middot; lecture + case',f'<a href="{C7}">Chapter 7</a> &middot; Case Competition 2 kickoff',f'Pod meeting, lecture, then new teams get the case: <a href="hoa-7.html#case-brief">Cedar Ridge Outfitters</a>. The <a href="hoa-7.html#tutorial">HoA 7, Part 1</a> tutorial is homework before Wednesday; your team needs its skills.'),
   ('','Wednesday &middot; presentations','Case Competition 2 pitches','Every team presents, with guests from industry helping judge.'),
   ('due','Sunday &middot; 11:59','HoA 7: Case 2 team write-up<span class="tag">due</span>','One write-up per team, A to E. See <a href="hoa-7.html">HoA 7</a>.')]),

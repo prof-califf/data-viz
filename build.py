@@ -17,12 +17,12 @@ SHORT = "Data Viz &amp; Storytelling"
 # (file or None if not written yet, label, title)
 CHAPTERS = [
     ("chapter1-thinking-like-an-analyst.html", "Chapter 1 &middot; Week 1", "Thinking Like an Analyst"),
-    ("chapter2-choosing-the-right-visual.html", "Chapter 2 &middot; Week 2", "Choosing the Right Visual"),
+    ("chapter2-choosing-the-right-visual.html", "Chapter 2 &middot; Week 2", "Match the Chart to the Question"),
     ("chapter3-building-dashboards-that-tell-a-story.html", "Chapter 3 &middot; Week 3", "Building Dashboards That Tell a Story"),
     ("chapter4-designing-interactive-dashboards.html", "Chapter 4 &middot; Week 4", "Designing Interactive Dashboards"),
     ("chapter5-seeing-change-over-time.html", "Chapter 5 &middot; Week 5", "Seeing Change Over Time"),
     ("chapter6-showing-how-parts-make-up-the-whole.html", "Chapter 6 &middot; Week 7", "Showing How Parts Make Up the Whole"),
-    ("chapter7-cut-the-noise-then-direct-attention.html", "Chapter 7 &middot; Week 8", "Cut the Noise, Then Direct Attention"),
+    ("chapter7-cut-the-noise-then-direct-attention.html", "Chapter 7 &middot; Week 8", "Make Your Point Obvious"),
     ("chapter8-ai-and-the-data-storyteller.html", "Chapter 8 &middot; Week 9", "AI and the Data Storyteller"),
 ]
 

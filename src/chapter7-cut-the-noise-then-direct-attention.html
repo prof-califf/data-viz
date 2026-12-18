@@ -1,8 +1,8 @@
 <header class="chaphead">
 <p class="eyebrow">Chapter 7 &middot; Week 8</p>
-<h1>Cut the Noise, Then Direct Attention</h1>
+<h1>Make Your Point Obvious</h1>
 <p class="anchor">Running example: <strong>NorthStar Retail</strong>, the returns report. Case competition: <strong>Cedar Ridge Outfitters</strong></p>
-<div class="concepts"><span class="clabel">Key concepts</span><span>Clutter</span><span>Data-ink</span><span>Gestalt principles</span><span>Preattentive attributes</span><span>Color with purpose</span><span>Takeaway titles</span><span>Standard deviation and outliers</span></div>
+<div class="concepts"><span class="clabel">Key concepts</span><span>Clutter</span><span>Data-ink</span><span>Gestalt principles</span><span>Preattentive attributes</span><span>Color with purpose</span><span>Takeaway titles</span><span>Design for everyone</span><span>Standard deviation and outliers</span></div>
 </header>
 
 <div class="toc" id="toc"><strong>Contents</strong>
@@ -12,12 +12,13 @@
 <a href="#attention"><span class="tnum">4.</span> Where eyes go first</a>
 <a href="#color"><span class="tnum">5.</span> Color with purpose</a>
 <a href="#words"><span class="tnum">6.</span> Words that do work: takeaway titles</a>
-<a href="#outliers"><span class="tnum">7.</span> Outliers: noise, error, or the story?</a>
-<a href="#tryit"><span class="tnum">8.</span> Try it: keep it or cut it?</a>
-<a href="#ai"><span class="tnum">9.</span> Using AI well: a declutter critic</a>
-<a href="#vocab"><span class="tnum">10.</span> Vocabulary</a>
-<a href="#discussion"><span class="tnum">11.</span> Discussion questions</a>
-<a href="#hoa"><span class="tnum">12.</span> This week's hands-on assignment</a>
+<a href="#everyone"><span class="tnum">7.</span> Design for everyone</a>
+<a href="#outliers"><span class="tnum">8.</span> Outliers: noise, error, or the story?</a>
+<a href="#tryit"><span class="tnum">9.</span> Try it: keep it or cut it?</a>
+<a href="#ai"><span class="tnum">10.</span> Using AI well: a declutter critic</a>
+<a href="#vocab"><span class="tnum">11.</span> Vocabulary</a>
+<a href="#discussion"><span class="tnum">12.</span> Discussion questions</a>
+<a href="#hoa"><span class="tnum">13.</span> This week's hands-on assignment</a>
 </div>
 <p class="printbox"><span>Prefer paper?</span><button type="button" onclick="window.print()">Print this chapter</button><span>or save it as a PDF.</span></p>
 
@@ -135,7 +136,32 @@ works even for someone skimming. Keep a short descriptive subtitle underneath ("
 returns policy starts here"), and units in the labels so nobody has to guess. Words that don't: chart
 junk like "Click for more" or "Data as of," unless your audience needs them.</p>
 
-<h2 id="outliers"><span class="num">7</span>Outliers: noise, error, or the story?</h2>
+<h2 id="everyone"><span class="num">7</span>Design for everyone</h2>
+<p>Your chart has to work for everyone who will see it, not just people who see it the way you do. Some
+readers have color vision differences. Some have low vision. Some will read it on a phone, print it in
+black and white, or hear it through a screen reader. <a href="https://www.storytellingwithdata.com/books" target="_blank" rel="noopener">Knaflic</a> calls this
+part of thinking like a designer: a chart that some of your audience can't read isn't finished.</p>
+<p>A few habits cover most of it:</p>
+<ul>
+<li><strong>Don't use color alone.</strong> If the only way to tell two lines apart is red vs. green,
+some readers can't. Add direct labels, or use colors that differ in lightness, like dark blue and light
+orange. Tableau has a built-in <strong>Color Blind</strong> palette for this.</li>
+<li><strong>Make text big and dark enough.</strong> Tableau's default labels are small. Bump titles and
+labels up, and don't put anything important in light gray.</li>
+<li><strong>Label directly.</strong> A label next to the line is easier for everyone than a legend you
+have to match up.</li>
+<li><strong>Don't hide the point in a tooltip.</strong> People on phones, and people using screen readers,
+may never hover. If a number matters, put it on the chart (Chapter 4).</li>
+<li><strong>Describe it in one sentence.</strong> When you put a chart in an email, report, or slide, add
+a short description of what it shows and what it means. This is called <strong>alt text</strong>. Your
+takeaway title already does half the work.</li>
+</ul>
+<div class="callout"><strong>Try it: two quick checks</strong>
+<p>Before you share a chart, look at it in grayscale (most computers can turn this on in their display
+or accessibility settings) and on your phone. If you can still get the point both ways, you're in good
+shape.</p></div>
+
+<h2 id="outliers"><span class="num">8</span>Outliers: noise, error, or the story?</h2>
 <p>Sometimes the most important thing to point at is the point that doesn't fit. To spot it fairly, you
 need a sense of what "normal spread" looks like. That's what the <strong>standard deviation</strong>
 (SD) measures: roughly, how far a typical value sits from the average.</p>
@@ -162,7 +188,7 @@ important thing in your data. Find out which before you show it.</p></div>
 <p>Removing a real outlier because it stretches your axis hides the very thing your client might need to
 know. If it squashes the rest of the chart, show it with a broken scale or a callout, but keep it.</p></div>
 
-<h2 id="tryit"><span class="num">8</span>Try it: keep it or cut it?</h2>
+<h2 id="tryit"><span class="num">9</span>Try it: keep it or cut it?</h2>
 <div class="tryit" id="quiz">
 <div class="tryit-head">Try it &middot; Keep it or cut it?</div>
 <p class="tryit-intro">You're cleaning up a bar chart of sales by region for a VP. What do you do with each element?</p>
@@ -205,7 +231,7 @@ know. If it squashes the rest of the chart, show it with a broken scale or a cal
 })();
 </script>
 
-<h2 id="ai"><span class="num">9</span>Using AI well: a declutter critic</h2>
+<h2 id="ai"><span class="num">10</span>Using AI well: a declutter critic</h2>
 <p>You've looked at your chart so long you can't see the clutter anymore. A fresh pair of eyes helps.
 Upload a screenshot to Claude:</p>
 <div class="prompt">This chart is for [who], and its point is: "[your Big Idea]." Look at the screenshot. First, tell me where your eyes go first, second, and third. Then list every element I could remove or soften without losing meaning, most important first. Don't redesign it. Just list.</div>
@@ -231,8 +257,9 @@ In the case competition, your team decides how to use AI.</p></div>
 <li>Use the average and SD to spot outliers, then decide: error, noise, or the story.</li>
 </ul></div>
 
-<h2 id="vocab"><span class="num">10</span>Vocabulary</h2>
+<h2 id="vocab"><span class="num">11</span>Vocabulary</h2>
 <dl class="vocab">
+<div><dt>Alt text</dt><dd>A short written description of a chart, for readers who can't see it.</dd></div>
 <div><dt>Clutter</dt><dd>Anything on a chart that takes attention without adding meaning.</dd></div>
 <div><dt>Cognitive load</dt><dd>The mental effort a reader spends processing what they see.</dd></div>
 <div><dt>Data-ink</dt><dd>Tufte's term for the ink that actually shows data, as opposed to decoration.</dd></div>
@@ -245,7 +272,7 @@ In the case competition, your team decides how to use AI.</p></div>
 <div><dt>Outlier</dt><dd>A value far from the rest, often more than 2 SDs from the average. Could be an error, noise, or the story.</dd></div>
 </dl>
 
-<h2 id="discussion"><span class="num">11</span>Discussion questions</h2>
+<h2 id="discussion"><span class="num">12</span>Discussion questions</h2>
 <ol class="dq">
 <li>Find a chart at work, in class, or in the news with at least three kinds of clutter. What would you cut first?</li>
 <li>When might a descriptive title be better than a takeaway title?</li>
@@ -254,7 +281,7 @@ In the case competition, your team decides how to use AI.</p></div>
 <li>Is there such a thing as too clean? When might removing elements hurt?</li>
 </ol>
 
-<h2 id="hoa"><span class="num">12</span>This week's hands-on assignment</h2>
+<h2 id="hoa"><span class="num">13</span>This week's hands-on assignment</h2>
 <div class="hoa-card"><a href="hoa-7.html"><span class="hoa-k">HoA 7 &middot; due Sunday, Feb 28</span><span class="hoa-t">Case competition 2: Cedar Ridge Outfitters</span></a>
 <p>Part 1: declutter, highlight, and find the outlier, on your own before Wednesday. Part 2: the Cedar Ridge Outfitters case, with your team.</p></div>
 
