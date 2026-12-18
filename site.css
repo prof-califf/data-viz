@@ -396,3 +396,4 @@ html[data-theme=dark] .todo .todo-h{color:var(--teal)}
 .deliver ol{list-style:lower-alpha;padding-left:1.4rem}
 .deliver ul{list-style:disc;padding-left:1.4rem}
 h3 .num{color:var(--pink);font-weight:700;margin-right:.55rem}
+.deliver ul.plain{list-style:none;padding-left:.2rem}
