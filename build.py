@@ -27,14 +27,14 @@ CHAPTERS = [
 ]
 
 COURSE = [
-    ("about.html", "Start here", "About this book"),
-    ("first-day.html", "Week 1 &middot; Wed Jan 6", "First day: self-guided"),
-    ("portfolio.html", "All quarter", "Your Data Viz Portfolio"),
-    ("recipe.html", "Every week", "The Data Story Recipe"),
-    ("syllabus.html", "Winter 2027", "Syllabus"),
-    ("schedule.html", "Winter 2027", "Schedule"),
-    ("project.html", "Weeks 2 to 10", "The Client Project (team)"),
-    ("speaking.html", "Every week", "Talking data: story recaps and spotlights"),
+    ("syllabus.html", "", "Syllabus"),
+    ("schedule.html", "", "Schedule"),
+    ("first-day.html", "", "First Day"),
+    ("project.html", "", "Group Project"),
+    ("portfolio.html", "", "Portfolio"),
+    ("recipe.html", "", "Data Story Recipe"),
+    ("speaking.html", "", "Story Recaps"),
+    ("about.html", "", "About This Book"),
 ]
 
 HOAS = [("assignments.html", "Start here", "All HoAs: how they work and how they're graded")] + [
@@ -95,7 +95,8 @@ def menu(items, current):
             out.append(f'<a class="soon" href="#"><span class="lbl">{label}</span>{title} (coming soon)</a>')
         else:
             cls = ' class="current"' if href == current else ""
-            out.append(f'<a{cls} href="{href}"><span class="lbl">{label}</span>{title}</a>')
+            lbl = f'<span class="lbl">{label}</span>' if label else ""
+            out.append(f'<a{cls} href="{href}">{lbl}{title}</a>')
     return "\n      ".join(out)
 
 
