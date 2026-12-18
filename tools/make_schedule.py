@@ -39,7 +39,7 @@ WEEKS=[
   ('','Wednesday &middot; presentations','HoA 7: Case Competition 2 pitches<span class="tag">due</span>','Every team presents, with guests from industry helping judge. Due before presentations start.'),
   ('quiet','Sunday','Nothing due','Your final pitch is two weeks out.')]),
  (9,'AI and the Data Storyteller','Mar 1 &ndash; 7',None,[
-  ('','Monday &middot; lecture + tutorial',f'<a href="{C8}">Chapter 8</a>','Story recap, lecture, then HoA 8: Part 1, fact-check an AI summary of Superstore; then start Part 2, fact-checking an AI report on Camille&rsquo;s ER data.'),
+  ('','Monday &middot; lecture + tutorial',f'<a href="{C8}">Chapter 8</a>','Story recap, lecture, then HoA 8: Part 1, fact-check an AI summary of Superstore; then Part 2: fact-check your own team&rsquo;s project story before Milestone 3.'),
   ('','Wednesday &middot; project work time','Project work time &middot; dress rehearsal','The whole class period is for your project. It ends with a dress rehearsal with your week 7 partner team.'),
   ('due','Sunday &middot; 11:59',WU(8),WUP)]),
  (10,'Project Presentations','Mar 8 &ndash; 12','final',[
