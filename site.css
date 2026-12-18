@@ -439,3 +439,12 @@ html[data-theme=dark] h3.sh .bq-label{color:var(--teal)}
 h3.sh .bq-label{color:var(--accent-dark,#C2185B)}
 html[data-theme=dark] h3.sh .bq-label{color:var(--pink)}
 h3.sh .bq-label{color:#C2185B}
+h3.sh{align-items:flex-start}
+h3.sh .ttl:has(.bq-q){display:flex;flex-direction:column;gap:.15rem}
+h3.sh .bq-label{font-family:var(--sans,Inter,sans-serif);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#C2185B;margin-top:.15rem}
+h3.sh .bq-q{font-size:1.45rem;line-height:1.25;font-weight:700}
+h3.sh{align-items:center}
+h3.sh .ttl:has(.bq-q){display:contents}
+h3.sh .bq-label{margin-top:0}
+h3.sh .bq-q{flex-basis:100%;margin-top:.1rem}
+h3.sh .bq-label{line-height:1;align-self:center}
