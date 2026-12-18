@@ -126,8 +126,8 @@ she sends you this:</p>
 <h3 class="sh"><span class="badge">Step 1</span><span class="ttl">Connect and meet the data</span></h3>
 <ol class="steps">
 <li>Download <a href="data/fernway-running.csv" download>fernway-running.csv</a>. Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose the <strong>fernway-running.csv</strong> file you downloaded (it's probably in your Downloads folder). <span class="see">the Data Source page, with a grid of rows at the bottom.</span></li>
-<li>Read the first few rows. Each row is one shoe model, in one region, through one channel, in one month.</li>
-<li>Click <em>Sheet 1</em> at the bottom. <span class="see">the Data pane on the left, listing the fields under <em>Tables</em>: Channel, Model, Month, Region, Shoe Line, then Pairs Returned, Pairs Sold, Price, and Sales. Tableau turns column names like <em>shoe_line</em> into friendlier ones like <em>Shoe Line</em>.</span></li>
+<li>Read the first few rows. Each row is one shoe model, in one city, through one channel, in one month.</li>
+<li>Click <em>Sheet 1</em> at the bottom. <span class="see">the Data pane on the left, listing the fields under <em>Tables</em>: Channel, City, Model, Month, Region, Shoe Line, State, then Pairs Returned, Pairs Sold, Price, and Sales. Tableau turns column names like <em>shoe_line</em> into friendlier ones like <em>Shoe Line</em>.</span></li>
 <li>Notice the thin gray line that splits the list in two. Above it are <strong>dimensions</strong>, with an <em>Abc</em> or calendar icon (like Region, Shoe Line, and Month): categories you slice the data by. Below it are <strong>measures</strong>, with a <em>#</em> icon (like Sales and Pairs Sold): the numbers you measure. Ignore the fields in <em>italics</em> for now; Tableau adds those itself.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What sells the most?&rdquo;</span></h3>
@@ -170,9 +170,10 @@ she sends you this:</p>
 <li>Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Sort it largest to smallest with the sort icon, like in Step 2. <span class="see">six bars, with West on top at about $2.0M.</span></li>
 <li>That's all three shoe lines together. We only care about Trail, so filter out the other two. Drag <em>Shoe Line</em> from the Data pane onto the <em>Filters</em> shelf (the box just above the Marks card). A window opens with a checkbox for each line. Uncheck Road and Racing so only Trail is checked, then click OK. <span class="see">Northwest on top at about $595K, then West.</span> <span class="means">A <strong>filter</strong> keeps only some of the data in the chart. Here it hides Road and Racing, so the bars show Trail sales only.</span></li>
 <li>Right-click the <em>Shoe Line</em> pill on the Filters shelf and choose <em>Show Filter</em>. <span class="see">checkboxes on the right side of the screen. Check and uncheck lines and watch the bars change.</span></li>
-<li>Put Trail back on its own. Notice the answer changed: overall, the West sells the most, but for Trail, the Northwest leads. That's your <em>where</em>.</li>
+<li>Put Trail back on its own. Notice the answer changed: overall, the West sells the most, but for Trail, the Northwest leads.</li>
+<li>Zoom in. With only Trail checked, drag <em>Region</em> off the Rows shelf, and drag <em>City</em> and <em>State</em> onto Rows instead. Sort largest to smallest. <span class="see">26 cities, with Bellingham, WA on top at about $214K, ahead of Denver and Seattle.</span> <span class="means">A small city that's not even in the top half for total sales is Fernway's best Trail market. Region told you the Northwest; city tells you exactly where to start. Going one level deeper is called <strong>drilling down</strong>.</span></li>
 </ol>
-<p class="why-chart"><strong>Your answer for your boss:</strong> Road is the biggest line, but Trail is the one growing, and it sells best in the Northwest. Bet on Trail, starting in the Northwest.</p>
+<p class="why-chart"><strong>Your answer for your boss:</strong> Road is the biggest line, but Trail is the one growing, and it sells best in the Northwest, above all in Bellingham. Bet on Trail, starting in the Northwest, with Bellingham as the first test market.</p>
 <details class="moves"><summary>How to read a formula</summary>
 <p>You'll write your first calculated field today. Five things to know:</p>
 <ul>
