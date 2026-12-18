@@ -378,3 +378,7 @@ html[data-theme=dark] .figtag-explore{background:#3a3a44;color:#ddd}
 .todo .when{display:block;font-size:13px;font-weight:700;color:var(--pink)}
 .todo .todo-foot{font-size:15px;color:var(--light);margin:.8rem 0 0}
 html[data-theme=dark] .todo .todo-h{color:var(--teal)}
+.todo ol{list-style:none;counter-reset:todo;padding-left:0}
+.todo ol li{counter-increment:todo;position:relative;padding-left:2.3rem;margin:.8rem 0}
+.todo ol li::before{content:counter(todo);position:absolute;left:0;top:0;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--pink);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.todo .when{line-height:1.6rem;font-size:13px;letter-spacing:.02em}
