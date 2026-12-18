@@ -93,7 +93,7 @@ out.append('''
 <li><strong>C.</strong> Context and guardrails</li>
 <li><strong>D.</strong> Your Tableau Public link and why you chose that chart</li>
 <li><strong>E.</strong> Your client email, ending with the ask</li>
-<li><strong>Reflection:</strong> AI decision log, story recap note, resume bullet</li>
+<li><strong>Reflection:</strong> AI declaration, story recap note, resume bullet</li>
 </ul></div>
 ''')
 open('src/schedule.html','w').write('\n'.join(out))
