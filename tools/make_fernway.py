@@ -18,7 +18,7 @@ rng = np.random.default_rng(111)
 MODELS = [("Road", "Cruise", 140, 1400), ("Road", "Tempo", 160, 1100),
           ("Trail", "Switchback", 150, 520), ("Trail", "Ridgeback", 165, 380),
           ("Racing", "Velo", 220, 520), ("Racing", "Velo Pro", 260, 330)]
-REGIONS = {"Northwest": 0.9, "California": 1.3, "Southwest": 0.8, "Midwest": 1.0, "Northeast": 1.2, "Southeast": 1.0}
+REGIONS = {"Northwest": 0.9, "West": 1.3, "Southwest": 0.8, "Midwest": 1.0, "Northeast": 1.2, "Southeast": 1.0}
 TRAIL_BOOST = {"Northwest": 1.8, "Southwest": 1.6}
 CHANNELS = {"Running stores": 0.45, "Online": 0.35, "Fernway stores": 0.20}
 SEASON = [.8, .85, 1.0, 1.1, 1.15, 1.05, 1.0, 1.0, 1.05, 1.0, 1.0, 1.15]
