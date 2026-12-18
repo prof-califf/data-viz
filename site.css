@@ -436,3 +436,5 @@ html[data-theme=dark] h3.sh{border-top-color:#555}
 .partsub span{display:block;font-size:.95rem;color:var(--muted);margin-top:.15rem}
 h3.sh .bq-label{color:var(--teal-dark)}
 html[data-theme=dark] h3.sh .bq-label{color:var(--teal)}
+h3.sh .bq-label{color:var(--accent-dark,#C2185B)}
+html[data-theme=dark] h3.sh .bq-label{color:var(--pink)}
