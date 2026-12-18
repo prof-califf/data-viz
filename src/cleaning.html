@@ -11,12 +11,13 @@
 <a href="#extract"><span class="tnum">3.</span> Extract: get it in, and know where it came from</a>
 <a href="#profile"><span class="tnum">4.</span> Profile: look before you fix</a>
 <a href="#transform"><span class="tnum">5.</span> Transform: the ten common fixes</a>
-<a href="#combine"><span class="tnum">6.</span> Combining files: union or join?</a>
-<a href="#yours"><span class="tnum">7.</span> Combining your own data: five steps</a>
-<a href="#combine-tutorial"><span class="tnum">8.</span> Tutorial: combine tables</a>
-<a href="#load"><span class="tnum">9.</span> Load: check it, then write it down</a>
-<a href="#log"><span class="tnum">10.</span> Your cleaning log</a>
-<a href="#ai"><span class="tnum">11.</span> Using AI well: a second pair of eyes on messy data</a>
+<a href="#practice"><span class="tnum">6.</span> Practice: clean a small messy file</a>
+<a href="#combine"><span class="tnum">7.</span> Combining files: union or join?</a>
+<a href="#yours"><span class="tnum">8.</span> Combining your own data: five steps</a>
+<a href="#combine-tutorial"><span class="tnum">9.</span> Tutorial: combine tables</a>
+<a href="#load"><span class="tnum">10.</span> Load: check it, then write it down</a>
+<a href="#log"><span class="tnum">11.</span> Your cleaning log</a>
+<a href="#ai"><span class="tnum">12.</span> Using AI well: a second pair of eyes on messy data</a>
 </div>
 
 <p class="callout"><strong>Start here:</strong> the five-step check in <a href="chapter2-choosing-the-right-visual.html#clean">Chapter 2, section 6</a> is what to do every time. This page is the full reference.</p>
@@ -79,7 +80,7 @@ saves hours later.</p>
 <tr><td><strong>2. Same thing, different labels</strong></td><td>"Pier Street," "Pier St.," and "pier street"</td><td>Right-click a value in a view, choose <em>Edit Alias</em>, or select the variants and <em>Group</em> them.</td></tr>
 <tr><td><strong>3. Impossible values</strong></td><td>An age of 200, a 0-to-10 score of 100</td><td>Decide: fix (if the true value is obvious), exclude with a filter, or set to blank. Never guess silently.</td></tr>
 <tr><td><strong>4. Blanks (nulls)</strong></td><td>No satisfaction score for most visits</td><td>Don't treat blank as zero. Usually leave them out of averages, and report how many there were.</td></tr>
-<tr><td><strong>5. Duplicates</strong></td><td>The same week appears twice for one store</td><td>Find them with a count by key fields (store and week). Tableau Desktop can't delete one row, so fix it at the source: delete the extra line in the file and refresh (<a href="hoa-2.html#tutorial">HoA 2, Part 1b</a> shows how). Note it in your log.</td></tr>
+<tr><td><strong>5. Duplicates</strong></td><td>The same week appears twice for one store</td><td>Find them with a count by key fields (store and week). Tableau Desktop can't delete one row, so fix it at the source: delete the extra line in the file and refresh (<a href="#practice">the practice in section 6</a> shows how). Note it in your log.</td></tr>
 <tr><td><strong>6. Totals mixed with details</strong></td><td>"World" listed next to countries</td><td>Filter out the total rows before you add things up.</td></tr>
 <tr><td><strong>7. Test or junk rows</strong></td><td>A store called "TEST STORE"</td><td>Filter them out.</td></tr>
 <tr><td><strong>8. One column holding two things</strong></td><td>"Bellingham, WA"</td><td>Column menu on the Data Source page, <em>Split</em>.</td></tr>
@@ -95,7 +96,41 @@ tell your audience). The wrong choice is the silent one. Always write down what 
 most important finding in the data (Chapter 7). Before you exclude something, ask whether it's
 impossible or just surprising. Remove the impossible. Investigate the surprising.</p></div>
 
-<h2 id="combine"><span class="num">6</span>Combining files: union or join?</h2>
+<h2 id="practice"><span class="num">6</span>Practice: clean a small messy file</h2>
+<p>Optional, but worth 30 minutes before your first Camille analysis. This small file has every problem
+from section 5 hiding in it. Work through the five checks with <a href="data/practice-messy-coffee.csv" download>practice-messy-coffee.csv</a>, a made-up coffee chain: 3 stores, 8 months.</p>
+<h3 class="sh"><span class="badge">Step 1</span><span class="ttl">Connect and find out what one row is</span></h3>
+<ol class="steps">
+<li>Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose practice-messy-coffee.csv.</li>
+<li>On the Data Source page, read the grid at the bottom. Each row is one store in one month.</li>
+<li>Do the math: 3 stores &times; 8 months = 24 rows expected. <span class="see">Tableau shows 28 rows just above the grid. Four rows are extra. Write that down.</span></li>
+</ol>
+<h3 class="sh"><span class="badge">Step 2</span><span class="ttl">Check the types</span></h3>
+<ol class="steps">
+<li>Look at the small icon above each column: <strong>#</strong> number, <strong>Abc</strong> text, a calendar for dates. <span class="see"><em>sales</em> shows Abc, because of the "$" and commas.</span></li>
+<li>Click <em>Sheet 1</em>. From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Sales ($)</strong> and type: <code>FLOAT(REPLACE(REPLACE([Sales], "$", ""), ",", ""))</code>. <span class="see">Sales ($) in the Data pane with a # icon.</span> <span class="means">Your Sales column is text like "$1,240", so Tableau can't add it up. Read it from the inside out: the inner REPLACE swaps every "$" for nothing, the outer REPLACE does the same for every comma, and FLOAT turns what's left, "1240", into a real number.</span></li>
+<li>Make another calculated field called <strong>Month (date)</strong>: <code>DATEPARSE("yyyy-MM", [Month])</code>. <span class="see">a calendar icon next to it.</span> <span class="means">Month is stored as text like "2025-03". DATEPARSE tells Tableau the pattern of that text: four digits for the year (yyyy), a dash, then two for the month (MM). Now Tableau treats it as a real date and can put the months in order on a time axis.</span></li>
+</ol>
+<h3 class="sh"><span class="badge">Step 3</span><span class="ttl">Check the ranges</span></h3>
+<ol class="steps">
+<li>In the Data pane, click <em>Wait Minutes</em>. Open <em>Show Me</em> (top right) and click the histogram. <span class="see">most bars between about 8 and 16, and a lonely bar way out at 999.</span></li>
+<li>No coffee shop has a 16-hour wait. Blank out just the bad values, keeping the rows' sales. Create a calculated field called <strong>Wait (clean)</strong>: <code>IF [Wait Minutes] &gt;= 300 THEN NULL ELSE [Wait Minutes] END</code>. Make the histogram again with it. <span class="see">the 999 bar is gone.</span> <span class="means">A rule, row by row: if the wait is 300 minutes or more (impossible for a coffee shop), leave it blank (NULL). Otherwise keep the wait as it is. Blanks are skipped in averages, so one bad entry can't drag your numbers. Every IF needs an END.</span></li>
+</ol>
+<h3 class="sh"><span class="badge">Step 4</span><span class="ttl">Check the categories</span></h3>
+<ol class="steps">
+<li>New sheet. Drag <em>Store</em> to Rows. <span class="see">five names: College Way, Market Square, Pier St., Pier Street, and TEST.</span></li>
+<li>In the Data pane, right-click <em>Store</em>, choose <em>Create</em>, then <em>Group</em>. Ctrl-click (Cmd-click on a Mac) <em>Pier St.</em> and <em>Pier Street</em>, click <em>Group</em>, and name it <strong>Pier Street</strong>. Use <strong>Store (group)</strong> from now on.</li>
+<li>Drag Store (group) to Filters and uncheck <em>TEST</em>. Right-click the filter, choose <em>Apply to Worksheets</em>, then <em>All Using This Data Source</em>.</li>
+<li>Drag <em>Month (date)</em> to Rows next to the store, right-click it, and choose the second <em>Month</em>. Drag the count field at the bottom of the Data pane (<em>practice-messy-coffee.csv (Count)</em>) to Text. <span class="see">every row shows 1, except two that show 2: Market Square in March and May.</span></li>
+<li>Tableau Desktop can't delete one row, so fix it at the source. Open the CSV in Notepad (Windows) or TextEdit (Mac), delete one copy of each repeated line, and save. In Tableau, choose the <em>Data</em> menu, then <em>Refresh</em>. <span class="see">the 2s are now 1s, and there are 24 store-months.</span></li>
+</ol>
+<h3 class="sh"><span class="badge">Step 5</span><span class="ttl">Decide and log</span></h3>
+<ol class="steps">
+<li>Make a bar chart: Store (group) on Rows, Sales ($) on Columns. <span class="see">a small note at the bottom right of the view, like "2 nulls." Two months have no sales recorded. Flag them; don't guess.</span></li>
+<li>Write your cleaning log: for sales as text, the 999 waits, the two spellings, the TEST store, the duplicates, and the blanks, say what you did (fix, exclude, or flag) and why.</li>
+</ol>
+
+<h2 id="combine"><span class="num">7</span>Combining files: union or join?</h2>
 <p>Data often comes in pieces. There are two ways to put pieces together:</p>
 <table class="sumtable">
 <tr><th></th><th>Union</th><th>Join (or relationship)</th></tr>
@@ -147,7 +182,7 @@ that isn't in Orders at all.</p>
 <tr><td><strong>Relationship</strong> (Tableau's default)</td><td>Tables stay separate; Tableau picks the right match for each chart</td><td>Almost always, in Tableau. It avoids the inner-join trap and doubled totals.</td></tr>
 </table>
 
-<h2 id="yours"><span class="num">7</span>Combining your own data: five steps</h2>
+<h2 id="yours"><span class="num">8</span>Combining your own data: five steps</h2>
 <p>Superstore's tables were built to fit together. Data you find yourself almost never is. Say your team
 wants electric cars <em>per person</em> by country: EV sales from one source, population from another. Here's
 what goes wrong, and the five steps that fix it.</p>
@@ -195,7 +230,7 @@ tell it exactly what you want and then check its work. Give it the five steps:</
 and clean your data, but it may never fill gaps with numbers it made up. If a value is missing, it stays
 missing, and you say so.</p></div>
 
-<h2 id="combine-tutorial"><span class="num">8</span>Tutorial: combine tables</h2>
+<h2 id="combine-tutorial"><span class="num">9</span>Tutorial: combine tables</h2>
 <p class="eyebrow">Prep for Project Milestone 1 &middot; Not graded on its own: do it before your team combines its data (week 3) &middot; about 25 minutes</p>
 <div class="tut-head">
 <p><strong>The situation.</strong> Superstore's VP of Sales wants to know: <strong>"Which region has the most returns, and who's the
@@ -234,7 +269,7 @@ own data for Milestone 1.</p>
 </ol>
 <h3>Part 5: Have AI do it, then check (3 minutes)</h3>
 <ol class="steps">
-<li>Read <a href="#yours">section 7</a>. Copy the AI prompt and fill in the blanks for coffee-q1 and coffee-q2: key, level of detail, and "keep every row."</li>
+<li>Read <a href="#yours">section 8</a>. Copy the AI prompt and fill in the blanks for coffee-q1 and coffee-q2: key, level of detail, and "keep every row."</li>
 <li>Run it in Claude or ChatGPT with the two files attached. Compare its row count and total sales with what Tableau gave you in Part 4. <span class="means">AI can do the work, but you're the one who signs off. If its numbers don't match Tableau's, find out why before you use its file.</span></li>
 </ol>
 <div class="callout"><strong>Turn in (complete/incomplete)</strong><p>A screenshot of your Return Rate by region chart (with managers), plus three lines:</p>
@@ -244,7 +279,7 @@ own data for Milestone 1.</p>
 <li>Your team's plan: which files you'll combine for the project, on what key, and at what level of detail.</li>
 </ul></div>
 
-<h2 id="load"><span class="num">9</span>Load: check it, then write it down</h2>
+<h2 id="load"><span class="num">10</span>Load: check it, then write it down</h2>
 <p>Once your data is clean and in Tableau, check it before you trust it:</p>
 <ol>
 <li><strong>Row count:</strong> does it match what you expect after your fixes?</li>
@@ -252,7 +287,7 @@ own data for Milestone 1.</p>
 <li><strong>Quick look:</strong> one bar chart of each category and one line of each date field. Anything strange?</li>
 </ol>
 
-<h2 id="log"><span class="num">10</span>Your cleaning log</h2>
+<h2 id="log"><span class="num">11</span>Your cleaning log</h2>
 <p>Keep a short log of every change you make. It goes in your write-up under C (context and
 guardrails), and in your project's data notes. A teammate should be able to repeat your cleaning from
 the log alone.</p>
@@ -264,7 +299,7 @@ the log alone.</p>
 <tr><td>Satisfaction score blank</td><td>[count]</td><td>Flagged: left out of averages, reported share missing</td><td>Most patients skip the survey</td></tr>
 </table></div>
 
-<h2 id="ai"><span class="num">11</span>Using AI well: a second pair of eyes on messy data</h2>
+<h2 id="ai"><span class="num">12</span>Using AI well: a second pair of eyes on messy data</h2>
 <p>AI is good at spotting patterns of mess if you show it a sample. It's also good at writing Tableau
 calculated fields for fixes. Don't paste a whole dataset, and never paste personal records. Paste the
 column names and 20 or so rows:</p>

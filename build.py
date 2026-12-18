@@ -59,7 +59,7 @@ DATA = [
     ("cleaning.html", "Every dataset", "Cleaning your data: extract, transform, load"),
     ("data/electric-car-sales.csv", "Chapter examples", "Electric car sales by country, 2010 to 2025 (.csv)"),
     ("data/cascade-valley-er.csv", "Your Wednesday data", "Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)"),
-    ("data/practice-messy-coffee.csv", "HoA 2 tutorial", "A small messy file for practicing the five-step data check (.csv)"),
+    ("data/practice-messy-coffee.csv", "Cleaning practice", "A small messy file for practicing the five-step data check (.csv)"),
     ("data/coffee-q1.csv", "Combine tutorial", "Coffee sales, Jan to Mar, for practicing a union (.csv)"),
     ("data/coffee-q2.csv", "Combine tutorial", "Coffee sales, Apr to Jun, with one column named differently (.csv)"),
     ("data/fernway-running.csv", "HoA 2 tutorial", "Fernway Running Co. monthly shoe sales, 2026 (.csv)"),

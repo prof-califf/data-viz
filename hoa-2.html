@@ -66,7 +66,7 @@
       <a href="cleaning.html"><span class="lbl">Every dataset</span>Cleaning your data: extract, transform, load</a>
       <a href="data/electric-car-sales.csv"><span class="lbl">Chapter examples</span>Electric car sales by country, 2010 to 2025 (.csv)</a>
       <a href="data/cascade-valley-er.csv"><span class="lbl">Your Wednesday data</span>Cascade Valley Medical Center ER visits, 2023 to 2025 (.csv)</a>
-      <a href="data/practice-messy-coffee.csv"><span class="lbl">HoA 2 tutorial</span>A small messy file for practicing the five-step data check (.csv)</a>
+      <a href="data/practice-messy-coffee.csv"><span class="lbl">Cleaning practice</span>A small messy file for practicing the five-step data check (.csv)</a>
       <a href="data/coffee-q1.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Jan to Mar, for practicing a union (.csv)</a>
       <a href="data/coffee-q2.csv"><span class="lbl">Combine tutorial</span>Coffee sales, Apr to Jun, with one column named differently (.csv)</a>
       <a href="data/fernway-running.csv"><span class="lbl">HoA 2 tutorial</span>Fernway Running Co. monthly shoe sales, 2026 (.csv)</a>
@@ -91,14 +91,14 @@
 <p class="todo-meta"><strong>Due:</strong> Sunday, Jan 17, 11:59 pm &middot; <strong>Who:</strong> On your own</p>
 <ol>
 <li><span class="when">Monday, Jan 11 &middot; in class</span>Tutorial: your first look at Tableau, with Fernway Running data. Finish Steps 5 and 6 at home. <a href="#fernway">Part 1a</a></li>
-<li><span class="when">Wednesday, Jan 13 &middot; in class</span>Tutorial: clean a messy file, then make six charts. <a href="#tutorial">Part 1b</a></li>
+<li><span class="when">Wednesday, Jan 13 &middot; in class</span>Tutorial: six questions, six charts. <a href="#tutorial">Part 1b</a></li>
 <li><span class="when">Wednesday, then homework</span>Your workday: interview Camille in the AI Client, build your chart from the ER data, and write it up A to E. <a href="#lab">Part 2</a></li>
 </ol>
 <p class="todo-upload">&#8679; Upload to Canvas: one document (Word or PDF), by Sunday, Jan 17, 11:59 pm</p>
 <p class="todo-h2">What goes in it</p>
 <ul>
 <li><strong>Part 1a check-off:</strong> one screenshot and three sentences.</li>
-<li><strong>Part 1b check-off:</strong> your cleaning log, one screenshot, and two sentences.</li>
+<li><strong>Part 1b check-off:</strong> one screenshot and two sentences.</li>
 <li><strong>Part 2:</strong> your write-up for Camille, A to E, plus the reflection.</li>
 </ul>
 <p class="todo-foot">The full details for each part are below. Grading is on the <a href="assignments.html#grading">HoAs page</a>.</p>
@@ -209,45 +209,12 @@ question. Keep your answer in mind when our guests talk.</p></div>
 <p>Write down one question of your own before they arrive.</p></div>
 
 <h2 id="tutorial">Part 1b: Chapter practice</h2>
-<p class="partsub"><strong>Clean the data, then six questions, six charts</strong><span>Wednesday, Jan 13, in class</span></p>
+<p class="partsub"><strong>Six questions, six charts</strong><span>Wednesday, Jan 13, in class</span></p>
 <div class="tut-head">
-<p><strong>The situation.</strong> Two short tutorials. First, clean a small messy file using the five-step check from section 6. Then
-answer six quick questions from Superstore's new regional manager, Dana, each with the chart type that fits it
-best.</p>
-<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: <a href="data/practice-messy-coffee.csv">practice-messy-coffee.csv</a> (for Part A) and Sample - Superstore, which comes with Tableau (for Part B). See the <a href="data.html#superstore">Data Dictionary</a> for what Superstore's fields mean.</li></ul>
-<p><strong>When you finish, you will be able to:</strong></p><ul><li>Run the five-step data check and keep a cleaning log</li><li>Fix text numbers, impossible values, spellings, test rows, and duplicates</li><li>Build a bar, line, 100% stacked bar, histogram, scatterplot, and big-number chart</li><li>Compare a mean and a median</li></ul>
+<p><strong>The situation.</strong> Superstore's new regional manager, Dana, has six quick questions. Answer each one with the chart type that fits it best (Chapter 2, section 2).</p>
+<p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore, which comes with Tableau. See the <a href="data.html#superstore">Data Dictionary</a> for what Superstore's fields mean.</li></ul>
 </div>
-<h3 class="sh"><span class="badge">Part A &middot; Step 1</span><span class="ttl">Connect and find out what one row is</span></h3>
-<ol class="steps">
-<li>Open Tableau. On the start page, under <em>To a File</em>, click <em>Text file</em> and choose practice-messy-coffee.csv.</li>
-<li>On the Data Source page, read the grid at the bottom. Each row is one store in one month.</li>
-<li>Do the math: 3 stores &times; 8 months = 24 rows expected. <span class="see">Tableau shows 28 rows just above the grid. Four rows are extra. Write that down.</span></li>
-</ol>
-<h3 class="sh"><span class="badge">Part A &middot; Step 2</span><span class="ttl">Check the types</span></h3>
-<ol class="steps">
-<li>Look at the small icon above each column: <strong>#</strong> number, <strong>Abc</strong> text, a calendar for dates. <span class="see"><em>sales</em> shows Abc, because of the "$" and commas.</span></li>
-<li>Click <em>Sheet 1</em>. From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Sales ($)</strong> and type: <code>FLOAT(REPLACE(REPLACE([Sales], "$", ""), ",", ""))</code>. <span class="see">Sales ($) in the Data pane with a # icon.</span> <span class="means">Your Sales column is text like "$1,240", so Tableau can't add it up. Read it from the inside out: the inner REPLACE swaps every "$" for nothing, the outer REPLACE does the same for every comma, and FLOAT turns what's left, "1240", into a real number.</span></li>
-<li>Make another calculated field called <strong>Month (date)</strong>: <code>DATEPARSE("yyyy-MM", [Month])</code>. <span class="see">a calendar icon next to it.</span> <span class="means">Month is stored as text like "2025-03". DATEPARSE tells Tableau the pattern of that text: four digits for the year (yyyy), a dash, then two for the month (MM). Now Tableau treats it as a real date and can put the months in order on a time axis.</span></li>
-</ol>
-<h3 class="sh"><span class="badge">Part A &middot; Step 3</span><span class="ttl">Check the ranges</span></h3>
-<ol class="steps">
-<li>In the Data pane, click <em>Wait Minutes</em>. Open <em>Show Me</em> (top right) and click the histogram. <span class="see">most bars between about 8 and 16, and a lonely bar way out at 999.</span></li>
-<li>No coffee shop has a 16-hour wait. Blank out just the bad values, keeping the rows' sales. Create a calculated field called <strong>Wait (clean)</strong>: <code>IF [Wait Minutes] &gt;= 300 THEN NULL ELSE [Wait Minutes] END</code>. Make the histogram again with it. <span class="see">the 999 bar is gone.</span> <span class="means">A rule, row by row: if the wait is 300 minutes or more (impossible for a coffee shop), leave it blank (NULL). Otherwise keep the wait as it is. Blanks are skipped in averages, so one bad entry can't drag your numbers. Every IF needs an END.</span></li>
-</ol>
-<h3 class="sh"><span class="badge">Part A &middot; Step 4</span><span class="ttl">Check the categories</span></h3>
-<ol class="steps">
-<li>New sheet. Drag <em>Store</em> to Rows. <span class="see">five names: College Way, Market Square, Pier St., Pier Street, and TEST.</span></li>
-<li>In the Data pane, right-click <em>Store</em>, choose <em>Create</em>, then <em>Group</em>. Ctrl-click (Cmd-click on a Mac) <em>Pier St.</em> and <em>Pier Street</em>, click <em>Group</em>, and name it <strong>Pier Street</strong>. Use <strong>Store (group)</strong> from now on.</li>
-<li>Drag Store (group) to Filters and uncheck <em>TEST</em>. Right-click the filter, choose <em>Apply to Worksheets</em>, then <em>All Using This Data Source</em>.</li>
-<li>Drag <em>Month (date)</em> to Rows next to the store, right-click it, and choose the second <em>Month</em>. Drag the count field at the bottom of the Data pane (<em>practice-messy-coffee.csv (Count)</em>) to Text. <span class="see">every row shows 1, except two that show 2: Market Square in March and May.</span></li>
-<li>Tableau Desktop can't delete one row, so fix it at the source. Open the CSV in Notepad (Windows) or TextEdit (Mac), delete one copy of each repeated line, and save. In Tableau, choose the <em>Data</em> menu, then <em>Refresh</em>. <span class="see">the 2s are now 1s, and there are 24 store-months.</span></li>
-</ol>
-<h3 class="sh"><span class="badge">Part A &middot; Step 5</span><span class="ttl">Decide and log</span></h3>
-<ol class="steps">
-<li>Make a bar chart: Store (group) on Rows, Sales ($) on Columns. <span class="see">a small note at the bottom right of the view, like "2 nulls." Two months have no sales recorded. Flag them; don't guess.</span></li>
-<li>Write your cleaning log: for sales as text, the 999 waits, the two spellings, the TEST store, the duplicates, and the blanks, say what you did (fix, exclude, or flag) and why.</li>
-</ol>
-<h3 class="sh"><span class="badge">Part B</span><span class="ttl">Six questions, six charts (Sample - Superstore)</span></h3>
+
 <ol class="steps">
 <li>Connect to <em>Sample - Superstore</em> (start page, under Saved Data Sources). Make each chart on its own sheet and name the sheet for its question.</li>
 <li><strong>"Which sub-categories sell the most?"</strong> (ranking): <em>Sub-Category</em> to Rows, <em>Sales</em> to Columns, sort descending.</li>
@@ -257,7 +224,7 @@ best.</p>
 <li><strong>"Do customers who buy more also bring more profit?"</strong> (relationship): <em>Sales</em> to Columns, <em>Profit</em> to Rows, <em>Customer Name</em> to Detail. <span class="see">a cloud of dots, one per customer.</span></li>
 <li><strong>"What were total sales?"</strong> (one number): <em>Sales</em> to Text. Click Text on the Marks card and make the font large. Give it a title that says what the number is.</li>
 </ol>
-<div class="callout"><strong>Part 1b check-off (complete/incomplete): goes in HoA 2</strong><p>Your cleaning log from Part A. Then pick the one Part B chart Dana should see first, fix it up using
+<div class="callout"><strong>Part 1b check-off (complete/incomplete): goes in HoA 2</strong><p>Pick the one chart Dana should see first, fix it up using
 section 7 (title, axis labels with units, readable numbers), and submit a screenshot with two sentences:</p>
 <ul>
 <li><strong>B.</strong> Your Big Idea for Dana, in one sentence.</li>
@@ -328,7 +295,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <h3 id="upload-list">What goes in it</h3>
 <ul>
 <li><strong>Part 1a check-off:</strong> one screenshot and three sentences.</li>
-<li><strong>Part 1b check-off:</strong> your cleaning log, one screenshot, and two sentences.</li>
+<li><strong>Part 1b check-off:</strong> one screenshot and two sentences.</li>
 <li><strong>Part 2:</strong> your write-up for Camille, A to E, plus the reflection.</li>
 </ul>
 <h3 id="upload-detail">The write-up, in detail</h3>
