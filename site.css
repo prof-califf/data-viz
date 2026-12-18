@@ -431,3 +431,6 @@ h3.sh .num{display:none}
 html[data-theme=dark] .steps>li{background:none}
 html[data-theme=dark] .see{background:none}
 html[data-theme=dark] h3.sh{border-top-color:#555}
+.partsub{margin:-.2rem 0 1rem;font-size:1.1rem;line-height:1.45}
+.partsub strong{display:block;font-size:1.2rem}
+.partsub span{display:block;font-size:.95rem;color:var(--muted);margin-top:.15rem}
