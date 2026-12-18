@@ -9,7 +9,7 @@ WEEKS=[
  (1,'Thinking Like an Analyst','Jan 4 &ndash; 10',None,[
   ('quiet','Monday','No class','The quarter begins Wednesday.'),
   ('','Wednesday &middot; self-guided',f'<a href="first-day.html">First day</a> &middot; <a href="{C1}">Chapter 1</a>','No class meeting. Watch the welcome video, and start HoA 1: get set up, then find a data story you admire. Read Chapter 1: what makes a data story, and the recipe.'),
-  ('due','Sunday &middot; 11:59','HoA 1: get set up, and your first data story<span class="tag">due</span>','Part 1: setup. Part 2: a viz you admire, and why. Part 3: the NorthStar story. One document in Canvas.')]),
+  ('due','Sunday &middot; 11:59','HoA 1: get set up, and explore Tableau Public<span class="tag">due</span>','Part 1: setup. Part 2: pick two vizzes on Tableau Public and look at them with a critical eye. One document in Canvas.')]),
  (2,'Match the Chart to the Question','Jan 11 &ndash; 17','guests',[
   ('','Monday &middot; guests',f'First day in the room &middot; <a href="hoa-2.html#fernway">HoA 2, Part 1a</a>','Course intro and how analysts think. Then your first 25 minutes in Tableau, with running shoe data. Then guests from Brooks Running: "Thinking Like an Analyst at Brooks Running," with time for your questions. No pod meeting this week. Brooks internship applications close Jan 22.'),
   ('','Wednesday &middot; practice + workday',f'<a href="{C2}">Chapter 2</a> &middot; meet your pod and your client','Meet your pod, <a href="hoa-2.html#tutorial">HoA 2, Part 1b</a>, a short demo of the five-step data check, then meet Camille, your manager, in the AI Client. <a href="project.html">Project</a> teams form. Whatever you don&rsquo;t finish in class is homework.'),

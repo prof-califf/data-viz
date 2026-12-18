@@ -39,7 +39,7 @@ COURSE = [
 
 HOAS = [("assignments.html", "Start here", "All HoAs: how they work and how they're graded")] + [
     (f"hoa-{n}.html", f"HoA {n} &middot; {lbl}", t) for n, lbl, t in [
-    (1, "Week 1 &middot; Due Sun Jan 10", "Get set up, and your first data story"),
+    (1, "Week 1 &middot; Due Sun Jan 10", "Get set up, and explore Tableau Public"),
     (2, "Week 2 &middot; Due Sun Jan 17", "Clean, chart, and meet your manager"),
     (3, "Week 3 &middot; Due Sun Jan 24", "Your first story dashboard"),
     (4, "Week 4 &middot; Due Sun Jan 31", "Case competition 1: Harbor Lane Coffee"),
