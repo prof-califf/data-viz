@@ -100,18 +100,18 @@
 
 <h2 id="fernway">Part 1a: Chapter practice</h2>
 <p class="partsub"><strong>Your first look at data in Tableau (Fernway Running)</strong><span>Monday, Jan 11, in class</span></p>
-<p>We'll do Steps 1 to 4 together in class, and I'll show you around Tableau's screen as we go. Finish Steps 5 and 6 on your own.</p>
-<p><strong>What you're practicing:</strong> Chapter 1's exploring vs. explaining. You'll explore the data to find the real story, which isn't the easy answer, and then turn one chart into something the VP can read in five seconds.</p>
 <div class="tut-head">
-<p><strong>The situation.</strong> Today two analysts from Brooks Running visit class, so your first time in Tableau is about running
-shoes too. Fernway Running Co. sells three lines of shoes: Road, Trail, and Racing. Its VP of sales has budget to
-push one line harder next season. Work with the person next to you.</p>
-
-<p><strong>You will need:</strong></p><ul><li>Tableau (on the lab computers, or your own laptop: see <a href="hoa-1.html#hoa1-setup">HoA 1, Part 1</a>)</li><li>Data: <a href="data/fernway-running.csv">fernway-running.csv</a> (fictional; not Brooks data). Every column is explained in the <a href="data.html#fernway">Data Dictionary</a>.</li></ul>
+<p><strong>Your role.</strong> You just started as a junior analyst at Fernway Running Co., a running-shoe
+company. Fernway sells three lines of shoes: Road, Trail, and Racing. Your boss, the VP of Sales, has budget
+to push one line harder next season, and she wants your help deciding which. On your first morning,
+she sends you this:</p>
 </div>
-<div class="vp-q"><p class="vp-q-label">The business question, from the VP of Sales</p>
+<div class="vp-q"><p class="vp-q-label">From your boss, the VP of Sales</p>
 <p class="vp-q-text">&ldquo;Which shoe line should we bet on, and where?&rdquo;</p>
-<p class="vp-q-note">Every step below helps you answer it. Steps 2, 3, 5, and 6 each start with a smaller business question in quotes. Answer each one with a chart.</p></div>
+<p class="vp-q-note">That's a <strong>business question</strong>: a real decision your boss has to make. Your job is to answer it with data. Each step below tackles one smaller question in quotes, and together they add up to your answer.</p></div>
+<p>We'll do Steps 1 to 4 together in class (with the person next to you), and I'll show you around Tableau's screen as we go. Finish Steps 5 and 6 on your own.</p>
+<p><strong>What you're practicing:</strong> Chapter 1's exploring vs. explaining. You'll explore the data to find the real story, which isn't the easy answer, and then turn one chart into something your boss can read in five seconds.</p>
+<p><strong>You will need:</strong> Tableau (on the lab computers, or your own laptop: see <a href="hoa-1.html#hoa1-setup">HoA 1, Part 1</a>) and <a href="data/fernway-running.csv">fernway-running.csv</a>. Fernway and its data are made up for teaching (not Brooks data). Every column is explained in the <a href="data.html#fernway">Data Dictionary</a>.</p>
 <details class="moves"><summary>What the shoe lines and channels mean</summary>
 <table class="sumtable">
 <tr><th>Shoe line</th><th>What it is</th></tr>
@@ -140,7 +140,7 @@ push one line harder next season. Work with the person next to you.</p>
 <li>Drag <em>Shoe Line</em> from the Data pane onto <em>Color</em> on the Marks card. <span class="see">each bar gets its own color. Tableau keeps these colors for each shoe line on every sheet, so they'll match your next chart.</span></li>
 <li>Drag <em>Sales</em> onto <em>Label</em> on the Marks card. <span class="see">the sales total printed at the end of each bar.</span> <span class="means">The Marks card controls how each bar looks. <em>Color</em> splits marks by a category; <em>Label</em> writes a value right on the mark, so the reader doesn't have to hover.</span></li>
 <li>Right-click the <em>Sheet 1</em> tab at the bottom of the screen, choose <em>Rename</em>, and call it <strong>Sales by Line</strong>.</li>
-<li>Back to the VP's question: <em>"Which shoe line should we bet on, and where?"</em> The easy answer is Road, because it sells the most. But is the biggest line the best bet for <em>next</em> season? Keep going.</li>
+<li>Back to your boss's question: <em>"Which shoe line should we bet on, and where?"</em> The easy answer is Road, because it sells the most. But is the biggest line the best bet for <em>next</em> season? Keep going.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What's growing?&rdquo;</span></h3>
 <p class="why-chart"><strong>Why a line chart?</strong> This question is about change over time. A line connects each month to the next, so you can see which way things are heading. See the <a href="chart-chooser.html">Chart Chooser</a>.</p>
