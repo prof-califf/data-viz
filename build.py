@@ -157,6 +157,22 @@ SCRIPTS = '''<script>
 </script>'''
 
 
+def number_h3(body):
+    """Give h3s outside <details> a number like 2.1, after their h2."""
+    out, h2, sub, depth, pos = [], None, 0, 0, 0
+    for m in re.finditer(r'<details|</details>|<h2 id="[^"]+"><span class="num">(\d+)</span>|<h3 id="([^"]+)">', body):
+        t = m.group(0)
+        if t == "<details": depth += 1
+        elif t == "</details>": depth -= 1
+        elif t.startswith("<h2"): h2, sub = m.group(1), 0
+        elif depth == 0 and h2:
+            sub += 1
+            out.append(body[pos:m.end()] + f'<span class="num">{h2}.{sub}</span>')
+            pos = m.end()
+    out.append(body[pos:])
+    return "".join(out)
+
+
 def page(fname, title, kind, body):
     full_title = title if kind == "home" else f"{title} | {SHORT}"
     if kind == "home":
@@ -188,6 +204,8 @@ def main():
         body = open(os.path.join(SRC, fname), encoding="utf-8").read()
         if "<!--HERO-->" in body:
             body = body.replace("<!--HERO-->", open(os.path.join(SRC, "hero-dashboard.svg.inc"), encoding="utf-8").read())
+        if kind == "chapter":
+            body = number_h3(body)
         html = page(fname, title, kind, body)
         if "—" in html or "&mdash;" in html:
             raise SystemExit(f"{fname}: em dash found. The house style uses none.")

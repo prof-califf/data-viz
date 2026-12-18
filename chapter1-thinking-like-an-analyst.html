@@ -90,14 +90,14 @@
 <div class="toc" id="toc"><strong>Contents</strong>
 <a href="#dashboard"><span class="tnum">1.</span> The dashboard nobody opened twice</a>
 <a href="#lastmile"><span class="tnum">2.</span> The last mile of analytics</a>
-<a href="#story"><span class="tnum">3.</span> What makes any story good?</a>
-<a href="#datastory"><span class="tnum">4.</span> What is a data story?</a>
-<a href="#explore"><span class="tnum">5.</span> Exploring vs. explaining</a>
-<a href="#audience"><span class="tnum">6.</span> Ingredient A: start with the audience, not the data</a>
-<a href="#bigidea"><span class="tnum">7.</span> Ingredient B: say your point in one sentence</a>
-<a href="#cause"><span class="tnum">8.</span> A guardrail: correlation is not causation</a>
+<a href="#explore"><span class="tnum">3.</span> Exploring vs. explaining</a>
+<a href="#story"><span class="tnum">4.</span> What makes any story good?</a>
+<a href="#datastory"><span class="tnum">5.</span> What is a data story?</a>
+<a href="#audience"><span class="tnum">6.</span> Ingredient A, Audience: start with who's deciding</a>
+<a href="#bigidea"><span class="tnum">7.</span> Ingredient B, Big Idea: say your point in one sentence</a>
+<a href="#cause"><span class="tnum">8.</span> Ingredient C, Context: correlation is not causation</a>
 <a href="#requirements"><span class="tnum">9.</span> Gathering requirements: five questions</a>
-<a href="#ai"><span class="tnum">10.</span> Where AI fits, and where it doesn't</a>
+<a href="#ai"><span class="tnum">10.</span> How you'll use AI this quarter</a>
 <a href="#tools"><span class="tnum">11.</span> Why Tableau, and why your work goes public</a>
 <a href="#vocab"><span class="tnum">12.</span> Vocabulary</a>
 <a href="#discussion"><span class="tnum">13.</span> Discussion questions</a>
@@ -152,13 +152,16 @@ to the people who make decisions.</p>
 from shipping, where the last mile, from the warehouse to your door, is often the hardest and most
 expensive part of the trip. Analytics works the same way. A company can spend millions on data
 platforms and still get nothing from them if no one can turn the results into a decision.</p>
-<p>This matters for you in two ways. First, it tells you what this class is and isn't. You will not
-learn to build data pipelines here. Other courses teach SQL, Python, and databases, and those skills
-matter. This course teaches the layer on top: judgment about what to show, how to show it, and what to
-say about it. Second, it tells you why this skill holds its value. Tools for the earlier steps keep
-getting faster and more automated. The last mile still needs a person who understands the business,
-the audience, and what is at stake.</p>
-<h3 id="why-ai">Why learn this when AI can build the chart?</h3>
+<p>This matters for you in two ways:</p>
+<ol>
+<li><strong>It tells you what this class is and isn't.</strong> You won't learn to build data pipelines
+here. Other courses teach SQL, Python, and databases, and those skills matter. This course teaches the
+layer on top: judgment about what to show, how to show it, and what to say about it.</li>
+<li><strong>It tells you why this skill holds its value.</strong> Tools for the earlier steps keep getting
+faster and more automated. The last mile still needs a person who understands the business, the
+audience, and what is at stake.</li>
+</ol>
+<h3 id="why-ai"><span class="num">2.1</span>Why learn this when AI can build the chart?</h3>
 <p>Fair question. AI can make a chart in seconds, faster than you ever will. Ask it for a dashboard and
 you'll get one. But making the chart was never the hard part. The hard part is the last mile: deciding
 what your client needs to see, what it means, and what they should do about it. AI doesn't know your
@@ -172,14 +175,64 @@ building a visual and communicating with one aren't the same skill.</p>
 <p>Here's what that means for your job search. If AI can make the chart, a chart alone won't get you
 hired. What gets you hired is judgment: knowing what to show, what to leave out, and what to recommend,
 and being able to stand up and say it. That's what this course spends ten weeks on. You'll use AI all
-quarter too, as a helper and a critic (section 10). But you'll do the thinking first.</p>
+quarter too, as a helper and a critic (section 10 shows how). But you'll do the thinking first.</p>
 
-<div class="callout"><strong>Later this quarter</strong>
-<p>I'll show you a real data platform (Databricks) so you can see the earlier steps of the pipeline
-with your own eyes. You won't build anything in it. The point is to see where the data you'll use all
-quarter comes from, and how much work happens before it reaches you.</p></div>
+<h3 id="behind"><span class="num">2.2</span>What happens before the data reaches you</h3>
+<p>Most of the data you'll use in this class arrives clean, in one file, ready to open. At a real
+company it doesn't. It comes from dozens of systems: sales registers, websites, apps, sensors,
+spreadsheets. Teams of data engineers spend their days pulling it together, cleaning it, and storing it
+on a <strong>data platform</strong>, a large shared system where a company keeps its data and runs its
+analysis. Only then does an analyst like you get a clean table to work with.</p>
+<p>Databricks is one of the biggest of these platforms. Later this quarter I'll give you a short tour,
+so you can see the first three boxes of the pipeline above with your own eyes. You won't build anything
+in it. The point is to see how much work happens before the data reaches you, and to know what to ask
+the people who run it when something in your data looks off.</p>
 
-<h2 id="story"><span class="num">3</span>What makes any story good?</h2>
+<h2 id="explore"><span class="num">3</span>Exploring vs. explaining</h2>
+<p><a href="https://www.storytellingwithdata.com/books" target="_blank" rel="noopener">Cole Nussbaumer Knaflic</a>, whose book <em>Storytelling with Data</em> shapes much of this course,
+draws a line between two kinds of charts: charts you make to <strong>explore</strong>, and charts you
+make to <strong>explain</strong>. Both are useful. The mistake is to hand someone an exploring chart and
+expect it to explain.</p>
+
+<h3 id="exploring"><span class="num">3.1</span>Exploring: charts for you</h3>
+<p>When you first get a dataset, you don't know what's in it yet. So you make quick charts to find out.
+You plot everything, try a few views, and look for anything odd. These charts are for your eyes only.
+They can be messy, because their job is to help you think.</p>
+<p>At work, exploring looks like this: you get a sales file and chart every region to see which ones
+stand out. You plot sales by week to check for strange spikes. You split the numbers a few different
+ways until something jumps out. Most of these charts never leave your laptop.</p>
+<p>Below is an exploring chart. It's the first thing you might make with the electric car (EV) sales
+data: every country, default colors, a legend to decode, and column names for labels.</p>
+<figure>
+<p class="figtag figtag-explore">Exploring chart &middot; made for you</p>
+<img src="img/ch1-explore.png" alt="A line chart titled ev_sales by entity, with ten colored lines for ten countries, a legend, gridlines, and raw column names as labels.">
+<figcaption><strong>Exploring:</strong> every country, default colors, a legend to decode, column names for labels.
+Great for finding patterns. Hard for anyone else to read.</figcaption>
+</figure>
+
+<h3 id="explaining"><span class="num">3.2</span>Explaining: charts for someone else</h3>
+<p>Once you've found something, you switch jobs. Now you're making a chart for someone else, usually a
+busy person who has to decide something. An explaining chart shows one thing you found. The title says
+the point. Color goes only on what matters. Everything else is cut or pushed into the background.</p>
+<p>At work, explaining looks like the one chart on a slide for your manager, or the chart at the top of
+an email. If someone has to study it to get the point, it isn't done yet.</p>
+<p>Below is an explaining chart, made from the same data.</p>
+<figure>
+<p class="figtag figtag-explain">Explaining chart &middot; made for someone else</p>
+<img src="img/ch1-explain.png" alt="A line chart titled China now buys more than 6 in 10 new EVs sold worldwide. A thick blue line for China rises to 13.3 million in 2025. A gray line for the rest of the world rises to 7.9 million.">
+<figcaption><strong>Explaining,</strong> from the same data: one point, stated in the title, with color used only
+on what matters. Data: IEA Global EV Outlook 2026, via Our World in Data.</figcaption>
+</figure>
+<p>Look how much the second chart leaves out. It drops nine countries. It drops the legend. It
+combines everything except China into one gray line. That is not hiding data. It is choosing what this
+audience needs to see to understand this one point. If someone asks about Germany, you can show them
+another chart.</p>
+<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Exploring vs. explaining</span>
+<p>An <strong>exploring</strong> chart helps you find out what the data says. It can be messy and
+crowded. An <strong>explaining</strong> chart helps someone else understand one thing you found. It
+should be clean and focused. Most of your work in this course is turning the first into the second.</p></div>
+
+<h2 id="story"><span class="num">4</span>What makes any story good?</h2>
 <p>This is a course about data stories, so start with stories. Think of the last movie or book that
 stuck with you. Why did it work? Take one almost everyone knows, <em>The Wonderful Wizard of Oz</em>:</p>
 <table class="sumtable">
@@ -196,7 +249,7 @@ stuck with you. Why did it work? Take one almost everyone knows, <em>The Wonderf
 you remember, the theme in one sentence, and how it ends. Almost every story that works has all six.
 The ones that don't feel like something's missing.</p></div>
 
-<h2 id="datastory"><span class="num">4</span>What is a data story?</h2>
+<h2 id="datastory"><span class="num">5</span>What is a data story?</h2>
 <p>A data story uses the same parts, with one big change: <strong>your audience is the hero, not you and
 not the data.</strong> <a href="https://www.duarte.com/resources/books/resonate/" target="_blank" rel="noopener">Nancy Duarte</a>, who studies business presentations, puts it this way: you're not
 Luke Skywalker, you're Yoda. Your job is to give the hero what they need to win.</p>
@@ -218,38 +271,24 @@ And the ending is a decision, not a feeling.</p>
 <p>Data, shown with purpose, framed for a specific audience, built around one point, and ending in a
 decision. If any of the five ingredients is missing, it's a report, a chart, or a data dump, but not a
 story.</p></div>
-<p>This chapter focuses on <strong>A</strong> and <strong>B</strong>, plus the habits of mind behind
-<strong>C</strong>. Later chapters add the rest. The <a href="recipe.html">recipe page</a> has weak and
-strong examples of every ingredient.</p>
+<h3 id="recipe-example"><span class="num">5.1</span>The recipe on one example</h3>
+<p>Here's what the five ingredients look like for the explaining chart in section 3, if you were
+showing it to the VP of strategy at a car maker:</p>
+<table class="sumtable">
+<tr><th></th><th>Ingredient</th><th>For the EV chart</th></tr>
+<tr><td><strong>A</strong></td><td>Audience</td><td>The VP of strategy, who is deciding where the company sells next year and cares most about growth.</td></tr>
+<tr><td><strong>B</strong></td><td>Big Idea</td><td>China now buys more than 6 in 10 new EVs worldwide, so our growth plan can't depend on Europe and the U.S. alone.</td></tr>
+<tr><td><strong>C</strong></td><td>Context</td><td>Five years ago, China bought fewer than 4 in 10. One limit: the data counts plug-in hybrids along with fully electric cars.</td></tr>
+<tr><td><strong>D</strong></td><td>Design</td><td>One line chart: China in blue, the rest of the world in gray, the point in the title.</td></tr>
+<tr><td><strong>E</strong></td><td>The ask</td><td>Approve a study of how we could compete in China before next year's plan is final.</td></tr>
+</table>
+<p>Each ingredient is one or two sentences. If you can fill in all five, you have a story. If one is
+blank, you know what to work on.</p>
+<p>The rest of this chapter goes deeper on the first three: <strong>A</strong> (section 6),
+<strong>B</strong> (section 7), and one big part of <strong>C</strong> (section 8). Later chapters add
+D and E. The <a href="recipe.html">recipe page</a> has weak and strong examples of every ingredient.</p>
 
-<h2 id="explore"><span class="num">5</span>Exploring vs. explaining</h2>
-<p><a href="https://www.storytellingwithdata.com/books" target="_blank" rel="noopener">Cole Nussbaumer Knaflic</a>, whose book <em>Storytelling with Data</em> shapes much of this course,
-draws a line between two kinds of charts. One kind is for <strong>exploring</strong>: you make it for
-yourself, to find out what is in the data. The other is for <strong>explaining</strong>: you make it
-for someone else, to show them one thing you found.</p>
-<p>Both are useful. The mistake is to hand someone an exploring chart and expect it to explain.</p>
-<figure>
-<p class="figtag figtag-explore">Exploring chart &middot; made for you</p>
-<img src="img/ch1-explore.png" alt="A line chart titled ev_sales by entity, with ten colored lines for ten countries, a legend, gridlines, and raw column names as labels.">
-<figcaption><strong>Exploring:</strong> every country, default colors, a legend to decode, column names for labels.
-Great for finding patterns. Hard for anyone else to read.</figcaption>
-</figure>
-<figure>
-<p class="figtag figtag-explain">Explaining chart &middot; made for someone else</p>
-<img src="img/ch1-explain.png" alt="A line chart titled China now buys more than 6 in 10 new EVs sold worldwide. A thick blue line for China rises to 13.3 million in 2025. A gray line for the rest of the world rises to 7.9 million.">
-<figcaption><strong>Explaining,</strong> from the same data: one point, stated in the title, with color used only
-on what matters. Data: IEA Global EV Outlook 2026, via Our World in Data.</figcaption>
-</figure>
-<p>Look at how much the second chart leaves out. It drops nine countries. It drops the legend. It
-combines everything except China into one gray line. That is not hiding data. It is choosing what this
-audience needs to see to understand this one point. If someone asks about Germany, you can show them
-another chart.</p>
-<div class="kc"><span class="kc-tag">Key concept</span><span class="kc-term">Exploring vs. explaining</span>
-<p>An <strong>exploring</strong> chart helps you find out what the data says. It can be messy and
-crowded. An <strong>explaining</strong> chart helps someone else understand one thing you found. It
-should be clean and focused. Most of your work in this course is turning the first into the second.</p></div>
-
-<h2 id="audience"><span class="num">6</span>Ingredient A: start with the audience, not the data</h2>
+<h2 id="audience"><span class="num">6</span>Ingredient A, Audience: start with who's deciding</h2>
 <p>New analysts usually start with the data: "What's in here? What can I show?" Experienced analysts
 start somewhere else: "Who is going to see this, and what do they need to decide?"</p>
 <p>The same data can tell different stories to different people. Take the EV sales data you just saw.</p>
@@ -265,7 +304,7 @@ you show them? What happens if they don't? Stakes give a story its tension, the 
 keep listening. "EV sales grew" is a fact. "EV sales in our three biggest markets have stalled, and our
 plan assumes they keep growing" is a story, because now something is at risk.</p>
 
-<h2 id="bigidea"><span class="num">7</span>Ingredient B: say your point in one sentence</h2>
+<h2 id="bigidea"><span class="num">7</span>Ingredient B, Big Idea: say your point in one sentence</h2>
 <p>Before you build anything for an audience, try to say your main point in one sentence. Cole Nussbaumer Knaflic calls
 this the <strong>Big Idea</strong> (from her book <a href="https://www.storytellingwithdata.com/books" target="_blank" rel="noopener"><em>Storytelling with Data</em></a>, chapter 1). It should state your point of view and what is at stake. If you
 can't write it, you aren't ready to design a chart yet, because you don't yet know what the chart is
@@ -285,9 +324,11 @@ can't depend on Europe and the U.S. alone." (A point, plus what's at stake.)</li
 one, and setting the others aside for now, is the hard part. It is also the part that turns an analyst
 into someone people listen to.</p>
 
-<h2 id="cause"><span class="num">8</span>A guardrail: correlation is not causation</h2>
-<p>Here is a mistake you will see all the time, at work and in the news. Two things move together, and
-someone concludes that one caused the other.</p>
+<h2 id="cause"><span class="num">8</span>Ingredient C, Context: correlation is not causation</h2>
+<p>Ingredient C asks, "What else could explain this?" The most common way analysts get that wrong is
+to see two things move together and conclude that one caused the other. You'll see this mistake all the
+time, at work and in the news. It's also the trap hiding in this week's assignment, so it gets its own
+section.</p>
 <p>Say a retailer notices that stores with self-checkout machines have higher sales. Did self-checkout
 raise sales? Maybe. But maybe the company put self-checkout in its biggest, busiest stores first. Then
 the machines didn't cause the high sales. The high sales caused the machines.</p>
@@ -305,9 +346,13 @@ say what it can't show, and suggest how to find out (for example, a fair test, w
 Chapter 8). Saying "we can't tell yet" is often the most valuable thing you can say, because it stops
 a company from spending money on a guess.</p>
 <div class="callout callout-warn"><strong>Keep this section handy</strong>
-<p>You'll need these four questions for this week's assignment.</p></div>
+<p>You'll need these four questions for the NorthStar chart in <a href="hoa-1.html#hoa1-northstar">HoA 1, Part 3</a>.</p></div>
 
 <h2 id="requirements"><span class="num">9</span>Gathering requirements: five questions</h2>
+<p>Here's something people don't expect about analytics jobs: the best analysts aren't just good with
+data. They're good at asking questions and talking to people. They find out what the person really
+needs, what they already believe, and what they'll do with the answer. A perfect analysis of the wrong
+question is worthless.</p>
 <p>Maya's real mistake happened before she touched the data. She never asked what the COO needed. In
 business, the work of finding that out is called <strong>requirements gathering</strong>. It is part of
 almost every analyst, consultant, and systems job, and most people are never taught how to do it.</p>
@@ -332,9 +377,10 @@ fully electric cars <em>and</em> plug-in hybrids together. It also has rows like
 mixed in with single countries. Add up every row and you'll count many cars twice. You only learn these
 things by asking.</p>
 
-<h2 id="ai"><span class="num">10</span>Where AI fits, and where it doesn't</h2>
-<p>AI exists, and you'll use it in this course. It is good at some parts of this work and bad at
-others, and knowing the difference is a skill in itself.</p>
+<h2 id="ai"><span class="num">10</span>How you'll use AI this quarter</h2>
+<p>Section 2.1 covered why this course still matters when AI can make charts. This section is about how
+to use it. AI is good at some parts of this work and bad at others, and knowing the difference is a
+skill in itself.</p>
 <table class="sumtable">
 <tr><th>AI is fast at</th><th>AI can't do for you</th></tr>
 <tr><td>Making a first draft of a chart</td><td>Know who your audience is or what they care about</td></tr>
@@ -345,21 +391,24 @@ others, and knowing the difference is a skill in itself.</p>
 <p>AI also has habits to watch for. It tends to state a cause when it sees a pattern. It fills gaps
 with confident guesses. And it usually agrees with you. Those are exactly the mistakes this chapter
 warned you about.</p>
-<p>(Why learn any of this when AI can make charts? See <a href="#why-ai">section 2</a>.) So this course follows one rule: <strong>first for you, then for AI</strong>. You do the thinking
+<p>So this course follows one rule: <strong>first for you, then for AI</strong>. You do the thinking
 first: find the point, know the audience, question the pattern. Then you bring in AI to help you build,
 check, and push back on your work. If AI goes first, you end up polishing its ideas instead of testing
 your own. Knaflic has made <a href="https://www.storytellingwithdata.com/ai" target="_blank" rel="noopener">a similar point about AI</a>: it can lift the work of people who already know
 what good looks like, or help others make mediocre work faster.</p>
 <div class="callout callout-ai"><strong>Using AI well &middot; Week 1</strong>
-<p>This week's AI skill: <strong>seeing what AI gets wrong about data.</strong> In Part 5 of the
-assignment, after you've written your own story, you'll ask AI for its take on the same chart and
+<p>This week's AI skill: <strong>seeing what AI gets wrong about data.</strong> In step 5 of <a href="hoa-1.html#hoa1-northstar">HoA 1,
+Part 3</a>, after you've written your own story, you'll ask AI for its take on the same chart and
 compare. Watch whether it questions the chart or just accepts it.</p>
 <p>Before you start, read the <a href="primer.html">student AI primer</a>. It explains how we use AI
 in this class and what to paste in at the start of every chat.</p></div>
 
 <h2 id="tools"><span class="num">11</span>Why Tableau, and why your work goes public</h2>
-<p>We'll use Tableau all quarter. You'll hear that more companies use Microsoft Power BI, and in many
-places that's true. So why Tableau?</p>
+<p>We'll use Tableau all quarter. You'll hear that more companies use Microsoft Power BI, and that's
+true. Tableau and Power BI are the two biggest tools in this space. By one estimate, about 24% of
+companies that use a business intelligence tool use Power BI, and about 18% use Tableau
+(<a href="https://6sense.com/tech/business-intelligence-bi/microsoftpowerbi-vs-tableausoftware" target="_blank" rel="noopener">6sense, 2026</a>).
+So why Tableau?</p>
 <p>The main reason is <strong><a href="https://public.tableau.com" target="_blank" rel="noopener">Tableau Public</a></strong>, a free site where you can publish your work for
 anyone to see. That means everything you build this quarter can go into a portfolio with a link you can
 put on a resume. Power BI makes free public sharing much harder.</p>
@@ -407,7 +456,7 @@ and a clean design, shows what you can do in a way a list can't. So from this we
 <li>Think of a chart or dashboard you've seen at a job, in a class, or in the news. Was it made to explore or to explain? How could you tell?</li>
 <li>Maya's analysis was accurate, but it failed. Whose job was it to ask the COO what she needed: Maya's, or her manager's? What would you have asked?</li>
 <li>Pick any statistic you've seen recently that implied one thing caused another. Run it through the four questions in section 8. What else could explain it?</li>
-<li>Write a Big Idea for the explaining EV chart in section 5, aimed at a city sustainability manager instead of a car maker. How does it change?</li>
+<li>Write a Big Idea for the explaining EV chart in section 3, aimed at a city sustainability manager instead of a car maker. How does it change?</li>
 <li>Is "we can't tell yet" a weak answer or a strong one? When would a boss be glad to hear it?</li>
 </ol>
 
