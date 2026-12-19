@@ -545,3 +545,5 @@ main:has(.partbar) [id]{scroll-margin-top:11rem}
 
 .badge .b-part{opacity:.8;font-weight:600;margin-right:.15rem}
 .badge .b-part::after{content:" \00B7";}
+
+h3.sh .ttl .bq-label{font-size:.95em}
