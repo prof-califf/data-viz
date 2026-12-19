@@ -188,20 +188,12 @@ she sends you this:</p>
 <li>Drag <em>Sales</em> to Rows. <span class="see">a jagged line that climbs over the years, with a big jump near the end of each year.</span></li>
 <li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Sales rise over the years, with a jump each fall</strong>.</li>
 </ol>
-<p><strong>Now put a number on that growth.</strong> "Sales rise" is vague. Dana will want to know by how much.</p>
+<p><strong>Now show the rise and fall as percents.</strong> "Sales rise" is vague. Dana will want to know by how much.</p>
 <ol class="steps">
-<li>Right-click the <em>Sales over Time</em> tab and choose <em>Duplicate</em>. Rename the copy <strong>Growth by Year</strong>.</li>
-<li>On the Columns shelf, right-click the green <em>MONTH(Order Date)</em> pill and click <em>Year</em> in the <strong>upper</strong> list. <span class="see">a blue pill and a line with just four points, one per year.</span></li>
-<li>Drag <em>Sales</em> onto <em>Label</em>. Right-click that new label pill, choose <em>Quick Table Calculation</em>, then <em>Percent Difference</em>. <span class="see">-4.3%, 29.8%, and 21.4%.</span> <span class="means">Percent Difference compares each year to the year before it. Sales dipped 4.3% in the second year, then grew about 30% and 21%.</span></li>
-<li>Right-click the label pill again, choose <em>Edit Table Calculation</em>, and change <em>Relative to</em> from <em>Previous</em> to <em>First</em>. <span class="see">-4.3%, 24.3%, and 50.9%.</span> <span class="means">Now every year is compared to the first year. By the last year, sales are about 51% higher than where they started.</span></li>
-<li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Sales are up about 50% since the first year</strong>.</li>
-</ol>
-<p><strong>Keep going on the same sheet: break it down by month.</strong> The yearly number hides what happens inside each year.</p>
-<ol class="steps">
-<li>Drag <em>Order Date</em> onto Columns again, to the right of the <em>YEAR(Order Date)</em> pill. Right-click the new pill and click <em>Month</em> in the <strong>upper</strong> list (the one that just says <em>May</em>). <span class="see">four sections, one per year, each with twelve months. Every year peaks in September, November, and December.</span> <span class="means">A pattern that repeats at the same time every year is called seasonality. About half of each year's sales come from September to December, which matters for Dana's staffing and stock.</span></li>
-<li>Drag the label pill off the Marks card to remove the labels. With twelve months, they get too crowded.</li>
-<li>Right-click the <em>SUM(Sales)</em> pill on Rows, choose <em>Quick Table Calculation</em>, then <em>Year over Year Growth</em>. <span class="see">the first year goes blank, and the other three show each month's growth, jumping from about -30% to over +150%.</span> <span class="means">Year over Year Growth compares each month to the same month last year, so the seasonality cancels out. Single months are noisy, though: one big order can swing a month a lot. That's why the yearly 50% is the number to give Dana.</span></li>
-<li>Press <em>Ctrl+Z</em> (<em>Cmd+Z</em> on a Mac) to go back to the sales line, and update the title to <strong>Sales are up about 50% since the first year, and peak every fall</strong>.</li>
+<li>Right-click the <em>Sales over Time</em> tab and choose <em>Duplicate</em>. Rename the copy <strong>Growth over Time</strong>.</li>
+<li>Right-click the <em>SUM(Sales)</em> pill on Rows, choose <em>Quick Table Calculation</em>, then <em>Year over Year Growth</em>. <span class="see">the same kind of line, but now in percents, starting one year later. It bounces above and below 0%, and most months sit above it.</span> <span class="means">Year over Year Growth compares each month to the same month last year: this November vs. last November. Above 0% means the month beat last year. Comparing to the same month cancels out the fall rush, so you see real growth, not seasons. (The first year is blank because there's no year before it.)</span></li>
+<li>Hover over a few points. <span class="see">some big swings, like about +164% or -30%.</span> <span class="means">Single months are noisy: one big order can swing a month a lot. Look at the overall pattern: 25 of the 36 months beat the year before.</span></li>
+<li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Sales beat the same month last year in 25 of 36 months</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What share of sales comes from each customer segment?&rdquo;</span></h3>
 <p class="why-chart"><strong>Question type: parts of a whole &rarr; stacked bar.</strong> Dana wants shares that add up to 100%. One bar split into pieces shows that, and it's easier to read than a pie.</p>
