@@ -29,7 +29,6 @@ CHAPTERS = [
 COURSE = [
     ("syllabus.html", "", "Syllabus"),
     ("schedule.html", "", "Schedule"),
-    ("first-day.html", "", "First Day"),
     ("project.html", "", "Group Project"),
     ("portfolio.html", "", "Portfolio"),
     ("recipe.html", "", "Data Story Recipe"),
