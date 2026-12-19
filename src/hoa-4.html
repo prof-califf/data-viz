@@ -89,6 +89,14 @@
 <li>Try every region in the dropdown. Does any view go empty or look confusing? Fix it or remove that option.</li>
 <li>Ask someone who hasn't seen it to use it while you stay quiet. Where do they get stuck?</li>
 </ol>
+<h3 class="sh"><span class="badge">Step 9</span><span class="ttl">Split the average</span></h3>
+<p class="chref"><span>Chapter 4, section 6</span> <a href="chapter4-designing-interactive-dashboards.html#groups">Averages hide groups</a></p>
+<ol class="steps">
+<li>New sheet named <strong>Profit Ratio by Region</strong>. Create a calculated field called <strong>Profit Ratio</strong>: <code>SUM([Profit]) / SUM([Sales])</code>. Format it as a percentage. <span class="means">Profit Ratio is how many cents of profit each dollar of sales brings in. Adding up first, then dividing, gives the true ratio for any group.</span></li>
+<li><em>Order Date</em> to Columns (it shows YEAR), <em>Profit Ratio</em> to Rows. <span class="see">a fairly steady line around 13% for the last three years.</span></li>
+<li>Drag <em>Region</em> onto <em>Color</em>. <span class="see">four lines that split apart in the last year: East and West rise to about 16% and 18%, while Central falls to about 5% and South to about 7%.</span> <span class="means">The company average barely moved, but two regions got much better and two got much worse. They cancel out. This is why the Region filter on your dashboard matters: the average hides the story.</span></li>
+<li><strong>Title it with the answer.</strong> <strong>The average held steady, but Central and South fell hard last year</strong>.</li>
+</ol>
 <div class="callout"><strong>Part 1: Save your work, then publish it</strong>
 <p>Same steps as <a href="hoa-2.html#fernway">HoA 2</a>. Save it as <strong>Lastname_Interactive</strong>, and title it <strong>Superstore: Explore Your Region</strong>.</p></div>
 
