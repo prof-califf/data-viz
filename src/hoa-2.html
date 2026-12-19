@@ -196,6 +196,14 @@ she sends you this:</p>
 <li>Right-click the label pill again, choose <em>Edit Table Calculation</em>, and change <em>Relative to</em> from <em>Previous</em> to <em>First</em>. <span class="see">-4.3%, 24.3%, and 50.9%.</span> <span class="means">Now every year is compared to the first year. By the last year, sales are about 51% higher than where they started.</span></li>
 <li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Sales are up about 50% since the first year</strong>.</li>
 </ol>
+<p><strong>Now look for seasonality.</strong> Seasonality is a pattern that repeats at the same time every year, like a holiday rush. Your first line chart hinted at one. Stack the years on top of each other to check.</p>
+<ol class="steps">
+<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Seasonality</strong>.</li>
+<li>Drag <em>Order Date</em> to Columns. Right-click it and click <em>Month</em> in the <strong>upper</strong> list (the one that just says <em>May</em>). <span class="see">January to December across the bottom.</span></li>
+<li>Drag <em>Sales</em> to Rows, then drag <em>Order Date</em> onto <em>Color</em> on the Marks card. <span class="see">four lines, one per year, each with peaks in September, November, and December.</span> <span class="means">The same months spike every year, so it's not luck. About half of each year's sales come from September to December. That matters for Dana's staffing and stock.</span></li>
+<li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Every year, about half of sales come September to December</strong>.</li>
+<li>Want to see month-by-month growth? Right-click the <em>SUM(Sales)</em> pill on Rows, choose <em>Quick Table Calculation</em>, then <em>Year over Year Growth</em>. <span class="see">three lines (the first year has nothing to compare to) that jump all over, from about -30% to over +150%.</span> <span class="means">Year over Year Growth compares each month to the same month last year. Single months are noisy: one big order can swing a month a lot. That's why the yearly number (about 50%) is the one to give Dana. Press <em>Ctrl+Z</em> (<em>Cmd+Z</em> on a Mac) to undo it.</span></li>
+</ol>
 <h3 class="sh"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What share of sales comes from each customer segment?&rdquo;</span></h3>
 <p class="why-chart"><strong>Question type: parts of a whole &rarr; stacked bar.</strong> Dana wants shares that add up to 100%. One bar split into pieces shows that, and it's easier to read than a pie.</p>
 <ol class="steps">
