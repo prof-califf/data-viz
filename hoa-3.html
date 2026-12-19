@@ -207,8 +207,7 @@ recommendation last), then the lecture, then the tutorial above. Your analysis i
 <ol class="deliver">
 <li><strong>Interview your AI Client.</strong> Your client has a new question this week, and it needs
 more than one chart. Use Who, What, Why, How, and What if. Ask what decision they're facing and what
-they'd compare your numbers to. Keep track of the questions you ask. Stuck on what to ask? Use the <a href="hoa-2.html#interview">question starters from HoA 2</a>.</li>
-<li><strong>Check and clean (about 15 minutes).</strong> In HoA 2 we told you what was wrong with the data. This time, find it yourself. Run the five-step check from <a href="chapter2-choosing-the-right-visual.html#clean">Chapter 2, section 6</a>: one row, types, ranges, categories, then decide and log. The ER file has at least three columns with values no real ER could have. Start a <a href="cleaning.html#log">cleaning log</a>: what you found, and whether you fixed, excluded, or flagged it. It goes in your write-up.</li>
+they'd compare your numbers to. Keep track of the questions you ask. This is your first interview, so see <a href="#interview">How to interview Camille</a> below.</li>
 <li><strong>Explore, no AI.</strong> Make rough exploring charts in Tableau until you find something
 surprising. That's your twist candidate. Use the <a href="chapter2-choosing-the-right-visual.html#explore-moves">five moves</a>: total, split, over time, compare, find the odd one.</li>
 <li><strong>Storyboard on paper.</strong> Five to seven notes, each marked plot, twist, or ending, each
@@ -222,6 +221,20 @@ two numbers that matter (with what they're compared to), and your recommendation
 </ol>
 
 <p>When your chart is published, write it up in <a href="#writeup">Part 3</a>.</p>
+
+<div class="callout" id="interview"><strong>How to interview Camille (it's just a conversation)</strong>
+<p>Think of it as your first meeting with a new boss. You'd ask questions anyway. The five question words from <a href="chapter1-thinking-like-an-analyst.html#requirements">Chapter 1</a> just make sure you don't forget one. You can copy these, word for word:</p>
+<table class="sumtable">
+<tr><th></th><th>Try asking</th><th>You're listening for</th></tr>
+<tr><td><strong>Who</strong></td><td>"Who's going to see this, besides you?"</td><td>Who you're really talking to, and how much to explain</td></tr>
+<tr><td><strong>What</strong></td><td>"Is there anything about this data I should know? Anything weird or missing?"</td><td>Problems in the file, and what the columns really mean</td></tr>
+<tr><td><strong>Why</strong></td><td>"What decision are you trying to make with this?"</td><td>Your Big Idea has to help with this decision</td></tr>
+<tr><td><strong>How</strong></td><td>"How will you use it? A slide, an email, a meeting?"</td><td>Whether your chart has to stand on its own</td></tr>
+<tr><td><strong>What if</strong></td><td>"What would surprise you? What would you do if the answer is bad news?"</td><td>What she already believes, and where the pushback will come from</td></tr>
+</table>
+<p><strong>Tips:</strong> ask one question per message. When she says something surprising, follow up: "Tell me more about that." You're done when you can finish these three sentences: <em>Camille needs to decide ___. The people who'll see it are ___. Good news would look like ___.</em></p>
+<p>Want to see a whole interview, start to finish? <a href="clients.html#example">Meet Your Manager</a> shows a weak one and a strong one, side by side.</p>
+<p>Feels awkward? That's normal. Nobody gets graded on sounding smooth. You get credit for asking, and for using what you learned.</p></div>
 
 <h3 id="moves">Tableau moves you'll need</h3>
 <p>Your tutorial used Superstore. Camille's ER data needs a few clicks the tutorial didn't show, so here
@@ -240,6 +253,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 </ol></details>
 <div class="callout callout-warn"><strong>Data notes</strong>
 <ul>
+<li>The full ER file has a few values no real ER could have, like waits of 300 minutes or more. Use the <strong>Wait (clean)</strong> and <strong>Sat (clean)</strong> fields from the clicks above. In HoA 5, you'll find problems like these yourself.</li>
 <li>The data covers three full years. When you compare to "last year," compare the same months, not a partial year to a full one.</li>
 </ul></div>
 
@@ -249,7 +263,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <ol>
 <li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. List the questions you asked Camille in the AI Client, then add 2 or 3 lines on what you learned that you didn't know going in.</li>
 <li><strong>B. Big Idea:</strong> one sentence. Your dashboard title should say the same thing.</li>
-<li><strong>C. Context and guardrails:</strong> your key number and what you compared it to, one other explanation, the main limit of the data, and your <a href="cleaning.html#log">cleaning log</a>.</li>
+<li><strong>C. Context and guardrails:</strong> your key number and what you compared it to, one other explanation, and the main limit of the data.</li>
 <li><strong>D. Design:</strong> your Tableau Public link, and one or two sentences on why you chose that chart. Add one line each for plot, twist, and ending.</li>
 <li><strong>E. The ask:</strong> your client email (about 150 words), ending with the ask.</li>
 <li><strong>Reflection:</strong> your AI declaration (a few sentences on which AI tools you used and how), your pod meeting note (the question you got and the ingredient your pod said was weakest), and one resume bullet.</li>

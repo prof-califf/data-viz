@@ -83,7 +83,7 @@
 <p class="todo-meta"><strong>Due:</strong> Sunday, Jan 17, 11:59 pm &middot; <strong>Who:</strong> On your own</p>
 <ol>
 <li><span class="when">Monday, Jan 11 &middot; in class</span>Your first look at Tableau, with Fernway Running: Steps 1 to 5. <a href="#fernway">Part 1</a></li>
-<li><span class="when">Wednesday, Jan 13 &middot; in class</span>Finish Part 1 (Steps 6 to 9), then start your workday: interview Camille in the AI Client, then clean, explore, and build your chart from the ER data. <a href="#lab">Part 2</a></li>
+<li><span class="when">Wednesday, Jan 13 &middot; in class</span>Finish Part 1 (Steps 6 to 9), then start your workday: read Camille's brief, explore the ER data, and build your chart. <a href="#lab">Part 2</a></li>
 <li><span class="when">By Sunday, Jan 17</span>Tell your data story: your write-up for Camille, A to E. <a href="#writeup">Part 3</a></li>
 </ol>
 <p class="todo-upload">&#8679; Upload to Canvas: one document (Word or PDF), by Sunday, Jan 17, 11:59 pm</p>
@@ -274,13 +274,15 @@ she sends you this:</p>
 
 <h2 id="lab">Part 2 (Wednesday and outside of class): Apply it</h2>
 <p class="partsub"><strong>Meet your manager</strong><span>Wednesday, Jan 13, in class, then homework</span></p>
-<div class="vp-q"><p class="vp-q-label">&#128172; Check your messages: Camille sent you one</p>
-<p style="margin:.2rem 0 .6rem">Camille is an AI playing your manager. She talks to you in the <strong>AI Client</strong>, a work chat app that looks and works like Slack. It's one app for the whole quarter, and it opens to this week's request.</p>
-<p><a class="bigbtn" href="https://claude.ai/artifact/9BtEipPo7CQBG4dFJCvhsQ" target="_blank" rel="noopener">Open the AI Client &rarr;</a></p>
-<p class="vp-q-note">You'll need to be signed in to Claude (the free account from HoA 1). If it opens to the wrong week, use the <strong>Request</strong> menu at the top right and pick <strong>Week 2</strong>. Read Camille's message, then reply with your questions until you know what she needs. <a href="clients.html">Meet Your Manager</a> explains how it works.</p></div>
-<p><strong>Now do it yourself.</strong> Use what you just practiced in Part 1 on Cascade Valley's ER data, for Camille's question. Same moves, new data: ask the question, pick the chart that fits it, build it, and title it with the answer. This time, you decide what to build.</p>
+<p><strong>Now do it yourself.</strong> Use what you just practiced in Part 1 on Cascade Valley's ER data, for Camille's question. Same moves, new data: read the question, pick the chart that fits it, build it, and title it with the answer. This time, you decide what to build.</p>
 
-<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 2</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Welcome! Good news, I think. The quarterly report says our average wait is 39 minutes. Our target is under 45, so leadership is happy. Before I tell them we're fine, can you check? I want to know what waiting here is actually like for patients.</p><p><strong>The decision:</strong> Whether Camille tells leadership "we're fine," or asks for changes.</p><p><strong>Listen for:</strong> what patients actually live through, not just the middle number. Ask her what "too long" means.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 2</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Welcome to the team! Good news, I think. The quarterly report says our average wait is 39 minutes. Our target is under 45, so leadership is happy. Before I tell them we're fine, I need three things from you by Friday:</p>
+<ol>
+<li><strong>What does a typical patient actually wait?</strong> Not just the average.</li>
+<li><strong>What share of our patients are seen in under 15 minutes,</strong> and how does that compare to other ERs?</li>
+<li><strong>One chart I can show leadership,</strong> with a title that says what it means.</li>
+</ol>
+<p><strong>The decision:</strong> Whether Camille tells leadership "we're fine," or asks for changes. <strong>Who'll see it:</strong> the hospital's leadership team, who'll look at your chart for a minute or two.</p></div></div><p class="bq-foot">This week, Camille's brief tells you what she needs. Starting in HoA 3, you'll interview her in the <a href="clients.html">AI Client</a> to find out for yourself.</p></div>
 <div class="callout" id="business-problem"><strong>The business problem: Is the average hiding the real problem?</strong>
 <p>The hospital manages to one number, average wait, and that number is on target. Your job is to check whether the number the team watches matches what patients actually go through. Underneath, this is a question about whether a business is measuring the right thing.</p>
 <p><strong>Where you'd see this at any company:</strong> A call center's average hold time. An airline's average delay. A delivery company's average shipping time. A software team's average response to support tickets. Any business that measures service with an average has this question.</p>
@@ -307,25 +309,13 @@ Running. Wednesday starts with your pod's first <a href="speaking.html">pod meet
 <p>Use these as your comparison point (Ingredient C, Context). How does Cascade Valley's median wait compare (you found a median in Part 1, Step 8)? What share of its patients are seen in under 15 minutes? To find that, make a histogram of Patient Waittime with bins of 15 minutes, then add Percent of Total to the labels, like Part 1, Step 6. The first bar is the share seen in under 15 minutes. One caution to mention in your write-up: hospitals don't all measure "wait" the same way, so treat the national numbers as a rough guide, not an exact match.</p></div>
 <h3 id="track">Your task for Camille</h3>
 <ol class="deliver">
-<li><strong>Interview your AI Client.</strong> Camille's first message won't tell you everything. That's on purpose: real managers never do. Reply and ask questions until you know what she actually needs. Keep a list of what you ask; it goes in your write-up. See <a href="#interview">How to interview Camille</a> below if you're not sure what to say.</li>
+<li><strong>Read Camille's brief</strong> above, and write her three asks at the top of your notes.</li>
 <li><strong>Explore, like Part 1.</strong> Download <a href="data/cascade-valley-er-week2.csv" download>cascade-valley-er-week2.csv</a> and connect to it in Tableau, the same way you connected to Fernway. Use the same moves you just used: a big number (what's the average wait?), a bar chart (which groups wait longest?), a line (is it changing?), and a histogram (what's typical?). Write down two things that surprised you.</li>
-<li><strong>Pick the chart that answers Camille.</strong> Look at the chart flowchart at the top of Part 1. What kind of question is she asking? Pick the chart that fits, and write one sentence on why.</li>
+<li><strong>Answer her three asks.</strong> Ask 1: the median wait next to the average (Part 1, Step 8). Ask 2: a histogram with Percent of Total, compared to the national numbers in the box above (Part 1, Steps 6 and 8). Ask 3: look at the chart flowchart at the top of Part 1, pick the chart that best shows leadership the answer, and write one sentence on why.</li>
 <li><strong>Build and publish.</strong> Build one explaining chart, like Step 5 in Part 1: a takeaway title, labels where they help, and the source. Save it as <strong>Lastname_HoA2_Part2</strong> and publish it to Tableau Public.</li>
 </ol>
 
-<div class="callout" id="interview"><strong>How to interview Camille (it's just a conversation)</strong>
-<p>Think of it as your first meeting with a new boss. You'd ask questions anyway. The five question words from <a href="chapter1-thinking-like-an-analyst.html#requirements">Chapter 1</a> just make sure you don't forget one. You can copy these, word for word:</p>
-<table class="sumtable">
-<tr><th></th><th>Try asking</th><th>You're listening for</th></tr>
-<tr><td><strong>Who</strong></td><td>"Who's going to see this, besides you?"</td><td>Who you're really talking to, and how much to explain</td></tr>
-<tr><td><strong>What</strong></td><td>"Is there anything about this data I should know? Anything weird or missing?"</td><td>Problems in the file, and what the columns really mean</td></tr>
-<tr><td><strong>Why</strong></td><td>"What decision are you trying to make with this?"</td><td>Your Big Idea has to help with this decision</td></tr>
-<tr><td><strong>How</strong></td><td>"How will you use it? A slide, an email, a meeting?"</td><td>Whether your chart has to stand on its own</td></tr>
-<tr><td><strong>What if</strong></td><td>"What would surprise you? What would you do if the answer is bad news?"</td><td>What she already believes, and where the pushback will come from</td></tr>
-</table>
-<p><strong>Tips:</strong> ask one question per message. When she says something surprising, follow up: "Tell me more about that." You're done when you can finish these three sentences: <em>Camille needs to decide ___. The people who'll see it are ___. Good news would look like ___.</em></p>
-<p>Want to see a whole interview, start to finish? <a href="clients.html#example">Meet Your Manager</a> shows a weak one and a strong one, side by side.</p>
-<p>Feels awkward? That's normal. Nobody gets graded on sounding smooth. You get credit for asking, and for using what you learned.</p></div>
+
 
 <p>When your chart is published, move on to <a href="#writeup">Part 3</a> and tell the story.</p>
 
@@ -346,7 +336,7 @@ Running. Wednesday starts with your pod's first <a href="speaking.html">pod meet
 <p class="partsub"><strong>Your write-up for Camille</strong><span>Homework, due Sunday, Jan 17, 11:59 pm</span></p>
 <p>Now turn your work from Part 2 into a story Camille can act on. Organize it by the <a href="recipe.html#writeup">Data Story Recipe</a>, A to E (see <a href="recipe.html#example-writeup">a strong example</a>). This write-up is what you turn in.</p>
 <ol>
-<li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. List the questions you asked Camille in the AI Client, then add 2 or 3 lines on what you learned that you didn't know going in.</li>
+<li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. Use Camille's brief: who will see your chart, and what decision it helps with.</li>
 <li><strong>B. Big Idea:</strong> one sentence. Your dashboard title should say the same thing.</li>
 <li><strong>C. Context and guardrails:</strong> your key number and what you compared it to, one other explanation, and the main limit of the data.</li>
 <li><strong>D. Design:</strong> your Tableau Public link, and one or two sentences on why you chose that chart.</li>
