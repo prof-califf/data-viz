@@ -9,26 +9,29 @@
 <p class="todo-meta"><strong>Due:</strong> Sunday, Jan 24, 11:59 pm &middot; <strong>Who:</strong> On your own</p>
 <ol>
 <li><span class="when">Wednesday, Jan 20 &middot; in class</span>No Monday class this week (holiday). After the lecture, do the tutorial: build the dashboard on the front of this book. <a href="#tutorial">Part 1</a></li>
-<li><span class="when">Wednesday, then homework</span>Your workday: storyboard first, then build one page Camille can take to her board. Write it up A to E. <a href="#lab">Part 2</a></li>
+<li><span class="when">Wednesday, then homework</span>Your workday: storyboard first, then build one page Camille can take to her board. <a href="#lab">Part 2</a></li>
+<li><span class="when">By Sunday, Jan 24</span>Tell your data story: your write-up for Camille, A to E. <a href="#writeup">Part 3</a></li>
 </ol>
 <p class="todo-upload">&#8679; Upload to Canvas: one document (Word or PDF), by Sunday, Jan 24, 11:59 pm</p>
 <p class="todo-h2">What goes in it</p>
 <ul>
-<li><strong>Part 1 check-off:</strong> a screenshot of your dashboard, plus one line for each ingredient, A to E.</li>
-<li><strong>Part 2:</strong> your write-up for Camille, A to E, plus the reflection. Attach a photo of your storyboard.</li>
+<li><strong>Parts 1 and 2:</strong> at the top, under your name, paste your <strong>Tableau Public profile link</strong>. I'll check that your Superstore and Camille vizzes are there.</li>
+<li><strong>Part 3:</strong> your write-up for Camille, A to E, plus the reflection.</li>
 </ul>
 <p class="todo-foot">The full details for each part are below. Grading is on the <a href="assignments.html#grading">HoAs page</a>.</p>
 </div>
 
 
-<h2 id="tutorial">Part 1: Chapter practice</h2>
+<h2 id="tutorial">Part 1 (Wednesday): Chapter 3 practice</h2>
 <p class="partsub"><strong>Build the dashboard on the front of this book</strong><span>Wednesday, Jan 20, in class</span></p>
 <div class="tut-head">
-<p><strong>The situation.</strong> Superstore's VP of Sales has to lock next quarter's budget on Friday. She asks:
-<strong>"Where are we growing, where are we slipping, and what should I do about it? One screen."</strong>
-You'll build the dashboard from the <a href="index.html">home page of this book</a>, with real numbers:
-three tiles, a trend, a comparison, and the ask. Every piece matches one ingredient of the
-<a href="recipe.html">recipe</a>.</p>
+<p><strong>Your role.</strong> You're a junior analyst at Superstore, an office-supply company. Your boss, the VP of Sales, has to lock next quarter's budget on Friday, and she wants one screen she can decide from.</p>
+</div>
+<div class="vp-q"><p class="vp-q-label">From your boss, the VP of Sales</p>
+<p class="vp-q-text">&ldquo;Where are we growing, where are we slipping, and what should I do about it? One screen.&rdquo;</p></div>
+<div class="tut-more">
+<p>You'll build the dashboard from the <a href="index.html">home page of this book</a>, with real numbers: three tiles, a trend, a comparison, and the ask. Every piece matches one ingredient of the <a href="recipe.html">recipe</a>.</p>
+<p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore (comes with Tableau)</li><li>A sheet of paper or sticky notes</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Storyboard a dashboard with the recipe, A to E</li><li>Write calculated fields that compare this year to last year</li><li>Build big-number tiles that show the change, not only the total</li><li>Use color to point at the one region that matters</li><li>Assemble a dashboard with a takeaway title and an ask</li></ul>
 </div>
@@ -89,12 +92,10 @@ numbers in "You should see" are rounded.</p></div>
 <li>Create <strong>Discount Band</strong>: <code>IF [Discount] = 0 THEN "No discount" ELSEIF [Discount] <= 0.2 THEN "Up to 20%" ELSE "Over 20%" END</code>. <span class="means">A rule that sorts every order into one of three groups by its discount: none, 20% or less, or more than 20%. ELSEIF adds a second test if the first one fails. Groups like this let you compare profit across discount levels.</span></li>
 <li>New sheet. <em>Discount Band</em> to Rows, <em>This Year Profit</em> to Columns. Drag <em>Region</em> to Filters and keep only Central. <span class="see">Central's orders discounted over 20% lost about $19.6K last year. That's the why, and it sharpens your ask: "Cap Central's discounts at 20%."</span></li>
 </ol>
-<div class="callout"><strong>Part 1 check-off (complete/incomplete): goes in HoA 3</strong><p>A screenshot of your dashboard, plus five lines, one per ingredient:</p>
-<ul>
-<li><strong>A to E:</strong> who it's for, your Big Idea, your comparison, the one thing you colored and why, and your ask.</li>
-</ul></div>
+<div class="callout"><strong>Part 1: Save your work, then publish it</strong>
+<p>Same steps as <a href="hoa-2.html#fernway">HoA 2</a>. Save it as <strong>Lastname_Dashboard</strong>, and title it <strong>Superstore: Where We're Growing and Slipping</strong>.</p></div>
 
-<h2 id="lab">Part 2: Apply it</h2>
+<h2 id="lab">Part 2 (Wednesday and outside of class): Apply it</h2>
 <p class="partsub"><strong>Your first story dashboard</strong><span>Wednesday, Jan 20</span></p>
 <div class="vp-q"><p class="vp-q-label">&#128172; Check your messages: Camille sent you one</p>
 <p style="margin:.2rem 0 .6rem">Camille is an AI playing your manager. She talks to you in the <strong>AI Client</strong>, a work chat app that looks and works like Slack. It's one app for the whole quarter, and it opens to this week's request.</p>
@@ -133,7 +134,7 @@ Every key number has a comparison. Every chart has a title, labels, and a source
 two numbers that matter (with what they're compared to), and your recommendation.</li>
 </ol>
 
-<p>For exactly what goes in your write-up, see <a href="#upload">What to upload to Canvas</a> at the end of this page.</p>
+<p>When your chart is published, write it up in <a href="#writeup">Part 3</a>.</p>
 
 <h3 id="moves">Tableau moves you'll need</h3>
 <p>Your tutorial used Superstore. Camille's ER data needs a few clicks the tutorial didn't show, so here
@@ -155,15 +156,9 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <li>The data covers three full years. When you compare to "last year," compare the same months, not a partial year to a full one.</li>
 </ul></div>
 
-<h2 id="upload">What to upload to Canvas</h2>
-<p class="todo-upload upload-bar">&#8679; Upload one document (Word or PDF) to the HoA 3 assignment in Canvas by Sunday, Jan 24, 11:59 pm.</p>
-<h3 id="upload-list">What goes in it</h3>
-<ul>
-<li><strong>Part 1 check-off:</strong> a screenshot of your dashboard, plus one line for each ingredient, A to E.</li>
-<li><strong>Part 2:</strong> your write-up for Camille, A to E, plus the reflection. Attach a photo of your storyboard.</li>
-</ul>
-<h3 id="upload-detail">The write-up, in detail</h3>
-<p><strong>Part 1:</strong> your practice check-off from the tutorial, graded complete or incomplete. <strong>Part 2:</strong> your analysis for Camille, organized by the <a href="recipe.html#writeup">recipe</a> (see <a href="recipe.html#example-writeup">a strong example</a>). Each piece of your work goes under the ingredient it serves.</p>
+<h2 id="writeup">Part 3 (outside of class): Tell your data story</h2>
+<p class="partsub"><strong>Your write-up for Camille</strong><span>Homework, due Sunday, Jan 24, 11:59 pm</span></p>
+<p>Now turn your work from Part 2 into a story Camille can act on. Organize it by the <a href="recipe.html#writeup">Data Story Recipe</a>, A to E (see <a href="recipe.html#example-writeup">a strong example</a>). This write-up is what you turn in.</p>
 <ol>
 <li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. List the questions you asked Camille in the AI Client, then add 2 or 3 lines on what you learned that you didn't know going in.</li>
 <li><strong>B. Big Idea:</strong> one sentence. Your dashboard title should say the same thing.</li>
@@ -173,10 +168,29 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <li><strong>Reflection:</strong> your AI declaration (a few sentences on which AI tools you used and how), your pod meeting note (the question you got and the ingredient your pod said was weakest), and one resume bullet.</li>
 </ol>
 <p><strong>Attach:</strong> a photo of your storyboard.</p>
+<div class="callout callout-ai"><strong>Use AI to push your story past your first idea</strong>
+<p>Your first story is usually the obvious one. Before you write it up, use Claude, ChatGPT, or Gemini to push your thinking. Paste in what you found (your numbers, not the whole data file) and try prompts like these:</p>
+<ul>
+<li>"Here's what I found, and my audience is Camille, [her role]. Give me three different Big Ideas I could lead with. Which is strongest for her, and why?"</li>
+<li>"Play Camille. Here's my email. What would you push back on? What would you ask me?"</li>
+<li>"What's another explanation for this pattern that I haven't thought of?"</li>
+<li>"What's the one number that would make Camille act? What's the one that's just noise?"</li>
+</ul>
+<p>AI gives you options. You pick the story, and you check every number against your own chart. Then say how you used it in your AI declaration.</p></div>
+<h3 id="talk">Get ready to talk</h3>
+<p>Next week you'll present this chart at your <a href="speaking.html">pod meeting</a>. Write your first line (your point) and your last line (your recommendation), and say them out loud once.</p>
+
+<h2 id="upload">What to upload to Canvas</h2>
+<p class="todo-upload upload-bar">&#8679; Upload one document (Word or PDF) to the HoA 3 assignment in Canvas by Sunday, Jan 24, 11:59 pm.</p>
+<h3 id="upload-list">What goes in it</h3>
+<ul>
+<li><strong>Parts 1 and 2:</strong> at the top, under your name, paste your <strong>Tableau Public profile link</strong>. I'll check that your Superstore and Camille vizzes are there.</li>
+<li><strong>Part 3:</strong> your write-up for Camille, A to E, plus the reflection.</li>
+</ul>
 <h3 id="upload-check">Before you upload</h3>
 <ul class="checklist">
-<li>One document, Word or PDF. Put your name at the top. Name the file like <code>Lastname_HoA3</code>.</li>
-<li>Each part has a heading (Part 1, Part 2...) so I can find it.</li>
+<li>One document, Word or PDF. Put your name and your Tableau Public profile link at the top. Name the file like <code>Lastname_HoA3</code>.</li>
+<li>Each ingredient has a heading (A, B, C, D, E) so I can find it.</li>
 <li>Screenshots are big enough to read.</li>
 <li>Every Tableau Public link opens. Test it in a private browser window, where you aren't signed in.</li>
 <li>Your AI declaration is at the end: two or three sentences saying which AI tools you used (Claude, ChatGPT, Gemini, anything) and what you used them for. For example: "I used Claude to brainstorm chart options and to tighten my email. I checked every number in Tableau myself."</li>

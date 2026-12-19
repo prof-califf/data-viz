@@ -84,25 +84,30 @@
 <p class="todo-meta"><strong>Due:</strong> Sunday, Feb 7, 11:59 pm &middot; <strong>Who:</strong> On your own</p>
 <ol>
 <li><span class="when">Monday, Feb 1 &middot; in class</span>Tutorial: should we worry about January? <a href="#tutorial">Part 1</a></li>
-<li><span class="when">Wednesday, Feb 3, then homework</span>Your workday: is ER demand really growing, and did the new program work? Write it up A to E. <a href="#lab">Part 2</a></li>
+<li><span class="when">Wednesday, Feb 3, then homework</span>Your workday: is ER demand really growing, and did the new program work? <a href="#lab">Part 2</a></li>
+<li><span class="when">By Sunday, Feb 7</span>Tell your data story: your write-up for Camille, A to E. <a href="#writeup">Part 3</a></li>
 </ol>
 <p class="todo-upload">&#8679; Upload to Canvas: one document (Word or PDF), by Sunday, Feb 7, 11:59 pm</p>
 <p class="todo-h2">What goes in it</p>
 <ul>
-<li><strong>Part 1 check-off:</strong> a screenshot of your Years Compared chart and three sentences.</li>
-<li><strong>Part 2:</strong> your write-up for Camille, A to E, plus the reflection.</li>
+<li><strong>Parts 1 and 2:</strong> at the top, under your name, paste your <strong>Tableau Public profile link</strong>. I'll check that your Superstore and Camille vizzes are there.</li>
+<li><strong>Part 3:</strong> your write-up for Camille, A to E, plus the reflection.</li>
 </ul>
 <p class="todo-foot">The full details for each part are below. Grading is on the <a href="assignments.html#grading">HoAs page</a>.</p>
 </div>
 
 
-<nav class="partbar" aria-label="Parts of this assignment"><span class="pb-lbl">You are here:</span><a href="#tutorial" data-pb="tutorial"><span class="pb-n">Part 1</span><span class="pb-t">Chapter practice</span></a><a href="#lab" data-pb="lab"><span class="pb-n">Part 2</span><span class="pb-t">Apply it</span></a><a href="#upload" data-pb="upload" class="pb-up"><span class="pb-n">&#8679; Upload</span><span class="pb-t">to Canvas</span></a></nav>
-<h2 id="tutorial">Part 1: Chapter practice</h2>
+<nav class="partbar" aria-label="Parts of this assignment"><span class="pb-lbl">You are here:</span><a href="#tutorial" data-pb="tutorial"><span class="pb-n">Part 1</span><span class="pb-t">Chapter 5 practice</span><span class="pb-when">Monday</span></a><a href="#lab" data-pb="lab"><span class="pb-n">Part 2</span><span class="pb-t">Apply it</span><span class="pb-when">Wednesday and outside of class</span></a><a href="#writeup" data-pb="writeup"><span class="pb-n">Part 3</span><span class="pb-t">Tell your data story</span><span class="pb-when">outside of class</span></a><a href="#upload" data-pb="upload" class="pb-up"><span class="pb-n">&#8679; Upload</span><span class="pb-t">to Canvas</span></a></nav>
+<h2 id="tutorial">Part 1 (Monday): Chapter 5 practice</h2>
 <p class="partsub"><strong>Should we worry about January?</strong><span>Monday, Feb 1, in class</span></p>
 <div class="tut-head">
-<p><strong>The situation.</strong> Superstore's CFO looks at a monthly sales report and sees January fell hard from December. <strong>"Is
-something wrong with the business?"</strong> You'll compare like with like, smooth out the wiggles, compare growth
-fairly, and test whether the trend is real.</p>
+<p><strong>Your role.</strong> You're a junior analyst at Superstore. The CFO just looked at the monthly sales report and saw January fall hard from December.</p>
+</div>
+<div class="vp-q"><p class="vp-q-label">From the CFO</p>
+<p class="vp-q-text">&ldquo;Is something wrong with the business?&rdquo;</p></div>
+<div class="tut-more">
+<p>You'll compare like with like, smooth out the wiggles, compare growth fairly, and test whether the trend is real.</p>
+<p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a time series</li><li>Show one line per year</li><li>Use year over year growth and moving averages</li><li>Index series to 100</li><li>Annotate an event</li><li>Add a trend line and read its p-value</li><li>Show an average with a 95% confidence interval</li></ul>
 </div>
@@ -149,14 +154,10 @@ fairly, and test whether the trend is real.</p>
 <li>New sheet. <em>Category</em> to Rows. Drag <em>Sales</em> to Columns, right-click it, <em>Measure</em>, <em>Average</em>. <span class="see">the average sale per row (one product on one order) for each category.</span></li>
 <li>From the Analytics pane, drag <em>Average with 95% CI</em> onto the view and drop it on <em>Cell</em>. <span class="see">a shaded band around each average. Where do the bands overlap?</span></li>
 </ol>
-<div class="callout"><strong>Part 1 check-off (complete/incomplete): goes in HoA 5</strong><p>A screenshot of your Years Compared chart, plus three sentences:</p>
-<ul>
-<li><strong>B.</strong> Your answer to the CFO, in one sentence.</li>
-<li><strong>C.</strong> The comparison that supports it, with a number.</li>
-<li><strong>C.</strong> What the trend line's p-value tells you, in plain words, and what it doesn't.</li>
-</ul></div>
+<div class="callout"><strong>Part 1: Save your work, then publish it</strong>
+<p>Same steps as <a href="hoa-2.html#fernway">HoA 2</a>. Save it as <strong>Lastname_January</strong>, and title it <strong>Superstore: Should We Worry About January?</strong>.</p></div>
 
-<h2 id="lab">Part 2: Apply it</h2>
+<h2 id="lab">Part 2 (Wednesday and outside of class): Apply it</h2>
 <p class="partsub"><strong>What's changing, and is it real?</strong><span>Wednesday, Feb 3</span></p>
 <div class="vp-q"><p class="vp-q-label">&#128172; Check your messages: Camille sent you one</p>
 <p style="margin:.2rem 0 .6rem">Camille is an AI playing your manager. She talks to you in the <strong>AI Client</strong>, a work chat app that looks and works like Slack. It's one app for the whole quarter, and it opens to this week's request.</p>
@@ -196,7 +197,7 @@ overclaims.</li>
 <li><strong>Publish and write.</strong> <a href="portfolio.html#publish">Publish to Tableau Public</a>, write your client email, and put it all
 in your weekly write-up.</li>
 </ol>
-<p>For exactly what goes in your write-up, see <a href="#upload">What to upload to Canvas</a> at the end of this page.</p>
+<p>When your chart is published, write it up in <a href="#writeup">Part 3</a>.</p>
 <h3 id="moves">Tableau moves you'll need</h3>
 <p>Your tutorial used Superstore. Camille's ER data needs a few clicks the tutorial didn't show, so here
 they are. They show you <em>how</em>, not what you'll find: which ones you use depends on your story. Field
@@ -217,15 +218,9 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <li>Each row is one visit, so you'll count visits or average wait times by week, month, day of week, or hour. Pick one level and compare like with like: a winter month to the same month last year, a Monday to other Mondays.</li>
 </ul></div>
 
-<h2 id="upload">What to upload to Canvas</h2>
-<p class="todo-upload upload-bar">&#8679; Upload one document (Word or PDF) to the HoA 5 assignment in Canvas by Sunday, Feb 7, 11:59 pm.</p>
-<h3 id="upload-list">What goes in it</h3>
-<ul>
-<li><strong>Part 1 check-off:</strong> a screenshot of your Years Compared chart and three sentences.</li>
-<li><strong>Part 2:</strong> your write-up for Camille, A to E, plus the reflection.</li>
-</ul>
-<h3 id="upload-detail">The write-up, in detail</h3>
-<p><strong>Part 1:</strong> your practice check-off from the tutorial, graded complete or incomplete. <strong>Part 2:</strong> your analysis for Camille, organized by the <a href="recipe.html#writeup">recipe</a> (see <a href="recipe.html#example-writeup">a strong example</a>):</p>
+<h2 id="writeup">Part 3 (outside of class): Tell your data story</h2>
+<p class="partsub"><strong>Your write-up for Camille</strong><span>Homework, due Sunday, Feb 7, 11:59 pm</span></p>
+<p>Now turn your work from Part 2 into a story Camille can act on. Organize it by the <a href="recipe.html#writeup">Data Story Recipe</a>, A to E (see <a href="recipe.html#example-writeup">a strong example</a>). This write-up is what you turn in.</p>
 <ol>
 <li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. List the questions you asked Camille in the AI Client, then add 2 or 3 lines on what you learned that you didn't know going in.</li>
 <li><strong>B. Big Idea:</strong> one sentence. Your chart title should say the same thing.</li>
@@ -234,10 +229,29 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <li><strong>E. The ask:</strong> your client email (about 150 words), ending with the ask.</li>
 <li><strong>Reflection:</strong> your AI declaration (a few sentences on which AI tools you used and how), your pod meeting note, and one resume bullet.</li>
 </ol>
+<div class="callout callout-ai"><strong>Use AI to push your story past your first idea</strong>
+<p>Your first story is usually the obvious one. Before you write it up, use Claude, ChatGPT, or Gemini to push your thinking. Paste in what you found (your numbers, not the whole data file) and try prompts like these:</p>
+<ul>
+<li>"Here's what I found, and my audience is Camille, [her role]. Give me three different Big Ideas I could lead with. Which is strongest for her, and why?"</li>
+<li>"Play Camille. Here's my email. What would you push back on? What would you ask me?"</li>
+<li>"What's another explanation for this pattern that I haven't thought of?"</li>
+<li>"What's the one number that would make Camille act? What's the one that's just noise?"</li>
+</ul>
+<p>AI gives you options. You pick the story, and you check every number against your own chart. Then say how you used it in your AI declaration.</p></div>
+<h3 id="talk">Get ready to talk</h3>
+<p>Next week you'll present this chart at your <a href="speaking.html">pod meeting</a>. Write your first line (your point) and your last line (your recommendation), and say them out loud once.</p>
+
+<h2 id="upload">What to upload to Canvas</h2>
+<p class="todo-upload upload-bar">&#8679; Upload one document (Word or PDF) to the HoA 5 assignment in Canvas by Sunday, Feb 7, 11:59 pm.</p>
+<h3 id="upload-list">What goes in it</h3>
+<ul>
+<li><strong>Parts 1 and 2:</strong> at the top, under your name, paste your <strong>Tableau Public profile link</strong>. I'll check that your Superstore and Camille vizzes are there.</li>
+<li><strong>Part 3:</strong> your write-up for Camille, A to E, plus the reflection.</li>
+</ul>
 <h3 id="upload-check">Before you upload</h3>
 <ul class="checklist">
-<li>One document, Word or PDF. Put your name at the top. Name the file like <code>Lastname_HoA5</code>.</li>
-<li>Each part has a heading (Part 1, Part 2...) so I can find it.</li>
+<li>One document, Word or PDF. Put your name and your Tableau Public profile link at the top. Name the file like <code>Lastname_HoA5</code>.</li>
+<li>Each ingredient has a heading (A, B, C, D, E) so I can find it.</li>
 <li>Screenshots are big enough to read.</li>
 <li>Every Tableau Public link opens. Test it in a private browser window, where you aren't signed in.</li>
 <li>Your AI declaration is at the end: two or three sentences saying which AI tools you used (Claude, ChatGPT, Gemini, anything) and what you used them for. For example: "I used Claude to brainstorm chart options and to tighten my email. I checked every number in Tableau myself."</li>
