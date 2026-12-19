@@ -44,8 +44,10 @@ WEEKS=[
   ('due','Sunday &middot; 11:59',WU(8),WUP)]),
  (10,'Project Presentations','Mar 8 &ndash; 12','final',[
   ('','Monday &middot; pitches','Final pitches, day 1<span class="tag">due</span>','Milestone 3 (pitch, client report, dashboard) is due before class. About half the teams pitch to the class and guests from industry.'),
-  ('','Wednesday &middot; pitches','Final pitches, day 2','The rest of the teams pitch.')]),
- ('Finals','Final portfolio','Week of Mar 15',None,[
+  ('','Wednesday &middot; pitches','Final pitches, day 2','The rest of the teams pitch.'),
+  ('','Wednesday &middot; 2:00 pm','Take-home final exam opens<span class="tag">exam</span>','The take-home final opens in Canvas at 2:00 pm, right after class. Due one week later, Wednesday, Mar 17, at 2:00 pm.')]),
+ ('Finals','Final exam and portfolio','Week of Mar 15',None,[
+  ('due','Wednesday &middot; 2:00 pm','Take-home final exam<span class="tag">due</span>','Due in Canvas at 2:00 pm.'),
   ('','Finals week','Your portfolio site<span class="tag">due</span>','Build your <a href="portfolio.html#final">portfolio site with Claude</a>: your best data stories, your storytelling, and your team project. Date in Canvas.')]),
 ]
 out=['''<header class="chaphead schedhead">
