@@ -153,7 +153,7 @@ SCRIPTS = '''<script>
     pb.style.top=top()+'px';
     var upd=function(){var y=Math.max(top()+pb.offsetHeight+40,window.innerHeight*0.4),cur=-1;secs.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<=y)cur=i;});
       var start=secs[0]?secs[0].getBoundingClientRect().top>y:true;
-      links.forEach(function(a,i){a.classList.toggle('on',i===cur);a.classList.toggle('done',i<cur);});
+      links.forEach(function(a,i){a.classList.toggle('on',i===cur);});
       if(cur>=0&&cur!==pb._c){pb._c=cur;var a=links[cur];pb.scrollLeft=a.offsetLeft-pb.offsetLeft-8;}
       pb.classList.toggle('pb-pre',start);};
     window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',function(){pb.style.top=top()+'px';upd();});upd();}

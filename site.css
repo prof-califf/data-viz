@@ -520,14 +520,11 @@ h3.sh .ttl{flex:1 1 auto;min-width:0}
 .partbar .pb-n{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#888}
 .partbar .pb-t{font-size:.86rem;font-weight:600}
 .partbar .pb-when{font-size:.72rem;color:#888}
-.partbar a.done{background:#eef3f9;border-color:#c9d7ea}
-.partbar a.done .pb-n::after{content:" \2713";color:#1f4e8c}
 .partbar a.on{background:#1f4e8c;border-color:#1f4e8c;color:#fff}
 .partbar a.on .pb-n,.partbar a.on .pb-when{color:#dbe6f5}
 .partbar a.pb-up.on{background:var(--accent);border-color:var(--accent)}
 [data-theme="dark"] .partbar{background:var(--bg,#111);border-color:#333}
 [data-theme="dark"] .partbar a{background:#1b1b1b;border-color:#3a3a3a;color:#ccc}
-[data-theme="dark"] .partbar a.done{background:#1c2a3d;border-color:#2c4466}
 @media (max-width:700px){.partbar .pb-lbl,.partbar .pb-when{display:none}.partbar a{min-width:6.2rem}}
 @media print{.partbar{display:none}}
 main:has(.partbar) [id]{scroll-margin-top:11rem}

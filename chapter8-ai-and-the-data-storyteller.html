@@ -5,7 +5,7 @@
 <title>AI and the Data Storyteller | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=67f5c5ed">
+<link rel="stylesheet" href="site.css?v=d6dec061">
 </head>
 <body>
 <a href="#main" class="skiplink">Skip to content</a>
@@ -343,7 +343,7 @@ to take into your first job.</p>
     pb.style.top=top()+'px';
     var upd=function(){var y=Math.max(top()+pb.offsetHeight+40,window.innerHeight*0.4),cur=-1;secs.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<=y)cur=i;});
       var start=secs[0]?secs[0].getBoundingClientRect().top>y:true;
-      links.forEach(function(a,i){a.classList.toggle('on',i===cur);a.classList.toggle('done',i<cur);});
+      links.forEach(function(a,i){a.classList.toggle('on',i===cur);});
       if(cur>=0&&cur!==pb._c){pb._c=cur;var a=links[cur];pb.scrollLeft=a.offsetLeft-pb.offsetLeft-8;}
       pb.classList.toggle('pb-pre',start);};
     window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',function(){pb.style.top=top()+'px';upd();});upd();}
