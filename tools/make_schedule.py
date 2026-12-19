@@ -27,9 +27,9 @@ WEEKS=[
   ('','Wednesday &middot; lab','Your own analysis &middot; project work time','Your workday: HoA 5, Part 2, for Camille. Last 35 minutes: project work time to plan your rough cut and your outside check.'),
   ('due','Sunday &middot; 11:59',WU(5),WUP)]),
  (6,'Midterm','Feb 8 &ndash; 14','mid',[
-  ('','Monday &middot; new tool + project time','Databricks demo &middot; midterm overview &middot; project work time','About 30 minutes on Databricks, a newer data platform with its own AI-powered dashboards (see <a href="chapter1-thinking-like-an-analyst.html#behind">Chapter 1, section 2.3</a>). Then a 15-minute midterm overview and about an hour of project work time. Build a first draft of your dashboard for Milestone 2. The take-home midterm opens after class.'),
-  ('quiet','Wednesday','No class','Work on the midterm.'),
-  ('due','Tuesday Feb 16','Take-home midterm<span class="tag">due</span>','Also a <a href="portfolio.html#checkpoints">portfolio checkpoint</a>: pick and polish your best three.')]),
+  ('','Monday &middot; new tool + project time','Databricks demo &middot; midterm overview &middot; project work time','About 30 minutes on Databricks, a newer data platform with its own AI-powered dashboards (see <a href="chapter1-thinking-like-an-analyst.html#behind">Chapter 1, section 2.3</a>). Then a 15-minute midterm overview and about an hour of project work time. Build a first draft of your dashboard for Milestone 2. The take-home midterm opens after class. The take-home midterm opens at 2:00 pm, right after class.'),
+  ('quiet','Wednesday','No class: exam work day','Work on the midterm. It opened Monday at 2:00 pm.'),
+  ('due','Tuesday Feb 16 &middot; 11:59 pm','Take-home midterm<span class="tag">due</span>','Also a <a href="portfolio.html#checkpoints">portfolio checkpoint</a>: pick and polish your best three.')]),
  (7,'Showing How Parts Make Up the Whole','Feb 15 &ndash; 21','m2',[
   ('quiet','Monday','No class',"Presidents' Day."),
   ('','Wednesday &middot; rough cuts + HoA',f'Milestone 2 rough-cut stories &middot; <a href="{C6}">Chapter 6</a>','Your team tells its rough-cut story to a partner team, and you trade feedback (about 40 minutes, in place of the pod meeting). One class day this week, so then a shorter lecture and time to start HoA 6 at your own pace. Whatever you don&rsquo;t finish is homework.'),
@@ -46,16 +46,16 @@ WEEKS=[
   ('','Monday &middot; pitches','Final pitches, day 1<span class="tag">due</span>','Milestone 3 (pitch, client report, dashboard) is due before class. About half the teams pitch to the class and guests from industry.'),
   ('','Wednesday &middot; pitches','Final pitches, day 2','The rest of the teams pitch.'),
   ('','Wednesday &middot; 2:00 pm','Take-home final exam opens<span class="tag">exam</span>','The take-home final opens in Canvas at 2:00 pm, right after class. Due one week later, Wednesday, Mar 17, at 2:00 pm.')]),
- ('Finals','Final exam and portfolio','Week of Mar 15',None,[
+ ('Finals','Final exam','Week of Mar 15',None,[
   ('due','Wednesday &middot; 2:00 pm','Take-home final exam<span class="tag">due</span>','Due in Canvas at 2:00 pm.'),
-  ('','Finals week','Your portfolio site<span class="tag">due</span>','Build your <a href="portfolio.html#final">portfolio site with Claude</a>: your best data stories, your storytelling, and your team project. Date in Canvas.')]),
+  ('','Optional','Build a portfolio site','Want more than your Tableau Public profile? Build a one-page <a href="portfolio.html#final">portfolio site with Claude</a>. Recommended, not required.')]),
 ]
 out=['''<header class="chaphead schedhead">
 <p class="eyebrow">Western Washington University &middot; MIS 435 &middot; Winter 2027</p>
 <h1>The <span class="hl">Schedule</span></h1>
 <p class="anchor">One chapter a week, one rhythm all quarter. Mondays and Wednesdays, 12:00 to 1:50 pm, PH 047.
 Canvas has the final due dates. Grading and policies are in the <a href="syllabus.html">syllabus</a>.</p>
-<p class="factline">First class Wed Jan 6 &middot; Brooks guests Mon Jan 11 &middot; case competitions weeks 4 and 8 &middot; midterm due Tue Feb 16 &middot; final pitches Mar 8 and 10</p>
+<p class="factline">First class Wed Jan 6 &middot; Brooks guests Mon Jan 11 &middot; case competitions weeks 4 and 8 &middot; midterm due Tue Feb 16 &middot; final pitches Mar 8 and 10 &middot; final exam due Wed Mar 17</p>
 </header>
 
 <div class="rhythm"><div class="label">The weekly rhythm &middot; every week unless marked</div>
