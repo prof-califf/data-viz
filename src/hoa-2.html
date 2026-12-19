@@ -208,7 +208,7 @@ she sends you this:</p>
 <div class="callout" id="business-problem"><strong>The business problem: Is the average hiding the real problem?</strong>
 <p>The hospital manages to one number, average wait, and that number is on target. Your job is to check whether the number the team watches matches what patients actually go through. Underneath, this is a question about whether a business is measuring the right thing.</p>
 <p><strong>Where you'd see this at any company:</strong> A call center's average hold time. An airline's average delay. A delivery company's average shipping time. A software team's average response to support tickets. Any business that measures service with an average has this question.</p>
-<p><strong>What you're practicing:</strong> checking a KPI against what customers experience, mean vs. median, distributions, and cleaning bad records.</p></div>
+<p><strong>What you're practicing:</strong> checking a KPI against what customers experience, mean vs. median, and distributions.</p></div>
 
 <p><strong>Start in class Wednesday, finish as homework.</strong> Starting this week, Wednesdays are your
 workday. You're a junior analyst on the emergency services team at Cascade Valley Medical Center, a
@@ -224,9 +224,9 @@ it the way a real analyst knows their company's data.</p>
 Running. Wednesday starts with your pod's first <a href="speaking.html">pod meeting</a>: show your favorite viz from HoA 1 and tell its story in 90 seconds. Then the tutorial above, then meet Camille and start your analysis.</p>
 <h3 id="track">Your task for Camille</h3>
 <ol class="deliver">
-<li><strong>Check and clean (about 15 minutes).</strong> Run the five-step check from section 6 on the ER data: one row, types, ranges, categories, then decide and log. The file has problems to find. Start your cleaning log; it goes in your write-up.</li>
-<li><strong>Explore first, no AI.</strong> Open the ER data in Tableau. Make at least three rough exploring charts. Write down two things that surprised you and one thing that looks wrong or confusing. Use the <a href="chapter2-choosing-the-right-visual.html#explore-moves">five moves</a>: total, split, over time, compare, find the odd one.</li>
 <li><strong>Interview your AI Client.</strong> Camille's first message won't tell you everything. That's on purpose: real managers never do. Reply and ask questions until you know what she actually needs. Keep a list of what you ask; it goes in your write-up. See <a href="#interview">How to interview Camille</a> below if you're not sure what to say.</li>
+<li><strong>Blank out the bad waits first.</strong> Real data is rarely as clean as Fernway's. This file has some wait times of 300 minutes or more, which no real ER visit has. Before you average anything, make the <strong>Wait (clean)</strong> field from <a href="#moves">The clicks you may need</a> below, and use it instead of Patient Waittime. You'll learn to find problems like this on your own in HoA 3.</li>
+<li><strong>Explore first, no AI.</strong> Open the ER data in Tableau. Make at least three rough exploring charts. Write down two things that surprised you and one thing that looks wrong or confusing. Use the <a href="chapter2-choosing-the-right-visual.html#explore-moves">five moves</a>: total, split, over time, compare, find the odd one.</li>
 <li><strong>Get chart options.</strong> Use the prompt in section 9 to ask Claude for two or three chart options. Pick one and write why.</li>
 <li><strong>Build and publish.</strong> Build one explaining chart that answers your client's question. Title it, label it, cite the source. <a href="portfolio.html#publish">Publish to Tableau Public</a> (the first time, follow the steps on that page). Save it as <strong>Lastname_HoA2_Part2</strong>.</li>
 </ol>
@@ -263,7 +263,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 </ol></details>
 <div class="callout callout-warn"><strong>Data notes before you start</strong>
 <ul>
-<li>Each row is one visit. Not every patient filled out a satisfaction survey, so that column has blanks. At least three columns also have values no real ER could have. Find them before you average anything.</li>
+<li>Each row is one visit. Not every patient filled out a satisfaction survey, so that column has blanks. Some wait times are 300 minutes or more, which can't be real: use Wait (clean). Some satisfaction scores are outside the 0 to 10 scale: use Sat (clean).</li>
 </ul></div>
 
 <h2 id="writeup">Part 3 (outside of class): Tell your data story</h2>
@@ -272,7 +272,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <ol>
 <li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. List the questions you asked Camille in the AI Client, then add 2 or 3 lines on what you learned that you didn't know going in.</li>
 <li><strong>B. Big Idea:</strong> one sentence. Your dashboard title should say the same thing.</li>
-<li><strong>C. Context and guardrails:</strong> your key number and what you compared it to, one other explanation, the main limit of the data, and your <a href="cleaning.html#log">cleaning log</a> (what you found, and whether you fixed, excluded, or flagged it).</li>
+<li><strong>C. Context and guardrails:</strong> your key number and what you compared it to, one other explanation, and the main limit of the data. Mention that you blanked out the impossible waits.</li>
 <li><strong>D. Design:</strong> your Tableau Public link, and one or two sentences on why you chose that chart.</li>
 <li><strong>E. The ask:</strong> your email to Camille, about 150 words: your answer in the first sentence, your Tableau Public link, one or two numbers that back it up, and what you'd look at next. End with the ask.</li>
 <li><strong>Reflection:</strong> your AI declaration (a few sentences on which AI tools you used and how) and one resume bullet.</li>
