@@ -83,7 +83,7 @@
 <p class="todo-meta"><strong>Due:</strong> Sunday, Jan 17, 11:59 pm &middot; <strong>Who:</strong> On your own</p>
 <ol>
 <li><span class="when">Monday, Jan 11 &middot; in class</span>Your first look at Tableau, with Fernway Running. Finish Steps 5 and 6 at home. <a href="#fernway">Part 1</a></li>
-<li><span class="when">Wednesday, Jan 13 &middot; in class</span>Chapter 2 practice: six questions, six charts. <a href="#tutorial">Part 2</a></li>
+<li><span class="when">Wednesday, Jan 13 &middot; in class</span>Chapter 2 practice: four questions, four new charts. <a href="#tutorial">Part 2</a></li>
 <li><span class="when">Wednesday, then homework</span>Your workday: interview Camille in the AI Client, then clean, explore, and build your chart from the ER data. <a href="#lab">Part 3</a></li>
 <li><span class="when">By Sunday, Jan 17</span>Tell your data story: your write-up for Camille, A to E. <a href="#writeup">Part 4</a></li>
 </ol>
@@ -95,7 +95,7 @@
 <li><strong>Attach these files, named exactly like this</strong> (use your own last name):
 <ul class="checklist">
 <li><strong>Part 1:</strong> <code>Lastname_HoA2_Part1.twbx</code> (Fernway)</li>
-<li><strong>Part 2:</strong> <code>Lastname_HoA2_Part2.twbx</code> (Superstore, six charts)</li>
+<li><strong>Part 2:</strong> <code>Lastname_HoA2_Part2.twbx</code> (Superstore, four charts)</li>
 <li><strong>Part 3:</strong> <code>Lastname_HoA2_Part3.twbx</code> (your chart for Camille)</li>
 <li><strong>Part 4:</strong> <code>Lastname_HoA2_Writeup</code> (your write-up, Word or PDF)</li>
 </ul></li>
@@ -233,13 +233,13 @@ she sends you this:</p>
 
 
 <h2 id="tutorial">Part 2 (Wednesday): Chapter 2 practice</h2>
-<p class="partsub"><strong>Six questions, six charts</strong><span>Wednesday, Jan 13, in class (about 30 minutes)</span></p>
+<p class="partsub"><strong>Four questions, four new charts</strong><span>Wednesday, Jan 13, in class (about 30 minutes)</span></p>
 <p><strong>Didn't finish Part 1 on Monday?</strong> Finish it first, then come back here.</p>
 <div class="tut-head">
-<p><strong>Your role.</strong> Superstore, an office-supply company, just hired a new regional manager, Dana. On her first day she sends you six quick questions. Each one is a different <em>kind</em> of question, so each needs a different kind of chart.</p>
+<p><strong>Your role.</strong> Superstore, an office-supply company, just hired a new regional manager, Dana. On her first day she sends you four quick questions. Each one is a different <em>kind</em> of question, so each needs a different kind of chart. You already built bar and line charts for Fernway, so these are four kinds you haven't tried yet.</p>
 <p><strong>You will need:</strong> Tableau and <em>Sample - Superstore</em>, which comes with Tableau. The <a href="data.html#superstore">Data Dictionary</a> explains its fields.</p>
 </div>
-<p><strong>What you're practicing:</strong> Chapter 2's big idea: start with the question, not the chart. You'll use the six question types from the <a href="chart-chooser.html">Chart Chooser</a> (keep it open), and see mean vs. median in Step 4. For each question, decide the type first, then build the chart.</p>
+<p><strong>What you're practicing:</strong> Chapter 2's big idea: start with the question, not the chart. You'll use the six question types from the <a href="chart-chooser.html">Chart Chooser</a> (keep it open), and see mean vs. median in Step 2. For each question, decide the type first, then build the chart.</p>
 <div class="flow flow-mini" role="img" aria-label="Flowchart: start with your question. Comparing categories leads to a bar chart. Change over time leads to a line chart. Parts of a whole leads to a stacked bar. A typical value or spread leads to a histogram. Two things moving together leads to a scatterplot. One number that matters leads to a big number.">
 <div class="flow-start">What's the business question?</div>
 <div class="flow-stem"></div>
@@ -259,20 +259,47 @@ she sends you this:</p>
 <li>Each chart gets its <strong>own worksheet</strong>. To make a new one, click the <em>New Worksheet</em> icon at the bottom, just right of your sheet tabs (or choose <em>Worksheet</em>, <em>New Worksheet</em>).</li>
 <li>For every chart, do two things: name the <strong>tab</strong> after Dana's question, and write a <strong>title</strong> that answers it. The tab tells you what you asked. The title tells Dana what you found. Rename a tab by double-clicking it.</li>
 </ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 2</span> Step 1</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Which sub-categories sell the most?&rdquo;</span></h3>
-<p class="chref"><span>Chapter 2, section 4</span> <a href="chapter2-choosing-the-right-visual.html#zero">Bars start at zero</a></p>
-<p class="why-chart"><strong>Question type: compare categories &rarr; bar chart.</strong> You're comparing one number across many categories. A sorted bar chart lets Dana see the ranking in a second.</p>
-<ol class="steps">
-<li>Double-click the <em>Sheet 1</em> tab and rename it <strong>Top Sub-Categories</strong>.</li>
-<li>Drag <em>Sub-Category</em> to Rows and <em>Sales</em> to Columns.</li>
-<li>Sort largest to smallest with the sort icon. <span class="see">Chairs on top at about $336K, just ahead of Phones at about $332K.</span></li>
-<li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Chairs and Phones sell the most</strong>.</li>
-</ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 2</span> Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How have sales changed over time?&rdquo;</span></h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 2</span> Step 1</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What share of sales comes from each customer segment?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 2, section 3</span> <a href="chapter2-choosing-the-right-visual.html#familiar">Use familiar charts (mostly)</a></p>
+<p class="why-chart"><strong>Question type: parts of a whole &rarr; stacked bar.</strong> Dana wants shares that add up to 100%. One bar split into pieces shows that, and it's easier to read than a pie.</p>
+<ol class="steps">
+<li>Double-click the <em>Sheet 1</em> tab and rename it <strong>Sales by Segment</strong>.</li>
+<li>Drag <em>Sales</em> to Columns and <em>Segment</em> to Color. <span class="see">one long bar in three colors.</span></li>
+<li>Drag <em>Sales</em> onto <em>Label</em>. Right-click that new label pill, choose <em>Quick Table Calculation</em>, then <em>Percent of Total</em>. <span class="see">Consumer 50.3%, Corporate 30.8%, Home Office 18.9%.</span> <span class="means">A quick table calculation does math on the numbers already in your chart. Percent of Total divides each segment's sales by the total, so the pieces add to 100%.</span></li>
+<li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Consumers bring in half of all sales</strong>.</li>
+</ol>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 2</span> Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How big is a typical order line?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 2, section 5</span> <a href="chapter2-choosing-the-right-visual.html#typical">Typical vs. average: mean, median, and distributions</a></p>
+<p class="why-chart"><strong>Question type: what's typical, how spread out &rarr; histogram.</strong> A histogram shows how many orders fall at each size, so you can see what's typical and how far the big ones stretch.</p>
+<ol class="steps">
+<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Order Line Size</strong>.</li>
+<li>Click <em>Sales</em> in the Data pane, open <em>Show Me</em>, and click the histogram. <span class="see">a tall bar of small amounts on the left and a long, thin tail to the right.</span></li>
+<li>On a new sheet named <strong>Average vs Median</strong>, drag <em>Sales</em> to Text. Right-click it, choose <em>Measure</em>, then <em>Average</em>. Drag <em>Sales</em> to Text again and set that one to <em>Median</em>. <span class="see">an average of about $228 and a median of about $54.</span> <span class="means">The average is four times the median because a few huge orders pull it up. The median is the better answer to "what's typical?" (Chapter 2, section 5). Each row is one product line in an order, which is why these are smaller than whole orders.</span></li>
+<li><strong>Title it with the answer.</strong> On this sheet, title it <strong>A typical order line is about $54, not $228</strong>.</li>
+</ol>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 2</span> Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Do customers who buy more also bring more profit?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 2, section 2</span> <a href="chapter2-choosing-the-right-visual.html#question">Start with the question, not the chart</a></p>
+<p class="why-chart"><strong>Question type: do two things move together &rarr; scatterplot.</strong> You're asking about two numbers at once, sales and profit, for the same customers. A scatterplot puts one on each axis.</p>
+<ol class="steps">
+<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales vs Profit</strong>.</li>
+<li>Drag <em>Sales</em> to Columns and <em>Profit</em> to Rows. <span class="see">one dot: the total.</span></li>
+<li>Drag <em>Customer Name</em> onto <em>Detail</em> on the Marks card. <span class="see">a cloud of dots, one per customer. Most go up and to the right, but some big buyers lose money.</span></li>
+<li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Bigger buyers usually bring more profit, but not always</strong>.</li>
+</ol>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 2</span> Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What were total sales?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 2, section 3.1</span> <a href="chapter2-choosing-the-right-visual.html#not-a-chart">Sometimes the answer isn't a chart</a></p>
+<p class="why-chart"><strong>Question type: one number that matters &rarr; big number.</strong> When the answer is one number, a chart only gets in the way. Show the number, big, and say what it is.</p>
+<ol class="steps">
+<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Total Sales</strong>.</li>
+<li>Drag <em>Sales</em> onto <em>Text</em> on the Marks card.</li>
+<li>Click <em>Text</em>, then the <em>…</em> button, and make the font large. <strong>Title it with the answer:</strong> double-click the title and type <strong>Total sales, all years: $2.3 million</strong>. <span class="see">$2,326,534.</span></li>
+</ol>
+<p><strong>Bonus steps (not graded).</strong> Done early, or want more practice? These two are worth it.</p>
+<h3 class="sh"><span class="badge">Bonus 1</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How have sales changed over time?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 2, section 2</span> <a href="chapter2-choosing-the-right-visual.html#question">Start with the question, not the chart</a></p>
 <p class="why-chart"><strong>Question type: change over time &rarr; line chart.</strong> Time runs left to right, and a line connects each month to the next, so the trend is easy to follow.</p>
 <ol class="steps">
-<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales over Time</strong>.</li>
+<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales over Time</strong>. (You built a line like this for Fernway. This time you'll put a number on the growth.)</li>
 <li>Drag <em>Order Date</em> to Columns. Right-click it, click <em>Month</em> in the <strong>lower</strong> list (the one like <em>May 2015</em>), then right-click again and choose <em>Continuous</em>. <span class="see">a green pill.</span></li>
 <li>Drag <em>Sales</em> to Rows. <span class="see">a jagged line that climbs over the years, with a big jump near the end of each year.</span></li>
 <li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Sales rise over the years, with a jump each fall</strong>.</li>
@@ -288,51 +315,18 @@ she sends you this:</p>
 <li><strong>Try other zoom levels.</strong> Right-click the green <em>QUARTER(Order Date)</em> pill and pick <em>Year</em> in the lower list, then <em>Month</em>. <span class="see">at the year level, -4.3%, 29.8%, and 21.4%. At the month level, the line flips red and green almost every month.</span> <span class="means">Same data, three zoom levels. Years show the overall trend but hide the seasons. Months show the most detail but the most noise. Quarters show both, so switch back to <em>Quarter</em> before you title it.</span></li>
 <li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Sales drop every January, but the year-end peak keeps climbing</strong>.</li>
 </ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 2</span> Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What share of sales comes from each customer segment?&rdquo;</span></h3>
-<p class="chref"><span>Chapter 2, section 3</span> <a href="chapter2-choosing-the-right-visual.html#familiar">Use familiar charts (mostly)</a></p>
-<p class="why-chart"><strong>Question type: parts of a whole &rarr; stacked bar.</strong> Dana wants shares that add up to 100%. One bar split into pieces shows that, and it's easier to read than a pie.</p>
-<ol class="steps">
-<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales by Segment</strong>.</li>
-<li>Drag <em>Sales</em> to Columns and <em>Segment</em> to Color. <span class="see">one long bar in three colors.</span></li>
-<li>Drag <em>Sales</em> onto <em>Label</em>. Right-click that new label pill, choose <em>Quick Table Calculation</em>, then <em>Percent of Total</em>. <span class="see">Consumer 50.3%, Corporate 30.8%, Home Office 18.9%.</span> <span class="means">A quick table calculation does math on the numbers already in your chart. Percent of Total divides each segment's sales by the total, so the pieces add to 100%.</span></li>
-<li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Consumers bring in half of all sales</strong>.</li>
-</ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 2</span> Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How big is a typical order line?&rdquo;</span></h3>
-<p class="chref"><span>Chapter 2, section 5</span> <a href="chapter2-choosing-the-right-visual.html#typical">Typical vs. average: mean, median, and distributions</a></p>
-<p class="why-chart"><strong>Question type: what's typical, how spread out &rarr; histogram.</strong> A histogram shows how many orders fall at each size, so you can see what's typical and how far the big ones stretch.</p>
-<ol class="steps">
-<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Order Line Size</strong>.</li>
-<li>Click <em>Sales</em> in the Data pane, open <em>Show Me</em>, and click the histogram. <span class="see">a tall bar of small amounts on the left and a long, thin tail to the right.</span></li>
-<li>On a new sheet named <strong>Average vs Median</strong>, drag <em>Sales</em> to Text. Right-click it, choose <em>Measure</em>, then <em>Average</em>. Drag <em>Sales</em> to Text again and set that one to <em>Median</em>. <span class="see">an average of about $228 and a median of about $54.</span> <span class="means">The average is four times the median because a few huge orders pull it up. The median is the better answer to "what's typical?" (Chapter 2, section 5). Each row is one product line in an order, which is why these are smaller than whole orders.</span></li>
-<li><strong>Title it with the answer.</strong> On this sheet, title it <strong>A typical order line is about $54, not $228</strong>.</li>
-</ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 2</span> Step 5</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Do customers who buy more also bring more profit?&rdquo;</span></h3>
-<p class="chref"><span>Chapter 2, section 2</span> <a href="chapter2-choosing-the-right-visual.html#question">Start with the question, not the chart</a></p>
-<p class="why-chart"><strong>Question type: do two things move together &rarr; scatterplot.</strong> You're asking about two numbers at once, sales and profit, for the same customers. A scatterplot puts one on each axis.</p>
-<ol class="steps">
-<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales vs Profit</strong>.</li>
-<li>Drag <em>Sales</em> to Columns and <em>Profit</em> to Rows. <span class="see">one dot: the total.</span></li>
-<li>Drag <em>Customer Name</em> onto <em>Detail</em> on the Marks card. <span class="see">a cloud of dots, one per customer. Most go up and to the right, but some big buyers lose money.</span></li>
-<li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Bigger buyers usually bring more profit, but not always</strong>.</li>
-</ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 2</span> Step 6</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What were total sales?&rdquo;</span></h3>
+<h3 class="sh"><span class="badge">Bonus 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Can each regional lead find their own numbers?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 2, section 3.1</span> <a href="chapter2-choosing-the-right-visual.html#not-a-chart">Sometimes the answer isn't a chart</a></p>
-<p class="why-chart"><strong>Question type: one number that matters &rarr; big number.</strong> When the answer is one number, a chart only gets in the way. Show the number, big, and say what it is.</p>
-<ol class="steps">
-<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Total Sales</strong>.</li>
-<li>Drag <em>Sales</em> onto <em>Text</em> on the Marks card.</li>
-<li>Click <em>Text</em>, then the <em>…</em> button, and make the font large. <strong>Title it with the answer:</strong> double-click the title and type <strong>Total sales, all years: $2.3 million</strong>. <span class="see">$2,326,534.</span></li>
-</ol>
-<p><strong>Bonus: when a table is the answer.</strong> Dana's four regional leads each want to find their own numbers. That's a lookup, not a comparison, so a table works best (Chapter 2, section 3.1).</p>
+<p class="why-chart"><strong>When a table is the answer.</strong> Dana's four regional leads each want to find their own numbers. That's a lookup, not a comparison, so a table works best.</p>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales by Region and Category</strong>.</li>
 <li>Drag <em>Region</em> to Rows, <em>Category</em> to Columns, and <em>Sales</em> onto <em>Text</em>. <span class="see">a plain table of 12 numbers.</span></li>
 <li>Open <em>Show Me</em> and click the <em>highlight table</em> (the grid of shaded squares). <span class="see">the same table, with bigger numbers in darker cells. East's Technology (about $268K) and West's Furniture (about $261K) stand out first, and the South row is the lightest.</span> <span class="means">A highlight table keeps the exact numbers for people who look things up, and the shading gives everyone else a quick sense of where the big numbers are.</span></li>
 <li><strong>Title it with the answer.</strong> Double-click the title and type <strong>East Technology and West Furniture are the biggest pieces</strong>.</li>
 </ol>
-<p class="why-chart"><strong>Look back:</strong> click through your tabs. Each tab is a question, and each title is its answer. Six questions, six different charts, one dataset. You didn't pick the charts by what looks cool. You picked them by what each question asked. That's the habit for the rest of the quarter.</p>
+<p class="why-chart"><strong>Look back:</strong> click through your tabs. Each tab is a question, and each title is its answer. Four questions, four different charts, one dataset. You didn't pick the charts by what looks cool. You picked them by what each question asked. That's the habit for the rest of the quarter.</p>
 <div class="callout"><strong>Part 2: Save your work, then publish it</strong>
-<p>Same steps as Part 1. Save it as <strong>Lastname_HoA2_Part2</strong>, and title it <strong>Superstore: Six Questions, Six Charts</strong>.</p></div>
+<p>Same steps as Part 1. Save it as <strong>Lastname_HoA2_Part2</strong>, and title it <strong>Superstore: Four Questions, Four Charts</strong>.</p></div>
 
 
 <h2 id="lab">Part 3 (Wednesday and outside of class): Apply it</h2>
@@ -443,7 +437,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <li><strong>Attach these files, named exactly like this</strong> (use your own last name):
 <ul class="checklist">
 <li><strong>Part 1:</strong> <code>Lastname_HoA2_Part1.twbx</code> (Fernway)</li>
-<li><strong>Part 2:</strong> <code>Lastname_HoA2_Part2.twbx</code> (Superstore, six charts)</li>
+<li><strong>Part 2:</strong> <code>Lastname_HoA2_Part2.twbx</code> (Superstore, four charts)</li>
 <li><strong>Part 3:</strong> <code>Lastname_HoA2_Part3.twbx</code> (your chart for Camille)</li>
 <li><strong>Part 4:</strong> <code>Lastname_HoA2_Writeup</code> (your write-up, Word or PDF)</li>
 </ul></li>
