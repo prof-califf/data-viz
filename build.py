@@ -146,6 +146,17 @@ SCRIPTS = '''<script>
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
   var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
   if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
+  var pb=document.querySelector('.partbar');
+  if(pb){var nv=document.querySelector('.topnav');var links=[].slice.call(pb.querySelectorAll('a[data-pb]'));
+    var secs=links.map(function(a){return document.getElementById(a.getAttribute('data-pb'));});
+    var top=function(){return (nv?nv.offsetHeight:0);};
+    pb.style.top=top()+'px';
+    var upd=function(){var y=Math.max(top()+pb.offsetHeight+40,window.innerHeight*0.4),cur=-1;secs.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<=y)cur=i;});
+      var start=secs[0]?secs[0].getBoundingClientRect().top>y:true;
+      links.forEach(function(a,i){a.classList.toggle('on',i===cur);a.classList.toggle('done',i<cur);});
+      if(cur>=0&&cur!==pb._c){pb._c=cur;var a=links[cur];pb.scrollLeft=a.offsetLeft-pb.offsetLeft-8;}
+      pb.classList.toggle('pb-pre',start);};
+    window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',function(){pb.style.top=top()+'px';upd();});upd();}
   window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
 })();
 </script>'''
@@ -169,6 +180,26 @@ def number_h3(body):
 
 import hashlib
 CSSV = hashlib.md5(open(os.path.join(ROOT, "site.css"), "rb").read()).hexdigest()[:8]
+
+
+def partbar(fname, body):
+    """Sticky 'you are here' bar for HoA pages, built from the part h2s."""
+    if not fname.startswith("hoa-"):
+        return body
+    items = []
+    for m in re.finditer(r'<h2 id="([^"]+)">(.*?)</h2>', body):
+        hid, txt = m.group(1), re.sub(r"<[^>]+>", "", m.group(2))
+        pm = re.match(r"Part (\d+)\s*(?:\(([^)]*)\))?:\s*(.*)", txt)
+        if pm:
+            when = f'<span class="pb-when">{pm.group(2)}</span>' if pm.group(2) else ""
+            items.append(f'<a href="#{hid}" data-pb="{hid}"><span class="pb-n">Part {pm.group(1)}</span><span class="pb-t">{pm.group(3)}</span>{when}</a>')
+        elif "upload" in txt.lower():
+            items.append(f'<a href="#{hid}" data-pb="{hid}" class="pb-up"><span class="pb-n">&#8679; Upload</span><span class="pb-t">to Canvas</span></a>')
+    if len(items) < 2:
+        return body
+    bar = '<nav class="partbar" aria-label="Parts of this assignment"><span class="pb-lbl">You are here:</span>' + "".join(items) + "</nav>\n"
+    k = body.find("<h2 ")
+    return body[:k] + bar + body[k:]
 
 
 def page(fname, title, kind, body):
@@ -204,6 +235,7 @@ def main():
             body = body.replace("<!--HERO-->", open(os.path.join(SRC, "hero-dashboard.svg.inc"), encoding="utf-8").read())
         if kind == "chapter":
             body = number_h3(body)
+        body = partbar(fname, body)
         html = page(fname, title, kind, body)
         if "—" in html or "&mdash;" in html:
             raise SystemExit(f"{fname}: em dash found. The house style uses none.")

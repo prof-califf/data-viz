@@ -509,3 +509,26 @@ h3.sh .ttl .bq-label{font-size:.78em}
 h3.sh{flex-wrap:nowrap;align-items:flex-start}
 h3.sh .badge{flex:none;margin-top:.25rem}
 h3.sh .ttl{flex:1 1 auto;min-width:0}
+
+/* HoA "you are here" bar */
+.partbar{position:sticky;top:0;z-index:40;display:flex;gap:.4rem;align-items:stretch;flex-wrap:nowrap;overflow-x:auto;
+  background:var(--bg,#fff);padding:.55rem 0;margin:1.5rem 0 1rem;border-bottom:1px solid #e3e3e3}
+.partbar .pb-lbl{display:none;align-self:center;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#888;white-space:nowrap;margin-right:.2rem;max-width:4.5rem;line-height:1.2}
+.partbar a{flex:1 1 0;min-width:5.5rem;display:flex;flex-direction:column;gap:.05rem;padding:.4rem .65rem;border-radius:8px;
+  border:1.5px solid #dcdcdc;text-decoration:none;color:#555;background:#fafafa;line-height:1.25;transition:background .15s,border-color .15s}
+.partbar a:hover{border-color:#1f4e8c}
+.partbar .pb-n{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#888}
+.partbar .pb-t{font-size:.86rem;font-weight:600}
+.partbar .pb-when{font-size:.72rem;color:#888}
+.partbar a.done{background:#eef3f9;border-color:#c9d7ea}
+.partbar a.done .pb-n::after{content:" \2713";color:#1f4e8c}
+.partbar a.on{background:#1f4e8c;border-color:#1f4e8c;color:#fff}
+.partbar a.on .pb-n,.partbar a.on .pb-when{color:#dbe6f5}
+.partbar a.pb-up.on{background:var(--accent);border-color:var(--accent)}
+[data-theme="dark"] .partbar{background:var(--bg,#111);border-color:#333}
+[data-theme="dark"] .partbar a{background:#1b1b1b;border-color:#3a3a3a;color:#ccc}
+[data-theme="dark"] .partbar a.done{background:#1c2a3d;border-color:#2c4466}
+@media (max-width:700px){.partbar .pb-lbl,.partbar .pb-when{display:none}.partbar a{min-width:6.2rem}}
+@media print{.partbar{display:none}}
+main:has(.partbar) [id]{scroll-margin-top:11rem}
+@media (max-width:700px){main:has(.partbar) [id]{scroll-margin-top:17rem}}
