@@ -182,6 +182,21 @@ import hashlib
 CSSV = hashlib.md5(open(os.path.join(ROOT, "site.css"), "rb").read()).hexdigest()[:8]
 
 
+def part_badges(fname, body):
+    """On HoA pages, 'Step 2' badges become 'Part 1 &middot; Step 2'."""
+    if not fname.startswith("hoa-"):
+        return body
+    out, part, pos = [], None, 0
+    for m in re.finditer(r'<h2 id="[^"]+">Part (\d+)|<h2 |<span class="badge">(Step [^<]*)</span>', body):
+        if m.group(1): part = m.group(1)
+        elif m.group(0) == "<h2 ": part = None
+        elif part:
+            out.append(body[pos:m.start()] + f'<span class="badge"><span class="b-part">Part {part}</span> {m.group(2)}</span>')
+            pos = m.end()
+    out.append(body[pos:])
+    return "".join(out)
+
+
 def partbar(fname, body):
     """Sticky 'you are here' bar for HoA pages, built from the part h2s."""
     if not fname.startswith("hoa-"):
@@ -235,6 +250,7 @@ def main():
             body = body.replace("<!--HERO-->", open(os.path.join(SRC, "hero-dashboard.svg.inc"), encoding="utf-8").read())
         if kind == "chapter":
             body = number_h3(body)
+        body = part_badges(fname, body)
         body = partbar(fname, body)
         html = page(fname, title, kind, body)
         if "—" in html or "&mdash;" in html:

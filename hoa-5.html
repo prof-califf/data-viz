@@ -5,7 +5,7 @@
 <title>HoA 5: What's changing, and is it real? | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=d6dec061">
+<link rel="stylesheet" href="site.css?v=e924e9a1">
 </head>
 <body>
 <a href="#main" class="skiplink">Skip to content</a>
@@ -106,45 +106,45 @@ fairly, and test whether the trend is real.</p>
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a time series</li><li>Show one line per year</li><li>Use year over year growth and moving averages</li><li>Index series to 100</li><li>Annotate an event</li><li>Add a trend line and read its p-value</li><li>Show an average with a 95% confidence interval</li></ul>
 </div>
-<h3 class="sh"><span class="badge">Step 1</span><span class="ttl">The scary chart</span></h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl">The scary chart</span></h3>
 <ol class="steps">
 <li>Connect to Sample - Superstore. <em>Order Date</em> to Columns, right-click it, choose the second <em>Month</em>. <em>Sales</em> to Rows. <span class="see">a jagged line with a big drop every January.</span></li>
 <li>Rename the sheet <strong>Monthly Sales</strong>.</li>
 </ol>
-<h3 class="sh"><span class="badge">Step 2</span><span class="ttl">One line per year</span></h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl">One line per year</span></h3>
 <ol class="steps">
 <li>New sheet. Drag <em>Order Date</em> to Columns and choose the first <em>Month</em> (just the month name). <span class="see">January to December along the bottom.</span></li>
 <li>Drag <em>Order Date</em> again, this time to Color. <span class="see">it shows as YEAR(Order Date), one line per year.</span></li>
 <li>Drag <em>Sales</em> to Rows. Do the years have the same shape? Rename the sheet <strong>Years Compared</strong>.</li>
 </ol>
-<h3 class="sh"><span class="badge">Step 3</span><span class="ttl">Year over year growth</span></h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl">Year over year growth</span></h3>
 <ol class="steps">
 <li>Duplicate the Years Compared sheet (right-click its tab, <em>Duplicate</em>).</li>
 <li>Right-click <em>SUM(Sales)</em> on Rows, <em>Quick Table Calculation</em>, <em>Year over Year Growth</em>. If the numbers look wrong, right-click it again, <em>Edit Table Calculation</em>, <em>Specific Dimensions</em>, and check only <em>Year of Order Date</em>. <span class="see">each month's growth vs. the same month last year.</span> <span class="means">Year over Year Growth compares each month with the same month one year earlier, so January is compared to last January, not to December. That takes the seasons out. Specific Dimensions tells Tableau to step through years, not through months.</span></li>
 <li>Is January usually up or down compared to the January before?</li>
 </ol>
-<h3 class="sh"><span class="badge">Step 4</span><span class="ttl">Smooth it</span></h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl">Smooth it</span></h3>
 <ol class="steps">
 <li>Duplicate Monthly Sales. Right-click <em>SUM(Sales)</em>, <em>Quick Table Calculation</em>, <em>Moving Average</em>. <span class="see">a smoother line.</span> <span class="means">A moving average replaces each month with the average of it and the months just before it (by default, the two before). Single odd months matter less, so the trend underneath is easier to see.</span></li>
 <li>Right-click it, <em>Edit Table Calculation</em>, and set it to average the 3 previous values. What's the long-run direction?</li>
 </ol>
-<h3 class="sh"><span class="badge">Step 5</span><span class="ttl">Index the categories</span></h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl">Index the categories</span></h3>
 <ol class="steps">
 <li>New sheet. <em>Order Date</em> to Columns (as YEAR), <em>Sales</em> to Rows, <em>Category</em> to Color. <span class="see">three lines of different sizes.</span></li>
 <li><em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Index</strong>: <code>SUM([Sales]) / LOOKUP(SUM([Sales]), FIRST()) * 100</code>. <span class="means">LOOKUP(SUM([Sales]), FIRST()) grabs the sales from the first year in the chart. Dividing each year by that first year and multiplying by 100 makes every line start at 100. A category at 130 has grown 30% since the start, whatever its size, so big and small categories are compared fairly.</span></li>
 <li>Replace <em>Sales</em> on Rows with <em>Index</em>. Right-click it, <em>Compute Using</em>, <em>Order Date</em>. <span class="see">every line starts at 100. Which category grew fastest?</span></li>
 <li>Rename the sheet <strong>Indexed Growth</strong>.</li>
 </ol>
-<h3 class="sh"><span class="badge">Step 6</span><span class="ttl">Mark what happened</span></h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 6</span><span class="ttl">Mark what happened</span></h3>
 <ol class="steps">
 <li>On Monthly Sales, right-click the highest point, <em>Annotate</em>, <em>Point</em>, and type a short note, like "Holiday peak."</li>
 </ol>
-<h3 class="sh"><span class="badge">Step 7</span><span class="ttl">Is the trend real?</span></h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 7</span><span class="ttl">Is the trend real?</span></h3>
 <ol class="steps">
 <li>On Monthly Sales, open the Analytics pane and drag <em>Trend Line</em> onto the view, dropping it on <em>Linear</em>. <span class="see">a straight line through the data.</span></li>
 <li>Hover over the trend line. <span class="see">an equation, R-squared, and a p-value. Write one sentence on what the p-value tells you, and one on what it doesn't (section 6).</span></li>
 </ol>
-<h3 class="sh"><span class="badge">Step 8</span><span class="ttl">An average with its range</span></h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 8</span><span class="ttl">An average with its range</span></h3>
 <ol class="steps">
 <li>New sheet. <em>Category</em> to Rows. Drag <em>Sales</em> to Columns, right-click it, <em>Measure</em>, <em>Average</em>. <span class="see">the average sale per row (one product on one order) for each category.</span></li>
 <li>From the Analytics pane, drag <em>Average with 95% CI</em> onto the view and drop it on <em>Cell</em>. <span class="see">a shaded band around each average. Where do the bands overlap?</span></li>

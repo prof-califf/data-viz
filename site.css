@@ -542,3 +542,6 @@ main:has(.partbar) [id]{scroll-margin-top:11rem}
 .flow-mini .flow-c{font-size:.8rem}
 @media (max-width:700px){.flow-mini .flow-grid{grid-template-columns:repeat(3,1fr)}}
 .flow-cap{font-size:.85rem;color:var(--muted);text-align:center;margin:.2rem 0 1.2rem}
+
+.badge .b-part{opacity:.8;font-weight:600;margin-right:.15rem}
+.badge .b-part::after{content:" \00B7";}
