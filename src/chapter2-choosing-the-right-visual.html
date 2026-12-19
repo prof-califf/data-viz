@@ -67,6 +67,18 @@ year before we spend money on a rollout."</p>
 you'll never miss it again. This chapter is about building charts that don't play tricks on people,
 including by accident.</p>
 
+<h3 id="four-questions">Four questions before you say "because"</h3>
+<p>Sarah's chart is a classic case of two things moving together (the app and higher sales) and looking like one caused the other.
+When you see a pattern like that, these four questions cover most of what else could explain it:</p>
+<table class="sumtable">
+<tr><th>Ask</th><th>What it means</th><th>Self-checkout example (Chapter 1)</th></tr>
+<tr><td>Could it run the other way?</td><td>B caused A, not A caused B</td><td>Busy stores got machines because they were busy</td></tr>
+<tr><td>Is something else driving both?</td><td>A third factor moves both</td><td>Big-city stores get more traffic and newer equipment</td></tr>
+<tr><td>Who got picked, and how?</td><td>The groups were different from the start</td><td>Managers chose which stores got machines</td></tr>
+<tr><td>Is it chance, or a short time span?</td><td>Small samples and short periods can fool you</td><td>Five stores over one holiday season</td></tr>
+</table>
+<p>You'll use these all quarter: in HoA 1 when you critique vizzes, in every write-up's C, and in Chapter 8 when you learn how a fair test rules them out.</p>
+
 <h2 id="question"><span class="num">2</span>Start with the question, not the chart</h2>
 <p>The fastest way to pick a chart is to ask what kind of question your audience is asking. Most
 business questions fall into a handful of types, and each type has one or two charts that usually work.</p>
@@ -90,6 +102,22 @@ emergency room visits, and quarterly revenue alike. Learn the question types and
 data.</p>
 <p>This table, with the Tableau clicks for each chart, is also on its own page: the <a href="chart-chooser.html">Chart Chooser</a>. Keep it open while you build.</p>
 <p>For a longer guide with more chart types and examples, see the <a href="https://www.storytellingwithdata.com/chart-guide" target="_blank" rel="noopener">storytelling with data chart guide</a>.</p>
+
+<h3 id="explore-moves">How to explore: five moves</h3>
+<p>Before you can explain, you have to find the story. Opening a new dataset and staring at it rarely works.
+These five moves do. Try each one, in order, and write down anything that surprises you.</p>
+<table class="sumtable">
+<tr><th>Move</th><th>Ask</th><th>In Tableau</th></tr>
+<tr><td><strong>1. Total</strong></td><td>How big is it?</td><td>Drag the number onto Text for one big number</td></tr>
+<tr><td><strong>2. Split</strong></td><td>Which groups drive it?</td><td>A category to Rows, the number to Columns, then sort. Try a second category on Color</td></tr>
+<tr><td><strong>3. Over time</strong></td><td>Is it changing?</td><td>A date to Columns (Month, then Continuous) for a line</td></tr>
+<tr><td><strong>4. Compare</strong></td><td>Compared to what?</td><td>Last year, a target, or another group: a calculated field or a reference line</td></tr>
+<tr><td><strong>5. Find the odd one</strong></td><td>What doesn't fit?</td><td>Sort, drill down (the + on a pill), or filter to one group. Outliers are either errors or the story</td></tr>
+</table>
+<p>You did all five in HoA 2's Fernway tutorial without calling them that: total sales, sales by line, the trend,
+Trail compared to the others, and drilling down to Bellingham. Use them every time you meet a new dataset,
+starting with Camille's.</p>
+
 
 <h2 id="familiar"><span class="num">3</span>Use familiar charts (mostly)</h2>
 <p>Tableau can make dozens of chart types: treemaps, bubble charts, Sankey diagrams, radial charts.

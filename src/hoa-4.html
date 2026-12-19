@@ -97,6 +97,14 @@
 <li>Drag <em>Region</em> onto <em>Color</em>. <span class="see">four lines that split apart in the last year: East and West rise to about 16% and 18%, while Central falls to about 5% and South to about 7%.</span> <span class="means">The company average barely moved, but two regions got much better and two got much worse. They cancel out. This is why the Region filter on your dashboard matters: the average hides the story.</span></li>
 <li><strong>Title it with the answer.</strong> <strong>The average held steady, but Central and South fell hard last year</strong>.</li>
 </ol>
+<h3 class="sh"><span class="badge">Step 10</span><span class="ttl">Let Tableau find the groups</span></h3>
+<p class="chref"><span>Chapter 4, section 6.1</span> <a href="chapter4-designing-interactive-dashboards.html#clusters">Clustering: let Tableau find the groups</a></p>
+<ol class="steps">
+<li>New sheet named <strong>Customer Groups</strong>. <em>Sales</em> to Columns, <em>Profit</em> to Rows, <em>Customer Name</em> onto Detail. <span class="see">one dot per customer.</span></li>
+<li>From the Analytics pane, drag <em>Cluster</em> onto the view. Leave the number of clusters on automatic. <span class="see">the dots colored into a few groups.</span> <span class="means">Tableau grouped customers that look alike on sales and profit. It doesn't know what the groups mean. That's your job.</span></li>
+<li>Look at each color. Where do its dots sit? Click the <em>Clusters</em> legend, right-click each group, choose <em>Edit Alias</em>, and give it a name a manager would get, like <strong>Big buyers, losing money</strong>.</li>
+<li><strong>Title it with the answer:</strong> which group would you call first, and why?</li>
+</ol>
 <div class="callout"><strong>Part 1: Save your work, then publish it</strong>
 <p>Same steps as <a href="hoa-2.html#fernway">HoA 2</a>. Save it as <strong>Lastname_Interactive</strong>, and title it <strong>Superstore: Explore Your Region</strong>.</p></div>
 

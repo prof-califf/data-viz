@@ -151,16 +151,24 @@
 <li>On Monthly Sales, right-click the highest point, <em>Annotate</em>, <em>Point</em>, and type a short note, like "Holiday peak."</li>
 </ol>
 <h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 7</span><span class="ttl">Is the trend real?</span></h3>
-<p class="chref"><span>Chapter 5, section 6</span> <a href="chapter5-seeing-change-over-time.html#noise">Is it real, or just noise?</a></p>
+<p class="chref"><span>Chapter 5, section 6.3</span> <a href="chapter5-seeing-change-over-time.html#regression">Trend lines are regression</a></p>
 <ol class="steps">
 <li>On Monthly Sales, open the Analytics pane and drag <em>Trend Line</em> onto the view, dropping it on <em>Linear</em>. <span class="see">a straight line through the data.</span></li>
-<li>Hover over the trend line. <span class="see">an equation, R-squared, and a p-value. Write one sentence on what the p-value tells you, and one on what it doesn't (section 6).</span></li>
+<li>Hover over the trend line. <span class="see">an equation, R-squared (about 0.25), and a p-value well below 0.05.</span> <span class="means">The trend line is a regression. The p-value says the upward trend is legit, not luck. The low R-squared says the trend explains only about a quarter of the ups and downs: the seasons explain much of the rest.</span></li>
+<li>Write one sentence for the CFO, with no jargon: is the growth real, and what else moves sales?</li>
 </ol>
 <h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 8</span><span class="ttl">An average with its range</span></h3>
 <p class="chref"><span>Chapter 5, section 6</span> <a href="chapter5-seeing-change-over-time.html#noise">Is it real, or just noise?</a></p>
 <ol class="steps">
 <li>New sheet. <em>Category</em> to Rows. Drag <em>Sales</em> to Columns, right-click it, <em>Measure</em>, <em>Average</em>. <span class="see">the average sale per row (one product on one order) for each category.</span></li>
 <li>From the Analytics pane, drag <em>Average with 95% CI</em> onto the view and drop it on <em>Cell</em>. <span class="see">a shaded band around each average. Where do the bands overlap?</span></li>
+</ol>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 9</span><span class="ttl">What's next? Forecast it</span></h3>
+<p class="chref"><span>Chapter 5, section 6.4</span> <a href="chapter5-seeing-change-over-time.html#forecast">Forecasting: what's next, and how sure are we?</a></p>
+<ol class="steps">
+<li>Duplicate the Monthly Sales sheet and rename it <strong>Forecast</strong>. Remove the trend line (drag it off).</li>
+<li>From the Analytics pane, drag <em>Forecast</em> onto the view. <span class="see">the line continues past the last month, with a shaded band around it, and next fall's jump shows up again.</span> <span class="means">Tableau copies both the trend and the seasonal pattern forward. The band is the range the future could plausibly land in. Notice it gets wider the further out it goes.</span></li>
+<li><strong>Title it with the answer,</strong> in words the CFO can use, like "Expect another January drop, then another record fall." Keep the band: it's the honest part.</li>
 </ol>
 <div class="callout"><strong>Part 1: Save your work, then publish it</strong>
 <p>Same steps as <a href="hoa-2.html#fernway">HoA 2</a>. Save it as <strong>Lastname_January</strong>, and title it <strong>Superstore: Should We Worry About January?</strong>.</p></div>
@@ -185,7 +193,7 @@
 What, Why, How, and What if. Ask what period matters to them, what they'd compare it to, and what events
 they already know about. Keep track of the questions you ask. Stuck on what to ask? Use the <a href="hoa-2.html#interview">question starters from HoA 2</a>.</li>
 <li><strong>Explore, no AI.</strong> Make at least three exploring charts of your data over time: by year,
-month, week, or hour, whichever your data allows. Look for seasons, jumps, and slow trends.</li>
+month, week, or hour, whichever your data allows. Look for seasons, jumps, and slow trends. Use the <a href="chapter2-choosing-the-right-visual.html#explore-moves">five moves</a>: total, split, over time, compare, find the odd one.</li>
 <li><strong>Story card.</strong> Write your A to E before you build. Your C must say what you're comparing
 to (last year, an index start, a group) and whether you think the change is real.</li>
 <li><strong>Build one time chart that tells your story.</strong> It must use at least one of: year over

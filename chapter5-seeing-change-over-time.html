@@ -225,8 +225,20 @@ about 1 time in 100. That's hard to believe, so we doubt the "it did nothing" as
 <li>For basket size, p is about 0.4. A gap this big would show up by luck 4 times in 10. Not surprising at
 all. The staff might have done nothing.</li>
 </ul>
-<p>By convention, a p-value below 0.05 is called "statistically significant." That's a useful line, not a
-magic one.</p>
+<p>The short version: <strong>the p-value tells you whether a result is legit or could just be luck.</strong>
+By convention, a p-value below 0.05 is called "statistically significant," which is the formal way of saying
+"probably legit." That's a useful line, not a magic one.</p>
+<h3 id="regression"><span class="num">6.3</span>Trend lines are regression</h3>
+<p>When you add a trend line in Tableau, you're running a <strong>regression</strong>: a method that finds the
+straight line that best fits the data. Hover over it and Tableau shows you three things:</p>
+<ul>
+<li><strong>The slope:</strong> how much the number changes for each step along the bottom, like "sales grow about $900 a month."</li>
+<li><strong>The p-value:</strong> whether that slope is legit (statistically significant) or could be noise. Below 0.05, it's probably real.</li>
+<li><strong>R-squared:</strong> how much of the up-and-down the line explains, from 0 to 1. A low R-squared with a small p-value means
+"the trend is real, but lots of other things move the number too," like seasons.</li>
+</ul>
+<p>To your manager, skip the jargon: "Sales have grown about $900 a month on average, and that's a real trend, not luck.
+But the seasons swing sales much more than the trend does."</p>
 <div class="callout callout-warn"><strong>Three things a p-value does not tell you</strong>
 <ul>
 <li><strong>It doesn't tell you how big the effect is.</strong> With enough data, a tiny, useless difference
@@ -249,6 +261,14 @@ tells you the effect is big enough to matter. That's a business call.</p></div>
 <div class="stat"><b>+0.4 to +3.2</b><span>95% confidence interval</span></div>
 <div class="stat"><b>p &asymp; 0.01</b><span>unlikely to be luck</span></div>
 </div>
+
+<h3 id="forecast"><span class="num">6.4</span>Forecasting: what's next, and how sure are we?</h3>
+<p>Tableau can also <strong>forecast</strong>: extend a line into the future, based on its trend and its seasons.
+Drag <em>Forecast</em> from the Analytics pane onto a time chart, and you'll see the line continue with a shaded band
+around it. The band is the honest part. It shows the range the future could plausibly fall in, and it gets wider the
+further out you go.</p>
+<p>When you show a forecast, show the band too, and say it in words: "Next quarter will most likely land between $X and $Y."
+A single line into the future looks more certain than anyone can be.</p>
 
 <h2 id="tryit"><span class="num">7</span>Try it: real change or noise?</h2>
 <div class="tryit" id="quiz">
