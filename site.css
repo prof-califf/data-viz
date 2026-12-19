@@ -547,3 +547,9 @@ main:has(.partbar) [id]{scroll-margin-top:11rem}
 .badge .b-part::after{content:" \00B7";}
 
 h3.sh .ttl .bq-label{font-size:.95em}
+
+/* chapter link under each tutorial step */
+.chref{margin:-.35rem 0 .7rem;font-size:.85rem;color:var(--muted)}
+.chref span{display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;background:#eef1f4;color:#555;border-radius:4px;padding:.12rem .45rem;margin-right:.35rem}
+.chref a{color:var(--muted)}
+[data-theme="dark"] .chref span{background:#2a2a2a;color:#bbb}

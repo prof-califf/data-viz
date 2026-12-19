@@ -5,7 +5,7 @@
 <title>HoA 6: What's the mix, and where is it moving? | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=2f3ad54e">
+<link rel="stylesheet" href="site.css?v=406e0243">
 </head>
 <body>
 <a href="#main" class="skiplink">Skip to content</a>
@@ -108,34 +108,40 @@
 <div class="tut-more">
 <p>You'll show the parts five ways and decide which one answers her best.</p>
 <p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
+<p><strong>How this connects to Chapter 6:</strong> every step below starts with a gray tag naming the chapter section it practices. Click the tag if you need a refresher.</p>
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a treemap</li><li>Show shares with Percent of Total</li><li>Build a 100% stacked bar</li><li>Make a map that uses a rate, not a count</li><li>Build a waterfall chart (stretch)</li></ul>
 </div>
 <h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl">Treemap</span></h3>
+<p class="chref"><span>Chapter 6, section 2</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#charts">Charts for parts of a whole</a></p>
 <ol class="steps">
 <li>Connect to Sample - Superstore. Click <em>Sub-Category</em>, then Ctrl-click (Cmd on a Mac) <em>Sales</em> and <em>Profit</em>. Open Show Me and click the treemap.</li>
 <li>Make sure <em>SUM(Sales)</em> is on Size and <em>SUM(Profit)</em> is on Color (drag them there if not). Click Color, Edit Colors, and pick a diverging palette. <span class="see">big boxes for big sellers, with money-losers in a different color.</span></li>
 <li>Rename the sheet <strong>Treemap</strong>. Which big boxes are losing money?</li>
 </ol>
 <h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl">Shares that add up</span></h3>
+<p class="chref"><span>Chapter 6, section 6</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#addup">Make sure the parts add up</a></p>
 <ol class="steps">
 <li>New sheet. <em>Category</em> to Rows, <em>Sales</em> to Columns, sort.</li>
 <li>Drag <em>Sales</em> onto Label. Right-click that label pill, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. <span class="see">three shares that add to 100%.</span> <span class="means">Percent of Total divides each piece by the total of all the pieces in the chart, so the shares add to 100%.</span></li>
 <li>Rename the sheet <strong>Category Share</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl">The mix by region (100% stacked bar)</span></h3>
+<p class="chref"><span>Chapter 6, section 1</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#mix">The total hides the mix</a></p>
 <ol class="steps">
 <li>New sheet. <em>Region</em> to Rows, <em>Sales</em> to Columns, <em>Segment</em> to Color.</li>
 <li>Right-click <em>SUM(Sales)</em> on Columns, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. Right-click it again, <em>Compute Using</em>, <em>Segment</em>. <span class="see">every bar is now 100%, split by segment.</span> <span class="means">Compute Using tells Tableau what "total" means. Computing by Segment means: within each region's bar, divide each segment by that region's total. So every bar adds to 100%, and you compare the mix, not the size.</span></li>
 <li>Drag <em>Sales</em> onto Label and repeat the Percent of Total steps so each piece is labeled. Does the mix differ by region? Rename the sheet <strong>Mix by Region</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl">A fair map</span></h3>
+<p class="chref"><span>Chapter 6, section 5</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#maps">Parts on a map: count or rate?</a></p>
 <ol class="steps">
 <li>New sheet. Double-click <em>State/Province</em> (or <em>State</em>). Drag <em>Profit</em> to Color. <span class="see">big states look dramatic.</span></li>
 <li>Now drag <em>Profit Ratio</em> onto Color to replace Profit. <span class="see">the picture changes. A rate compares states fairly, whatever their size.</span></li>
 <li>Rename the sheet <strong>Profit Ratio Map</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl">A waterfall (stretch)</span></h3>
+<p class="chref"><span>Chapter 6, section 4</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#waterfall">Waterfalls: what changed the total</a></p>
 <ol class="steps">
 <li>New sheet. <em>Sub-Category</em> to Columns, <em>Profit</em> to Rows. Sort by profit, descending.</li>
 <li>Right-click <em>SUM(Profit)</em>, <em>Quick Table Calculation</em>, <em>Running Total</em>. <span class="means">A running total adds each bar to everything before it, so each bar shows where the total stands after that step.</span></li>

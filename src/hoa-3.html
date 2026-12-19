@@ -32,6 +32,7 @@
 <div class="tut-more">
 <p>You'll build the dashboard from the <a href="index.html">home page of this book</a>, with real numbers: three tiles, a trend, a comparison, and the ask. Every piece matches one ingredient of the <a href="recipe.html">recipe</a>.</p>
 <p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
+<p><strong>How this connects to Chapter 3:</strong> every step below starts with a gray tag naming the chapter section it practices. Click the tag if you need a refresher.</p>
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore (comes with Tableau)</li><li>A sheet of paper or sticky notes</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Storyboard a dashboard with the recipe, A to E</li><li>Write calculated fields that compare this year to last year</li><li>Build big-number tiles that show the change, not only the total</li><li>Use color to point at the one region that matters</li><li>Assemble a dashboard with a takeaway title and an ask</li></ul>
 </div>
@@ -41,11 +42,13 @@ to 2026, and a <em>Customer Name</em> field but no Customer ID. Older versions s
 numbers a little. The formulas always use the latest year in your data, so they work either way. The
 numbers in "You should see" are rounded.</p></div>
 <h3 class="sh"><span class="badge">Step 1</span><span class="ttl">Storyboard with the recipe (5 minutes, no Tableau)</span></h3>
+<p class="chref"><span>Chapter 3, section 4</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#storyboard">Storyboard before you build</a></p>
 <ol class="steps">
 <li>On paper, write five lines: <strong>A</strong> who it's for (the VP of Sales), <strong>B</strong> leave blank for your Big Idea, <strong>C</strong> what you'll compare to (last year, other regions), <strong>D</strong> which region you'll color (blank for now), <strong>E</strong> leave blank for the ask.</li>
 <li>Sketch the layout from the home page: a title on top, three tiles in a row, a trend chart on the left, a bar chart on the right, and the ask in a box.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 2</span><span class="ttl">Calculated fields for this year vs. last year (10 minutes)</span></h3>
+<p class="chref"><span>Chapter 3, section 6</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#compare">Compared to what?</a></p>
 <ol class="steps">
 <li>Connect to <em>Sample - Superstore</em>. Choose <em>Analysis</em>, <em>Create Calculated Field</em>. Name it <strong>Latest Year</strong> and type <code>{ FIXED : MAX(YEAR([Order Date])) }</code>. Click OK. <span class="see">a new field in the Data pane. This finds the last year in your data, whatever it is.</span> <span class="means">YEAR([Order Date]) pulls the year out of each date, and MAX finds the biggest one. The curly braces with FIXED say: work this out once for the whole data set, not separately for each bar. So every row knows which year is "this year," and next version's data will still work.</span></li>
 <li>Make four more the same way:<br><strong>This Year Sales</strong>: <code>IF YEAR([Order Date]) = [Latest Year] THEN [Sales] END</code><br><strong>Last Year Sales</strong>: <code>IF YEAR([Order Date]) = [Latest Year] - 1 THEN [Sales] END</code><br><strong>This Year Profit</strong>: <code>IF YEAR([Order Date]) = [Latest Year] THEN [Profit] END</code><br><strong>Last Year Profit</strong>: <code>IF YEAR([Order Date]) = [Latest Year] - 1 THEN [Profit] END</code> <span class="means">Each one is a rule for every order: if the order is from this year (or last year), use its sales or profit. Otherwise leave it blank. You end up with columns that only hold one year's numbers, so you can put this year and last year side by side.</span></li>
@@ -54,6 +57,7 @@ numbers in "You should see" are rounded.</p></div>
 <li>Typo check: if a field shows a red error at the bottom of the box, compare it letter by letter with the formula above. Brackets and capital letters matter.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 3</span><span class="ttl">Three tiles (10 minutes)</span></h3>
+<p class="chref"><span>Chapter 3, section 6</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#compare">Compared to what?</a></p>
 <ol class="steps">
 <li>New sheet. Drag <em>This Year Sales</em> to <em>Text</em> on the Marks card. Then drag <em>Sales Growth</em> to <em>Text</em> too. <span class="see">two numbers, about $746K and 0.21.</span></li>
 <li>Right-click <em>Sales Growth</em> in the Data pane, <em>Default Properties</em>, <em>Number Format</em>, <em>Custom</em>, and type <code>+0%;-0%</code>. Do the same for <em>Customer Growth</em>. For <em>Profit Ratio Change</em>, type <code>+0.0 "pts";-0.0 "pts"</code>. For <em>This Year Profit Ratio</em>, choose <em>Percentage</em>, 1 decimal. <span class="see">the tile now reads about $746K and +21%.</span> <span class="means">These number formats only change how the number looks, not the number. In +0%;-0%, the part before the semicolon is for positive numbers and the part after is for negatives, so you always see a + or - sign. Text in quotes, like "pts", is printed as is.</span></li>
@@ -62,6 +66,7 @@ numbers in "You should see" are rounded.</p></div>
 <li>Duplicate again for <em>This Year Customers</em> and <em>Customer Growth</em>, "Customers vs. last year," in teal. Rename it <strong>Tile Customers</strong>. <span class="see">about 700 and +8%.</span></li>
 </ol>
 <h3 class="sh"><span class="badge">Step 4</span><span class="ttl">The trend, with one region in color (10 minutes)</span></h3>
+<p class="chref"><span>Chapter 3, section 3</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#shape">Plot, twist, ending</a></p>
 <ol class="steps">
 <li>New sheet. Drag <em>Order Date</em> to Columns (it shows as YEAR). Drag <em>Profit Ratio</em> to Rows. Drag <em>Region</em> to <em>Color</em>. <span class="see">four lines, one per region. If your data has no <em>Profit Ratio</em> field, create it: <code>SUM([Profit]) / SUM([Sales])</code>.</span></li>
 <li>Look at the last year. <span class="see">Central drops from about 13.5% to about 5%. South dips too, but its sales grew a lot (you'll see that next). Central is your story.</span></li>
@@ -69,12 +74,14 @@ numbers in "You should see" are rounded.</p></div>
 <li>Click <em>Label</em> on the Marks card, check <em>Show mark labels</em>, and choose <em>Line Ends</em>. Double-click the title and write what it shows, like "Central's margin fell to 5% last year." Rename the sheet <strong>Trend</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 5</span><span class="ttl">Growth by region (5 minutes)</span></h3>
+<p class="chref"><span>Chapter 3, section 3</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#shape">Plot, twist, ending</a></p>
 <ol class="steps">
 <li>New sheet. <em>Region</em> to Rows, <em>Sales Growth</em> to Columns. Click the sort-descending button in the toolbar. <span class="see">West near +37%, South near +31%, East near +19%, and Central about -1%: no growth at all.</span></li>
 <li>Drag <em>Region</em> to <em>Color</em>. <span class="see">Tableau reuses the colors you picked in Step 4, so Central is pink and West is teal on both charts.</span></li>
 <li>Turn on mark labels. Title it "Growth by region." Rename the sheet <strong>Growth</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 6</span><span class="ttl">The dashboard (10 minutes)</span></h3>
+<p class="chref"><span>Chapter 3, section 5</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#layout">Layout: put the point where eyes land</a></p>
 <ol class="steps">
 <li>Click the <em>New Dashboard</em> icon at the bottom. Under <em>Size</em>, choose <em>Automatic</em>.</li>
 <li>Drag a <em>Horizontal</em> container to the top, then drop <strong>Tile Sales</strong>, <strong>Tile Profit</strong>, and <strong>Tile Customers</strong> into it, side by side. Drop <strong>Trend</strong> below on the left and <strong>Growth</strong> on the right. Remove the legends (click, then the X).</li>
@@ -83,6 +90,7 @@ numbers in "You should see" are rounded.</p></div>
 <li>Drag another <em>Text</em> object next to the Growth chart. Write "The ask" and one or two actions, like "Move Q1 growth budget to West. Find out why Central's margin fell." With the object selected, open the <em>Layout</em> pane and set <em>Background</em> to teal. That's <strong>E</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 7</span><span class="ttl">Read it like the VP (5 minutes)</span></h3>
+<p class="chref"><span>Chapter 3, section 2</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#story">What makes a dashboard a story</a></p>
 <ol class="steps">
 <li>Put your dashboard next to the <a href="index.html">home page</a>. Find A to E on yours, the same way the pink markers show them on the book's. Anything missing? Fix it.</li>
 <li>Read only the title, the chart titles, and the ask. Do they tell the whole story without the charts? If not, rewrite them until they do.</li>

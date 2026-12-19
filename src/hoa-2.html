@@ -66,6 +66,7 @@ she sends you this:</p>
 <li>Notice the thin gray line that splits the list in two. Above it are <strong>dimensions</strong>, with an <em>Abc</em> or calendar icon (like Region, Shoe Line, and Month): categories you slice the data by. Below it are <strong>measures</strong>, with a <em>#</em> icon (like Sales and Pairs Sold): the numbers you measure. Ignore the fields in <em>italics</em> for now; Tableau adds those itself.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What sells the most?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 1, section 3.1</span> <a href="chapter1-thinking-like-an-analyst.html#exploring">Exploring: charts for you</a></p>
 <p class="why-chart"><strong>Why a bar chart?</strong> This question compares categories: three shoe lines, one number each. Comparing categories is a bar chart's job. See the <a href="chart-chooser.html">Chart Chooser</a>.</p>
 <ol class="steps">
 <li>Drag <em>Sales</em> to the Columns shelf. <span class="see">one long bar, total sales for the year.</span></li>
@@ -78,6 +79,7 @@ she sends you this:</p>
 <li>Back to your boss's question: <em>"Which shoe line should we bet on, and where?"</em> The easy answer is Road, because it sells the most. But is the biggest line the best bet for <em>next</em> season? Keep going.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What's growing?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 1, section 3.1</span> <a href="chapter1-thinking-like-an-analyst.html#exploring">Exploring: charts for you</a></p>
 <p class="why-chart"><strong>Why a line chart?</strong> This question is about change over time. A line connects each month to the next, so you can see which way things are heading. See the <a href="chart-chooser.html">Chart Chooser</a>.</p>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon (next to the sheet tabs at the bottom). <span class="see">a blank sheet called <em>Sheet 2</em>.</span></li>
@@ -91,6 +93,7 @@ she sends you this:</p>
 </ol>
 
 <h3 class="sh"><span class="badge">Step 4</span><span class="ttl">Switch from exploring to explaining</span></h3>
+<p class="chref"><span>Chapter 1, section 3.2</span> <a href="chapter1-thinking-like-an-analyst.html#explaining">Explaining: charts for someone else</a></p>
 <p>So far this chart was for you. The next four moves make it for the VP.</p>
 <ol class="steps">
 <li>Label each line right on the chart. Drag <em>Shoe Line</em> from the Data pane onto <em>Label</em> on the Marks card. Then click <em>Label</em>, and under <em>Marks to Label</em> choose <em>Line Ends</em>. Leave only <em>Label end of line</em> checked, and uncheck the other options. <span class="see">each line's name at the right end of the line.</span></li>
@@ -99,6 +102,7 @@ she sends you this:</p>
 <li>Say the point in the title. Double-click the title at the top of the chart (it says <em>Sales over Time</em>), delete it, and type: <strong>Road sells the most, but Trail is growing the fastest</strong>. <span class="see">a title that tells the VP what to notice.</span> <span class="means">That's your <strong>Big Idea</strong> from Chapter 1, in one sentence. A title that states the point does the reader's work for them.</span></li>
 </ol>
 <h3 class="sh"><span class="badge">Step 5</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Where do Trail shoes sell the most?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 1, section 3.1</span> <a href="chapter1-thinking-like-an-analyst.html#exploring">Exploring: charts for you</a></p>
 <p>Now you know which line sells the most (Road) and which one is growing (Trail). Your boss's question also asked <em>where</em>. So the next question is specific: where do Trail shoes sell the most? That's where a bet on Trail should start.</p>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales by Region</strong>.</li>
@@ -114,6 +118,7 @@ she sends you this:</p>
 </ol>
 <p class="why-chart"><strong>Your answer for your boss:</strong> Road is the biggest line, but Trail is the one growing, and it sells best in the Northwest, above all in Bellingham. Bet on Trail, starting in the Northwest, with Bellingham as the first test market.</p>
 <h3 class="sh"><span class="badge">Step 6</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Before we bet on Trail, do any shoes come back a lot?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 1, section 8</span> <a href="chapter1-thinking-like-an-analyst.html#cause">Ingredient C, Context: correlation is not causation</a></p>
 <p>A good analyst checks for problems before recommending a bet. Sales only count what people bought. If a lot of those shoes get sent back, the company has to refund the money, so a line that sells well but gets returned a lot isn't as good as it looks. Let's check the <strong>return rate</strong>: the share of pairs that come back.</p>
 <details class="moves"><summary>How to read a formula</summary>
 <p>You'll write your first calculated field today. Five things to know:</p>
@@ -173,6 +178,7 @@ she sends you this:</p>
 <li>For every chart, do two things: name the <strong>tab</strong> after Dana's question, and write a <strong>title</strong> that answers it. The tab tells you what you asked. The title tells Dana what you found. Rename a tab by double-clicking it.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 1</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Which sub-categories sell the most?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 2, section 4</span> <a href="chapter2-choosing-the-right-visual.html#zero">Bars start at zero</a></p>
 <p class="why-chart"><strong>Question type: compare categories &rarr; bar chart.</strong> You're comparing one number across many categories. A sorted bar chart lets Dana see the ranking in a second.</p>
 <ol class="steps">
 <li>Double-click the <em>Sheet 1</em> tab and rename it <strong>Top Sub-Categories</strong>.</li>
@@ -181,6 +187,7 @@ she sends you this:</p>
 <li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Chairs and Phones sell the most</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How have sales changed over time?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 2, section 3</span> <a href="chapter2-choosing-the-right-visual.html#familiar">Use familiar charts (mostly)</a></p>
 <p class="why-chart"><strong>Question type: change over time &rarr; line chart.</strong> Time runs left to right, and a line connects each month to the next, so the trend is easy to follow.</p>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales over Time</strong>.</li>
@@ -200,6 +207,7 @@ she sends you this:</p>
 <li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Sales drop every January, but the year-end peak keeps climbing</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What share of sales comes from each customer segment?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 2, section 3</span> <a href="chapter2-choosing-the-right-visual.html#familiar">Use familiar charts (mostly)</a></p>
 <p class="why-chart"><strong>Question type: parts of a whole &rarr; stacked bar.</strong> Dana wants shares that add up to 100%. One bar split into pieces shows that, and it's easier to read than a pie.</p>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales by Segment</strong>.</li>
@@ -208,6 +216,7 @@ she sends you this:</p>
 <li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Consumers bring in half of all sales</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How big is a typical order line?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 2, section 5</span> <a href="chapter2-choosing-the-right-visual.html#typical">Typical vs. average: mean, median, and distributions</a></p>
 <p class="why-chart"><strong>Question type: what's typical, how spread out &rarr; histogram.</strong> A histogram shows how many orders fall at each size, so you can see what's typical and how far the big ones stretch.</p>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Order Line Size</strong>.</li>
@@ -216,6 +225,7 @@ she sends you this:</p>
 <li><strong>Title it with the answer.</strong> On this sheet, title it <strong>A typical order line is about $54, not $228</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 5</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Do customers who buy more also bring more profit?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 2, section 2</span> <a href="chapter2-choosing-the-right-visual.html#question">Start with the question, not the chart</a></p>
 <p class="why-chart"><strong>Question type: do two things move together &rarr; scatterplot.</strong> You're asking about two numbers at once, sales and profit, for the same customers. A scatterplot puts one on each axis.</p>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales vs Profit</strong>.</li>
@@ -224,6 +234,7 @@ she sends you this:</p>
 <li><strong>Title it with the answer.</strong> Double-click the title and type <strong>Bigger buyers usually bring more profit, but not always</strong>.</li>
 </ol>
 <h3 class="sh"><span class="badge">Step 6</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What were total sales?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 2, section 7</span> <a href="chapter2-choosing-the-right-visual.html#labels">Label everything</a></p>
 <p class="why-chart"><strong>Question type: one number that matters &rarr; big number.</strong> When the answer is one number, a chart only gets in the way. Show the number, big, and say what it is.</p>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Total Sales</strong>.</li>
