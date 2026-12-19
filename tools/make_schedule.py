@@ -4,7 +4,7 @@ C3='chapter3-building-dashboards-that-tell-a-story.html'; C4='chapter4-designing
 C5='chapter5-seeing-change-over-time.html'; C6='chapter6-showing-how-parts-make-up-the-whole.html'
 C7='chapter7-cut-the-noise-then-direct-attention.html'; C8='chapter8-ai-and-the-data-storyteller.html'
 WU=lambda n: f'HoA {n}<span class="tag">due</span>'
-WUP='One document: your Tableau Public profile link at the top, then your write-up for Camille, organized by the <a href="recipe.html#writeup">recipe</a>, A to E. 11:59 pm in Canvas.'
+WUP='Your write-up for Camille, organized by the <a href="recipe.html#writeup">recipe</a>, A to E, with your Tableau Public profile link at the top. Attach your Tableau files (.twbx). 11:59 pm in Canvas.'
 WEEKS=[
  (1,'Thinking Like an Analyst','Jan 4 &ndash; 10',None,[
   ('quiet','Monday','No class','The quarter begins Wednesday.'),
