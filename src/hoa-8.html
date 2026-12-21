@@ -10,13 +10,13 @@
 <ol>
 <li><span class="when">Monday, Mar 1 &middot; in class</span>Tutorial: fact-check an AI's summary of the Superstore data. <a href="#tutorial">Part 1</a></li>
 <li><span class="when">Wednesday, Mar 3, then homework</span>Project work time: fact-check five claims in your own team's project before the final pitch. <a href="#lab">Part 2</a></li>
-<li><span class="when">By Sunday, Mar 7</span>Write up your fact-check. <a href="#writeup">Part 3</a></li>
+<li><span class="when">By Sunday, Mar 7</span>Write up your fact-check, plus your AI review log. <a href="#writeup">Part 3</a></li>
 </ol>
 <p class="todo-upload">&#8679; Upload to Canvas: one document (Word or PDF), by Sunday, Mar 7, 11:59 pm</p>
 <p class="todo-h2">What goes in it</p>
 <ul>
 <li><strong>Part 1:</strong> at the top, under your name, your <strong>Tableau Public profile link</strong>, with your fact-check viz on it.</li>
-<li><strong>Part 3:</strong> your five claims with verdicts, the toughest question the AI asked, and what changed in your Milestone 3 work.</li>
+<li><strong>Part 3:</strong> your five claims with verdicts, your AI review log, and what changed in your Milestone 3 work.</li>
 <li><strong>Attach these files, named exactly like this</strong> (use your own last name):
 <ul class="checklist">
 <li><strong>Part 1:</strong> <code>Lastname_HoA8_Part1.twbx</code> (the fact-check tutorial)</li>
@@ -95,9 +95,8 @@ check on a monthly report, a red-team review of a big recommendation.</p></div>
 <ol class="deliver">
 <li><strong>List the claims.</strong> Pull five claims from your team's draft report or pitch: every number, every comparison, and every "because."</li>
 <li><strong>Test each one.</strong> For each, build or point to the chart that tests it. Mark it <strong>true</strong>, <strong>false</strong>, <strong>misleading</strong> (true numbers, wrong conclusion), or <strong>can't tell</strong> (the data can't answer it), with one sentence of evidence. Split the claims with your teammates so every claim gets checked.</li>
-<li><strong>Face your toughest audience.</strong> Have AI play the hardest person who'll be in the room:</li>
+<li><strong>Run the AI review.</strong> Have AI critique your team's dashboard and push your story, then push back. The steps are <a href="#ai-review">below</a>.</li>
 </ol>
-<div class="prompt">You're [the client's role], and you're skeptical. Here is our team's story card and recommendation: [paste]. Ask us the five toughest questions you'd ask in a meeting, one at a time. After each of our answers, tell us whether it would convince you and why. Don't be nice.</div>
 <ol class="deliver" start="4">
 <li><strong>Fix it.</strong> Tell your team what has to change, and make the fix in your Milestone 3 report and pitch.</li>
 </ol>
@@ -106,12 +105,32 @@ week 7 partner team, with a timer. They ask the toughest questions they can.</p>
 
 <p>When your chart is published, write it up in <a href="#writeup">Part 3</a>.</p>
 
+<h3 id="ai-review">AI review of your team's dashboard</h3>
+<div class="callout callout-ai"><strong>Critique, push the story, then push back</strong>
+<p>Once your claims are checked, have AI critique your team's dashboard and push your team's story. Then push back. The goal isn't to let AI fix your work. It's to practice using AI the way a good analyst does: give it context, ask for critique instead of answers, and decide for yourself. Use Claude (your free account from HoA 1).</p>
+<p><strong>Round 1: Critique and push.</strong> Take a screenshot of your dashboard. Start a new chat, attach the screenshot, and paste this prompt with the brackets filled in. Write A, B, C, and E yourself; the screenshot is D. Don't attach the .twbx file: AI can't see your dashboard from it.</p>
+<div class="prompt">We're analysts. Our client, [your project client and their role], needs to decide [their decision]. A screenshot of our dashboard is attached. Here's our Data Story Recipe card:
+A. Audience: [who's deciding, and what they care about]
+B. Big Idea: [one complete sentence: our point of view, and what's at stake]
+C. Context: [what we compared to, and the limits of the data]
+E. Ask: [what we want them to do, and by when]
+
+Please do two things:
+1. Critique the dashboard (D). Where does the eye go first? Does every chart earn its place? Pay special attention to whether every claim on the dashboard is backed by the data.
+2. Push our story. Is our Big Idea clear, and does the dashboard back it up? Which ingredient is weakest? What would a skeptic in our audience ask us?
+
+Be direct. Give us your top 3 changes, ranked, with a reason for each. Don't rebuild the dashboard for us. Ask us questions if something isn't clear.</div>
+<p><strong>Round 2: Push back.</strong> Pick at least one suggestion you disagree with, and reply:</p>
+<div class="prompt">We disagree with your suggestion #[ ]. Our reason: [tie it to our audience, our Big Idea, or this week's chapter]. Convince us we're wrong, or tell us why we're right. Don't just agree with us.</div>
+<p>Then watch what it does. If it holds its ground with a good reason, maybe it was right. If it gives in right away, ask whether your argument was actually good, or whether it's just agreeing with you. AI agreeing with you doesn't prove you're right.</p>
+<p><strong>Then:</strong> tell your team what should change, make the fix in your Milestone 3 report and pitch, and fill out your AI review log for Part 3. Use the <a href="assignments.html#ai-log">log template</a>. You get credit for good reasons, not for who wins: rejecting a bad suggestion with a good reason counts as much as taking a good one.</p></div>
+
 <h2 id="writeup">Part 3 (outside of class): Write up your fact-check</h2>
 <p class="partsub"><strong>What you checked, and what changed</strong><span>Homework, due Sunday, Mar 7, 11:59 pm</span></p>
 <p>This write-up is what you turn in.</p>
 <ol>
 <li><strong>Your five claims</strong>, each with a verdict and one sentence of evidence.</li>
-<li><strong>The toughest question</strong> the AI asked, and your team's answer.</li>
+<li><strong>AI review log:</strong> your three suggestions (accept or reject, which ingredient, and why), your Big Idea before and after, and the pushback round. Use the <a href="assignments.html#ai-log">template</a>.</li>
 <li><strong>What changed</strong> in your Milestone 3 report or pitch because of your check.</li>
 </ol>
 
@@ -123,7 +142,7 @@ team's report against the data, found [what you found], and we [what changed]."<
 <h3 id="upload-list">What goes in it</h3>
 <ul>
 <li><strong>Part 1:</strong> at the top, under your name, your <strong>Tableau Public profile link</strong>, with your fact-check viz on it.</li>
-<li><strong>Part 3:</strong> your five claims with verdicts, the toughest question the AI asked, and what changed in your Milestone 3 work.</li>
+<li><strong>Part 3:</strong> your five claims with verdicts, your AI review log, and what changed in your Milestone 3 work.</li>
 <li><strong>Attach these files, named exactly like this</strong> (use your own last name):
 <ul class="checklist">
 <li><strong>Part 1:</strong> <code>Lastname_HoA8_Part1.twbx</code> (the fact-check tutorial)</li>

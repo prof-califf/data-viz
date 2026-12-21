@@ -10,6 +10,7 @@
 <ol>
 <li><span class="when">Before Wednesday &middot; on your own</span>Tutorial: declutter, highlight, and find the outlier. Publish it to your Tableau Public profile. Your team will need these skills. <a href="#tutorial">Part 1</a></li>
 <li><span class="when">Monday, Feb 22 &middot; in class</span>Your new team gets the Cedar Ridge Outfitters case. <a href="#case">Part 2</a></li>
+<li><span class="when">Before you pitch</span>As a team, run the AI review: AI critiques your dashboard and pushes your story, then you push back. <a href="#ai-review">AI review</a></li>
 <li><span class="when">Wednesday, Feb 24 &middot; in class: pitch day</span>Finish up, then every team pitches, with guests from industry helping judge.</li>
 <li><span class="when">By Sunday, Feb 28</span>Your team finishes the write-up, and one person uploads it to Canvas. <a href="#writeup">Part 3</a></li>
 </ol>
@@ -17,7 +18,7 @@
 <p class="todo-h2">What goes in it</p>
 <ul>
 <li><strong>Part 1:</strong> at the top, under your names, each teammate's <strong>Tableau Public profile link</strong>, with their Part 1 practice viz on it.</li>
-<li><strong>Part 3:</strong> your team write-up, A to E, plus the reflection (each teammate adds a resume bullet and what they did). Your case dashboard link goes in D. Attach your slides if you used any.</li>
+<li><strong>Part 3:</strong> your team write-up, A to E, your AI review log, plus the reflection (each teammate adds a resume bullet and what they did). Your case dashboard link goes in D. Attach your slides if you used any.</li>
 <li><strong>Attach these files, named exactly like this</strong> (use your own last name and your team name):
 <ul class="checklist">
 <li><strong>Part 1:</strong> <code>Lastname_HoA7_Part1.twbx</code> (one per teammate; send yours to whoever uploads)</li>
@@ -147,7 +148,7 @@ return count (Chapter 6).</li>
 <tr><th>When</th><th>Time</th><th>What happens</th></tr>
 <tr><td>Monday</td><td>About 35 min, after the lecture</td><td>Meet your team. Read the case. Two teammates take Step 0 (the join and cleaning); the rest explore the sales file by store type and category. Share what you find in the last 10 minutes.</td></tr>
 <tr><td>Between classes</td><td>As your team decides</td><td>Pick your two or three signals. Write your team's story card. Build and declutter.</td></tr>
-<tr><td>Wednesday</td><td>70 min</td><td>Finish, test your dashboard on someone from another team (where do their eyes go first?), and rehearse once.</td></tr>
+<tr><td>Wednesday</td><td>70 min</td><td>Make the changes from your <a href="#ai-review">AI review</a>. Finish, test your dashboard on someone from another team (where do their eyes go first?), and rehearse once.</td></tr>
 <tr><td>Wednesday</td><td>40 min</td><td>Five minutes per team, then judging and a class vote.</td></tr>
 </table>
 
@@ -163,6 +164,26 @@ return count (Chapter 6).</li>
 <tr><td><strong>Delivery</strong></td><td>Clear, confident, on time, and every teammate has a role</td></tr>
 </table>
 
+<h3 id="ai-review">Before you pitch: AI review (as a team)</h3>
+<div class="callout callout-ai"><strong>Critique, push the story, then push back</strong>
+<p>Do this as a team once your dashboard is close to done, before Wednesday's rehearsal. Have AI critique your dashboard and push your story. Then push back. The goal isn't to let AI fix your work. It's to practice using AI the way a good analyst does: give it context, ask for critique instead of answers, and decide for yourself. Use Claude (your free account from HoA 1).</p>
+<p><strong>Round 1: Critique and push.</strong> Take a screenshot of your dashboard. Start a new chat, attach the screenshot, and paste this prompt with the brackets filled in. Write A, B, C, and E yourself; the screenshot is D. Don't attach the .twbx file: AI can't see your dashboard from it.</p>
+<div class="prompt">We're analysts. Our client, Maren Holt (CEO of Cedar Ridge Outfitters), needs to decide [her decision]. A screenshot of our dashboard is attached. Here's our Data Story Recipe card:
+A. Audience: [who's deciding, and what they care about]
+B. Big Idea: [one complete sentence: our point of view, and what's at stake]
+C. Context: [what we compared to, and the limits of the data]
+E. Ask: [what we want them to do, and by when]
+
+Please do two things:
+1. Critique the dashboard (D). Where does the eye go first? Does every chart earn its place? Pay special attention to clutter, and whether color and position point only at what matters.
+2. Push our story. Is our Big Idea clear, and does the dashboard back it up? Which ingredient is weakest? What would a skeptic in our audience ask us?
+
+Be direct. Give us your top 3 changes, ranked, with a reason for each. Don't rebuild the dashboard for us. Ask us questions if something isn't clear.</div>
+<p><strong>Round 2: Push back.</strong> Pick at least one suggestion you disagree with, and reply:</p>
+<div class="prompt">We disagree with your suggestion #[ ]. Our reason: [tie it to our audience, our Big Idea, or this week's chapter]. Convince us we're wrong, or tell us why we're right. Don't just agree with us.</div>
+<p>Then watch what it does. If it holds its ground with a good reason, maybe it was right. If it gives in right away, ask whether your argument was actually good, or whether it's just agreeing with you. AI agreeing with you doesn't prove you're right.</p>
+<p><strong>Then:</strong> make the changes you accepted, and fill out your team's AI review log for Part 3. Use the <a href="assignments.html#ai-log">log template</a>. You get credit for good reasons, not for who wins: rejecting a bad suggestion with a good reason counts as much as taking a good one.</p></div>
+
 <p>After the pitch, your team writes it up in <a href="#writeup">Part 3</a>.</p>
 
 <h2 id="writeup">Part 3 (outside of class): Write it up as a team</h2>
@@ -174,24 +195,17 @@ return count (Chapter 6).</li>
 <li><strong>C. Context and guardrails:</strong> how you compared fairly (seasons, rates), what each outlier turned out to be, the main limit, and your <a href="cleaning.html#log">cleaning log</a>.</li>
 <li><strong>D. Design:</strong> your Tableau Public link, what you cut and what you highlighted, and one line each for plot, twist, and ending.</li>
 <li><strong>E. The ask:</strong> your two or three recommendations, in priority order.</li>
+<li><strong>AI review log:</strong> your team's three suggestions (accept or reject, which ingredient, and why), your team's Big Idea before and after, and the pushback round. Use the <a href="assignments.html#ai-log">template</a>.</li>
 <li><strong>Reflection:</strong> your team's AI declaration (which AI tools you used and how), and from each teammate a resume bullet and two sentences on what they contributed.</li>
 </ol>
 <p><strong>Attach:</strong> your slides, if you used any.</p>
-<div class="callout callout-ai"><strong>Use AI to push your story past your first idea</strong>
-<p>Before you write it up, paste in what you found (your numbers, not the whole data file) and push your thinking with Claude, ChatGPT, or Gemini:</p>
-<ul>
-<li>"Play Maren. Here's our recommendation. What would you push back on? What would you ask us?"</li>
-<li>"Give us three different Big Ideas we could lead with. Which is strongest for Maren, and why?"</li>
-<li>"What's another explanation for this pattern that we haven't thought of?"</li>
-</ul>
-<p>AI gives you options. Your team picks the story and checks every number against your own charts. Then say how you used it in your AI declaration.</p></div>
 
 <h2 id="upload">What to upload to Canvas</h2>
 <p class="todo-upload upload-bar">&#8679; One person uploads one document for the whole team to the HoA 7 assignment in Canvas by Sunday, Feb 28, 11:59 pm.</p>
 <h3 id="upload-list">What goes in it</h3>
 <ul>
 <li><strong>Part 1:</strong> at the top, under your names, each teammate's <strong>Tableau Public profile link</strong>, with their Part 1 practice viz on it.</li>
-<li><strong>Part 3:</strong> your team write-up, A to E, plus the reflection (each teammate adds a resume bullet and what they did). Your case dashboard link goes in D. Attach your slides if you used any.</li>
+<li><strong>Part 3:</strong> your team write-up, A to E, your AI review log, plus the reflection (each teammate adds a resume bullet and what they did). Your case dashboard link goes in D. Attach your slides if you used any.</li>
 <li><strong>Attach these files, named exactly like this</strong> (use your own last name and your team name):
 <ul class="checklist">
 <li><strong>Part 1:</strong> <code>Lastname_HoA7_Part1.twbx</code> (one per teammate; send yours to whoever uploads)</li>

@@ -84,13 +84,14 @@
 <ol>
 <li><span class="when">Wednesday, Feb 17 &middot; in class</span>No Monday class this week (holiday). After the rough-cut stories, do the tutorial: where does the money come from? <a href="#tutorial">Part 1</a></li>
 <li><span class="when">Wednesday, then homework</span>Your workday: where should one new hire go? <a href="#lab">Part 2</a></li>
+<li><span class="when">Before you write</span>Run the AI review: AI critiques your dashboard and pushes your story, then you push back. <a href="#ai-review">AI review</a></li>
 <li><span class="when">By Sunday, Feb 21</span>Tell your data story: your write-up for Camille, A to E. <a href="#writeup">Part 3</a></li>
 </ol>
 <p class="todo-upload">&#8679; Upload to Canvas: one document (Word or PDF), by Sunday, Feb 21, 11:59 pm</p>
 <p class="todo-h2">What goes in it</p>
 <ul>
 <li><strong>Parts 1 and 2:</strong> at the top, under your name, paste your <strong>Tableau Public profile link</strong>. I'll check that your Superstore and Camille vizzes are there.</li>
-<li><strong>Part 3:</strong> your write-up for Camille, A to E, plus the reflection.</li>
+<li><strong>Part 3:</strong> your write-up for Camille, A to E, your AI review log, plus the reflection.</li>
 <li><strong>Attach these files, named exactly like this</strong> (use your own last name):
 <ul class="checklist">
 <li><strong>Part 1:</strong> <code>Lastname_HoA6_Part1.twbx</code> (the practice tutorial)</li>
@@ -212,6 +213,26 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <li>Visits split cleanly by department referral (including "No Referral"), triage protocol, gender, and age group (you'll need to make age groups yourself). Each visit falls in exactly one category for each field. If you compare groups of different sizes, use percent of visits, not counts.</li>
 </ul></div>
 
+<h3 id="ai-review">Before you write it up: AI review</h3>
+<div class="callout callout-ai"><strong>Critique, push the story, then push back</strong>
+<p>Your dashboard is built and published. Before you write it up, have AI critique your dashboard and push your story. Then push back. The goal isn't to let AI fix your work. It's to practice using AI the way a good analyst does: give it context, ask for critique instead of answers, and decide for yourself. Use Claude (your free account from HoA 1).</p>
+<p><strong>Round 1: Critique and push.</strong> Take a screenshot of your dashboard. Start a new chat, attach the screenshot, and paste this prompt with the brackets filled in. Write A, B, C, and E yourself; the screenshot is D. Don't attach the .twbx file: AI can't see your dashboard from it.</p>
+<div class="prompt">I'm a junior analyst. My manager, Camille Hartley (Director of Emergency Services), needs [her decision this week]. A screenshot of my dashboard is attached. Here's my Data Story Recipe card:
+A. Audience: [who's deciding, and what they care about]
+B. Big Idea: [one complete sentence: my point of view, and what's at stake]
+C. Context: [what I compared to, and the limits of the data]
+E. Ask: [what I want them to do, and by when]
+
+Please do two things:
+1. Critique the dashboard (D). Where does the eye go first? Does every chart earn its place? Pay special attention to whether my parts-of-a-whole charts compare fairly (shares that add up, rates instead of raw counts).
+2. Push my story. Is my Big Idea clear, and does the dashboard back it up? Which ingredient is weakest? What would a skeptic in my audience ask me?
+
+Be direct. Give me your top 3 changes, ranked, with a reason for each. Don't rebuild the dashboard for me. Ask me questions if something isn't clear.</div>
+<p><strong>Round 2: Push back.</strong> Pick at least one suggestion you disagree with, and reply:</p>
+<div class="prompt">I disagree with your suggestion #[ ]. My reason: [tie it to my audience, my Big Idea, or this week's chapter]. Convince me I'm wrong, or tell me why I'm right. Don't just agree with me.</div>
+<p>Then watch what it does. If it holds its ground with a good reason, maybe it was right. If it gives in right away, ask whether your argument was actually good, or whether it's just agreeing with you. AI agreeing with you doesn't prove you're right.</p>
+<p><strong>Then:</strong> make the changes you accepted in Tableau, republish, and fill out your AI review log for Part 3. Use the <a href="assignments.html#ai-log">log template</a>. You get credit for good reasons, not for who wins: rejecting a bad suggestion with a good reason counts as much as taking a good one.</p></div>
+
 <h2 id="writeup">Part 3 (outside of class): Tell your data story</h2>
 <p class="partsub"><strong>Your write-up for Camille</strong><span>Homework, due Sunday, Feb 21, 11:59 pm</span></p>
 <p>Now turn your work from Part 2 into a story Camille can act on. Organize it by the <a href="recipe.html#writeup">Data Story Recipe</a>, A to E (see <a href="recipe.html#example-writeup">a strong example</a>). This write-up is what you turn in.</p>
@@ -221,6 +242,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <li><strong>C. Context and guardrails:</strong> counts or rates and why, whether the parts add to 100% (and what's in "Other"), and one limit.</li>
 <li><strong>D. Design:</strong> your Tableau Public link, and why that part-to-whole chart fits your question.</li>
 <li><strong>E. The ask:</strong> your client email (about 150 words), ending with the ask.</li>
+<li><strong>AI review log:</strong> your three suggestions (accept or reject, which ingredient, and why), your Big Idea before and after, and the pushback round. Use the <a href="assignments.html#ai-log">template</a>.</li>
 <li><strong>Reflection:</strong> your AI declaration (a few sentences on which AI tools you used and how), your pod meeting note, and one resume bullet.</li>
 </ol>
 <h3 id="talk-later">Turn it into a resume bullet</h3>
@@ -229,15 +251,6 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <li><strong>Resume bullet:</strong> Recommended where to place one new specialist by comparing each department's share of patient demand over time, not just raw counts, so the decision held up with competing department heads.</li>
 <li><strong>In an interview:</strong> "Every department head wanted the hire. Counts made the biggest department look like the obvious choice, but I compared each department's share of visits over time and found [...]. I recommended [...]."</li>
 </ul>
-<div class="callout callout-ai"><strong>Use AI to push your story past your first idea</strong>
-<p>Your first story is usually the obvious one. Before you write it up, use Claude, ChatGPT, or Gemini to push your thinking. Paste in what you found (your numbers, not the whole data file) and try prompts like these:</p>
-<ul>
-<li>"Here's what I found, and my audience is Camille, [her role]. Give me three different Big Ideas I could lead with. Which is strongest for her, and why?"</li>
-<li>"Play Camille. Here's my email. What would you push back on? What would you ask me?"</li>
-<li>"What's another explanation for this pattern that I haven't thought of?"</li>
-<li>"What's the one number that would make Camille act? What's the one that's just noise?"</li>
-</ul>
-<p>AI gives you options. You pick the story, and you check every number against your own chart. Then say how you used it in your AI declaration.</p></div>
 <h3 id="talk">Get ready to talk</h3>
 <p>Next week you'll present this chart at your <a href="speaking.html">pod meeting</a>. Write your first line (your point) and your last line (your recommendation), and say them out loud once.</p>
 
@@ -246,7 +259,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <h3 id="upload-list">What goes in it</h3>
 <ul>
 <li><strong>Parts 1 and 2:</strong> at the top, under your name, paste your <strong>Tableau Public profile link</strong>. I'll check that your Superstore and Camille vizzes are there.</li>
-<li><strong>Part 3:</strong> your write-up for Camille, A to E, plus the reflection.</li>
+<li><strong>Part 3:</strong> your write-up for Camille, A to E, your AI review log, plus the reflection.</li>
 <li><strong>Attach these files, named exactly like this</strong> (use your own last name):
 <ul class="checklist">
 <li><strong>Part 1:</strong> <code>Lastname_HoA6_Part1.twbx</code> (the practice tutorial)</li>
