@@ -84,8 +84,8 @@
 <ol>
 <li><span class="when">Monday, Feb 1 &middot; in class</span>Tutorial: should we worry about January? <a href="#tutorial">Part 1</a></li>
 <li><span class="when">Wednesday, Feb 3, then homework</span>Your workday: is ER demand really growing, and did the new program work? <a href="#lab">Part 2</a></li>
-<li><span class="when">Before you write</span>Run the AI review: AI critiques your dashboard and pushes your story, then you push back. <a href="#ai-review">AI review</a></li>
 <li><span class="when">By Sunday, Feb 7</span>Tell your data story: your write-up for Camille, A to E. <a href="#writeup">Part 3</a></li>
+<li><span class="when">Before you submit</span>Run the AI review on your chart and draft, push back, and revise. <a href="#ai-review">AI review</a></li>
 </ol>
 <p class="todo-upload">&#8679; Upload to Canvas: one document (Word or PDF), by Sunday, Feb 7, 11:59 pm</p>
 <p class="todo-h2">What goes in it</p>
@@ -293,25 +293,6 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <li>Each row is one visit, so you'll count visits or average wait times by week, month, day of week, or hour. Pick one level and compare like with like: a winter month to the same month last year, a Monday to other Mondays.</li>
 </ul></div>
 
-<h3 id="ai-review">Before you write it up: AI review</h3>
-<div class="callout callout-ai"><strong>Critique, push the story, then push back</strong>
-<p>Your dashboard is built and published. Before you write it up, have AI critique your dashboard and push your story. Then push back. The goal isn't to let AI fix your work. It's to practice using AI the way a good analyst does: give it context, ask for critique instead of answers, and decide for yourself. Use Claude (your free account from HoA 1).</p>
-<p><strong>Round 1: Critique and push.</strong> Take a screenshot of your dashboard. Start a new chat, attach the screenshot, and paste this prompt with the brackets filled in. Write A, B, C, and E yourself; the screenshot is D. Don't attach the .twbx file: AI can't see your dashboard from it.</p>
-<div class="prompt">I'm a junior analyst. My manager, Camille Hartley (Director of Emergency Services), needs [her decision this week]. A screenshot of my dashboard is attached. Here's my Data Story Recipe card:
-A. Audience: [who's deciding, and what they care about]
-B. Big Idea: [one complete sentence: my point of view, and what's at stake]
-C. Context: [what I compared to, and the limits of the data]
-E. Ask: [what I want them to do, and by when]
-
-Please do two things:
-1. Critique the dashboard (D). Where does the eye go first? Does every chart earn its place? Pay special attention to whether the change I show is real, or just noise or the seasons.
-2. Push my story. Is my Big Idea clear, and does the dashboard back it up? Which ingredient is weakest? What would a skeptic in my audience ask me?
-
-Be direct. Give me your top 3 changes, ranked, with a reason for each. Don't rebuild the dashboard for me. Ask me questions if something isn't clear.</div>
-<p><strong>Round 2: Push back.</strong> Pick at least one suggestion you disagree with, and reply:</p>
-<div class="prompt">I disagree with your suggestion #[ ]. My reason: [tie it to my audience, my Big Idea, or this week's chapter]. Convince me I'm wrong, or tell me why I'm right. Don't just agree with me.</div>
-<p>Then watch what it does. If it holds its ground with a good reason, maybe it was right. If it gives in right away, ask whether your argument was actually good, or whether it's just agreeing with you. AI agreeing with you doesn't prove you're right.</p>
-<p><strong>Then:</strong> make the changes you accepted in Tableau, republish, and fill out your AI review log for Part 3. Use the <a href="assignments.html#ai-log">log template</a>. You get credit for good reasons, not for who wins: rejecting a bad suggestion with a good reason counts as much as taking a good one.</p></div>
 
 <h2 id="writeup">Part 3 (outside of class): Tell your data story</h2>
 <p class="partsub"><strong>Your write-up for Camille</strong><span>Homework, due Sunday, Feb 7, 11:59 pm</span></p>
@@ -334,6 +315,25 @@ Be direct. Give me your top 3 changes, ranked, with a reason for each. Don't reb
 <h3 id="talk">Get ready to talk</h3>
 <p>Next week you'll present this chart at your <a href="speaking.html">pod meeting</a>. Write your first line (your point) and your last line (your recommendation), and say them out loud once.</p>
 
+<h3 id="ai-review">Before you submit: AI review</h3>
+<div class="callout callout-ai"><strong>Critique, push the story, then push back</strong>
+<p>You've built your chart and drafted your write-up. Before you submit, have AI critique your chart and push your story. Then push back. The goal isn't to let AI fix your work. It's to practice using AI the way a good analyst does: give it context, ask for critique instead of answers, and decide for yourself. Use Claude (your free account from HoA 1).</p>
+<p><strong>Round 1: Critique and push.</strong> Take a screenshot of your dashboard. Start a new chat, attach the screenshot, and paste this prompt with the brackets filled in. Copy A, B, C, and E from your write-up; the screenshot is D. Don't attach the .twbx file: AI can't see your dashboard from it.</p>
+<div class="prompt">I'm a junior analyst. My manager, Camille Hartley (Director of Emergency Services), needs [her decision this week]. A screenshot of my dashboard is attached. Here's my Data Story Recipe card:
+A. Audience: [who's deciding, and what they care about]
+B. Big Idea: [one complete sentence: my point of view, and what's at stake]
+C. Context: [what I compared to, and the limits of the data]
+E. Ask: [what I want them to do, and by when]
+
+Please do two things:
+1. Critique the dashboard (D). Where does the eye go first? Does every chart earn its place? Pay special attention to whether the change I show is real, or just noise or the seasons.
+2. Push my story. Is my Big Idea clear, and does the dashboard back it up? Which ingredient is weakest? What would a skeptic in my audience ask me?
+
+Be direct. Give me your top 3 changes, ranked, with a reason for each. Don't rebuild the dashboard for me. Ask me questions if something isn't clear.</div>
+<p><strong>Round 2: Push back.</strong> Pick at least one suggestion you disagree with, and reply:</p>
+<div class="prompt">I disagree with your suggestion #[ ]. My reason: [tie it to my audience, my Big Idea, or this week's chapter]. Convince me I'm wrong, or tell me why I'm right. Don't just agree with me.</div>
+<p>Then watch what it does. If it holds its ground with a good reason, maybe it was right. If it gives in right away, ask whether your argument was actually good, or whether it's just agreeing with you. AI agreeing with you doesn't prove you're right.</p>
+<p><strong>Then:</strong> make the changes you accepted, in Tableau and in your write-up, republish, and add your AI review log to the end of your write-up. Use the <a href="assignments.html#ai-log">log template</a>. You get credit for good reasons, not for who wins: rejecting a bad suggestion with a good reason counts as much as taking a good one.</p></div>
 <h2 id="upload">What to upload to Canvas</h2>
 <p class="todo-upload upload-bar">&#8679; Upload one document (Word or PDF) to the HoA 5 assignment in Canvas by Sunday, Feb 7, 11:59 pm.</p>
 <h3 id="upload-list">What goes in it</h3>
