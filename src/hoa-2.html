@@ -9,7 +9,7 @@
 <p class="todo-meta"><strong>Due:</strong> Sunday, Jan 17, 11:59 pm &middot; <strong>Who:</strong> On your own</p>
 <ol>
 <li><span class="when">Monday, Jan 11 &middot; in class</span>Lab: your first look at Tableau, with Fernway Running. Work at your own pace and help each other. <a href="#fernway">Part 1</a></li>
-<li><span class="when">Wednesday, Jan 13 &middot; in class</span>Finish Part 1, then start your workday: read Camille's brief, explore the ER data, and build your chart. <a href="#lab">Part 2</a></li>
+<li><span class="when">Wednesday, Jan 13 &middot; in class</span>Meet your <a href="speaking.html">pod</a> (five minutes; check Canvas for yours). Finish Part 1, then start Part 2: read Camille's brief and build your chart. <a href="#lab">Part 2</a></li>
 <li><span class="when">Before you write</span>Run the AI review: AI critiques your dashboard and pushes your story, then you push back. <a href="#ai-review">AI review</a></li>
 <li><span class="when">By Sunday, Jan 17</span>Tell your data story: your write-up for Camille, A to E. <a href="#writeup">Part 3</a></li>
 </ol>
@@ -264,10 +264,9 @@ she sends you this:</p>
 <p>Stuck? The <a href="portfolio.html#publish">portfolio page</a> has every step, and <a href="https://public.tableau.com/app/profile/christopher.califf/vizzes" target="_blank" rel="noopener">Prof. Califf's profile</a> shows a finished one.</p></div>
 
 
-<h2 id="lab">Part 2 (Wednesday and outside of class): Apply it</h2>
-<p class="partsub"><strong>Meet your manager</strong><span>Wednesday, Jan 13, in class, then homework</span></p>
-<p><strong>Now do it yourself.</strong> Use what you just practiced in Part 1 on Cascade Valley's ER data, for Camille's question. Same moves, new data: read the question, pick the chart that fits it, build it, and title it with the answer. This time, you decide what to build.</p>
-
+<h2 id="lab">Part 2 (Wednesday and outside of class): Do It Yourself (DIY)</h2>
+<p class="partsub"><strong>New company, new boss</strong><span>Wednesday, Jan 13, in class, then homework</span></p>
+<p><strong>New job.</strong> You're now a junior analyst at <strong>Cascade Valley Medical Center</strong>, a (fictional) regional hospital. Your boss is <strong>Camille Hartley</strong>, Director of Emergency Services. You'll work with her and the same ER data all quarter. Use what you just practiced in Part 1 on her data, for her question. This time there's no step-by-step: you build it.</p>
 <div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 2</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Welcome to the team! Good news, I think. The quarterly report says our average wait is 39 minutes. Our target is under 45, so leadership is happy. But some patients keep telling me they waited forever. Before I tell leadership we're fine, I need three things from you by Friday:</p>
 <ol>
 <li><strong>Is any group of patients waiting longer than our 45-minute target?</strong> Start with the department we send them to.</li>
@@ -275,33 +274,16 @@ she sends you this:</p>
 <li><strong>One chart I can show leadership,</strong> with a title that says what it means.</li>
 </ol>
 <p><strong>The decision:</strong> Whether Camille tells leadership "we're fine," or asks for changes. <strong>Who'll see it:</strong> the hospital's leadership team, who'll look at your chart for a minute or two.</p></div></div><p class="bq-foot">This week, Camille's brief tells you what she needs. Starting in HoA 3, you'll interview her in the <a href="clients.html">AI Client</a> to find out for yourself.</p></div>
-<div class="callout" id="business-problem"><strong>The business problem: Is the average hiding a problem?</strong>
-<p>The hospital manages to one number, average wait, and that number is on target. But an average across thousands of visits can hide a group that's doing badly. Your job is to split the average into groups and check each one against the target. Underneath, this is a question about whether one number tells a business the whole story.</p>
-<p><strong>Where you'd see this at any company:</strong> A call center's average hold time that looks fine overall but not for one product line. A store chain whose average sales are up while two stores are sinking. A delivery company that's on time on average, except in one region. Any business that runs on an average has this question.</p>
-<p><strong>What you're practicing:</strong> splitting a KPI into groups, comparing each group to a target, and showing how big the problem is.</p></div>
+<p class="why-chart"><strong>Why this matters at any company:</strong> one average can look fine while a group inside it isn't. A call center's average hold time, an airline's average delay, a store chain's average sales: same question. In an interview, you'd say: "I split a KPI that looked on target and found the group that was missing it."</p>
 
-<p><strong>Start in class Wednesday, finish as homework.</strong> Starting this week, Wednesdays are your
-workday. You're a junior analyst on the emergency services team at Cascade Valley Medical Center, a
-(fictional) regional hospital. Your manager is Camille Hartley, Director of Emergency Services. Every lab
-week she gives you a new business problem, and you work with the same data all quarter, so you get to know
-it the way a real analyst knows their company's data.</p>
-<table class="sumtable">
-<tr><th>Your data</th><th>Your manager</th></tr>
-<tr><td><a href="data/cascade-valley-er-week2.csv">Cascade Valley Medical Center</a> emergency room visits, 2023 to 2025 (fictional patients)</td><td>Camille Hartley, Director of Emergency Services</td></tr>
-</table>
-<p>Before you open the file, read the ER section of the <a href="data.html#er">Data Dictionary</a>: what one row is, and what every column and category means. Each row is one visit: one patient, one trip to the ER.</p>
-<p><strong>How this week runs.</strong> Monday Jan 11 is our first day in the room, with guests from Brooks
-Running. Wednesday starts with meeting your <a href="speaking.html">pod</a> (check Canvas for yours), which is also your team for the cases and the Group Project: five minutes of introductions, no presenting yet. Then finish Part 1, then read Camille's brief and start your analysis.</p>
-<div class="callout" id="benchmark"><strong>Compared to what? The 45-minute target</strong>
-<p>Camille's target is an average wait under 45 minutes. That's your comparison point (Ingredient C, Context). For every group you look at, ask one question: over 45, or under? A group can be over the target even when the whole ER is under it.</p></div>
-<h3 id="track">Your task for Camille</h3>
+<h3 id="track">Your task, step by step</h3>
 <ol class="deliver">
-<li><strong>Read Camille's brief</strong> above, and write her three asks at the top of your notes.</li>
-<li><strong>Explore, like Part 1.</strong> Download <a href="data/cascade-valley-er-week2.csv" download>cascade-valley-er-week2.csv</a> and connect to it in Tableau, the same way you connected to Fernway. Use the moves you just used: a big number (what's the average wait?), a bar chart (which groups wait longest?), and a line (is the wait changing month to month?). Write down two things that surprised you.</li>
-<li><strong>Answer her three asks.</strong> Ask 1: a bar chart of average wait by department referral, sorted (Part 1, Steps 3 and 11). Which groups are over 45? Ask 2: how many visits are in that group, as a share of all visits (Percent of Total, Part 1, Step 6). Ask 3: look at the chart flowchart at the top of Part 1, pick the chart that best shows leadership the answer, and write one sentence on why.</li>
-<li><strong>Build and publish.</strong> Build one explaining chart, like Step 5 in Part 1: a takeaway title, labels where they help, and the source. Save it as <strong>Lastname_HoA2_Part2</strong> and publish it to Tableau Public.</li>
+<li><strong>Get the data.</strong> Download <a href="data/cascade-valley-er-week2.csv" download>cascade-valley-er-week2.csv</a> and connect to it in Tableau, the same way you did with Fernway. Each row is one visit: one patient, one trip to the ER. Not sure what a column means? Check the <a href="data.html#er">Data Dictionary</a>.</li>
+<li><strong>Find the average wait.</strong> A big number (Part 1, Step 2). Tableau starts with SUM, so right-click the pill and choose <em>Measure</em>, <em>Average</em> (Part 1, Step 11). Is it under Camille's 45-minute target?</li>
+<li><strong>Find who waits longest.</strong> A bar chart of average wait by <em>Department Referral</em>, sorted (Part 1, Step 3). Which group is over 45 minutes?</li>
+<li><strong>Find how big that group is.</strong> Count the visits in each department and show each one's Percent of Total (Part 1, Step 6). What share of patients is in the group that's over 45?</li>
+<li><strong>Make one chart for leadership.</strong> Pick the chart that shows the answer best, and make it explain, like Part 1, Step 5: a takeaway title, labels where they help, and the source. Save it as <strong>Lastname_HoA2_Part2</strong> and publish it to Tableau Public.</li>
 </ol>
-
 <p>When your chart is published, move on to <a href="#writeup">Part 3</a> and tell the story.</p>
 
 <h3 id="moves">Tableau moves you'll need</h3>
