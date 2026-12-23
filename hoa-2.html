@@ -229,13 +229,18 @@ she sends you this:</p>
 <li>Right-click the <em>Shoe Line</em> pill on the Filters shelf and choose <em>Show Filter</em>. <span class="see">checkboxes on the right side of the screen. Check and uncheck lines and watch the bars change.</span></li>
 <li>Put Trail back on its own. Notice the answer changed: overall, the West sells the most, but for Trail, the Northwest leads.</li>
 <li>Zoom in. With only Trail checked, drag <em>Region</em> off the Rows shelf, and drag <em>City</em> and <em>State</em> onto Rows instead. Sort largest to smallest. <span class="see">26 cities, with Bellingham, WA on top at about $214K, ahead of Denver and Seattle.</span> <span class="means">A small city that's not even in the top half for total sales is Fernway's best Trail market. Region told you the Northwest; city tells you exactly where to start. Going one level deeper is called <strong>drilling down</strong>.</span></li>
-<li><strong>Put it on a map, with Show Me.</strong> Click the <em>New Worksheet</em> icon and rename the tab <strong>Trail Map</strong>. In the Data pane, City and State should have a small globe icon, which means Tableau knows they're places.</li>
+</ol>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 8</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Can we show the VP where Trail sells, at a glance?&rdquo;</span></h3>
+<p class="chref"><span>Chapter 2, section 3</span> <a href="chapter2-choosing-the-right-visual.html#familiar">Use familiar charts (mostly)</a></p>
+<p><strong>Where this fits:</strong> the bar chart in Step 7 found the answer. A map shows it in a way your boss reads in one second, because everyone already knows how to read a map.</p>
+<ol class="steps">
+<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Trail Map</strong>. In the Data pane, City and State should have a small globe icon, which means Tableau knows they're places.</li>
 <li>Click <em>City</em> in the Data pane, then hold Ctrl (Cmd on a Mac) and click <em>State</em> and <em>Sales</em>, so all three are selected.</li>
 <li>Click <em>Show Me</em> in the top right corner. It's Tableau's menu of chart types: it lights up the ones that fit the fields you picked. Click the <strong>symbol map</strong> (dots on a map). <span class="see">a U.S. map with a dot for each city, bigger where sales are higher.</span></li>
 <li>Drag <em>Shoe Line</em> to the Filters shelf and keep only Trail. Don't skip this: a filter only works on the sheet you put it on, so this new sheet still shows all three lines until you filter it. <span class="see">a big dot in the far northwest corner of Washington: Bellingham, now bigger than Seattle.</span> <span class="means"><strong>Show Me</strong> is a shortcut: pick your fields, and Tableau suggests charts that can show them. It's handy, but you still choose. A map is great for <em>where</em> questions, because people already know how to read one. You'll learn when maps help and when they mislead in Chapter 6.</span></li>
 </ol>
 <p class="why-chart"><strong>Your answer for your boss:</strong> Road is the biggest line, but Trail is the one growing, and it sells best in the Northwest, above all in Bellingham. Bet on Trail, starting in the Northwest, with Bellingham as the first test market.</p>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 8</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How many pairs does a city usually sell?&rdquo;</span></h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 9</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How many pairs does a city usually sell?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 2, section 5</span> <a href="chapter2-choosing-the-right-visual.html#typical">Typical vs. average: mean, median, and distributions</a></p>
 <p><strong>Where this fits:</strong> you have a bet: Trail, starting in Bellingham. Before your boss puts money behind it, she'll want to know what a normal month looks like, so she can tell a good month from a bad one. So: how many pairs does a city usually sell?</p>
 <p class="why-chart"><strong>Why a histogram?</strong> This question is about what's typical, and how much it varies. A histogram sorts the rows into bins (0 to 5 pairs, 5 to 10, and so on) and shows how many rows land in each. See the <a href="chart-chooser.html">Chart Chooser</a>.</p>
@@ -246,7 +251,7 @@ she sends you this:</p>
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Average vs Median</strong>. Drag <em>Pairs Sold</em> onto <em>Text</em>, right-click it, choose <em>Measure</em>, then <em>Average</em>. <span class="see">about 10.6.</span> Drag <em>Pairs Sold</em> onto <em>Text</em> again and set it to <em>Median</em>. <span class="see">8.</span> <span class="means">The average is pulled up by a few big rows (mostly Road shoes in big cities like New York and Los Angeles). The median, the middle row, is the better answer to "what's typical?" (Chapter 2, section 5).</span></li>
 <li><strong>Title it with the answer.</strong> On this sheet, type <strong>A typical city sells about 8 pairs of a model a month, not 10.6</strong>.</li>
 </ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 9</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Before we bet on Trail, do any shoes come back a lot?&rdquo;</span></h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 10</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Before we bet on Trail, do any shoes come back a lot?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 1, section 8</span> <a href="chapter1-thinking-like-an-analyst.html#cause">Ingredient C, Context: what else could explain it?</a></p>
 <p><strong>Where this fits:</strong> a good analyst checks for problems before recommending a bet. Sales only count what people bought. If a lot of those shoes get sent back, the company has to refund the money, so a line that sells well but gets returned a lot isn't as good as it looks. Let's check the <strong>return rate</strong>: the share of pairs that come back.</p>
 <p class="why-chart"><strong>Why a scatterplot?</strong> You'll also ask whether two numbers move together: do pricier shoes come back more? Plotting one number against another, one dot per item, is a scatterplot's job. See the <a href="chart-chooser.html">Chart Chooser</a>.</p>
@@ -270,7 +275,7 @@ she sends you this:</p>
 </ol>
 <p class="why-chart"><strong>What this adds to your answer:</strong> Trail comes back about 7% of the time, the same as Road, so the bet on Trail is safe. But you found a second problem your boss didn't ask about: Racing shoes sold online come back three times as often as anything else. A good analyst mentions it, in one sentence, at the end.</p>
 <h3 id="recap">What you just did: the analyst's loop</h3>
-<p>You didn't just make eight charts. You answered one business question by breaking it into smaller ones. That's how analysts work, and you'll do it every week:</p>
+<p>You didn't just make a pile of charts. You answered one business question by breaking it into smaller ones. That's how analysts work, and you'll do it every week:</p>
 <div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into smaller questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
 <table class="sumtable">
 <tr><th>Step</th><th>Smaller question</th><th>Chart</th><th>What you found</th></tr>
@@ -278,9 +283,10 @@ she sends you this:</p>
 <tr><td>3</td><td>Which line sells the most?</td><td>Bar chart</td><td>Road</td></tr>
 <tr><td>4 and 5</td><td>Which line is growing?</td><td>Line chart</td><td>Trail more than doubled</td></tr>
 <tr><td>6</td><td>Which channel brings in sales?</td><td>Stacked bar</td><td>Running stores, almost half</td></tr>
-<tr><td>7</td><td>Where does Trail sell best?</td><td>Bar chart, then map</td><td>The Northwest, above all Bellingham</td></tr>
-<tr><td>8</td><td>What's a normal month for a city?</td><td>Histogram</td><td>About 8 pairs of a model (the median, not the 10.6 average)</td></tr>
-<tr><td>9</td><td>Do any shoes come back a lot?</td><td>Scatterplot</td><td>Trail is fine; Racing bought online comes back three times as often</td></tr>
+<tr><td>7</td><td>Where does Trail sell best?</td><td>Bar chart</td><td>The Northwest, above all Bellingham</td></tr>
+<tr><td>8</td><td>Can we show it at a glance?</td><td>Map</td><td>A big dot on Bellingham, bigger than Seattle</td></tr>
+<tr><td>9</td><td>What's a normal month for a city?</td><td>Histogram</td><td>About 8 pairs of a model (the median, not the 10.6 average)</td></tr>
+<tr><td>10</td><td>Do any shoes come back a lot?</td><td>Scatterplot</td><td>Trail is fine; Racing bought online comes back three times as often</td></tr>
 </table>
 <p><strong>The answer for your boss:</strong> bet on Trail, starting in the Northwest, with Bellingham as the first test market. And flag one thing she didn't ask about: Racing shoes bought online come back far too often.</p>
 <p>Notice what changed along the way. After Step 3, Road looked like the answer. Step 4 changed that. One chart rarely answers a business question; a few, in the right order, usually can.</p>
@@ -330,12 +336,12 @@ Running. Wednesday starts with meeting your <a href="speaking.html">pod</a> (che
 <li><strong>About 4 in 10 ER visits</strong> in the U.S. are seen in under 15 minutes (<a href="https://www.cdc.gov/nchs/fastats/emergency-department.htm" target="_blank" rel="noopener">CDC, National Hospital Ambulatory Medical Care Survey</a>).</li>
 <li><strong>The best-run ERs</strong> keep their <em>median</em> wait to be seen under 20 minutes (<a href="https://www.kaufmanhall.com/insights/article/average-performance-ed-jeopardizes-patient-safety-margins-and-morale" target="_blank" rel="noopener">Kaufman Hall</a>).</li>
 </ul>
-<p>Use these as your comparison point (Ingredient C, Context). How does Cascade Valley's median wait compare (you found a median in Part 1, Step 8)? What share of its patients are seen in under 15 minutes? To find that, make a histogram of Patient Waittime with bins of 15 minutes, then add Percent of Total to the labels, like Part 1, Step 6. The first bar is the share seen in under 15 minutes. One caution to mention in your write-up: hospitals don't all measure "wait" the same way, so treat the national numbers as a rough guide, not an exact match.</p></div>
+<p>Use these as your comparison point (Ingredient C, Context). How does Cascade Valley's median wait compare (you found a median in Part 1, Step 9)? What share of its patients are seen in under 15 minutes? To find that, make a histogram of Patient Waittime with bins of 15 minutes, then add Percent of Total to the labels, like Part 1, Step 6. The first bar is the share seen in under 15 minutes. One caution to mention in your write-up: hospitals don't all measure "wait" the same way, so treat the national numbers as a rough guide, not an exact match.</p></div>
 <h3 id="track">Your task for Camille</h3>
 <ol class="deliver">
 <li><strong>Read Camille's brief</strong> above, and write her three asks at the top of your notes.</li>
 <li><strong>Explore, like Part 1.</strong> Download <a href="data/cascade-valley-er-week2.csv" download>cascade-valley-er-week2.csv</a> and connect to it in Tableau, the same way you connected to Fernway. Use the same moves you just used: a big number (what's the average wait?), a bar chart (which groups wait longest?), a line (is it changing?), and a histogram (what's typical?). Write down two things that surprised you.</li>
-<li><strong>Answer her three asks.</strong> Ask 1: the median wait next to the average (Part 1, Step 8). Ask 2: a histogram with Percent of Total, compared to the national numbers in the box above (Part 1, Steps 6 and 8). Ask 3: look at the chart flowchart at the top of Part 1, pick the chart that best shows leadership the answer, and write one sentence on why.</li>
+<li><strong>Answer her three asks.</strong> Ask 1: the median wait next to the average (Part 1, Step 9). Ask 2: a histogram with Percent of Total, compared to the national numbers in the box above (Part 1, Steps 6 and 9). Ask 3: look at the chart flowchart at the top of Part 1, pick the chart that best shows leadership the answer, and write one sentence on why.</li>
 <li><strong>Build and publish.</strong> Build one explaining chart, like Step 5 in Part 1: a takeaway title, labels where they help, and the source. Save it as <strong>Lastname_HoA2_Part2</strong> and publish it to Tableau Public.</li>
 </ol>
 
@@ -347,8 +353,8 @@ Running. Wednesday starts with meeting your <a href="speaking.html">pod</a> (che
 <p>Everything here is a move you already made in Part 1, on new data. Field names are what Tableau calls each column once it's loaded (it turns patient_waittime into Patient Waittime, for example).</p>
 <details class="moves"><summary>The clicks you may need</summary>
 <ol class="steps">
-<li><strong>Average and median, side by side</strong> (Part 1, Step 8). New sheet. Drag <em>Patient Waittime</em> to Text, right-click it, <em>Measure</em>, <em>Average</em>. Drag it again and set that one to <em>Median</em>.</li>
-<li><strong>The spread, as a histogram</strong> (Part 1, Step 8). Click <em>Patient Waittime</em>, open <em>Show Me</em>, and click the histogram. Right-click <em>Patient Waittime (bin)</em> in the Data pane, <em>Edit</em>, and set <em>Size of bins</em> to 15. <span class="means">Each bar counts the visits whose wait fell in one 15-minute range: 0 to 14, 15 to 29, and so on. The long right side is the patients who waited longest.</span></li>
+<li><strong>Average and median, side by side</strong> (Part 1, Step 9). New sheet. Drag <em>Patient Waittime</em> to Text, right-click it, <em>Measure</em>, <em>Average</em>. Drag it again and set that one to <em>Median</em>.</li>
+<li><strong>The spread, as a histogram</strong> (Part 1, Step 9). Click <em>Patient Waittime</em>, open <em>Show Me</em>, and click the histogram. Right-click <em>Patient Waittime (bin)</em> in the Data pane, <em>Edit</em>, and set <em>Size of bins</em> to 15. <span class="means">Each bar counts the visits whose wait fell in one 15-minute range: 0 to 14, 15 to 29, and so on. The long right side is the patients who waited longest.</span></li>
 <li><strong>What share is in each bar?</strong> (Part 1, Step 6). Hold <em>Ctrl</em> (<em>Option</em> on a Mac) and drag the <em>CNT(Patient Waittime)</em> pill from Rows onto <em>Label</em>. Right-click the new label pill, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. <span class="means">Each bar now shows its share of all visits. The first bar is the share of patients seen in under 15 minutes.</span></li>
 </ol></details>
 <div class="callout callout-warn"><strong>Data notes before you start</strong>
