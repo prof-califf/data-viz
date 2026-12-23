@@ -9,9 +9,9 @@
 <p class="todo-meta"><strong>Due:</strong> Sunday, Jan 17, 11:59 pm &middot; <strong>Who:</strong> On your own</p>
 <ol>
 <li><span class="when">Monday, Jan 11 &middot; in class</span>Lab: your first look at Tableau, with Fernway Running. Work at your own pace and help each other. <a href="#fernway">Part 1</a></li>
-<li><span class="when">Wednesday, Jan 13 &middot; in class</span>Meet your <a href="speaking.html">pod</a> (five minutes; check Canvas for yours). Finish Part 1, then start Part 2: read Camille's brief and build your chart. <a href="#lab">Part 2</a></li>
+<li><span class="when">Wednesday, Jan 13 &middot; in class</span>Meet your <a href="speaking.html">pod</a> (five minutes; check Canvas for yours). Finish Part 1, then start Part 2: read Camille's brief and build your viz. <a href="#lab">Part 2</a></li>
 <li><span class="when">By Sunday, Jan 17</span>Tell your data story: your write-up for Camille, A to E. <a href="#writeup">Part 3</a></li>
-<li><span class="when">Before you submit</span>Run the AI review on your chart and draft, push back, and revise. <a href="#ai-review">AI review</a></li>
+<li><span class="when">Before you submit</span>Run the AI review on your viz and draft, push back, and revise. <a href="#ai-review">AI review</a></li>
 </ol>
 <p class="todo-upload">&#8679; Upload to Canvas: one document (Word or PDF), by Sunday, Jan 17, 11:59 pm</p>
 <p class="todo-h2">What goes in it</p>
@@ -21,7 +21,7 @@
 <li><strong>Attach these files, named exactly like this</strong> (use your own last name):
 <ul class="checklist">
 <li><strong>Part 1:</strong> <code>Lastname_HoA2_Part1.twbx</code> (Fernway)</li>
-<li><strong>Part 2:</strong> <code>Lastname_HoA2_Part2.twbx</code> (your chart for Camille)</li>
+<li><strong>Part 2:</strong> <code>Lastname_HoA2_Part2.twbx</code> (your viz for Camille)</li>
 <li><strong>Part 3:</strong> <code>Lastname_HoA2_Writeup</code> (your write-up, Word or PDF)</li>
 </ul></li>
 </ul>
@@ -52,7 +52,7 @@ she sends you this:</p>
 <p class="vp-q-text">&ldquo;Which shoe line should we bet on, and where?&rdquo;</p>
 <p class="vp-q-note">That's a <strong>business question</strong>: a real decision your boss has to make. Your job is to answer it with data. Each step below tackles one smaller question in quotes, and together they add up to your answer.</p></div>
 <p>This is a lab. Work through the steps at your own pace, and help the people around you. If you're stuck, ask your neighbor or me. I'll be walking around the room. Get as far as you can on Monday, finish Part 1 at the start of class on Wednesday, then move on to Part 2.</p>
-<p><strong>What you're practicing:</strong> Chapter 1's exploring vs. explaining, and Chapter 2's big idea: start with the question, not the chart. Each step is a different kind of question, so each one needs a different kind of chart. By the end you'll have built five of the six charts on the flowchart, plus a map. The sixth, the histogram, comes later in the quarter.</p>
+<p><strong>What you're practicing:</strong> Chapter 1's exploring vs. explaining, and Chapter 2's big idea: start with the question, not the viz. Each step is a different kind of question, so each one needs a different kind of viz. By the end you'll have built five of the six vizzes on the flowchart, plus a map. The sixth, the histogram, comes later in the quarter.</p>
 <div class="flow flow-mini" role="img" aria-label="Flowchart: start with your question. Comparing categories leads to a bar chart. Change over time leads to a line chart. Parts of a whole leads to a stacked bar. A typical value or spread leads to a histogram. Two things moving together leads to a scatterplot. One number that matters leads to a big number.">
 <div class="flow-start">What's the business question?</div>
 <div class="flow-stem"></div>
@@ -65,7 +65,7 @@ she sends you this:</p>
 <div class="flow-card"><p class="flow-q">&ldquo;What's the one number that matters?&rdquo;</p><div class="flow-arrow">&darr;</div><div class="flow-icon"><svg viewBox="0 0 60 40"><text x="30" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#D61F69">21M</text></svg></div><p class="flow-c">Big number</p></div>
 </div>
 </div>
-<p class="flow-cap">The chart flowchart from Chapter 1. Full version, with how to build each one: <a href="chart-chooser.html">Chart Chooser</a>.</p>
+<p class="flow-cap">The viz flowchart from Chapter 1. Full version, with how to build each one: <a href="chart-chooser.html">Chart Chooser</a>.</p>
 <p><strong>You will need:</strong> Tableau (on the lab computers, or your own laptop: see <a href="hoa-1.html#hoa1-setup">HoA 1, Part 1</a>) and <a href="data/fernway-running.csv">fernway-running.csv</a>. Fernway and its data are made up for teaching (not Brooks data). Every column is explained in the <a href="data.html#fernway">Data Dictionary</a>.</p>
 <details class="moves"><summary>What the shoe lines and channels mean</summary>
 <table class="sumtable">
@@ -86,32 +86,32 @@ she sends you this:</p>
 <li>Notice the thin gray line that splits the list in two. Above it are <strong>dimensions</strong>, with an <em>Abc</em> or calendar icon (like Region, Shoe Line, and Month): categories you slice the data by. Below it are <strong>measures</strong>, with a <em>#</em> icon (like Sales and Pairs Sold): the numbers you measure. Ignore the fields in <em>italics</em> for now; Tableau adds those itself.</li>
 </ol>
 <h3 class="sh" id="step-2"><span class="badge">Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How much did we sell this year?&rdquo;</span></h3>
-<p class="chref"><span>Chapter 2, section 3.1</span> <a href="chapter2-choosing-the-right-visual.html#not-a-chart">Sometimes the answer isn't a chart</a></p>
+<p class="chref"><span>Chapter 2, section 3.1</span> <a href="chapter2-choosing-the-right-visual.html#not-a-chart">Sometimes the answer isn't a viz</a></p>
 <p><strong>Remember the big question:</strong> <em>"Which shoe line should we bet on, and where?"</em> You can't answer it all at once, so start with the basics. Before you compare anything, find out how big the business is. That's this step's question: how much did we sell this year?</p>
 
-<div class="why-wrap"><div class="flow-card why-card" aria-hidden="true"><p class="flow-q">&ldquo;What's the one number that matters?&rdquo;</p><div class="flow-icon"><svg viewBox="0 0 60 40"><text x="30" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#D61F69">21M</text></svg></div><p class="flow-c">Big number</p></div><p class="why-chart"><strong>Why a big number?</strong> One question, one number. A chart would be overkill. Start every new dataset here: how big is it? See the <a href="chart-chooser.html">Chart Chooser</a>.</p></div>
+<div class="why-wrap"><div class="flow-card why-card" aria-hidden="true"><p class="flow-q">&ldquo;What's the one number that matters?&rdquo;</p><div class="flow-icon"><svg viewBox="0 0 60 40"><text x="30" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#D61F69">21M</text></svg></div><p class="flow-c">Big number</p></div><p class="why-chart"><strong>Why a big number?</strong> One question, one number. A viz would be overkill. Start every new dataset here: how big is it? See the <a href="chart-chooser.html">Chart Chooser</a>.</p></div>
 <ol class="steps">
 <li>Double-click the <em>Sheet 1</em> tab and rename it <strong>Total Sales</strong>.</li>
 <li>Drag <em>Sales</em> onto <em>Text</em> on the Marks card. <span class="see">9,940,315.</span></li>
 <li>Make it big: click <em>Text</em>, then the three dots next to <em>Text</em>, select the number, and set the font size to 36.</li>
-<li>Show it as dollars. In the Data pane, right-click <em>Sales</em>, choose <em>Default Properties</em> &gt; <em>Number Format</em>, pick <em>Currency (Custom)</em>, set <em>Decimal places</em> to 0, and click OK. <span class="see">$9,940,315.</span> <span class="means">Setting it on the field, not the chart, means Sales shows as dollars on every sheet from now on.</span></li>
+<li>Show it as dollars. In the Data pane, right-click <em>Sales</em>, choose <em>Default Properties</em> &gt; <em>Number Format</em>, pick <em>Currency (Custom)</em>, set <em>Decimal places</em> to 0, and click OK. <span class="see">$9,940,315.</span> <span class="means">Setting it on the field, not the viz, means Sales shows as dollars on every sheet from now on.</span></li>
 <li><strong>Title it with the answer.</strong> Double-click the title above the number (it says <em>Total Sales</em>). In the box that opens, delete <em>&lt;Sheet Name&gt;</em> and type <strong>Fernway sold $9.9 million in 2026</strong>. Click OK. <span class="see">your new title above the number.</span></li>
 </ol>
 <h3 class="sh" id="step-3"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Which shoe line sells the most: Road, Trail, or Racing?&rdquo;</span></h3>
-<p class="chref"><span>Chapter 1, section 3.1</span> <a href="chapter1-thinking-like-an-analyst.html#exploring">Exploring: charts for you</a></p>
+<p class="chref"><span>Chapter 1, section 3.1</span> <a href="chapter1-thinking-like-an-analyst.html#exploring">Exploring: vizzes for you</a></p>
 <div class="why-wrap"><div class="flow-card why-card" aria-hidden="true"><p class="flow-q">&ldquo;Which is biggest? How do these compare?&rdquo;</p><div class="flow-icon"><svg viewBox="0 0 60 40"><rect x="4" y="4" width="50" height="8" fill="#D61F69"/><rect x="4" y="16" width="34" height="8" fill="#c9ced6"/><rect x="4" y="28" width="22" height="8" fill="#c9ced6"/></svg></div><p class="flow-c">Bar chart</p></div><p class="why-chart"><strong>Why a bar chart?</strong> This question compares categories: three shoe lines, one number each. Comparing categories is a bar chart's job. See the <a href="chart-chooser.html">Chart Chooser</a>.</p></div>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon (next to the sheet tabs at the bottom) and rename the tab <strong>Sales by Line</strong>.</li>
 <li>Drag <em>Sales</em> to the Columns shelf. <span class="see">one long bar, total sales for the year.</span></li>
 <li>Drag <em>Shoe Line</em> to the Rows shelf. <span class="see">three bars, one per line.</span> <span class="means">Categories on Rows make the bars run sideways. That's still a bar chart, a horizontal one, and it's often the better choice: long names stay readable on the left. Use horizontal bars when names are long or there are many of them; save vertical bars for time, like months along the bottom.</span></li>
-<li>Sort the bars. Hover over the chart, just above the bars, and a small sort icon appears (a few lines with a little arrow). Click it to sort the bars from largest to smallest. If the biggest bar ends up at the bottom, click it again. <span class="see">Road on top, then Trail, then Racing.</span></li>
+<li>Sort the bars. Hover over the viz, just above the bars, and a small sort icon appears (a few lines with a little arrow). Click it to sort the bars from largest to smallest. If the biggest bar ends up at the bottom, click it again. <span class="see">Road on top, then Trail, then Racing.</span></li>
 <li>Hover over a bar. <span class="see">a small box pops up (called a <strong>tooltip</strong>) with the exact sales number.</span></li>
-<li>Drag <em>Shoe Line</em> from the Data pane onto <em>Color</em> on the Marks card. <span class="see">each bar gets its own color. Tableau keeps these colors for each shoe line on every sheet, so they'll match your next chart.</span></li>
+<li>Drag <em>Shoe Line</em> from the Data pane onto <em>Color</em> on the Marks card. <span class="see">each bar gets its own color. Tableau keeps these colors for each shoe line on every sheet, so they'll match your next viz.</span></li>
 <li>Drag <em>Sales</em> onto <em>Label</em> on the Marks card. <span class="see">the sales total printed at the end of each bar.</span> <span class="means">The Marks card controls how each bar looks. <em>Color</em> splits marks by a category; <em>Label</em> writes a value right on the mark, so the reader doesn't have to hover.</span></li>
 <li>Back to your boss's question: <em>"Which shoe line should we bet on, and where?"</em> The easy answer is Road, because it sells the most. But is the biggest line the best bet for <em>next</em> season? We'll see.</li>
 </ol>
 <h3 class="sh" id="step-4"><span class="badge">Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Which shoe line is growing?&rdquo;</span></h3>
-<p class="chref"><span>Chapter 1, section 3.1</span> <a href="chapter1-thinking-like-an-analyst.html#exploring">Exploring: charts for you</a></p>
+<p class="chref"><span>Chapter 1, section 3.1</span> <a href="chapter1-thinking-like-an-analyst.html#exploring">Exploring: vizzes for you</a></p>
 <p><strong>Where this fits:</strong> now you know which shoe line sold the most this year. But your boss is betting on <em>next</em> season, so the bigger question is where sales are heading. Let's find out which line is growing over time.</p>
 <div class="why-wrap"><div class="flow-card why-card" aria-hidden="true"><p class="flow-q">&ldquo;How did it change over time?&rdquo;</p><div class="flow-icon"><svg viewBox="0 0 60 40"><polyline points="4,32 16,26 28,28 40,16 56,6" fill="none" stroke="#D61F69" stroke-width="3.5" stroke-linejoin="round"/><polyline points="4,36 56,36" stroke="#c9ced6" stroke-width="2"/></svg></div><p class="flow-c">Line chart</p></div><p class="why-chart"><strong>Why a line chart?</strong> This question is about change over time. A line connects each month to the next, so you can see which way things are heading. See the <a href="chart-chooser.html">Chart Chooser</a>.</p></div>
 <ol class="steps">
@@ -121,21 +121,21 @@ she sends you this:</p>
 <li>The menu has two lists of Year, Quarter, Month, and so on. Click <em>Month</em> in the <strong>lower</strong> list, the one with a full date next to it, like <em>May 2015</em>. (That's just Tableau's example date, not your data.)</li>
 <li>Right-click the pill again and choose <em>Continuous</em>. <span class="see">the pill on the Columns shelf turns green and reads <em>MONTH(Month)</em>.</span> <span class="means">Green means <strong>continuous</strong>: Tableau treats the months as one unbroken timeline, so they can be joined by a line. Blue means <strong>discrete</strong>: separate, stand-alone categories, like the three shoe lines.</span></li>
 <li>Drag <em>Sales</em> to Rows and <em>Shoe Line</em> to Color on the Marks card. <span class="see">three lines, one per shoe line.</span></li>
-<li>Fix the label under the chart: it says something like <em>Month of Month [2026]</em>. Right-click that label (on the axis along the bottom), choose <em>Edit Axis</em>. In <em>Title</em>, type <strong>Month, 2026</strong>. Under <em>Subtitle</em>, uncheck <em>Automatic</em> so the extra "[2026]" goes away. Keep the year in the title: all of this data is from 2026, and the reader should know that. <span class="see">the bottom of the chart reads Month, 2026.</span></li>
+<li>Fix the label under the viz: it says something like <em>Month of Month [2026]</em>. Right-click that label (on the axis along the bottom), choose <em>Edit Axis</em>. In <em>Title</em>, type <strong>Month, 2026</strong>. Under <em>Subtitle</em>, uncheck <em>Automatic</em> so the extra "[2026]" goes away. Keep the year in the title: all of this data is from 2026, and the reader should know that. <span class="see">the bottom of the viz reads Month, 2026.</span></li>
 <li>Look at the three lines. Which one is climbing? Which ones level off? That's your story.</li>
 </ol>
 
 <h3 class="sh" id="step-5"><span class="badge">Step 5</span><span class="ttl">Switch from exploring to explaining</span></h3>
-<p class="chref"><span>Chapter 1, section 3.2</span> <a href="chapter1-thinking-like-an-analyst.html#explaining">Explaining: charts for someone else</a></p>
-<p><strong>Stay on the same <em>Sales over Time</em> sheet from Step 4.</strong> You're not making a new chart; you're finishing this one. So far this chart was for you. The next four moves make it for the VP.</p>
+<p class="chref"><span>Chapter 1, section 3.2</span> <a href="chapter1-thinking-like-an-analyst.html#explaining">Explaining: vizzes for someone else</a></p>
+<p><strong>Stay on the same <em>Sales over Time</em> sheet from Step 4.</strong> You're not making a new viz; you're finishing this one. So far this viz was for you. The next four moves make it for the VP.</p>
 <ol class="steps">
-<li>Label each line right on the chart. Drag <em>Shoe Line</em> from the Data pane onto <em>Label</em> on the Marks card. Then click <em>Label</em>, and under <em>Marks to Label</em> choose <em>Line Ends</em>. Leave only <em>Label end of line</em> checked, and uncheck the other options. <span class="see">each line's name at the right end of the line.</span></li>
-<li>Now the legend on the side repeats what the labels already say. Right-click the legend's title (<em>Shoe Line</em>) and choose <em>Hide Card</em>. <span class="see">a cleaner chart, with the names right where your eyes already are.</span> <span class="means">This is a <strong>direct label</strong>. The reader doesn't have to look back and forth between the lines and a color key to know which is which. You'll see this trick all quarter.</span></li>
+<li>Label each line right on the viz. Drag <em>Shoe Line</em> from the Data pane onto <em>Label</em> on the Marks card. Then click <em>Label</em>, and under <em>Marks to Label</em> choose <em>Line Ends</em>. Leave only <em>Label end of line</em> checked, and uncheck the other options. <span class="see">each line's name at the right end of the line.</span></li>
+<li>Now the legend on the side repeats what the labels already say. Right-click the legend's title (<em>Shoe Line</em>) and choose <em>Hide Card</em>. <span class="see">a cleaner viz, with the names right where your eyes already are.</span> <span class="means">This is a <strong>direct label</strong>. The reader doesn't have to look back and forth between the lines and a color key to know which is which. You'll see this trick all quarter.</span></li>
 <li>Point to what matters. Right-click the last point on the Trail line (December), choose <em>Annotate</em>, then <em>Point</em>. Delete the text Tableau fills in and type: <strong>Trail more than doubled, January to December</strong>. Click OK, then drag the note to an empty spot. <span class="see">a note with a thin line pointing to Trail's December point.</span> <span class="means">An <strong>annotation</strong> tells the reader where to look and what it means. Without it, they might stare at Road, the biggest line, and miss the line that's actually growing.</span></li>
-<li>Say the point of the whole chart in the title: the one thing the VP should take away from it. Double-click the title at the top of the chart (it says <em>Sales over Time</em>), delete <em>&lt;Sheet Name&gt;</em>, and type: <strong>Road sells the most, but Trail is growing the fastest</strong>. <span class="see">a title that tells the VP what to notice.</span> <span class="means">That's your <strong>Big Idea</strong> from Chapter 1, in one sentence. A title that states the point does the reader's work for them.</span></li>
+<li>Say the point of the whole viz in the title: the one thing the VP should take away from it. Double-click the title at the top of the viz (it says <em>Sales over Time</em>), delete <em>&lt;Sheet Name&gt;</em>, and type: <strong>Road sells the most, but Trail is growing the fastest</strong>. <span class="see">a title that tells the VP what to notice.</span> <span class="means">That's your <strong>Big Idea</strong> from Chapter 1, in one sentence. A title that states the point does the reader's work for them.</span></li>
 </ol>
 <h3 class="sh" id="step-6"><span class="badge">Step 6</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Where do our sales come from: running stores, online, or our own stores?&rdquo;</span></h3>
-<p class="chref"><span>Chapter 2, section 3</span> <a href="chapter2-choosing-the-right-visual.html#familiar">Use familiar charts (mostly)</a></p>
+<p class="chref"><span>Chapter 2, section 3</span> <a href="chapter2-choosing-the-right-visual.html#familiar">Use familiar vizzes (mostly)</a></p>
 <p><strong>Where this fits:</strong> you know which line sells the most (Road) and which is growing (Trail). That answers the first half of your boss's question: <em>which line</em>. The second half is <em>where</em>. Fernway sells through three <strong>channels</strong>, the routes a shoe takes to the customer: <em>running stores</em> (independent shops that carry Fernway), <em>online</em> (Fernway's website), and <em>Fernway stores</em> (the brand's own shops). Start by finding out how much each one brings in.</p>
 <div class="why-wrap"><div class="flow-card why-card" aria-hidden="true"><p class="flow-q">&ldquo;What is it made of?&rdquo;</p><div class="flow-icon"><svg viewBox="0 0 60 40"><rect x="4" y="12" width="28" height="16" fill="#D61F69"/><rect x="32" y="12" width="14" height="16" fill="#e889ae"/><rect x="46" y="12" width="10" height="16" fill="#c9ced6"/></svg></div><p class="flow-c">Stacked bar</p></div><p class="why-chart"><strong>Why a stacked bar?</strong> This question is about parts of a whole: how the total splits across our three channels. One bar, cut into pieces that add up to 100%, shows the split at a glance. See the <a href="chart-chooser.html">Chart Chooser</a>.</p></div>
 <ol class="steps">
@@ -145,28 +145,28 @@ she sends you this:</p>
 <li><strong>Title it with the answer.</strong> Double-click the title, delete <em>&lt;Sheet Name&gt;</em>, and type <strong>Running stores bring in almost half of our sales</strong>.</li>
 </ol>
 <h3 class="sh" id="step-7"><span class="badge">Step 7</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Where do Trail shoes sell the most?&rdquo;</span></h3>
-<p class="chref"><span>Chapter 1, section 3.1</span> <a href="chapter1-thinking-like-an-analyst.html#exploring">Exploring: charts for you</a></p>
+<p class="chref"><span>Chapter 1, section 3.1</span> <a href="chapter1-thinking-like-an-analyst.html#exploring">Exploring: vizzes for you</a></p>
 <p><strong>Where this fits:</strong> running stores bring in almost half of sales, so now you know <em>how</em> Fernway sells. But "where" also means <em>which places</em>. If the bet is Trail, your boss needs to know where Trail shoes sell best. That's where a bet on Trail should start.</p>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sales by Region</strong>.</li>
 <li>Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Sort it largest to smallest with the sort icon, like in Step 3. <span class="see">six bars, with West on top at about $2.0M.</span></li>
-<li>That's all three shoe lines together. We only care about Trail, so filter out the other two. Drag <em>Shoe Line</em> from the Data pane onto the <em>Filters</em> shelf (the box just above the Marks card). A window opens with a checkbox for each line. Uncheck Road and Racing so only Trail is checked, then click OK. <span class="see">Northwest on top at about $595K, then West.</span> <span class="means">A <strong>filter</strong> keeps only some of the data in the chart. Here it hides Road and Racing, so the bars show Trail sales only.</span></li>
+<li>That's all three shoe lines together. We only care about Trail, so filter out the other two. Drag <em>Shoe Line</em> from the Data pane onto the <em>Filters</em> shelf (the box just above the Marks card). A window opens with a checkbox for each line. Uncheck Road and Racing so only Trail is checked, then click OK. <span class="see">Northwest on top at about $595K, then West.</span> <span class="means">A <strong>filter</strong> keeps only some of the data in the viz. Here it hides Road and Racing, so the bars show Trail sales only.</span></li>
 <li>Right-click the <em>Shoe Line</em> pill on the Filters shelf and choose <em>Show Filter</em>. <span class="see">checkboxes on the right side of the screen. Check and uncheck lines and watch the bars change.</span></li>
 <li>Put Trail back on its own. Notice the answer changed: overall, the West sells the most, but for Trail, the Northwest leads.</li>
 <li>Zoom in. With only Trail checked, drag <em>Region</em> off the Rows shelf, and drag <em>City</em> and <em>State</em> onto Rows instead. Sort largest to smallest. <span class="see">26 cities, with Bellingham, WA on top at about $214K, ahead of Denver and Seattle.</span> <span class="means">A small city that's not even in the top half for total sales is Fernway's best Trail market. Region told you the Northwest; city tells you exactly where to start. Going one level deeper is called <strong>drilling down</strong>.</span></li>
 </ol>
 <h3 class="sh" id="step-8"><span class="badge">Step 8</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Can we show the VP where Trail sells, at a glance?&rdquo;</span></h3>
-<p class="chref"><span>Chapter 2, section 3</span> <a href="chapter2-choosing-the-right-visual.html#familiar">Use familiar charts (mostly)</a></p>
+<p class="chref"><span>Chapter 2, section 3</span> <a href="chapter2-choosing-the-right-visual.html#familiar">Use familiar vizzes (mostly)</a></p>
 <p><strong>Where this fits:</strong> the bar chart in Step 7 found the answer. A map shows it in a way your boss reads in one second, because everyone already knows how to read a map.</p>
 <div class="why-wrap"><div class="flow-card why-card" aria-hidden="true"><p class="flow-q">&ldquo;Where is it?&rdquo;</p><div class="flow-icon"><svg viewBox="0 0 60 40"><path d="M6 12 L20 8 L34 10 L48 7 L55 14 L52 26 L44 33 L30 34 L18 31 L8 26 Z" fill="none" stroke="#c9ced6" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="#D61F69"/><circle cx="20" cy="20" r="2.5" fill="#c9ced6"/><circle cx="34" cy="18" r="3" fill="#c9ced6"/><circle cx="44" cy="24" r="2.5" fill="#c9ced6"/><circle cx="28" cy="27" r="2" fill="#c9ced6"/></svg></div><p class="flow-c">Map</p></div><p class="why-chart"><strong>Why a map?</strong> This question is about place: where are sales biggest? People already know how to read a map, so the answer jumps out. Bigger dot, more sales. See the <a href="chart-chooser.html">Chart Chooser</a>.</p></div>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Trail Map</strong>. In the Data pane, City and State should have a small globe icon, which means Tableau knows they're places.</li>
 <li>Click <em>City</em> in the Data pane, then hold Ctrl (Cmd on a Mac) and click <em>State</em> and <em>Sales</em>, so all three are selected.</li>
-<li>Click <em>Show Me</em> in the top right corner. It's Tableau's menu of chart types: it lights up the ones that fit the fields you picked. Click the <strong>symbol map</strong> (dots on a map). <span class="see">a U.S. map with a dot for each city, bigger where sales are higher.</span></li>
-<li>Drag <em>Shoe Line</em> to the Filters shelf and keep only Trail. Don't skip this: a filter only works on the sheet you put it on, so this new sheet still shows all three lines until you filter it. <span class="see">a big dot in the far northwest corner of Washington: Bellingham, now bigger than Seattle.</span> <span class="means"><strong>Show Me</strong> is a shortcut: pick your fields, and Tableau suggests charts that can show them. It's handy, but you still choose. A map is great for <em>where</em> questions, because people already know how to read one. You'll learn when maps help and when they mislead in Chapter 6.</span></li>
+<li>Click <em>Show Me</em> in the top right corner. It's Tableau's menu of viz types: it lights up the ones that fit the fields you picked. Click the <strong>symbol map</strong> (dots on a map). <span class="see">a U.S. map with a dot for each city, bigger where sales are higher.</span></li>
+<li>Drag <em>Shoe Line</em> to the Filters shelf and keep only Trail. Don't skip this: a filter only works on the sheet you put it on, so this new sheet still shows all three lines until you filter it. <span class="see">a big dot in the far northwest corner of Washington: Bellingham, now bigger than Seattle.</span> <span class="means"><strong>Show Me</strong> is a shortcut: pick your fields, and Tableau suggests vizzes that can show them. It's handy, but you still choose. A map is great for <em>where</em> questions, because people already know how to read one. You'll learn when maps help and when they mislead in Chapter 6.</span></li>
 </ol>
 <h3 class="sh" id="step-9"><span class="badge">Step 9</span><span class="ttl">Make the map explain</span></h3>
-<p class="chref"><span>Chapter 1, section 3.2</span> <a href="chapter1-thinking-like-an-analyst.html#explaining">Explaining: charts for someone else</a></p>
+<p class="chref"><span>Chapter 1, section 3.2</span> <a href="chapter1-thinking-like-an-analyst.html#explaining">Explaining: vizzes for someone else</a></p>
 <p><strong>Stay on the same <em>Trail Map</em> sheet from Step 8.</strong> Right now it's an exploring map: the dots look about the same, and nothing tells the VP where to look. Same idea as Step 5: four moves turn it into a map for her.</p>
 <ol class="steps">
 <li>Make the big dots bigger. Click <em>Size</em> on the Marks card and drag the slider to the right, about three-quarters of the way. <span class="see">the big dots grow much more than the small ones.</span></li>
@@ -176,8 +176,8 @@ she sends you this:</p>
 </ol>
 <p class="why-chart"><strong>Your answer for your boss:</strong> Road is the biggest line, but Trail is the one growing, and it sells best in the Northwest, above all in Bellingham. Bet on Trail, starting in the Northwest, with Bellingham as the first test market.</p>
 <h3 class="sh" id="step-10"><span class="badge">Step 10</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Which Trail shoe should Bellingham stock first?&rdquo;</span></h3>
-<p class="chref"><span>Chapter 2, section 2</span> <a href="chapter2-choosing-the-right-visual.html#question">Start with the question, not the chart</a></p>
-<p><strong>Where this fits:</strong> look at what your charts have told you so far. Trail is the line that's growing, and Bellingham is where it sells best. So your recommendation is taking shape: <em>put next season's extra budget behind Trail, and start in Bellingham.</em> "Start in" means try it there first, as a <strong>test market</strong>: spend in one city, see if sales jump, then roll it out to more cities if it works. That's your bet. Now make it specific. Fernway makes two Trail shoes, the Switchback and the Ridgeback. Before your boss stocks up, she'll want to know which one to push.</p>
+<p class="chref"><span>Chapter 2, section 2</span> <a href="chapter2-choosing-the-right-visual.html#question">Start with the question, not the viz</a></p>
+<p><strong>Where this fits:</strong> look at what your vizzes have told you so far. Trail is the line that's growing, and Bellingham is where it sells best. So your recommendation is taking shape: <em>put next season's extra budget behind Trail, and start in Bellingham.</em> "Start in" means try it there first, as a <strong>test market</strong>: spend in one city, see if sales jump, then roll it out to more cities if it works. That's your bet. Now make it specific. Fernway makes two Trail shoes, the Switchback and the Ridgeback. Before your boss stocks up, she'll want to know which one to push.</p>
 <div class="why-wrap"><div class="flow-card why-card" aria-hidden="true"><p class="flow-q">&ldquo;Which is biggest? How do these compare?&rdquo;</p><div class="flow-icon"><svg viewBox="0 0 60 40"><rect x="4" y="4" width="50" height="8" fill="#D61F69"/><rect x="4" y="16" width="34" height="8" fill="#c9ced6"/><rect x="4" y="28" width="22" height="8" fill="#c9ced6"/></svg></div><p class="flow-c">Bar chart</p></div><p class="why-chart"><strong>Why a bar chart again?</strong> Same kind of question as Step 3: comparing categories. This time it's two shoes. See the <a href="chart-chooser.html">Chart Chooser</a>.</p></div>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Bellingham Trail</strong>.</li>
@@ -185,7 +185,7 @@ she sends you this:</p>
 <li>Drag <em>City</em> to the Filters shelf and keep only <strong>Bellingham</strong>. Then drag <em>Shoe Line</em> to the Filters shelf and keep only <strong>Trail</strong>. <span class="see">two bars: Switchback and Ridgeback.</span></li>
 <li>Drag <em>Pairs Sold</em> onto <em>Label</em>. <span class="see">Switchback 798, Ridgeback 572.</span> <span class="means">This time you counted pairs, not dollars. Pairs tell the store how many boxes to put on the shelf; dollars tell the company how much money came in. Here both agree: the Switchback leads either way.</span></li>
 <li>Sort <strong>smallest to largest</strong> this time: click the sort icon until the Ridgeback is on top and the Switchback is below it. <span class="means">Yes, that's the opposite of Step 3. Here's why: the next move compares each bar to the bar above it, and you want the Switchback compared to the Ridgeback.</span></li>
-<li>Put the gap on the chart. On the Marks card, right-click the <em>SUM(Pairs Sold)</em> label pill and choose <em>Quick Table Calculation</em>, then <em>Percent Difference</em>. <span class="see">the Ridgeback bar has no label, and the Switchback reads about 39.5%.</span> <span class="means">Percent Difference compares each bar to the bar above it. The Ridgeback is on top, so it has nothing to compare to. The Switchback sells about 40% more pairs than the Ridgeback. Flip the sort and you'd see -28% on the Ridgeback instead: the same gap, measured from the other shoe. 40% more and 28% fewer are both true. Pick the one that's about the shoe you're recommending.</span></li>
+<li>Put the gap on the viz. On the Marks card, right-click the <em>SUM(Pairs Sold)</em> label pill and choose <em>Quick Table Calculation</em>, then <em>Percent Difference</em>. <span class="see">the Ridgeback bar has no label, and the Switchback reads about 39.5%.</span> <span class="means">Percent Difference compares each bar to the bar above it. The Ridgeback is on top, so it has nothing to compare to. The Switchback sells about 40% more pairs than the Ridgeback. Flip the sort and you'd see -28% on the Ridgeback instead: the same gap, measured from the other shoe. 40% more and 28% fewer are both true. Pick the one that's about the shoe you're recommending.</span></li>
 <li><strong>Title it with the answer.</strong> Double-click the title, delete <em>&lt;Sheet Name&gt;</em>, and type <strong>Push the Switchback: it sells 40% more pairs than the Ridgeback in Bellingham</strong>.</li>
 </ol>
 <p class="why-chart"><strong>What this adds to your answer:</strong> your recommendation is now specific. Bet on Trail, start in Bellingham, and push the Switchback.</p>
@@ -202,23 +202,23 @@ she sends you this:</p>
 <li><code>SUM( )</code> adds up all the rows in each mark (each bar or dot). <code>COUNTD( )</code> counts how many <em>different</em> values there are.</li>
 <li><code>"Quotes"</code> mean text. Numbers have no quotes.</li>
 <li><code>IF ... THEN ... ELSE ... END</code> is a rule: if this is true, use that, otherwise use the other. Every IF needs an END.</li>
-<li>Tableau runs the formula separately for each mark in your chart, so one formula gives each region, month, or product its own answer.</li>
+<li>Tableau runs the formula separately for each mark in your viz, so one formula gives each region, month, or product its own answer.</li>
 </ul>
 <p>Every formula in this book has a "What this means" note under it. Read it before you move on.</p></details>
 <ol class="steps">
-<li>From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Return Rate</strong> and type: <code>SUM([Pairs Returned]) / SUM([Pairs Sold])</code>. Click <em>Apply</em>, then <em>OK</em>. <span class="see">Return Rate in the Data pane, with a # icon.</span> <span class="means">Add up every pair returned, then divide by every pair sold. The answer is the share of pairs that came back, so 0.08 means 8 out of 100. Tableau does this for each mark in your chart, so each shoe line gets its own rate.</span></li>
+<li>From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Return Rate</strong> and type: <code>SUM([Pairs Returned]) / SUM([Pairs Sold])</code>. Click <em>Apply</em>, then <em>OK</em>. <span class="see">Return Rate in the Data pane, with a # icon.</span> <span class="means">Add up every pair returned, then divide by every pair sold. The answer is the share of pairs that came back, so 0.08 means 8 out of 100. Tableau does this for each mark in your viz, so each shoe line gets its own rate.</span></li>
 <li>Right-click Return Rate in the Data pane, choose <em>Default Properties</em>, <em>Number Format</em>, then <em>Percentage</em> with 1 decimal.</li>
 <li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Returns</strong>.</li>
 <li>Drag <em>Price</em> to Columns, right-click it, choose <em>Measure</em>, then <em>Average</em>. Drag <em>Return Rate</em> to Rows. <span class="see">a single dot.</span></li>
 <li>Drag <em>Model</em> onto <em>Label</em> and <em>Channel</em> onto <em>Color</em>. <span class="see">18 dots, one for each model in each channel. Almost all sit between about 6% and 8%. Two float way above the rest, both Online: Velo and Velo Pro, the Racing shoes, at about 22%.</span> <span class="means">A <strong>scatterplot</strong> shows whether two numbers move together. If pricier shoes came back more, the dots would climb from left to right. They don't: the $260 Velo Pro in stores comes back about 7% of the time, like everything else. It's not the price. It's Racing shoes bought online. Racing shoes fit snug, so people who can't try them on often get the wrong size.</span></li>
-<li>Add a line for "normal." Click the <em>Analytics</em> tab at the top of the Data pane. Drag <em>Average Line</em> onto the chart and drop it on <em>Table</em>. <span class="see">a gray line across the chart at about 8.6%, labeled Average.</span> <span class="means">That's the benchmark: the average of all the dots. Dots near or under the line are normal. Dots far above it are a problem.</span></li>
+<li>Add a line for "normal." Click the <em>Analytics</em> tab at the top of the Data pane. Drag <em>Average Line</em> onto the viz and drop it on <em>Table</em>. <span class="see">a gray line across the viz at about 8.6%, labeled Average.</span> <span class="means">That's the benchmark: the average of all the dots. Dots near or under the line are normal. Dots far above it are a problem.</span></li>
 <li>Check the shoe you're pushing. Find the three <strong>Switchback</strong> dots, one per channel. They may have no labels: when labels would overlap, Tableau hides some. The Switchback costs $150, so look straight up from <strong>150</strong> on the bottom axis, and hover over a dot to check that its tooltip says Switchback. <span class="see">three dots above $150, all between about 6% and 8%, under the average line.</span> <span class="means">That's in the normal cluster. Across all of Fernway, about 8 in 100 pairs come back; the Switchback is about 7. In Bellingham alone it's about 7.4%, from almost 800 pairs, so the test market looks safe too.</span></li>
 <li><strong>Title it with the answer.</strong> Double-click the title, delete <em>&lt;Sheet Name&gt;</em>, and type <strong>Switchback returns are normal; online Racing shoes come back three times as often</strong>.</li>
 </ol>
 <p class="why-chart"><strong>What this adds to your answer:</strong> Trail comes back about 7% of the time, the same as Road, and the Switchback a little less than Fernway's average, so the bet on Trail is safe. But you found a second problem your boss didn't ask about: Racing shoes sold online come back three times as often as anything else. A good analyst mentions it, in one sentence, at the end.</p>
 <h3 id="recap">What you just did: the analyst's loop</h3>
-<p>You didn't just make a pile of charts. You answered one business question by breaking it into smaller ones. That's how analysts work, and you'll do it every week:</p>
-<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into smaller questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
+<p>You didn't just make a pile of vizzes. You answered one business question by breaking it into smaller ones. That's how analysts work, and you'll do it every week:</p>
+<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into smaller questions</span><i>&rarr;</i><span>Pick the right viz for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
 <table class="sumtable">
 <tr><th>Step</th><th>Smaller question</th><th>Chart</th><th>What you found</th></tr>
 <tr><td>2</td><td>How much did we sell?</td><td>Big number</td><td>$9.9 million in 2026</td></tr>
@@ -250,28 +250,28 @@ she sends you this:</p>
 <p>You've done the analysis. Now turn it into a story your boss can act on. Use a <a href="recipe.html#card">story card</a>: your data story written out, one ingredient at a time. It's your first one, so here's a head start. Fill in the blanks on paper or in a doc. Each hint points to the step with the answer. You don't turn this in; it's practice for Part 3.</p>
 <div class="callout" id="card-hints"><strong>Story card: Fernway</strong>
 <ul>
-<li><strong>A. Audience:</strong> The VP of Sales is deciding which shoe line to push next season. She cares most about putting her budget where sales will ______. Format: a 90-second talk with your charts.</li>
+<li><strong>A. Audience:</strong> The VP of Sales is deciding which shoe line to push next season. She cares most about putting her budget where sales will ______. Format: a 90-second talk with your vizzes.</li>
 <li><strong>B. Big Idea:</strong> Put next season's push behind ______, starting with the ______ in ______. <em>(Steps 4, 7, and 10)</em></li>
 <li><strong>C. Context:</strong> Road sells the most, but ______ is the line that's growing (Step 5). In Bellingham, the Switchback sells ____% more pairs than the Ridgeback (Step 10). Its returns are ______ (Step 11). The main limit: this data covers only ______ year.</li>
-<li><strong>D. Design:</strong> My three explaining charts are ______, ______, and ______. <em>(Hint: the ones with takeaway titles that back up B.)</em></li>
+<li><strong>D. Design:</strong> My three explaining vizzes are ______, ______, and ______. <em>(Hint: the ones with takeaway titles that back up B.)</em></li>
 <li><strong>E. The ask:</strong> I recommend the VP ______. <em>(Hint: remember "start in" from Step 10.)</em> And one thing she didn't ask about: ______ <em>(Step 11)</em>.</li>
 </ul></div>
-<p><strong>Tell it out loud (2 minutes).</strong> Turn to the person next to you and tell them your story in under 90 seconds, showing only your three explaining charts. Start with your Big Idea; end with your ask. Then switch. The listener checks one thing: did the Big Idea come in the first sentence?</p>
+<p><strong>Tell it out loud (2 minutes).</strong> Turn to the person next to you and tell them your story in under 90 seconds, showing only your three explaining vizzes. Start with your Big Idea; end with your ask. Then switch. The listener checks one thing: did the Big Idea come in the first sentence?</p>
 <details class="moves" id="takeaway"><summary>Check your thinking: one strong version</summary>
 <ul>
 <li><strong>A. Audience:</strong> the VP of Sales, who has budget to push one line next season.</li>
 <li><strong>B. Big Idea:</strong> Put next season's push behind Trail, starting with the Switchback in Bellingham.</li>
 <li><strong>C. Context:</strong> Road sells the most, but Trail is the line that's growing: it more than doubled from January to December. Bellingham is Fernway's #1 Trail city ($214K), and there the Switchback sells 40% more pairs than the Ridgeback. Returns are normal, about 7 in 100.</li>
-<li><strong>D. Design:</strong> your explaining charts: the Trail line with its note (Step 5), the Bellingham map (Step 9), and the Switchback bars (Step 10).</li>
+<li><strong>D. Design:</strong> your explaining vizzes: the Trail line with its note (Step 5), the Bellingham map (Step 9), and the Switchback bars (Step 10).</li>
 <li><strong>E. Ask:</strong> Approve a Bellingham test of the Switchback next season. If sales jump, roll it out to more cities. And one thing you didn't ask about: Racing shoes bought online come back three times as often as anything else. It's worth a look.</li>
 </ul>
 <p>That's a data story: one clear point, the proof, and what to do next. Yours doesn't need the same words, just the same five ingredients. In Part 3 you'll write one like it for Camille.</p></details>
-<p>Notice what changed along the way. After Step 3, Road looked like the answer. Step 4 changed that. One chart rarely answers a business question; a few, in the right order, usually can.</p>
+<p>Notice what changed along the way. After Step 3, Road looked like the answer. Step 4 changed that. One viz rarely answers a business question; a few, in the right order, usually can.</p>
 
 <div class="callout"><strong>Part 1: Save your work, then publish it</strong>
 <ol>
 <li><strong>Save:</strong> <em>File</em>, <em>Save As</em>, name it <strong>Lastname_HoA2_Part1</strong>, type <strong>Tableau Packaged Workbook (.twbx)</strong>.</li>
-<li><strong>Open your best chart:</strong> click the <em>Sales over Time</em> tab. Tableau Public shows whatever sheet is open.</li>
+<li><strong>Open your best viz:</strong> click the <em>Sales over Time</em> tab. Tableau Public shows whatever sheet is open.</li>
 <li><strong>Publish:</strong> <em>Server</em>, <em>Tableau Public</em>, <em>Save to Tableau Public As</em>. If it says "Data Extract Required," click <em>Create Data Extract</em>, then <em>Save Settings</em>, and try again.</li>
 <li><strong>Title it:</strong> replace the file name with <strong>Fernway Running: Which Shoe Line to Bet On</strong> and click Save.</li>
 <li><strong>Show all sheets:</strong> in your browser, click the gear icon and turn on <em>Show Sheets</em>.</li>
@@ -300,7 +300,7 @@ she sends you this:</p>
 <li><strong>Find who's over the target.</strong> <em>Ask 1: is any group waiting longer than 45 minutes?</em> Make a bar chart of average wait by <em>Department Referral</em>, sorted largest to smallest (<a href="#step-3">Part 1, Step 3</a>). Put the departments on Rows, so the bars run sideways and the long names stay readable. Which department's average wait is over 45 minutes?</li>
 <li><strong>Find how many patients that is.</strong> <em>Ask 2: a handful, or a lot?</em> Count the visits in each department. To count, use the field at the bottom of the Data pane named after the file, <em>cascade-valley-er-week2.csv (Count)</em>, in italics: Tableau adds it for you, and it counts rows. Then show each department as a share of all visits (<a href="#step-3">Part 1, Step 3</a> and <a href="#step-6">Part 1, Step 6</a>). What share of patients does the department from step 2 have? Then filter out <em>No Referral</em> (<a href="#step-7">Part 1, Step 7</a>) and look again. Why does the share change, and which number fits Camille's question? <span class="means"><em>No Referral</em> means the patient was treated in the ER and not sent to a specialty department.</span></li>
 <li><strong>Find when it started.</strong> <em>Going one step past the brief.</em> Camille will ask: has it always been like this? Look at that department's average wait year by year (<a href="#step-4">Part 1, Step 4</a>, <a href="#step-7">Part 1, Step 7</a>, and <a href="#step-11">Part 1, Step 11</a>). Was it always over 45, or did something change? A good analyst answers the next question before the boss asks it.</li>
-<li><strong>Make one viz for leadership.</strong> <em>Ask 3: one viz, with a title that says what it means.</em> Pick one of the vizzes you already made in steps 1 to 4, the one that shows the answer best, and make it explain (<a href="#step-5">Part 1, Step 5</a> and <a href="#step-9">Step 9</a>). Before you publish, check it against this list:<ul><li><strong>Title</strong> is your Big Idea: the point as a sentence, not the topic. "Orthopedic patients wait longest" beats "Average Patient Wait Time."</li><li><strong>Labels on the marks:</strong> drag the number onto <em>Label</em> so leadership can read each bar without hovering (<a href="#step-3">Part 1, Step 3</a>).</li><li><strong>Axis titles</strong> say what the numbers mean, like "Average wait (minutes)."</li><li><strong>The target is on the viz.</strong> From the <em>Analytics</em> pane, drag <em>Reference Line</em> onto the viz and drop it on <em>Table</em>. Set <em>Value</em> to <em>Constant</em>, type 45, and set the label to <em>Custom</em>: "Target: 45 min." Now anyone can see which bars cross it.</li><li><strong>Source</strong> in the caption or a text box: "Source: Cascade Valley ER visits, 2023 to 2025."</li></ul>Save it as <strong>Lastname_HoA2_Part2</strong> and publish it to Tableau Public.</li>
+<li><strong>Make one viz for leadership.</strong> <em>Ask 3: one viz, with a title that says what it means.</em> Pick one viz you just made in steps 1 to 4, the one that shows the answer best, and make it explain (<a href="#step-5">Part 1, Step 5</a> and <a href="#step-9">Step 9</a>). Before you publish, check it against this list:<ul><li><strong>Title</strong> is your Big Idea: the point as a sentence, not the topic. "Orthopedic patients wait longest" beats "Average Patient Wait Time."</li><li><strong>Labels on the marks:</strong> drag the number onto <em>Label</em> so leadership can read each bar without hovering (<a href="#step-3">Part 1, Step 3</a>).</li><li><strong>Axis titles</strong> say what the numbers mean, like "Average wait (minutes)."</li><li><strong>The target is on the viz.</strong> From the <em>Analytics</em> pane, drag <em>Reference Line</em> onto the viz and drop it on <em>Table</em>. Set <em>Value</em> to <em>Constant</em>, type 45, and set the label to <em>Custom</em>: "Target: 45 min." Now anyone can see which bars cross it.</li><li><strong>Source</strong> in the caption or a text box: "Source: Cascade Valley ER visits, 2023 to 2025."</li></ul>Save it as <strong>Lastname_HoA2_Part2</strong> and publish it to Tableau Public.</li>
 </ol>
 <p>When your viz is published, move on to <a href="#writeup">Part 3</a> and tell the story.</p>
 
@@ -322,10 +322,10 @@ she sends you this:</p>
 <p class="partsub"><strong>Your write-up for Camille</strong><span>Homework, due Sunday, Jan 17, 11:59 pm</span></p>
 <p>Now turn your work from Part 2 into a story Camille can act on. Organize it by the <a href="recipe.html#writeup">Data Story Recipe</a>, A to E (see <a href="recipe.html#example-writeup">a strong example</a>). This write-up is what you turn in.</p>
 <ol>
-<li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. Use Camille's brief: who will see your chart, and what decision it helps with.</li>
+<li><strong>A. Audience:</strong> who's deciding what, by when, and what they care about. Use Camille's brief: who will see your viz, and what decision it helps with.</li>
 <li><strong>B. Big Idea:</strong> one sentence. Your dashboard title should say the same thing.</li>
 <li><strong>C. Context and guardrails:</strong> your key number and what you compared it to, one other explanation, and the main limit of the data.</li>
-<li><strong>D. Design:</strong> your Tableau Public link, and one or two sentences on why you chose that chart.</li>
+<li><strong>D. Design:</strong> your Tableau Public link, and one or two sentences on why you chose that viz.</li>
 <li><strong>E. The ask:</strong> your email to Camille, about 150 words: your answer in the first sentence, your Tableau Public link, one or two numbers that back it up, and what you'd look at next. End with the ask.</li>
 <li><strong>AI review log:</strong> your three suggestions (accept or reject, which ingredient, and why), your Big Idea before and after, and the pushback round. Use the <a href="assignments.html#ai-log">template</a>.</li>
 <li><strong>Reflection:</strong> your AI declaration (a few sentences on which AI tools you used and how) and one resume bullet.</li>
@@ -337,11 +337,11 @@ she sends you this:</p>
 <li><strong>In an interview:</strong> "My manager's report said we were on target. Before she told leadership, I checked whether that average matched what customers actually experienced. I found [...], so I recommended [...]."</li>
 </ul>
 <h3 id="talk">Get ready to talk</h3>
-<p>Next week you'll present this chart at your pod meeting (on Wednesday, since Monday is MLK Day). Write your first line (your point) and your last line (your recommendation), and say them out loud once.</p>
+<p>Next week you'll present this viz at your pod meeting (on Wednesday, since Monday is MLK Day). Write your first line (your point) and your last line (your recommendation), and say them out loud once.</p>
 
 <h3 id="ai-review">Before you submit: AI review</h3>
 <div class="callout callout-ai"><strong>Critique, push the story, then push back</strong>
-<p>You've built your chart and drafted your write-up. Before you submit, have AI critique your chart and push your story. Then push back. The goal isn't to let AI fix your work. It's to practice using AI the way a good analyst does: give it context, ask for critique instead of answers, and decide for yourself. Use Claude (your free account from HoA 1).</p>
+<p>You've built your viz and drafted your write-up. Before you submit, have AI critique your viz and push your story. Then push back. The goal isn't to let AI fix your work. It's to practice using AI the way a good analyst does: give it context, ask for critique instead of answers, and decide for yourself. Use Claude (your free account from HoA 1).</p>
 <p><strong>Round 1: Critique and push.</strong> Take a screenshot of your dashboard. Start a new chat, attach the screenshot, and paste this prompt with the brackets filled in. Copy A, B, C, and E from your write-up; the screenshot is D. Don't attach the .twbx file: AI can't see your dashboard from it.</p>
 <div class="prompt">I'm a junior analyst. My manager, Camille Hartley (Director of Emergency Services), needs [her decision this week]. A screenshot of my dashboard is attached. Here's my Data Story Recipe card:
 A. Audience: [who's deciding, and what they care about]
@@ -350,7 +350,7 @@ C. Context: [what I compared to, and the limits of the data]
 E. Ask: [what I want them to do, and by when]
 
 Please do two things:
-1. Critique the dashboard (D). Where does the eye go first? Does every chart earn its place? Pay special attention to whether each chart fits the question it answers.
+1. Critique the dashboard (D). Where does the eye go first? Does every viz earn its place? Pay special attention to whether each viz fits the question it answers.
 2. Push my story. Is my Big Idea clear, and does the dashboard back it up? Which ingredient is weakest? What would a skeptic in my audience ask me?
 
 Be direct. Give me your top 3 changes, ranked, with a reason for each. Don't rebuild the dashboard for me. Ask me questions if something isn't clear.</div>
@@ -367,7 +367,7 @@ Be direct. Give me your top 3 changes, ranked, with a reason for each. Don't reb
 <li><strong>Attach these files, named exactly like this</strong> (use your own last name):
 <ul class="checklist">
 <li><strong>Part 1:</strong> <code>Lastname_HoA2_Part1.twbx</code> (Fernway)</li>
-<li><strong>Part 2:</strong> <code>Lastname_HoA2_Part2.twbx</code> (your chart for Camille)</li>
+<li><strong>Part 2:</strong> <code>Lastname_HoA2_Part2.twbx</code> (your viz for Camille)</li>
 <li><strong>Part 3:</strong> <code>Lastname_HoA2_Writeup</code> (your write-up, Word or PDF)</li>
 </ul></li>
 </ul>
@@ -379,7 +379,7 @@ Be direct. Give me your top 3 changes, ranked, with a reason for each. Don't reb
 <li>Each ingredient has a heading (A, B, C, D, E) so I can find it.</li>
 <li>Screenshots are big enough to read.</li>
 <li>Every Tableau Public link opens. Test it in a private browser window, where you aren't signed in.</li>
-<li>Your AI declaration is at the end: two or three sentences saying which AI tools you used (Claude, ChatGPT, Gemini, anything) and what you used them for. For example: "I used Claude to brainstorm chart options and to tighten my email. I checked every number in Tableau myself."</li>
+<li>Your AI declaration is at the end: two or three sentences saying which AI tools you used (Claude, ChatGPT, Gemini, anything) and what you used them for. For example: "I used Claude to brainstorm viz options and to tighten my email. I checked every number in Tableau myself."</li>
 </ul>
 <p>Late? HoAs lose 10 percent per day, for up to nine days. See <a href="assignments.html#grading">grading and late work</a>.</p>
 
