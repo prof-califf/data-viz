@@ -196,6 +196,12 @@ def part_badges(fname, body):
     return "".join(out)
 
 
+def part_heads(fname, body):
+    """On HoA pages, the 'Part N' at the start of each part heading becomes a teal pill."""
+    if not fname.startswith("hoa-"):
+        return body
+    return re.sub(r'<h2 id="([^"]+)">Part (\d+)\s*(?:\([^)]*\))?:?\s*', r'<h2 id="\1" class="part-h"><span class="part-pill">Part \2</span> ', body)
+
 def partbar(fname, body):
     """Sticky 'you are here' bar for HoA pages, built from the part h2s."""
     if not fname.startswith("hoa-"):
@@ -251,6 +257,7 @@ def main():
             body = number_h3(body)
         body = part_badges(fname, body)
         body = partbar(fname, body)
+        body = part_heads(fname, body)
         html = page(fname, title, kind, body)
         if "—" in html or "&mdash;" in html:
             raise SystemExit(f"{fname}: em dash found. The house style uses none.")

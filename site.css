@@ -569,3 +569,5 @@ h3.sh .ttl .bq-label{font-size:.95em}
 .why-card .flow-icon svg{width:44px;height:29px}
 .why-card .flow-c{font-size:.8rem}
 @media (max-width:560px){.why-wrap{flex-direction:column}.why-card{flex-basis:auto;display:flex;align-items:center;gap:.7rem;text-align:left}.why-card .flow-q{order:2;flex:1;margin:0}.why-card .flow-c{order:1}}
+.part-pill{display:inline-block;background:var(--teal-dark);color:#fff;font-family:var(--sans);font-size:.62em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.25em .7em;border-radius:6px;vertical-align:.2em;margin-right:.35em}
+html[data-theme=dark] .part-pill{background:var(--teal);color:#0E1116}
