@@ -41,7 +41,7 @@
 <p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
 <p><strong>How this connects to Chapter 5:</strong> every step below starts with a gray tag naming the chapter section it practices. Click the tag if you need a refresher.</p>
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
-<p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a time series</li><li>Show one line per year</li><li>Use year over year growth and moving averages</li><li>Index series to 100</li><li>Annotate an event</li><li>Add a trend line and read its p-value</li><li>Show an average with a 95% confidence interval</li></ul>
+<p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a time series</li><li>Show one line per year</li><li>Use year over year growth and moving averages</li><li>Index series to 100</li><li>Annotate an event</li><li>Add a trend line and read its p-value</li><li>Read a histogram, and know when the median beats the average</li><li>Show an average with a 95% confidence interval</li></ul>
 </div>
 <h3 class="sh"><span class="badge">Step 1</span><span class="ttl">The scary chart</span></h3>
 <p class="chref"><span>Chapter 5, section 1</span> <a href="chapter5-seeing-change-over-time.html#scare">The January scare</a></p>
@@ -89,13 +89,39 @@
 <li>Hover over the trend line. <span class="see">an equation, R-squared (about 0.25), and a p-value well below 0.05.</span> <span class="means">The trend line is a regression. The p-value says the upward trend is legit, not luck. The low R-squared says the trend explains only about a quarter of the ups and downs: the seasons explain much of the rest.</span></li>
 <li>Write one sentence for the CFO, with no jargon: is the growth real, and what else moves sales?</li>
 </ol>
-<h3 class="sh"><span class="badge">Step 8</span><span class="ttl">An average with its range</span></h3>
+<h3 class="sh"><span class="badge">Step 8</span><span class="ttl">What's a typical sale?</span></h3>
+<p class="chref"><span>Chapter 2, section 5</span> <a href="chapter2-choosing-the-right-visual.html#typical">Typical vs. average: mean, median, and distributions</a></p>
+<p><strong>Where this fits:</strong> next you'll compare averages. Before you trust an average, look at the numbers behind it. A few huge sales can pull an average way up, and then it stops describing a typical sale.</p>
+<div class="why-wrap"><div class="flow-card why-card" aria-hidden="true"><p class="flow-q">&ldquo;What's typical? How spread out is it?&rdquo;</p><div class="flow-icon"><svg viewBox="0 0 60 40"><rect x="4" y="28" width="8" height="8" fill="#c9ced6"/><rect x="13" y="16" width="8" height="20" fill="#c9ced6"/><rect x="22" y="6" width="8" height="30" fill="#D61F69"/><rect x="31" y="14" width="8" height="22" fill="#c9ced6"/><rect x="40" y="24" width="8" height="12" fill="#c9ced6"/><rect x="49" y="31" width="8" height="5" fill="#c9ced6"/></svg></div><p class="flow-c">Histogram</p></div><p class="why-chart"><strong>Why a histogram?</strong> This question is about what's typical and how spread out the numbers are. A histogram sorts every row into buckets by size and counts how many land in each. See the <a href="chart-chooser.html">Chart Chooser</a>.</p></div>
+<ol class="steps">
+<li>Click the <em>New Worksheet</em> icon and rename the tab <strong>Sale Sizes</strong>.</li>
+<li>On the blank sheet, click <em>Sales</em> once in the Data pane, so it's the only thing highlighted. Open <em>Show Me</em> (top right) and click the histogram. It looks like this: <img src="img/showme-histogram.png" alt="Show Me histogram icon: green bars in a bell shape" width="29" height="29" style="vertical-align:middle;border:1px solid var(--border);border-radius:3px">, a small bell of green bars near the bottom. Hover over an icon to see its name. <span class="see">one giant bar on the left and a tail so long you can barely see it, out past $20,000.</span>
+<div class="callout" id="histogram-explained"><strong>What you're looking at</strong>
+<p>Picture every row of Superstore as a sticky note: one product on one order, with its sale written on it. A stapler for $12. A printer for $1,800. There are about 10,000 notes.</p>
+<ul>
+<li><strong>The bins.</strong> A bin is a bucket for a range of numbers: $0 to $99 in one, $100 to $199 in the next, and so on. Every note goes in the bucket that matches its number. Tableau doesn't care which product is on the note, only the number.</li>
+<li><strong>The bars.</strong> Each bar is one bucket. Its height is how many notes landed in it. The tallest bar is the most common result.</li>
+</ul></div></li>
+<li>Make the buckets $100 wide. Show Me made a new field called <em>Sales (bin)</em>. Look for it in the <strong>top half</strong> of the Data pane, with the dimensions. Right-click it, choose <em>Edit</em>, set <em>Size of bins</em> to <strong>100</strong>, and click OK. <span class="see">the first bar, $0 to $99, towers over everything.</span> <span class="means">Tableau labels each bar with the first number of its bucket, so the bar marked 100 means $100 to $199.</span></li>
+<li>Zoom in on the shape. Drag <em>Sales</em> to the Filters shelf, choose <em>Range of values</em>, and set the top to 1,000. <span class="see">the bars step down from left to right: lots of small sales, fewer and fewer big ones.</span> <span class="means">You hid only about 5% of rows, the biggest sales, so you can see the shape of the other 95%. Most sales are under $100.</span></li>
+<li><strong>Title it with the answer.</strong> Double-click the title, delete <em>&lt;Sheet Name&gt;</em>, and type <strong>Most sales are under $100; a few are huge</strong>.</li>
+</ol>
+<h3 class="sh"><span class="badge">Step 9</span><span class="ttl">Put a number on "typical"</span></h3>
+<p class="chref"><span>Chapter 2, section 5</span> <a href="chapter2-choosing-the-right-visual.html#typical">Typical vs. average: mean, median, and distributions</a></p>
+<p><strong>Where this fits:</strong> the histogram shows the shape. The CFO will want one number. Check the average against the median.</p>
+<div class="why-wrap"><div class="flow-card why-card" aria-hidden="true"><p class="flow-q">&ldquo;What's the one number that matters?&rdquo;</p><div class="flow-icon"><svg viewBox="0 0 60 40"><text x="30" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#D61F69">21M</text></svg></div><p class="flow-c">Big number</p></div><p class="why-chart"><strong>Why big numbers?</strong> Two numbers, side by side, answer this one. See the <a href="chart-chooser.html">Chart Chooser</a>.</p></div>
+<ol class="steps">
+<li>Click the <em>New Worksheet</em> icon and rename it <strong>Average vs Median</strong>.</li>
+<li> Drag <em>Sales</em> onto <em>Text</em>, right-click it, choose <em>Measure</em>, then <em>Average</em>. <span class="see">about $228.</span> Drag <em>Sales</em> onto <em>Text</em> again and set it to <em>Median</em>. <span class="see">about $54.</span> <span class="means">The median is the middle: line up every sale from smallest to biggest, and it's the one in the middle. The average is four times bigger because the few huge sales pull it up. For "what's a typical sale?", the median is the honest answer. Keep this in mind in the next step: when you compare averages, a few big sales can move them a lot.</span></li>
+</ol>
+
+<h3 class="sh"><span class="badge">Step 10</span><span class="ttl">An average with its range</span></h3>
 <p class="chref"><span>Chapter 5, section 6</span> <a href="chapter5-seeing-change-over-time.html#noise">Is it real, or just noise?</a></p>
 <ol class="steps">
 <li>New sheet. <em>Category</em> to Rows. Drag <em>Sales</em> to Columns, right-click it, <em>Measure</em>, <em>Average</em>. <span class="see">the average sale per row (one product on one order) for each category.</span></li>
 <li>From the Analytics pane, drag <em>Average with 95% CI</em> onto the view and drop it on <em>Cell</em>. <span class="see">a shaded band around each average. Where do the bands overlap?</span></li>
 </ol>
-<h3 class="sh"><span class="badge">Step 9</span><span class="ttl">What's next? Forecast it</span></h3>
+<h3 class="sh"><span class="badge">Step 11</span><span class="ttl">What's next? Forecast it</span></h3>
 <p class="chref"><span>Chapter 5, section 6.4</span> <a href="chapter5-seeing-change-over-time.html#forecast">Forecasting: what's next, and how sure are we?</a></p>
 <ol class="steps">
 <li>Duplicate the Monthly Sales sheet and rename it <strong>Forecast</strong>. Remove the trend line (drag it off).</li>
@@ -114,8 +140,10 @@
 <tr><td>5</td><td>Which category grew fastest?</td><td>Indexed lines</td><td>Office Supplies, though it's the smallest by sales</td></tr>
 <tr><td>6</td><td>What should the reader notice?</td><td>Annotation</td><td>The year-end peak</td></tr>
 <tr><td>7</td><td>Is the growth real, or luck?</td><td>Trend line</td><td>Real (p-value well below 0.05), but the seasons move sales more</td></tr>
-<tr><td>8</td><td>Are the gaps between categories real?</td><td>Average with a 95% range</td><td>The bands don't overlap, so the differences are real</td></tr>
-<tr><td>9</td><td>What happens next?</td><td>Forecast</td><td>Another January drop, then another strong finish to the year</td></tr>
+<tr><td>8</td><td>What's a typical sale?</td><td>Histogram</td><td>Most sales are under $100; a few are huge</td></tr>
+<tr><td>9</td><td>Can we put "typical" in one number?</td><td>Big numbers</td><td>The median, about $54, not the $228 average</td></tr>
+<tr><td>10</td><td>Are the gaps between categories real?</td><td>Average with a 95% range</td><td>The bands don't overlap, so the differences are real</td></tr>
+<tr><td>11</td><td>What happens next?</td><td>Forecast</td><td>Another January drop, then another strong finish to the year</td></tr>
 </table>
 <p><strong>The answer for the CFO:</strong> nothing is wrong. January drops every year after the holiday rush, and this January was still up on last January. The business is growing, and the forecast says to expect the same pattern again.</p>
 <p>Notice what changed along the way. Step 1 made it look like a crisis. Step 2 showed it was the calendar. Comparing like with like is what turned a scare into a non-event.</p>
@@ -129,13 +157,20 @@
 <p style="margin:.2rem 0 .6rem">Camille is an AI playing your manager. She talks to you in the <strong>AI Client</strong>, a work chat app that looks and works like Slack. It's one app for the whole quarter, and it opens to this week's request.</p>
 <p><a class="bigbtn" href="https://claude.ai/artifact/9BtEipPo7CQBG4dFJCvhsQ" target="_blank" rel="noopener">Open the AI Client &rarr;</a></p>
 <p class="vp-q-note">You'll need to be signed in to Claude (the free account from HoA 1). If it opens to the wrong week, use the <strong>Request</strong> menu at the top right and pick <strong>Week 5</strong>. Read Camille's message, then reply with your questions until you know what she needs. <a href="clients.html">Meet Your Manager</a> explains how it works.</p></div>
-<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (comparing years, year over year growth, moving averages, indexing, annotations, trend lines, and confidence intervals) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
+<p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (comparing years, year over year growth, moving averages, indexing, annotations, trend lines, histograms and medians, and confidence intervals) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
 
 <div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 5</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Two things. First, the ER feels busier every year. Is it really, or is that just winter talking? Second, we started a fast-track lane for minor cases in July 2025. I need to know if it actually cut waits before I ask for money to keep it.</p><p><strong>The decision:</strong> Whether to plan for more staff, and whether to keep paying for the fast track.</p><p><strong>Listen for:</strong> what Camille compares against. Busier than when? Faster than what? Chapter 5's confidence intervals were made for her second question.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
 <div class="callout" id="business-problem"><strong>The business problem: Is demand really growing, and did the new program work?</strong>
 <p>Two of the most common questions in business. First: is a trend real, or just the season? Second: a team tried something new; did it actually work, compared fairly, and is it worth paying for?</p>
 <p><strong>Where you'd see this at any company:</strong> Did the new checkout page raise sales? Did a training program cut errors? Are sales up, or is it just the holidays? Should we keep paying for the pilot? Every company runs pilots and has seasons.</p>
-<p><strong>What you're practicing:</strong> trends over time, fair before-and-after comparisons, seasonality, and saying what the data can and can't prove.</p></div>
+<p><strong>What you're practicing:</strong> trends over time, fair before-and-after comparisons, seasonality, typical vs. average (medians and distributions), and saying what the data can and can't prove.</p></div>
+<div class="callout" id="benchmark"><strong>Compared to what? How other ERs do</strong>
+<p>Camille will ask "faster than what?" Here's what national data says about how long ER patients wait to be seen by a doctor, nurse practitioner, or physician assistant:</p>
+<ul>
+<li><strong>About 4 in 10 ER visits</strong> in the U.S. are seen in under 15 minutes (<a href="https://www.cdc.gov/nchs/fastats/emergency-department.htm" target="_blank" rel="noopener">CDC, National Hospital Ambulatory Medical Care Survey</a>).</li>
+<li><strong>The best-run ERs</strong> keep their <em>median</em> wait to be seen under 20 minutes (<a href="https://www.kaufmanhall.com/insights/article/average-performance-ed-jeopardizes-patient-safety-margins-and-morale" target="_blank" rel="noopener">Kaufman Hall</a>).</li>
+</ul>
+<p>Use these as a comparison point (Ingredient C, Context), next to Cascade Valley's own before-and-after. One caution for your write-up: hospitals don't all measure "wait" the same way, so treat the national numbers as a rough guide, not an exact match.</p></div>
 
 <p><strong>Wednesday:</strong> work on your analysis. The last 35 minutes are <a href="project.html#timeline">project work time</a> with your team.</p>
 <ol class="deliver">
@@ -153,6 +188,7 @@ Label lines directly.</li>
 <li><strong>Test it.</strong> Add a trend line (and check its p-value) or, if you're comparing averages,
 drag <em>Average with 95% CI</em> from the Analytics pane. Use what you find in your C: real signal, or
 can't tell yet?</li>
+<li><strong>Look at the whole spread, not just the average.</strong> Wait times are like Superstore's sales: a few very long waits pull the average up. Make a histogram of <em>Wait (clean)</em>, and put the median next to the average, before and after the fast track. What share of patients are seen in under 15 minutes? How does that compare to the national numbers above?</li>
 <li><strong>Check your sentence with AI.</strong> Use the prompt in section 8. Fix anything that
 overclaims.</li>
 <li><strong>Save and publish.</strong> Save it as <strong>Lastname_HoA5_Part2</strong> and publish it to Tableau Public. Then write it up in <a href="#writeup">Part 3</a>.</li>
@@ -171,6 +207,9 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <li><strong>By weekday or hour.</strong> <em>Date</em> to Columns, right-click, <em>More</em>, then <em>Weekday</em> or <em>Hour</em>.</li>
 <li><strong>Before and after a date.</strong> Make <strong>Period</strong>: <code>IF [Date] &gt;= #2025-07-01# THEN "After July 2025" ELSE "Before" END</code>. <span class="means">Sorts every visit into one of two groups by its arrival date. The # signs tell Tableau that 2025-07-01 is a date, not a math problem.</span></li>
 <li><strong>Only a date range.</strong> Drag <em>Date</em> to Filters, choose <em>Range of Dates</em>, and set the start and end. <span class="means">Use this to compare like with like: the same months, or only the months when both groups existed.</span></li>
+<li><strong>The spread, as a histogram</strong> (tutorial, Step 8). On a blank sheet, click <em>Wait (clean)</em> once in the Data pane, open <em>Show Me</em>, and click the histogram. Right-click <em>Wait (clean) (bin)</em> in the Data pane, <em>Edit</em>, and set <em>Size of bins</em> to 15. <span class="means">Each bar counts the visits whose wait fell in one 15-minute range: 0 to 14, 15 to 29, and so on.</span></li>
+<li><strong>What share is in each bar?</strong> Hold <em>Ctrl</em> (<em>Option</em> on a Mac) and drag the count pill from Rows onto <em>Label</em>. Right-click the new label pill, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. <span class="means">The first bar is the share of patients seen in under 15 minutes.</span></li>
+<li><strong>Average and median, side by side</strong> (tutorial, Step 9). Drag <em>Wait (clean)</em> to Text, right-click, <em>Measure</em>, <em>Average</em>. Drag it again and set it to <em>Median</em>. Add <em>Period</em> to Rows to see before and after.</li>
 <li><strong>Compare two groups fairly.</strong> <em>Triage Protocol</em> (or <em>Period</em>) to Rows, <em>Wait (clean)</em> to Columns, right-click, <em>Measure</em>, <em>Average</em>. From the Analytics pane drag <em>Average with 95% CI</em> onto <em>Cell</em>, as in the tutorial.</li>
 </ol></details>
 <div class="callout callout-warn"><strong>Data notes</strong>
