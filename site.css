@@ -564,8 +564,8 @@ h3.sh .ttl .bq-label{font-size:.95em}
 .recap-flow i{font-style:normal;color:var(--muted)}
 .why-wrap{display:flex;gap:1rem;align-items:stretch;margin:1rem 0}
 .why-wrap .why-chart{margin:0;flex:1}
-.why-card{flex:0 0 9.5rem;text-align:center;padding:.6rem .5rem .7rem}
-.why-card .flow-q{font-size:12.5px;font-weight:500;min-height:0;margin-bottom:.3rem}
-.why-card .flow-icon svg{width:64px;height:42px}
-.why-card .flow-c{font-size:.95rem}
+.why-card{flex:0 0 7rem;align-self:flex-start;text-align:center;padding:.4rem .35rem .45rem}
+.why-card .flow-q{font-size:11px;font-weight:500;line-height:1.25;min-height:0;margin-bottom:.2rem}
+.why-card .flow-icon svg{width:44px;height:29px}
+.why-card .flow-c{font-size:.8rem}
 @media (max-width:560px){.why-wrap{flex-direction:column}.why-card{flex-basis:auto;display:flex;align-items:center;gap:.7rem;text-align:left}.why-card .flow-q{order:2;flex:1;margin:0}.why-card .flow-c{order:1}}
