@@ -51,7 +51,7 @@ HOAS = [("assignments.html", "Start here", "All HoAs: how they work and how they
 
 AI_PAGES = [
     ("primer.html", "Read first", "How to use AI for data viz and storytelling"),
-    ("clients.html", "Week 2 on", "Meet your manager: Camille at Cascade Valley"),
+    ("clients.html", "Week 3 on", "Meet your manager: Camille at Cascade Valley"),
 ]
 
 DATA = [
