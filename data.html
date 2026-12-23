@@ -151,7 +151,7 @@ doesn't match what you see in the file, that's worth a question.</p>
 <p><strong>File:</strong> <a href="data/fernway-running.csv">fernway-running.csv</a>. A fictional running shoe brand; the data is made up for this course. It is not Brooks data. <strong>One row:</strong> one shoe model, in one city, through one sales channel, in one month of 2026.</p>
 <table class="sumtable">
 <tr><th>Column</th><th>What it means</th></tr>
-<tr><td><strong>month</strong></td><td>The month of the sales.</td></tr>
+<tr><td><strong>month</strong></td><td>The month of the sales. It's stored as the first day of the month (2026-01-01 means January 2026), because dates need a day. Each row is a whole month of sales, not one day.</td></tr>
 <tr><td><strong>region</strong></td><td>One of Fernway's six U.S. sales regions. Companies draw their own regions, so here's what Fernway's mean: <strong>Northwest</strong> (Washington, Oregon, Idaho, Montana, Wyoming, Alaska); <strong>West</strong> (California, Nevada, Utah, Hawaii); <strong>Southwest</strong> (Arizona, New Mexico, Colorado, Texas, Oklahoma); <strong>Midwest</strong>; <strong>Northeast</strong>; <strong>Southeast</strong>.</td></tr>
 <tr><td><strong>state</strong></td><td>The state, as a two-letter code (WA, CA, and so on).</td></tr>
 <tr><td><strong>city</strong></td><td>The city: 26 cities, four or five in each region, like Seattle and Bellingham in the Northwest.</td></tr>
@@ -180,7 +180,7 @@ doesn't match what you see in the file, that's worth a question.</p>
 <p><strong>Files:</strong> <a href="data/cedar-ridge-sales.csv">cedar-ridge-sales.csv</a> and <a href="data/cedar-ridge-returns.csv">cedar-ridge-returns.csv</a>, from two different teams. A fictional outdoor gear retailer with ten stores; the data is made up for this course. These are raw files: expect to clean and join them (see <a href="cleaning.html">Cleaning Your Data</a>). <strong>One row:</strong> one product category, in one store, in one month, 2023 to 2025.</p>
 <table class="sumtable">
 <tr><th>Column</th><th>What it means</th></tr>
-<tr><td><strong>month</strong></td><td>The month of the sales.</td></tr>
+<tr><td><strong>month</strong></td><td>The month of the sales. It's stored as the first day of the month (2026-01-01 means January 2026), because dates need a day. Each row is a whole month of sales, not one day.</td></tr>
 <tr><td><strong>store, state</strong></td><td>The store (named for its town) and its state: WA, OR, or ID.</td></tr>
 <tr><td><strong>store_type</strong></td><td><em>Urban</em> = in a big city. <em>Suburban</em> = in a smaller city or suburb. <em>Mountain town</em> = near ski areas and trails, where many customers are serious outdoor people and tourists.</td></tr>
 <tr><td><strong>category</strong></td><td>What was sold. <em>Camping</em> = tents, sleeping bags, stoves. <em>Climbing</em> = ropes, harnesses, climbing shoes. <em>Ski &amp; Snow</em> = skis, snowboards, and snow gear. <em>Apparel</em> = jackets and outdoor clothing. <em>Footwear</em> = hiking boots and trail shoes. <em>Bikes</em> = bicycles and bike gear.</td></tr>
