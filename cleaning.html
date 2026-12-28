@@ -43,7 +43,7 @@
       <div class="dd-menu" id="ddh">
       <a href="assignments.html"><span class="lbl">Start here</span>All HoAs: how they work and how they're graded</a>
       <a href="hoa-1.html"><span class="lbl">HoA 1 &middot; Week 1 &middot; Due Sun Jan 10</span>Get set up, and explore Tableau Public</a>
-      <a href="hoa-2.html"><span class="lbl">HoA 2 &middot; Week 2 &middot; Due Sun Jan 17</span>Clean, chart, and meet your manager</a>
+      <a href="hoa-2.html"><span class="lbl">HoA 2 &middot; Week 2 &middot; Due Sun Jan 17</span>Get to know Tableau, and meet your manager</a>
       <a href="hoa-3.html"><span class="lbl">HoA 3 &middot; Week 3 &middot; Due Sun Jan 24</span>Your first story dashboard</a>
       <a href="hoa-4.html"><span class="lbl">HoA 4 &middot; Week 4 &middot; Due Sun Jan 31</span>Case competition 1: Harbor Lane Coffee</a>
       <a href="hoa-5.html"><span class="lbl">HoA 5 &middot; Week 5 &middot; Due Sun Feb 7</span>What's changing, and is it real?</a>
@@ -81,7 +81,7 @@
 
 <div class="callout"><strong>Which part do you need?</strong>
 <ul>
-<li><strong>Got a new file and need to check it (HoA 2 and every week after):</strong> <a href="#profile">Profile</a>, then <a href="#transform">the ten common fixes</a>, then start your <a href="#log">cleaning log</a>. Want practice first? Try <a href="#practice">the small messy file</a>.</li>
+<li><strong>Got a new file and need to check it (HoA 3 on):</strong> <a href="#profile">Profile</a>, then <a href="#transform">the ten common fixes</a>, then start your <a href="#log">cleaning log</a>. Want practice first? Try <a href="#practice">the small messy file</a>.</li>
 <li><strong>Need to combine two files (the cases and the Group Project):</strong> <a href="#combine">unions and joins</a>, then <a href="#combine-tutorial">the combine-tables tutorial</a>.</li>
 <li><strong>Bringing your own data (the Group Project):</strong> <a href="#yours">five steps for your own data</a>.</li>
 </ul>
@@ -179,7 +179,7 @@ most important finding in the data (Chapter 7). Before you exclude something, as
 impossible or just surprising. Remove the impossible. Investigate the surprising.</p></div>
 
 <h2 id="practice"><span class="num">6</span>Practice: clean a small messy file</h2>
-<p>Optional, but worth 30 minutes before your first Camille analysis. This small file has every problem
+<p>Worth 30 minutes before HoA 5, when you check Camille's data yourself. This small file has every problem
 from section 5 hiding in it. Work through the five checks with <a href="data/practice-messy-coffee.csv" download>practice-messy-coffee.csv</a>, a made-up coffee chain: 3 stores, 8 months.</p>
 <h3 class="sh"><span class="badge">Step 1</span><span class="ttl">Connect and find out what one row is</span></h3>
 <ol class="steps">
@@ -347,14 +347,14 @@ own data for Milestone 1.</p>
 <ol class="steps">
 <li>Choose <em>Data</em>, <em>New Data Source</em>, <em>Text file</em>, and pick <em>coffee-q1.csv</em>. Note: 9 rows.</li>
 <li>In the left pane, drag <em>coffee-q2.csv</em> onto the canvas, directly under coffee-q1, onto <em>Drag table to union</em>. <span class="see">18 rows, plus a <em>Table Name</em> column showing which file each row came from.</span> <span class="means">a <strong>union</strong> stacks files with the same columns on top of each other: more rows, same columns. Use it when data comes in pieces by time or place.</span></li>
-<li>Look at the columns. <span class="see">two money columns, <em>Sales</em> and <em>Revenue $</em>, each half empty. Select both, right-click, <em>Merge Mismatched Fields</em>. SEE: one column, no gaps.</span> <span class="means">the two files called the same thing by different names, so Tableau couldn't tell they were the same. Merging tells it they are.</span></li>
+<li>Look at the columns. <span class="see">two money columns, <em>Sales</em> and <em>Revenue $</em>, each half empty. Select both, right-click, <em>Merge Mismatched Fields</em>. Now you have one column, no gaps.</span> <span class="means">the two files called the same thing by different names, so Tableau couldn't tell they were the same. Merging tells it they are.</span></li>
 </ol>
 <h3>Part 5: Have AI do it, then check (3 minutes)</h3>
 <ol class="steps">
 <li>Read <a href="#yours">section 8</a>. Copy the AI prompt and fill in the blanks for coffee-q1 and coffee-q2: key, level of detail, and "keep every row."</li>
 <li>Run it in Claude or ChatGPT with the two files attached. Compare its row count and total sales with what Tableau gave you in Part 4. <span class="means">AI can do the work, but you're the one who signs off. If its numbers don't match Tableau's, find out why before you use its file.</span></li>
 </ol>
-<div class="callout"><strong>Turn in (complete/incomplete)</strong><p>A screenshot of your Return Rate by region chart (with managers), plus three lines:</p>
+<div class="callout"><strong>Keep these for Milestone 1</strong><p>They go into your team's data audit. A screenshot of your Return Rate by region chart (with managers), plus three lines:</p>
 <ul>
 <li>Row count and total sales before and after the inner join. What would you have told the VP if you hadn't checked?</li>
 <li>Did the AI's union match Tableau's? If not, what was different?</li>

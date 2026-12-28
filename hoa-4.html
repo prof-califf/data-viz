@@ -43,7 +43,7 @@
       <div class="dd-menu" id="ddh">
       <a href="assignments.html"><span class="lbl">Start here</span>All HoAs: how they work and how they're graded</a>
       <a href="hoa-1.html"><span class="lbl">HoA 1 &middot; Week 1 &middot; Due Sun Jan 10</span>Get set up, and explore Tableau Public</a>
-      <a href="hoa-2.html"><span class="lbl">HoA 2 &middot; Week 2 &middot; Due Sun Jan 17</span>Clean, chart, and meet your manager</a>
+      <a href="hoa-2.html"><span class="lbl">HoA 2 &middot; Week 2 &middot; Due Sun Jan 17</span>Get to know Tableau, and meet your manager</a>
       <a href="hoa-3.html"><span class="lbl">HoA 3 &middot; Week 3 &middot; Due Sun Jan 24</span>Your first story dashboard</a>
       <a class="current" href="hoa-4.html"><span class="lbl">HoA 4 &middot; Week 4 &middot; Due Sun Jan 31</span>Case competition 1: Harbor Lane Coffee</a>
       <a href="hoa-5.html"><span class="lbl">HoA 5 &middot; Week 5 &middot; Due Sun Feb 7</span>What's changing, and is it real?</a>
@@ -80,7 +80,7 @@
 </header>
 
 <div class="todo" id="todo"><p class="todo-h">What you'll do</p>
-<p class="todo-meta"><strong>Due:</strong> Sunday, Jan 31, 11:59 pm (you pitch on Wednesday, Jan 27) &middot; <strong>Who:</strong> Team (about five people)</p>
+<p class="todo-meta"><strong>Due:</strong> Sunday, Jan 31, 11:59 pm (you pitch on Wednesday, Jan 27) &middot; <strong>Who:</strong> Team (your pod)</p>
 <ol>
 <li><span class="when">Before Wednesday &middot; on your own</span>Tutorial: build an interactive dashboard. Publish it to your Tableau Public profile. Your team will need these skills. <a href="#tutorial">Part 1</a></li>
 <li><span class="when">Monday, Jan 25 &middot; in class</span>Your team gets the Harbor Lane Coffee case. Clean the data, find the story, start building. <a href="#case">Part 2</a></li>
@@ -174,7 +174,7 @@
 <h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 9</span><span class="ttl">Split the average</span></h3>
 <p class="chref"><span>Chapter 4, section 6</span> <a href="chapter4-designing-interactive-dashboards.html#groups">Averages hide groups</a></p>
 <ol class="steps">
-<li>New sheet named <strong>Profit Ratio by Region</strong>. Create a calculated field called <strong>Profit Ratio</strong>: <code>SUM([Profit]) / SUM([Sales])</code>. Format it as a percentage. <span class="means">Profit Ratio is how many cents of profit each dollar of sales brings in. Adding up first, then dividing, gives the true ratio for any group.</span></li>
+<li>New sheet named <strong>Profit Ratio by Region</strong>. You'll use <em>Profit Ratio</em>, which comes with Superstore. If your version doesn't have it, create a calculated field with that name: <code>SUM([Profit]) / SUM([Sales])</code>, formatted as a percentage. <span class="means">Profit Ratio is how many cents of profit each dollar of sales brings in. Adding up first, then dividing, gives the true ratio for any group.</span></li>
 <li><em>Order Date</em> to Columns (it shows YEAR), <em>Profit Ratio</em> to Rows. <span class="see">a fairly steady line around 13% for the last three years.</span></li>
 <li>Drag <em>Region</em> onto <em>Color</em>. <span class="see">four lines that split apart in the last year: East and West rise to about 16% and 18%, while Central falls to about 5% and South to about 7%.</span> <span class="means">The company average barely moved, but two regions got much better and two got much worse. They cancel out. This is why the Region filter on your dashboard matters: the average hides the story.</span></li>
 <li><strong>Title it with the answer.</strong> <strong>The average held steady, but Central and South fell hard last year</strong>.</li>
@@ -240,7 +240,7 @@ with like.</li>
 <li><strong>Before and after.</strong> What was the trend before the app launched? Is the trend after it
 any different?</li>
 <li><strong>Not all stores are the same.</strong> Look at store types separately before you add them up.
-Section 6 explains why.</li>
+<a href="chapter4-designing-interactive-dashboards.html#groups">Chapter 4, section 6</a> explains why.</li>
 <li><strong>Who else will use this?</strong> Theo has a manager at each store. What would they want to
 filter by?</li>
 </ul>
@@ -250,8 +250,8 @@ filter by?</li>
 <tr><th>When</th><th>Time</th><th>What happens</th></tr>
 <tr><td>Monday</td><td>About 35 min, after the lecture</td><td>Meet your team. Read the case. Do Step 0 together, or give it to two teammates while the others plan the story and the dashboard. Agree on who does what.</td></tr>
 <tr><td>Between classes</td><td>As your team decides</td><td>Find your aha. Storyboard it (Chapter 3). Start building.</td></tr>
-<tr><td>Wednesday</td><td>70 min</td><td>Make the changes from your <a href="#ai-review">AI review</a>. Finish the dashboard, test it on someone from another team, rehearse once.</td></tr>
-<tr><td>Wednesday</td><td>40 min</td><td>Five minutes per team, then quick judging and a class vote.</td></tr>
+<tr><td>Wednesday</td><td>50 min</td><td>Make the changes from your <a href="#ai-review">AI review</a>. Finish the dashboard, test it on someone from another team, rehearse once.</td></tr>
+<tr><td>Wednesday</td><td>60 min</td><td>Eight teams, five minutes each plus switching, then quick judging and a class vote.</td></tr>
 </table>
 
 <h3 id="case-judging">How you're judged</h3>

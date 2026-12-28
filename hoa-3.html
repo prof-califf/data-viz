@@ -43,7 +43,7 @@
       <div class="dd-menu" id="ddh">
       <a href="assignments.html"><span class="lbl">Start here</span>All HoAs: how they work and how they're graded</a>
       <a href="hoa-1.html"><span class="lbl">HoA 1 &middot; Week 1 &middot; Due Sun Jan 10</span>Get set up, and explore Tableau Public</a>
-      <a href="hoa-2.html"><span class="lbl">HoA 2 &middot; Week 2 &middot; Due Sun Jan 17</span>Clean, chart, and meet your manager</a>
+      <a href="hoa-2.html"><span class="lbl">HoA 2 &middot; Week 2 &middot; Due Sun Jan 17</span>Get to know Tableau, and meet your manager</a>
       <a class="current" href="hoa-3.html"><span class="lbl">HoA 3 &middot; Week 3 &middot; Due Sun Jan 24</span>Your first story dashboard</a>
       <a href="hoa-4.html"><span class="lbl">HoA 4 &middot; Week 4 &middot; Due Sun Jan 31</span>Case competition 1: Harbor Lane Coffee</a>
       <a href="hoa-5.html"><span class="lbl">HoA 5 &middot; Week 5 &middot; Due Sun Feb 7</span>What's changing, and is it real?</a>
@@ -179,10 +179,12 @@ numbers in "You should see" are rounded.</p></div>
 <li>Put your dashboard next to the <a href="index.html">home page</a>. Find A to E on yours, the same way the pink markers show them on the book's. Anything missing? Fix it.</li>
 <li>Read only the title, the chart titles, and the ask. Do they tell the whole story without the charts? If not, rewrite them until they do.</li>
 </ol>
-<h3>Stretch, if you finish early: the why</h3>
+<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 8</span><span class="ttl">Find the why (5 minutes)</span></h3>
+<p class="chref"><span>Chapter 3, section 3</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#shape">Plot, twist, ending</a></p>
 <ol class="steps">
 <li>Create <strong>Discount Band</strong>: <code>IF [Discount] = 0 THEN "No discount" ELSEIF [Discount] <= 0.2 THEN "Up to 20%" ELSE "Over 20%" END</code>. <span class="means">A rule that sorts every order into one of three groups by its discount: none, 20% or less, or more than 20%. ELSEIF adds a second test if the first one fails. Groups like this let you compare profit across discount levels.</span></li>
 <li>New sheet. <em>Discount Band</em> to Rows, <em>This Year Profit</em> to Columns. Drag <em>Region</em> to Filters and keep only Central. <span class="see">Central's orders discounted over 20% lost about $19.6K last year. That's the why, and it sharpens your ask: "Cap Central's discounts at 20%."</span></li>
+<li>Go back to your dashboard and update the ask with what you found.</li>
 </ol>
 <div class="callout"><strong>Part 1: Save your work, then publish it</strong>
 <p>Same steps as <a href="hoa-2.html#fernway">HoA 2</a>. Save it as <strong>Lastname_HoA3_Part1</strong>, and title it <strong>Superstore: Where We're Growing and Slipping</strong>.</p></div>
@@ -201,7 +203,7 @@ numbers in "You should see" are rounded.</p></div>
 <p><strong>Where you'd see this at any company:</strong> A monthly business review for a retail chain. A VP who blames the website redesign for falling sales. A nonprofit's quarterly scorecard for its board. Any time a leader asks "how are we doing?" and someone has already decided why.</p>
 <p><strong>What you're practicing:</strong> executive dashboards, KPIs with comparisons, this year vs. last year, and testing a stakeholder's explanation.</p></div>
 
-<p><strong>No class Monday (Martin Luther King Jr. Day).</strong> Wednesday runs: your pod's
+<p><strong>No class Monday (Martin Luther King Jr. Day).</strong> Wednesday runs: your
 <a href="speaking.html">pod meeting</a> (present last week's chart in 90 seconds, point first,
 recommendation last), then the lecture, then the tutorial above. Your analysis is homework this week.</p>
 <h3 id="track">Then: your task for Camille</h3>
@@ -213,7 +215,7 @@ they'd compare your numbers to. Keep track of the questions you ask. This is you
 surprising. That's your twist candidate. Use the <a href="chapter2-choosing-the-right-visual.html#explore-moves">five moves</a>: total, split, over time, compare, find the odd one.</li>
 <li><strong>Storyboard on paper.</strong> Five to seven notes, each marked plot, twist, or ending, each
 matched to a chart or number. List at least one thing you cut. Take a photo.</li>
-<li><strong>Red-team it.</strong> Use the prompt in section 8. Change your storyboard where the critique
+<li><strong>Red-team it.</strong> Use the prompt in <a href="chapter3-building-dashboards-that-tell-a-story.html#ai">Chapter 3, section 8</a>. Change your storyboard where the critique
 is right. Write down what you rejected and why.</li>
 <li><strong>Build and publish.</strong> Three or four views, laid out so the point sits at the top.
 Every key number has a comparison. Every chart has a title, labels, and a source. <a href="portfolio.html#publish">Publish to Tableau Public</a>. Save it as <strong>Lastname_HoA3_Part2</strong>.</li>
