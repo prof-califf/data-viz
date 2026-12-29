@@ -86,15 +86,16 @@ business questions fall into a handful of types, and each type has one or two ch
 <img src="img/ch2-chart-gallery.png" alt="Six small charts built from 2025 electric car sales. A horizontal bar chart comparing countries, with China highlighted. A line chart of world sales rising from near zero in 2010 to 21 million in 2025. A stacked bar showing China at 63 percent of world sales, Europe 20 percent, United States 7 percent, and everywhere else 10 percent. A histogram showing most countries sold under 50 thousand EVs. A scatterplot of 2020 sales against 2025 sales on log scales, showing countries that sold more in 2020 also sold more in 2025. A big number: 21.2 million electric cars sold worldwide in 2025, up 21 percent from 2024.">
 <figcaption>Six question types, six charts, one dataset. Data: IEA Global EV Outlook 2026, via Our World in Data.</figcaption>
 </figure>
-<table class="sumtable">
-<tr><th>The question</th><th>Usually use</th><th>Watch out for</th></tr>
-<tr><td>How do these items compare?</td><td>Bar chart (horizontal if labels are long), sorted</td><td>Unsorted bars; too many bars</td></tr>
-<tr><td>How did it change over time?</td><td>Line chart</td><td>Too many lines; uneven time gaps</td></tr>
-<tr><td>What are the parts of the whole?</td><td>Stacked bar; sometimes a pie with 2 or 3 slices</td><td>Pies with many slices; parts that don't add to 100%</td></tr>
-<tr><td>How are values spread out?</td><td>Histogram or box plot</td><td>Reporting only the average</td></tr>
-<tr><td>Do two measures move together?</td><td>Scatterplot</td><td>Reading cause into it (see Chapter 1)</td></tr>
-<tr><td>What's the one number that matters?</td><td>The number itself, big, with a sentence</td><td>Making a chart when a number would do</td></tr>
+<table class="sumtable viztable">
+<tr><th>If the question is...</th><th>Use this</th><th>Example from the charts above</th></tr>
+<tr><td class="vt-q">Which is biggest? How do these compare?</td><td><div class="vt-use"><svg aria-hidden="true" viewBox="0 0 60 40"><rect x="4" y="4" width="50" height="8" fill="#D61F69"/><rect x="4" y="16" width="34" height="8" fill="#c9ced6"/><rect x="4" y="28" width="22" height="8" fill="#c9ced6"/></svg><div><strong>Bar chart</strong><span>Sorted, biggest on top</span></div></div></td><td>&ldquo;Which countries sold the most EVs in 2025?&rdquo;</td></tr>
+<tr><td class="vt-q">How did it change over time?</td><td><div class="vt-use"><svg aria-hidden="true" viewBox="0 0 60 40"><polyline points="4,32 16,26 28,28 40,16 56,6" fill="none" stroke="#D61F69" stroke-width="3.5" stroke-linejoin="round"/><polyline points="4,36 56,36" stroke="#c9ced6" stroke-width="2"/></svg><div><strong>Line chart</strong><span>Time runs left to right</span></div></div></td><td>&ldquo;How have world EV sales changed since 2010?&rdquo;</td></tr>
+<tr><td class="vt-q">What is it made of?</td><td><div class="vt-use"><svg aria-hidden="true" viewBox="0 0 60 40"><rect x="4" y="12" width="28" height="16" fill="#D61F69"/><rect x="32" y="12" width="14" height="16" fill="#e889ae"/><rect x="46" y="12" width="10" height="16" fill="#c9ced6"/></svg><div><strong>Stacked bar</strong><span>Or a pie, with only 2 or 3 slices</span></div></div></td><td>&ldquo;What share of 2025 sales came from China?&rdquo;</td></tr>
+<tr><td class="vt-q">What's typical? How spread out is it?</td><td><div class="vt-use"><svg aria-hidden="true" viewBox="0 0 60 40"><rect x="4" y="28" width="8" height="8" fill="#c9ced6"/><rect x="13" y="16" width="8" height="20" fill="#c9ced6"/><rect x="22" y="6" width="8" height="30" fill="#D61F69"/><rect x="31" y="14" width="8" height="22" fill="#c9ced6"/><rect x="40" y="24" width="8" height="12" fill="#c9ced6"/><rect x="49" y="31" width="8" height="5" fill="#c9ced6"/></svg><div><strong>Histogram</strong><span>Or a box plot</span></div></div></td><td>&ldquo;How many EVs does a typical country sell?&rdquo;</td></tr>
+<tr><td class="vt-q">Do two things move together?</td><td><div class="vt-use"><svg aria-hidden="true" viewBox="0 0 60 40"><circle cx="8" cy="32" r="3" fill="#D61F69"/><circle cx="14" cy="28" r="3" fill="#c9ced6"/><circle cx="20" cy="30" r="3" fill="#c9ced6"/><circle cx="24" cy="22" r="3" fill="#D61F69"/><circle cx="30" cy="24" r="3" fill="#c9ced6"/><circle cx="34" cy="18" r="3" fill="#c9ced6"/><circle cx="40" cy="16" r="3" fill="#D61F69"/><circle cx="44" cy="12" r="3" fill="#c9ced6"/><circle cx="50" cy="10" r="3" fill="#c9ced6"/><circle cx="54" cy="6" r="3" fill="#D61F69"/><circle cx="18" cy="18" r="3" fill="#c9ced6"/><circle cx="46" cy="22" r="3" fill="#c9ced6"/></svg><div><strong>Scatterplot</strong><span>One dot per item</span></div></div></td><td>&ldquo;Did countries that sold more in 2020 also sell more in 2025?&rdquo;</td></tr>
+<tr><td class="vt-q">What's the one number that matters?</td><td><div class="vt-use"><svg aria-hidden="true" viewBox="0 0 60 40"><text x="30" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#D61F69">21M</text></svg><div><strong>Big number</strong><span>Plus a sentence that says what it means</span></div></div></td><td>&ldquo;How many EVs were sold worldwide in 2025?&rdquo;</td></tr>
 </table>
+<p>Think you have it? <a href="#tryit">Try the matching game</a> in section 8.</p>
 <p>That last row surprises people. Sometimes the best visual is no chart at all. If your audience
 needs one number, show them one number, large, with a sentence that says what it means.</p>
 <p>Notice that question types don't care about your data's subject. A line chart works for EV sales,
@@ -258,44 +259,95 @@ in the room and one that still works when it's forwarded to someone who has neve
 <h2 id="tryit"><span class="num">8</span>Try it: pick the chart</h2>
 <div class="tryit" id="quiz">
 <div class="tryit-head">Try it &middot; Match the question to the chart</div>
-<p class="tryit-intro">Each question comes from a real business request. Pick the chart you'd start with.</p>
-<div id="quizbox"></div>
-<p class="tryit-note">There can be more than one good answer. The feedback explains the usual best start.</p>
-<noscript><p class="tryit-intro">This quiz needs JavaScript. The table in section 2 has the same answers.</p></noscript>
+<p class="tryit-intro">Each question comes from a real business request. Drag it onto the chart you'd start with.
+On a phone, tap a question, then tap a chart.</p>
+<div id="match">
+<div class="mt-cards" id="mt-cards"></div>
+<p class="mt-fb" id="mt-fb" aria-live="polite">Six questions, six charts.</p>
+<div class="mt-tiles">
+<div class="mt-tile" data-c="0"><button type="button" class="mt-target"><svg aria-hidden="true" viewBox="0 0 60 40"><rect x="4" y="4" width="50" height="8" fill="#D61F69"/><rect x="4" y="16" width="34" height="8" fill="#c9ced6"/><rect x="4" y="28" width="22" height="8" fill="#c9ced6"/></svg><strong>Bar chart</strong></button><div class="mt-slot">Drop a question here</div></div>
+<div class="mt-tile" data-c="1"><button type="button" class="mt-target"><svg aria-hidden="true" viewBox="0 0 60 40"><polyline points="4,32 16,26 28,28 40,16 56,6" fill="none" stroke="#D61F69" stroke-width="3.5" stroke-linejoin="round"/><polyline points="4,36 56,36" stroke="#c9ced6" stroke-width="2"/></svg><strong>Line chart</strong></button><div class="mt-slot">Drop a question here</div></div>
+<div class="mt-tile" data-c="2"><button type="button" class="mt-target"><svg aria-hidden="true" viewBox="0 0 60 40"><rect x="4" y="12" width="28" height="16" fill="#D61F69"/><rect x="32" y="12" width="14" height="16" fill="#e889ae"/><rect x="46" y="12" width="10" height="16" fill="#c9ced6"/></svg><strong>Stacked bar</strong></button><div class="mt-slot">Drop a question here</div></div>
+<div class="mt-tile" data-c="3"><button type="button" class="mt-target"><svg aria-hidden="true" viewBox="0 0 60 40"><rect x="4" y="28" width="8" height="8" fill="#c9ced6"/><rect x="13" y="16" width="8" height="20" fill="#c9ced6"/><rect x="22" y="6" width="8" height="30" fill="#D61F69"/><rect x="31" y="14" width="8" height="22" fill="#c9ced6"/><rect x="40" y="24" width="8" height="12" fill="#c9ced6"/><rect x="49" y="31" width="8" height="5" fill="#c9ced6"/></svg><strong>Histogram</strong></button><div class="mt-slot">Drop a question here</div></div>
+<div class="mt-tile" data-c="4"><button type="button" class="mt-target"><svg aria-hidden="true" viewBox="0 0 60 40"><circle cx="8" cy="32" r="3" fill="#D61F69"/><circle cx="14" cy="28" r="3" fill="#c9ced6"/><circle cx="20" cy="30" r="3" fill="#c9ced6"/><circle cx="24" cy="22" r="3" fill="#D61F69"/><circle cx="30" cy="24" r="3" fill="#c9ced6"/><circle cx="34" cy="18" r="3" fill="#c9ced6"/><circle cx="40" cy="16" r="3" fill="#D61F69"/><circle cx="44" cy="12" r="3" fill="#c9ced6"/><circle cx="50" cy="10" r="3" fill="#c9ced6"/><circle cx="54" cy="6" r="3" fill="#D61F69"/><circle cx="18" cy="18" r="3" fill="#c9ced6"/><circle cx="46" cy="22" r="3" fill="#c9ced6"/></svg><strong>Scatterplot</strong></button><div class="mt-slot">Drop a question here</div></div>
+<div class="mt-tile" data-c="5"><button type="button" class="mt-target"><svg aria-hidden="true" viewBox="0 0 60 40"><text x="30" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#D61F69">21M</text></svg><strong>Big number</strong></button><div class="mt-slot">Drop a question here</div></div>
+</div>
+<button type="button" class="mt-reset" id="mt-reset">Start over</button>
+</div>
+<noscript><p class="tryit-intro">This game needs JavaScript. The table in section 2 has the same answers.</p></noscript>
 </div>
 <script>
 (function(){
+  // [question, matching chart, hint after a wrong try, why it's right]
   var Q=[
-    ["Our ER director asks: did patient visits go up or down each month over the last three years?","Line chart",["Pie chart","Line chart","Scatterplot"],"Change over time is a line chart's job. Pies can't show time at all."],
-    ["Which of our 8 referral departments gets the most patients?","Sorted bar chart",["Sorted bar chart","Pie chart","Line chart"],"Comparing items: a sorted bar chart. With 8 categories, a pie makes people compare angles they can't judge."],
-    ["How long do patients usually wait? Some wait a few minutes, some a few hours.","Histogram",["Big number (the average)","Histogram","Stacked bar"],"Spread-out values need a distribution chart. One average would hide the long waits."],
-    ["Do countries with more EV chargers sell more EVs?","Scatterplot",["Scatterplot","Two-axis line chart","Bar chart"],"Two measures moving together: a scatterplot. And remember Chapter 1: together is not the same as caused."],
-    ["What share of our patients are fast-tracked vs. standard?","Stacked bar or a 2-slice pie",["Stacked bar or a 2-slice pie","Histogram","Line chart"],"Part of a whole with two parts: a stacked bar works, and a pie is fine with only two slices."],
-    ["The CEO wants one thing on the slide: how many EVs sold worldwide last year.","Big number",["Bar chart of every country","Big number","Line chart"],"One number that matters? Show the number, large, with a sentence about what it means."]
+    ["Did patient visits go up or down each month over the last three years?",1,"Look for the word that signals time.","Change over time is a line chart's job."],
+    ["How long do patients usually wait? Some wait a few minutes, some a few hours.",3,"The waits are spread out. Which chart shows a spread?","Spread-out values need a histogram. One average would hide the long waits."],
+    ["Which of our 8 referral departments gets the most patients?",0,"You're comparing 8 separate groups.","Comparing items is a sorted bar chart's job. With 8 slices, a pie would be hard to read."],
+    ["Do countries with more EV chargers sell more EVs?",4,"There are two measures here: chargers and sales.","Two measures moving together: a scatterplot. Remember Chapter 1: together is not the same as caused."],
+    ["What share of our patients are fast-tracked vs. standard?",2,"\"Share\" means parts of a whole.","Parts of a whole: a stacked bar. A pie works here too, since there are only two slices."],
+    ["The CEO wants one thing on the slide: how many EVs sold worldwide last year.",5,"How many numbers does the CEO need?","One number that matters? Show it large, with a sentence about what it means."]
   ];
-  var box=document.getElementById('quizbox'); if(!box) return;
-  var right=0, done=0;
-  var score=document.createElement('p'); score.className='score';
-  Q.forEach(function(q){
-    var d=document.createElement('div'); d.className='q';
-    var p=document.createElement('p'); p.textContent=q[0]; d.appendChild(p);
-    var o=document.createElement('div'); o.className='opts'; d.appendChild(o);
-    var fb=document.createElement('div'); fb.className='fb'; fb.setAttribute('aria-live','polite');
-    q[2].forEach(function(opt){
-      var b=document.createElement('button'); b.type='button'; b.textContent=opt;
-      b.addEventListener('click',function(){
-        if(d.dataset.done) return; d.dataset.done='1'; done++;
-        var ok=opt===q[1]; if(ok) right++;
-        b.className=ok?'right':'wrong';
-        [].forEach.call(o.children,function(x){ if(x.textContent===q[1]) x.className='right'; x.disabled=true; });
-        fb.textContent=(ok?'Yes. ':'Not quite. ')+q[3];
-        score.textContent=done===Q.length?('You matched '+right+' of '+Q.length+'.'):'';
-      });
-      o.appendChild(b);
+  var root=document.getElementById('match'); if(!root) return;
+  var cards=document.getElementById('mt-cards'), fb=document.getElementById('mt-fb');
+  var tiles=[].slice.call(root.querySelectorAll('.mt-tile')), picked=null, done, first;
+  function say(t,k){ fb.textContent=t; fb.className='mt-fb'+(k?' '+k:''); }
+  function pick(c){ if(picked){ picked.classList.remove('on'); picked.setAttribute('aria-pressed','false'); }
+    picked=c; if(c){ c.classList.add('on'); c.setAttribute('aria-pressed','true'); } }
+  function place(c,tile){
+    var q=Q[+c.dataset.q]; if(tile.classList.contains('right')) return;
+    if(+tile.dataset.c===q[1]){
+      done++; if(!c.dataset.missed) first++;
+      tile.classList.add('right'); tile.querySelector('.mt-slot').textContent=q[0];
+      tile.querySelector('.mt-target').disabled=true; pick(null); c.remove();
+      say('Yes. '+q[3]+(done===Q.length?' All six matched, '+first+' on the first try.':''),'good');
+    } else { c.dataset.missed='1'; pick(null);
+      say('Not quite. '+q[2]+' Try again.','bad'); }
+  }
+  function tileAt(x,y){ var e=document.elementFromPoint(x,y); return e&&e.closest?e.closest('.mt-tile'):null; }
+  function drag(c){
+    var sx,sy,id=null,moved=false,over=null;
+    function hover(t){ if(over!==t){ if(over) over.classList.remove('over'); over=t; if(t) t.classList.add('over'); } }
+    function end(){ id=null; hover(null); c.classList.remove('dragging'); c.style.transform=''; }
+    c.addEventListener('pointerdown',function(e){
+      if(e.button) return;
+      // touch drags only from the grip, so the page still scrolls
+      if(e.pointerType==='touch'&&!e.target.closest('.mt-grip')) return;
+      id=e.pointerId; sx=e.pageX; sy=e.pageY; moved=false; c.setPointerCapture(id);
     });
-    d.appendChild(fb); box.appendChild(d);
-  });
-  box.appendChild(score);
+    c.addEventListener('pointermove',function(e){
+      if(e.pointerId!==id) return;
+      var dx=e.pageX-sx, dy=e.pageY-sy;
+      if(!moved&&Math.abs(dx)+Math.abs(dy)<6) return;
+      moved=true; c.classList.add('dragging'); c.style.transform='translate('+dx+'px,'+dy+'px)';
+      if(e.clientY>innerHeight-50) scrollBy(0,12); else if(e.clientY<90) scrollBy(0,-12);
+      hover(tileAt(e.clientX,e.clientY));
+    });
+    c.addEventListener('pointerup',function(e){
+      if(e.pointerId!==id) return;
+      var t=moved?tileAt(e.clientX,e.clientY):null; end(); if(t) place(c,t);
+    });
+    c.addEventListener('pointercancel',end);
+    c.addEventListener('click',function(){
+      if(moved){ moved=false; return; }
+      pick(picked===c?null:c); if(picked) say('Now choose a chart for that question.');
+    });
+  }
+  tiles.forEach(function(t){ t.addEventListener('click',function(){
+    if(t.classList.contains('right')) return;
+    if(picked) place(picked,t); else say('Pick a question first, then a chart.');
+  }); });
+  function start(){
+    done=0; first=0; picked=null; cards.textContent=''; say('Six questions, six charts.');
+    tiles.forEach(function(t){ t.classList.remove('right'); t.querySelector('.mt-slot').textContent='Drop a question here'; t.querySelector('.mt-target').disabled=false; });
+    Q.forEach(function(q,i){
+      var c=document.createElement('button'); c.type='button'; c.className='mt-card'; c.dataset.q=i; c.setAttribute('aria-pressed','false');
+      var g=document.createElement('span'); g.className='mt-grip'; g.setAttribute('aria-hidden','true'); g.textContent='\u2847\u2847';
+      var x=document.createElement('span'); x.textContent=q[0];
+      c.appendChild(g); c.appendChild(x); cards.appendChild(c); drag(c);
+    });
+  }
+  document.getElementById('mt-reset').addEventListener('click',start);
+  start();
 })();
 </script>
 
