@@ -96,7 +96,7 @@ def menu(items, current):
 def nav(current):
     return f'''<nav class="topnav" aria-label="Site">
   <div class="topnav-in">
-    <a class="topnav-brand" href="index.html">{SHORT}</a>
+    <a class="topnav-brand" href="./">{SHORT}</a>
     <div class="dd">
       <button class="dd-btn" aria-expanded="false" aria-haspopup="true" data-dd="ddk">Course<span class="caret">&#9660;</span></button>
       <div class="dd-menu" id="ddk">
