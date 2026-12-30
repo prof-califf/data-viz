@@ -1,6 +1,6 @@
 # Data Visualization & Storytelling in an AI World
 
-A free digital textbook for MIS 435 (Data Visualization and Decision Making) at Western Washington
+A free digital textbook for MIS 435 (Data Visualization for Decision Making) at Western Washington
 University, College of Business and Economics.
 
 **Live site:** https://prof-califf.github.io/data-viz/
