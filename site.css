@@ -603,3 +603,6 @@ html[data-theme=dark] .mt-fb.good{color:#6fd3a3}html[data-theme=dark] .mt-fb.bad
 .mt-tile.right .mt-slot{border:0;color:var(--ink)}
 .mt-reset{margin-top:.9rem;font:500 14.5px var(--sans);background:none;color:var(--ink);border:1px solid var(--gray);border-radius:4px;padding:.4rem .8rem;cursor:pointer}
 @media(max-width:640px){.mt-cards{grid-template-columns:1fr}.mt-tiles{grid-template-columns:1fr 1fr}.viztable td{padding:.6rem .35rem}.viztable .vt-use{flex-direction:column;align-items:flex-start;gap:.2rem}}
+
+.duebadge a,.todo .todo-upload a,.upload-bar a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.duebadge a:hover,.todo .todo-upload a:hover,.upload-bar a:hover{color:inherit;text-decoration-thickness:3px}
