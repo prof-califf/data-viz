@@ -5,7 +5,7 @@
 <title>How to Use AI for Data Viz and Storytelling | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=a7a8c114">
+<link rel="stylesheet" href="site.css?v=849d40f0">
 </head>
 <body>
 <a href="#main" class="skiplink">Skip to content</a>
@@ -223,7 +223,7 @@ time. I used the AI Client to interview Camille. I wrote the email myself and as
       var c=(h.querySelector('.ttl')||h).cloneNode(true),l=c.querySelector('.bq-label');if(l)l.remove();
       var m=/^step-([0-9]+)$/.exec(h.id);groups[k].push({h:h,n:m?m[1]:'',t:c.textContent.trim()});});
     var steps=function(p){return (groups[p]||[]).filter(function(x){return x.n;});};
-    var fill=function(p){sub.textContent='';var w=document.createElement('span');w.className='pb-lab';w.textContent='Step';sub.appendChild(w);
+    var fill=function(p){sub.textContent='';var w=document.createElement('span');w.className='pb-lab';var pn=links[p].querySelector('.pb-n').textContent;w.innerHTML='<i>'+pn+' steps</i><u>Step</u>';sub.appendChild(w);
       steps(p).forEach(function(x){var a=document.createElement('a');a.href='#'+x.h.id;a.setAttribute('data-n',x.n);a.title=x.t;var b=document.createElement('b');b.textContent=x.n;var t=document.createElement('span');t.textContent=x.t.replace(/[“”]/g,'');a.appendChild(b);a.appendChild(t);a.setAttribute('aria-label','Step '+x.n+': '+x.t);sub.appendChild(a);});};
     var label=function(p,y){var cur='';(groups[p]||[]).forEach(function(x){if(x.h.getBoundingClientRect().top<=y)cur=x.n;});
       sub.querySelectorAll('a').forEach(function(a){var o=a.getAttribute('data-n')===cur;if(o&&!a.classList.contains('on')&&sub.scrollHeight>sub.clientHeight)sub.scrollTop=a.offsetTop-sub.clientHeight/2;a.classList.toggle('on',o);if(o)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current');});};

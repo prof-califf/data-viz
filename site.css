@@ -627,10 +627,13 @@ html[data-theme=dark] .mt-fb.good{color:#6fd3a3}html[data-theme=dark] .mt-fb.bad
 .pb-sub a:hover{background:#e6eef8}
 .pb-sub a.on{background:#1f4e8c;color:#fff}
 @media (max-width:700px){.pb-sub{gap:.1rem}}
+.pb-sub .pb-lab i,.pb-sub .pb-lab u{font-style:normal;text-decoration:none}
+.pb-sub .pb-lab i{display:none}
 .pb-sub a b{font-weight:600}
 .pb-sub a span{display:none}
 /* wide screens: the steps sit to the right of the lesson */
 @media (min-width:1180px){
+.pb-sub .pb-lab i{display:inline}.pb-sub .pb-lab u{display:none}
 .pb-sub{position:fixed;top:6rem;right:auto;left:calc(50% + 372px);width:min(230px,calc(50vw - 400px));max-height:calc(100vh - 8rem);overflow-y:auto;flex-direction:column;align-items:stretch;gap:.1rem;padding:0;border-bottom:0;background:none}
 .pb-sub .pb-lab{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:0 .5rem .3rem;margin:0}
 .pb-sub a{flex:none;display:flex;gap:.5rem;text-align:left;font-size:.8rem;font-weight:400;line-height:1.35;padding:.35rem .5rem;color:#555}
