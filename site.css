@@ -616,3 +616,4 @@ html[data-theme=dark] .mt-fb.good{color:#6fd3a3}html[data-theme=dark] .mt-fb.bad
 .videolink{font-size:.9rem;margin-top:.5rem}
 @media print{.videobox{display:none}}
 .chapwrap img.ui-icon,img.ui-icon{display:inline-block;width:auto;height:1.6em;max-width:none;margin:0 .15em;padding:0;vertical-align:middle;border:1px solid #c9c9c9;border-radius:4px;box-shadow:none;background:#e6e6e6}
+.chapwrap img.ui-shot,img.ui-shot{display:block;width:344px;max-width:100%;height:auto;margin:.6em 0;border:1px solid #c9c9c9;border-radius:4px;box-shadow:none}
