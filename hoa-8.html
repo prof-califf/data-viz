@@ -5,7 +5,7 @@
 <title>HoA 8: Fact-check the AI, then your own story | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=d07a6ac0">
+<link rel="stylesheet" href="site.css?v=6c3d0208">
 </head>
 <body>
 <a href="#main" class="skiplink">Skip to content</a>
@@ -108,7 +108,8 @@
 <p><strong>Your role.</strong> You're a junior analyst at Superstore. Your boss, the VP of Sales, turned on an AI summary feature and forwarded you what it wrote.</p>
 </div>
 <div class="vp-q"><p class="vp-q-label">From your boss, the VP of Sales</p>
-<p class="vp-q-text">&ldquo;Can I send this to the leadership team?&rdquo;</p></div>
+<p class="vp-q-text">&ldquo;Can I send this to the leadership team?&rdquo;</p>
+<p class="vp-q-note">That's a <strong>business question</strong>: a real decision someone has to make. Each step below tackles one smaller question in quotes, and together they add up to your answer.</p></div>
 <div class="tut-more">
 <p>She's about to send it to the leadership team. Before she does, check every claim against the data.</p>
 <p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
@@ -120,36 +121,57 @@
 sales. (2) Furniture is our most profitable category, with Tables as a star performer thanks to strong sales. (3)
 Heavy discounting is clearly driving profit by bringing in more volume. (4) The Central region is our biggest
 profit center. Recommendation: increase discounts on Furniture to grow profit further."</em></p></div>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl">Claim 1, Technology leads in sales</span></h3>
+<h3 class="sh" id="step-1"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Does Technology really lead in sales?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 8, section 1</span> <a href="chapter8-ai-and-the-data-storyteller.html#summary">The summary that sounded right</a></p>
+<p><strong>Where this fits:</strong> the AI's summary has four claims. Take them one at a time. Start with the simplest one, because it only needs one chart.</p>
 <ol class="steps">
 <li>Connect to Sample - Superstore. <em>Category</em> to Rows, <em>Sales</em> to Columns, sort. <span class="see">which category is on top?</span></li>
 <li>Rename the sheet <strong>Claim 1</strong>. Write: true, false, or misleading, and one sentence of evidence.</li>
 </ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl">Claim 2, Furniture and Tables</span></h3>
+<h3 class="sh" id="step-2"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Is Furniture our most profitable category, and is Tables a star?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 8, section 1</span> <a href="chapter8-ai-and-the-data-storyteller.html#summary">The summary that sounded right</a></p>
+<p><strong>Where this fits:</strong> selling a lot and making money aren't the same thing. This claim mixes them up, so check sales and profit side by side.</p>
 <ol class="steps">
 <li>Duplicate Claim 1. Swap <em>Sales</em> for <em>Profit</em>. <span class="see">is Furniture most profitable?</span></li>
 <li>New sheet. <em>Sub-Category</em> to Rows. Drag <em>Sales</em> to Columns, then drag <em>Profit</em> to Columns next to it. <span class="see">two bar charts side by side. Find Tables in both.</span></li>
 <li>Rename it <strong>Claim 2</strong>. Is "star performer" true, false, or misleading?</li>
 </ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl">Claim 3, discounts drive profit</span></h3>
+<h3 class="sh" id="step-3"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Do bigger discounts bring in more profit?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 8, section 4</span> <a href="chapter8-ai-and-the-data-storyteller.html#ab">A/B testing: how you earn the word "because"</a></p>
+<p><strong>Where this fits:</strong> this claim has a cause in it: discounts are "driving" profit. First see if the pattern is even there. Then ask if it could prove a cause.</p>
 <ol class="steps">
 <li>New sheet. Right-click <em>Discount</em> in the Data pane and choose <em>Convert to Dimension</em>. Drag it to Columns.</li>
 <li>Drag <em>Profit</em> to Rows. <span class="see">what happens to profit as discounts grow?</span></li>
 <li>Even if the pattern went the other way, could the chart prove that discounts <em>cause</em> profit? What would you need? (Hint: section 4.) Rename it <strong>Claim 3</strong>.</li>
 </ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl">Claim 4, Central is the biggest profit center</span></h3>
+<h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Is Central our biggest profit center?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 8, section 1</span> <a href="chapter8-ai-and-the-data-storyteller.html#summary">The summary that sounded right</a></p>
+<p><strong>Where this fits:</strong> this one is easy to check, and easy to believe if you don't. One sorted bar chart settles it.</p>
 <ol class="steps">
 <li>New sheet. <em>Region</em> to Rows, <em>Profit</em> to Columns, sort. Rename it <strong>Claim 4</strong>.</li>
 </ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl">Rewrite it</span></h3>
+<h3 class="sh" id="step-5"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;So what should I send instead?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 8, section 2</span> <a href="chapter8-ai-and-the-data-storyteller.html#split">What AI does well, and what you own</a></p>
+<p><strong>Where this fits:</strong> you've checked every claim. Your boss still needs something to send, so finding the mistakes is only half the job.</p>
 <ol class="steps">
 <li>Look at your four verdicts. Then write the summary the VP should actually send: a Big Idea (B) and a recommendation (E) that the data supports.</li>
 </ol>
+<h3 id="recap">What you just did: the analyst's loop</h3>
+<p>Your boss asked if she could send the AI's summary. You checked it one claim at a time:</p>
+<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into smaller questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
+<details class="moves"><summary>Check your thinking: open this after you have your own verdicts</summary>
+<table class="sumtable">
+<tr><th>Step</th><th>Smaller question</th><th>How you answered it</th><th>What you found</th></tr>
+<tr><td>1</td><td>Does Technology lead in sales?</td><td>Sorted bar chart</td><td>True. It has the highest sales of the three categories</td></tr>
+<tr><td>2</td><td>Is Furniture the most profitable, and is Tables a star?</td><td>Sales and profit, side by side</td><td>False. Furniture makes the least profit, and Tables loses about $17.8K</td></tr>
+<tr><td>3</td><td>Do bigger discounts bring in more profit?</td><td>Profit at each discount</td><td>False. Orders discounted by 30% or more lose money. And a chart like this couldn't prove a cause either way</td></tr>
+<tr><td>4</td><td>Is Central the biggest profit center?</td><td>Sorted bar chart</td><td>False. Central makes the least profit of the four regions. West makes the most</td></tr>
+<tr><td>5</td><td>What should she send instead?</td><td>A Big Idea and an ask</td><td>A summary the data supports</td></tr>
+</table>
+<p><strong>The answer for your boss:</strong> no, don't send it. One claim out of four is true, and its advice, more discounts on Furniture, would likely make things worse.</p>
+</details>
+<p>Notice how it fooled you, if it did. The summary sounded sure of itself, and its first claim was true. That's what makes the next three easy to believe.</p>
+
 <div class="callout"><strong>Part 1: Save your work, then publish it</strong>
 <p>Same steps as <a href="hoa-2.html#fernway">HoA 2</a>. Save it as <strong>Lastname_HoA8_Part1</strong>, and title it <strong>Superstore: Fact-Checking an AI Summary</strong>.</p></div>
 
@@ -166,14 +188,14 @@ the meeting saves everyone.</p>
 <p><strong>Where you'd see this at any company:</strong> a peer review before the board deck goes out, a QA
 check on a monthly report, a red-team review of a big recommendation.</p></div>
 
-<h3 id="track">Then: your task</h3>
+<h3 id="track">Your task, step by step</h3>
 <ol class="deliver">
 <li><strong>List the claims.</strong> Pull five claims from your team's draft report or pitch: every number, every comparison, and every "because."</li>
-<li><strong>Test each one.</strong> For each, build or point to the chart that tests it. Mark it <strong>true</strong>, <strong>false</strong>, <strong>misleading</strong> (true numbers, wrong conclusion), or <strong>can't tell</strong> (the data can't answer it), with one sentence of evidence. Split the claims with your teammates so every claim gets checked.</li>
+<li><strong>Test each one.</strong> <span class="movefrom">(Part 1, <a href="#step-1">Step 1</a>, <a href="#step-2">Step 2</a>, <a href="#step-3">Step 3</a>)</span> For each, build or point to the chart that tests it. Mark it <strong>true</strong>, <strong>false</strong>, <strong>misleading</strong> (true numbers, wrong conclusion), or <strong>can't tell</strong> (the data can't answer it), with one sentence of evidence. Split the claims with your teammates so every claim gets checked.</li>
 <li><strong>Run the AI review.</strong> Have AI critique your team's dashboard and push your story, then push back. The steps are <a href="#ai-review">below</a>.</li>
 </ol>
 <ol class="deliver" start="4">
-<li><strong>Fix it.</strong> Tell your team what has to change, and make the fix in your Milestone 3 report and pitch.</li>
+<li><strong>Fix it.</strong> <span class="movefrom">(Part 1, <a href="#step-5">Step 5</a>)</span> Tell your team what has to change, and make the fix in your Milestone 3 report and pitch.</li>
 </ol>
 <p><strong>Wednesday:</strong> project work time for the whole class, ending with a dress rehearsal for your
 week 7 partner team, with a timer. They ask the toughest questions they can.</p>

@@ -606,3 +606,5 @@ html[data-theme=dark] .mt-fb.good{color:#6fd3a3}html[data-theme=dark] .mt-fb.bad
 
 .duebadge a,.todo .todo-upload a,.upload-bar a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .duebadge a:hover,.todo .todo-upload a:hover,.upload-bar a:hover{color:inherit;text-decoration-thickness:3px}
+
+.movefrom{color:var(--muted);font-size:.92em}

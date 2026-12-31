@@ -5,7 +5,7 @@
 <title>HoA 6: What's the mix, and where is it moving? | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=d07a6ac0">
+<link rel="stylesheet" href="site.css?v=6c3d0208">
 </head>
 <body>
 <a href="#main" class="skiplink">Skip to content</a>
@@ -110,7 +110,8 @@
 <p><strong>Your role.</strong> You're a junior analyst at Superstore. The new CEO wants to understand the business, and she asks you first.</p>
 </div>
 <div class="vp-q"><p class="vp-q-label">From the new CEO</p>
-<p class="vp-q-text">&ldquo;Where does our money actually come from, and where are we losing it?&rdquo;</p></div>
+<p class="vp-q-text">&ldquo;Where does our money actually come from, and where are we losing it?&rdquo;</p>
+<p class="vp-q-note">That's a <strong>business question</strong>: a real decision someone has to make. Each step below tackles one smaller question in quotes, and together they add up to your answer.</p></div>
 <div class="tut-more">
 <p>You'll show the parts five ways and decide which one answers her best.</p>
 <p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
@@ -118,37 +119,42 @@
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a treemap</li><li>Show shares with Percent of Total</li><li>Build a 100% stacked bar</li><li>Make a map that uses a rate, not a count</li><li>Build a waterfall chart</li></ul>
 </div>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl">Treemap</span></h3>
+<h3 class="sh" id="step-1"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What do we sell a lot of, and is it making money?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 2</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#charts">Charts for parts of a whole</a></p>
+<p><strong>Where this fits:</strong> start with everything at once. A treemap shows size and profit together, so you can spot a big seller that loses money.</p>
 <ol class="steps">
 <li>Connect to Sample - Superstore. Click <em>Sub-Category</em>, then Ctrl-click (Cmd on a Mac) <em>Sales</em> and <em>Profit</em>. Open Show Me and click the treemap.</li>
 <li>Make sure <em>SUM(Sales)</em> is on Size and <em>SUM(Profit)</em> is on Color (drag them there if not). Click Color, Edit Colors, and pick a diverging palette. <span class="see">big boxes for big sellers, with money-losers in a different color.</span></li>
 <li>Rename the sheet <strong>Treemap</strong>. Which big boxes are losing money?</li>
 </ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl">Shares that add up</span></h3>
+<h3 class="sh" id="step-2"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How much of our sales comes from each category?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 6</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#addup">Make sure the parts add up</a></p>
+<p><strong>Where this fits:</strong> the treemap shows a lot of small pieces. The CEO will want the simple version first: three categories, and what share each one brings in.</p>
 <ol class="steps">
 <li>New sheet. <em>Category</em> to Rows, <em>Sales</em> to Columns, sort.</li>
 <li>Drag <em>Sales</em> onto Label. Right-click that label pill, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. <span class="see">three shares that add to 100%.</span> <span class="means">Percent of Total divides each piece by the total of all the pieces in the chart, so the shares add to 100%.</span></li>
 <li>Rename the sheet <strong>Category Share</strong>.</li>
 <li><strong>Try it as a pie.</strong> Duplicate the sheet, open <em>Show Me</em>, and click the pie. <span class="see">three slices: about 36%, 32%, and 32%.</span> <span class="means">Without the labels, could you tell which slice is biggest? That's why the bar usually wins. A pie works when there are two or three slices and one is clearly bigger, or when the point is "about half" (Chapter 6, section 3).</span></li>
 </ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl">The mix by region (100% stacked bar)</span></h3>
+<h3 class="sh" id="step-3"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Does every region sell to the same kinds of customers?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 1</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#mix">The total hides the mix</a></p>
+<p><strong>Where this fits:</strong> the categories split almost evenly. Maybe the difference is who we sell to. Compare each region's mix, not its size.</p>
 <ol class="steps">
 <li>New sheet. <em>Region</em> to Rows, <em>Sales</em> to Columns, <em>Segment</em> to Color.</li>
 <li>Right-click <em>SUM(Sales)</em> on Columns, <em>Quick Table Calculation</em>, <em>Percent of Total</em>. Right-click it again, <em>Compute Using</em>, <em>Segment</em>. <span class="see">every bar is now 100%, split by segment.</span> <span class="means">Compute Using tells Tableau what "total" means. Computing by Segment means: within each region's bar, divide each segment by that region's total. So every bar adds to 100%, and you compare the mix, not the size.</span></li>
 <li>Drag <em>Sales</em> onto Label and repeat the Percent of Total steps so each piece is labeled. Does the mix differ by region? Rename the sheet <strong>Mix by Region</strong>.</li>
 </ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl">A fair map</span></h3>
+<h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Which states make money for their size, and which don't?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 5</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#maps">Parts on a map: count or rate?</a></p>
+<p><strong>Where this fits:</strong> the customer mix barely changes from region to region, so that's not where the problem is. Look at place instead. Big states will always have big numbers, so use a rate to be fair.</p>
 <ol class="steps">
 <li>New sheet. Double-click <em>State/Province</em> (or <em>State</em>). Drag <em>Profit</em> to Color. <span class="see">big states look dramatic.</span></li>
 <li>Now drag <em>Profit Ratio</em> onto Color to replace Profit. <span class="see">the picture changes. A rate compares states fairly, whatever their size.</span></li>
 <li>Rename the sheet <strong>Profit Ratio Map</strong>.</li>
 </ol>
-<h3 class="sh"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl">A waterfall</span></h3>
+<h3 class="sh" id="step-5"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How do all the parts add up to our total profit?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 4</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#waterfall">Waterfalls: what changed the total</a></p>
+<p><strong>Where this fits:</strong> you've seen who's big and where we lose money. Now put it together: start at zero, add what each product type makes, and subtract what it loses.</p>
 <ol class="steps">
 <li>New sheet. <em>Sub-Category</em> to Columns, <em>Profit</em> to Rows. Sort by profit, descending.</li>
 <li>Right-click <em>SUM(Profit)</em>, <em>Quick Table Calculation</em>, <em>Running Total</em>. <span class="means">A running total adds each bar to everything before it, so each bar shows where the total stands after that step.</span></li>
@@ -156,6 +162,20 @@
 <li>Create a calculated field called <strong>Negative Profit</strong>: <code>-[Profit]</code>. Drag it to Size. <span class="see">floating bars that step up and down.</span> <span class="means">The minus sign flips each profit. Used as Size on a Gantt bar, it draws each bar downward from the running total by that step's profit, which is what makes the bars float.</span></li>
 <li>Drag <em>Profit</em> to Color, then from the <em>Analysis</em> menu choose <em>Totals</em>, <em>Show Row Grand Totals</em>. <span class="see">a waterfall from zero to total profit, with each sub-category's push up or pull down.</span></li>
 </ol>
+<h3 id="recap">What you just did: the analyst's loop</h3>
+<p>The CEO asked two questions: where does the money come from, and where are we losing it? You looked at the parts five ways:</p>
+<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into smaller questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
+<table class="sumtable">
+<tr><th>Step</th><th>Smaller question</th><th>How you answered it</th><th>What you found</th></tr>
+<tr><td>1</td><td>What's big, and is it making money?</td><td>Treemap</td><td>Tables is one of our bigger sellers, and it loses money</td></tr>
+<tr><td>2</td><td>How much comes from each category?</td><td>Bar chart with shares</td><td>Almost even: about 36%, 32%, and 32%</td></tr>
+<tr><td>3</td><td>Does every region sell to the same customers?</td><td>100% stacked bar</td><td>Yes. Consumers are about half of sales everywhere</td></tr>
+<tr><td>4</td><td>Which states make money for their size?</td><td>Map of profit ratio</td><td>Texas loses the most dollars, but Ohio loses more on each dollar it sells</td></tr>
+<tr><td>5</td><td>How do the parts add up?</td><td>Waterfall</td><td>About $292K in total. Three product types pull it down, and Tables pulls the most, about $17.8K</td></tr>
+</table>
+<p><strong>The answer for the CEO:</strong> sales come almost evenly from three categories, but profit doesn't. Copiers, Phones, and Accessories bring in the most. Tables loses the most, and in a few states, like Texas and Ohio, we lose money overall.</p>
+<p>Notice what changed along the way. The shares in Step 2 made the business look balanced. It took profit, not sales, to show where the problem is. Now ask yourself: if you could show the CEO only one of these five, which one would it be?</p>
+
 <div class="callout"><strong>Part 1: Save your work, then publish it</strong>
 <p>Same steps as <a href="hoa-2.html#fernway">HoA 2</a>. Save it as <strong>Lastname_HoA6_Part1</strong>, and title it <strong>Superstore: Where the Money Comes From</strong>.</p></div>
 
@@ -177,15 +197,17 @@
 <a href="project.html#m2">rough-cut story</a> for a partner team (this replaces the pod meeting), then a shorter
 lecture and the tutorial above. Your analysis is homework, and the Milestone 2 write-up is due the same
 Sunday, so keep it focused: one main chart, done well.</p>
+<h3 id="track">Your task, step by step</h3>
+<p>Each step links to the Part 1 step where you learned the move. Try it on your own first. Still stuck after a few minutes? The exact clicks are in <a href="#moves">Tableau moves you'll need</a>, below the steps.</p>
 <ol class="deliver">
 <li><strong>Interview your AI Client.</strong> This week your client asks what their total is made of and
 how that's changing. Use Who, What, Why, How, and What if. Ask which parts they care about most and
 whether they think in counts or rates. Keep track of the questions you ask. Stuck on what to ask? Use the <a href="hoa-3.html#interview">question starters from HoA 3</a>.</li>
-<li><strong>Explore, no AI.</strong> Split your total at least three different ways. Look for a mix shift,
+<li><strong>Explore, no AI.</strong> <span class="movefrom">(Part 1, <a href="#step-1">Step 1</a>, <a href="#step-2">Step 2</a>)</span> Split your total at least three different ways. Look for a mix shift,
 or a part that's bigger or smaller than people would guess.</li>
 <li><strong>Story card.</strong> Write your A to E before you build. Your C must say whether you're using
 counts or rates, and why.</li>
-<li><strong>Build one part-to-whole chart</strong> that tells your story: sorted bar, 100% stacked bar,
+<li><strong>Build one part-to-whole chart</strong> <span class="movefrom">(Part 1, <a href="#step-2">Step 2</a>, <a href="#step-3">Step 3</a>, <a href="#step-5">Step 5</a>)</span> that tells your story: sorted bar, 100% stacked bar,
 treemap, pie (two or three slices only), or waterfall. Label shares directly. If you compare groups of
 different sizes, use rates.</li>
 <li><strong>Audit it.</strong> Check that categories don't overlap and the parts add up. Use the AI prompt
