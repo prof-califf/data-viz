@@ -865,12 +865,119 @@ def ch8_before_after():
     fig.subplots_adjust(wspace=0.3)
     save(fig, "ch8-before-after.png")
 
+def ch2_three_ways():
+    # Same twelve numbers, three designs. Idea: Brent Dykes. Needs SUPERSTORE, like ch2_mean_median.
+    path = os.environ.get("SUPERSTORE")
+    if not path:
+        print("skip ch2-three-ways.png (set SUPERSTORE=path/to/Orders.csv)")
+        return
+    d = pd.read_csv(path)
+    if not pd.api.types.is_numeric_dtype(d["Sales"]):
+        d["Sales"] = d["Sales"].str.replace(r"[$,]", "", regex=True).astype(float)
+    regs = ["West", "East", "Central", "South"]
+    cats = ["Furniture", "Office Supplies", "Technology"]
+    t = d.pivot_table(index="Region", columns="Category", values="Sales", aggfunc="sum").loc[regs, cats] / 1e3
+    assert [t.loc[r].idxmax() for r in regs] == ["Furniture"] + ["Technology"] * 3
+    assert [t[c].idxmax() for c in cats] == ["West", "West", "East"]
+    ccol = dict(zip(cats, ["#8a9097", "#cfd3d7", ACCENT]))
+    rcol = dict(zip(regs, [ACCENT, "#7fa8d1", "#a9aeb4", "#d5d8dc"]))
+    fig, axs = plt.subplots(3, 1, figsize=(9, 13))
+    fig.subplots_adjust(hspace=0.55)
+
+    def grouped(ax, outer, inner, val, col, title, sub):
+        w = 0.8 / len(inner)
+        for j, n in enumerate(inner):
+            xs = [i - 0.4 + w * (j + 0.5) for i in range(len(outer))]
+            vs = [val(o, n) for o in outer]
+            ax.bar(xs, vs, width=w * 0.94, color=col[n], label=n)
+            for x, v in zip(xs, vs):
+                ax.text(x, v + 5, f"${v:.0f}K", ha="center", fontsize=9, color=MUTED)
+        ax.set_xticks(range(len(outer)))
+        ax.set_xticklabels(outer, fontsize=11.5)
+        ax.set_ylim(0, 300)
+        ax.legend(frameon=False, ncol=len(inner), fontsize=10, loc="upper left", bbox_to_anchor=(-0.01, 1.1))
+        finish(ax, title, sub)
+
+    def finish(ax, title, sub):
+        ax.set_yticks([])
+        ax.spines["left"].set_visible(False)
+        ax.tick_params(length=0)
+        ax.set_title(title, fontsize=13.5, fontweight="bold", color=INK, pad=48)
+        ax.text(0, 1.115, sub, transform=ax.transAxes, fontsize=10.5, color=MUTED)
+
+    grouped(axs[0], regs, cats, lambda o, n: t.loc[o, n], ccol,
+            "1. Technology is the top seller everywhere but the West", "Total sales, grouped by region")
+    grouped(axs[1], cats, regs, lambda o, n: t.loc[n, o], rcol,
+            "2. The West leads two categories, and the East leads technology", "Total sales, grouped by category")
+    ax = axs[2]
+    base = [0] * 4
+    for c in cats:
+        vs = t[c].tolist()
+        ax.bar(regs, vs, bottom=base, color=ccol[c], width=0.6, label=c)
+        base = [b + v for b, v in zip(base, vs)]
+    for i, b in enumerate(base):
+        ax.text(i, b + 10, f"${b:.0f}K", ha="center", fontsize=11, fontweight="bold", color=INK)
+    ax.set_ylim(0, 880)
+    ax.tick_params(axis="x", labelsize=11.5)
+    ax.legend(frameon=False, ncol=3, fontsize=10, loc="upper left", bbox_to_anchor=(-0.01, 1.1))
+    finish(ax, "3. The West sells the most overall", "Total sales, stacked by category")
+    save(fig, "ch2-three-ways.png")
+
+
+def ch5_spaghetti():
+    # Two ways to untangle. Options: Brent Dykes (and Knaflic's spaghetti case study).
+    names = ["United Kingdom", "Netherlands", "Spain", "Germany", "France", "Italy", "Belgium", "Sweden", "Norway"]
+    d = EV[EV.entity.isin(names) & (EV.year >= 2018)].pivot(index="year", columns="entity", values="ev_sales")[names] / 1e3
+    grew = [n for n in names if (d[n].diff().dropna() > 0).all()]
+    assert grew == ["United Kingdom", "Netherlands", "Spain"], grew
+    pal = ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#ff9da7", "#9c755f"]
+    fig = plt.figure(figsize=(12, 13))
+    gs = fig.add_gridspec(5, 6, height_ratios=[1.5, 0.12, 0.62, 0.62, 0.62], hspace=0.55, wspace=0.55)
+    a = fig.add_subplot(gs[0, :3])
+    for n, c in zip(names, pal):
+        a.plot(d.index, d[n], color=c, linewidth=1.8, marker="o", markersize=3.5, label=n)
+    a.grid(True, color="#dddddd")
+    a.legend(fontsize=8, loc="upper left")
+    a.set_title("Before: nine lines, no point", fontsize=13, color=INK, pad=26)
+    a.set_ylabel("EVs sold (thousands)", fontsize=9.5)
+    b = fig.add_subplot(gs[0, 3:])
+    for n in names:
+        if n != "Germany":
+            b.plot(d.index, d[n], color=LIGHT, linewidth=1.6)
+    g = d["Germany"]
+    b.plot(g.index, g, color=ACCENT, linewidth=3)
+    for y, dy in ((2022, 28), (2024, -62), (2025, 28)):
+        b.plot(y, g[y], "o", color=ACCENT)
+        b.text(y, g[y] + dy, f"{g[y]:.0f}K", ha="center", color=ACCENT, fontweight="bold", fontsize=11)
+    b.text(2020.15, 560, "Germany", color=ACCENT, fontweight="bold", fontsize=11.5, ha="right")
+    b.text(2025, 20, "Eight other countries", color=MUTED, fontsize=9.5, ha="right")
+    b.set_ylim(0, 960)
+    a.set_ylim(0, 960)
+    b.set_title("Option 1: Germany fell two years in a row,\nthen hit a new high", fontsize=13, fontweight="bold", color=INK, pad=12)
+    for i, n in enumerate(names):
+        ax = fig.add_subplot(gs[2 + i // 3, 2 * (i % 3):2 * (i % 3) + 2])
+        on = n in grew
+        ax.plot(d.index, d[n], color=ACCENT if on else GRAY, linewidth=2.6)
+        ax.text(2025.25, d[n][2025], f"{d[n][2025]:.0f}K", va="center", fontsize=10, color=ACCENT if on else MUTED)
+        ax.set_ylim(0, 960)
+        ax.set_xlim(2018, 2026.6)
+        ax.set_xticks([2018, 2025])
+        ax.set_yticks([0, 500])
+        ax.set_title(n, fontsize=11, color=ACCENT if on else MUTED, fontweight="bold" if on else "normal", pad=4)
+        if i == 0:
+            ax.text(0, 1.42, "Option 2: Only three of the nine grew every year", transform=ax.transAxes,
+                    fontsize=13, fontweight="bold", color=INK)
+    fig.text(0.125, 0.075, "Electric cars sold per year, 2018 to 2025, in thousands. Data: IEA Global EV Outlook 2026, via Our World in Data.",
+             fontsize=9, color=MUTED)
+    save(fig, "ch5-spaghetti.png")
+
 if __name__ == "__main__":
     os.makedirs(IMG, exist_ok=True)
     ch1_northstar()
     ch1_explore_explain()
     ch2_gallery()
     ch2_mean_median()
+    ch2_three_ways()
     ch2_trap_fixed()
     ch2_labels()
     ch3_dump()
@@ -883,6 +990,7 @@ if __name__ == "__main__":
     ch5_january()
     ch5_index()
     ch5_ci()
+    ch5_spaghetti()
     ch6_pie_bar()
     ch6_mix()
     ch6_waterfall()

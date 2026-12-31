@@ -366,6 +366,25 @@ combo, ask yourself the section 3 question: is the extra reading cost worth it?<
 countries with regions, or that the ER data has waits no real ER could have. You do, because you explored it first.
 That's why we explore before we ask.</li>
 </ul>
+
+<h3 id="three-ways">Same numbers, three charts</h3>
+<p>The prompt above asks what each chart hides. That's because every chart hides something. Brent Dykes makes this point in a
+<a href="https://www.linkedin.com/posts/brentdykes_you-cant-show-everything-in-a-single-chart-share-7525959735464951808-3idJ/" target="_blank" rel="noopener">LinkedIn post</a>: each design choice makes one comparison easier and another harder. He shows it by charting
+one small table three ways. Here's his idea with Superstore sales, by region and category:</p>
+<figure class="wide">
+<img src="img/ch2-three-ways.png" alt="Three bar charts of the same twelve Superstore sales numbers. Chart 1 groups the bars by region, and shows technology is the top category in every region except the West, where furniture is. Chart 2 groups the bars by category, and shows the West leads furniture and office supplies while the East leads technology. Chart 3 stacks the categories into one bar per region, and shows the West sells the most overall at $740K, then the East at $692K, Central at $503K, and the South at $392K.">
+<figcaption>Twelve numbers, three charts, three different points. Idea from Brent Dykes; charts are ours. Data: Sample - Superstore, 2023 to 2026.</figcaption>
+</figure>
+<table class="sumtable">
+<tr><th>Chart</th><th>Easy to see</th><th>Hard to see</th></tr>
+<tr><td><strong>1. Grouped by region</strong></td><td>What sells best inside each region</td><td>Which region leads a category</td></tr>
+<tr><td><strong>2. Grouped by category</strong></td><td>Which region leads each category</td><td>Which region is biggest overall</td></tr>
+<tr><td><strong>3. Stacked</strong></td><td>Which region is biggest overall</td><td>Small gaps between categories, because most pieces don't start at zero</td></tr>
+</table>
+<p>None of these is wrong. The right one is the one that shows <em>your</em> point.</p>
+<p><strong>Build all three in Tableau.</strong> Connect to Sample - Superstore. Drag Region, then Category, to
+Columns, Sales to Rows, and Category to Color. That's chart 1. Swap the order of Region and Category on Columns
+for chart 2 (put Region on Color instead). For chart 3, take Category off Columns and put it back on Color. Tableau stacks the bars for you.</p>
 <div class="callout callout-ai"><strong>Using AI well &middot; Week 2</strong>
 <p>This week's AI skill: <strong>asking a co-pilot for chart options, then deciding yourself.</strong> (You'll start interviewing Camille in the AI Client in week 3.) See the
 <a href="primer.html">AI primer</a> for the starter line to paste and more conversation starters.</p></div>
@@ -416,6 +435,7 @@ That's why we explore before we ask.</li>
 <li>Cole Nussbaumer Knaflic, <em>Storytelling with Data: A Data Visualization Guide for Business Professionals</em> (Wiley, 2015), on choosing effective visuals and the case for familiar charts.</li>
 <li>Cole Nussbaumer Knaflic, Mike Cisneros, and Alex Velez, <em>storytelling with data: before &amp; after</em> (Wiley, 2025), on titling and labeling every graph.</li>
 <li>storytelling with data, <a href="https://www.storytellingwithdata.com/chart-guide" target="_blank" rel="noopener">chart guide</a>.</li>
+<li>Brent Dykes, <a href="https://www.linkedin.com/posts/brentdykes_you-cant-show-everything-in-a-single-chart-share-7525959735464951808-3idJ/" target="_blank" rel="noopener">LinkedIn post on chart tradeoffs</a> (November 2026), the source of the "same numbers, three charts" idea in section 9.</li>
 <li>Electric car sales: IEA (2026), <em>Global EV Outlook 2026</em>, licence CC BY 4.0, as processed by <a href="https://ourworldindata.org/grapher/electric-car-sales" target="_blank" rel="noopener">Our World in Data</a>.</li>
 <li>Cascade Valley Medical Center is fictional. The ER dataset is adapted from the Real World Fake Data hospital emergency room dataset.</li>
 <li>Order sizes in section 5: Sample - Superstore as it ships with current Tableau (orders from 2023 to 2026), summed by Order ID.</li>

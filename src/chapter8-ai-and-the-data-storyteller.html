@@ -48,6 +48,17 @@ in" into "driving," and a comparison into a recommendation.</p>
 questions you asked: who got picked, compared to what, what else could explain it. That's the line this
 chapter is about.</p>
 
+<h3 id="polish">Polish isn't proof</h3>
+<p>Why is a summary like that so easy to believe? Partly because it looks finished. Brent Dykes explains
+the problem in a <a href="https://www.linkedin.com/posts/brentdykes_for-most-of-my-career-in-analytics-polished-share-7523379004129693696-gpPx/" target="_blank" rel="noopener">LinkedIn post</a>. For years, a clean, well-designed chart was a rough sign that someone had
+done careful work behind it, because few people would spend hours on the design and skip the analysis. AI
+ended that. Now a polished chart takes seconds, whether or not anyone checked the numbers.</p>
+<p>This cuts two ways:</p>
+<ul>
+<li><strong>When you read a chart,</strong> don't let the design earn your trust. Ask where the data came from, compared to what, and what else could explain it.</li>
+<li><strong>When you make one,</strong> don't expect the design to earn trust for you. Show your work: name the source, say what you checked, and be clear about the limits.</li>
+</ul>
+
 <h2 id="split"><span class="num">2</span>What AI does well, and what you own</h2>
 <p>Here's how the work splits, ingredient by ingredient:</p>
 <table class="sumtable">
@@ -71,6 +82,20 @@ then decide.</p></div>
 floor, making it easy for anyone to produce a decent-looking chart. It can also make it easy to produce a
 lot of fast, mediocre work. What separates you from the floor is everything in the "You own" column.</p>
 
+<h3 id="should">Can it? Should it?</h3>
+<p>Some AI tools can now draft a whole data story from your numbers. So "can AI do this?" is no longer the only question.
+In a <a href="https://www.linkedin.com/posts/brentdykes_anthropic-recently-announced-that-claude-share-7526333217021415425-MvEt/" target="_blank" rel="noopener">LinkedIn post</a>, Brent Dykes says to also ask whether it <em>should</em>. He compares the work to three everyday tasks:</p>
+<table class="sumtable">
+<tr><th>Dykes's comparison</th><th>What it means</th><th>In this class</th></tr>
+<tr><td><strong>Laundry</strong></td><td>Hand it off</td><td>Formatting a chart, drafting headline options</td></tr>
+<tr><td><strong>Riding a bike</strong></td><td>Doing it yourself is what makes you better</td><td>Digging through the data and finding the story</td></tr>
+<tr><td><strong>A job interview</strong></td><td>Your name is on it, so you show up yourself</td><td>Choosing what matters and making the recommendation</td></tr>
+</table>
+<p>The bike ride is how you learn what's odd, what's missing, and what your boss will ask next. Skip it,
+and you won't notice when AI gets something wrong. And if the recommendation turns out to be bad, "the AI wrote it" won't save you.</p>
+<p>One place this book differs: Dykes counts data cleaning as laundry. For you, it's still the bike. Hand it
+off once you can spot when it's done wrong. The chart below shows why.</p>
+
 <figure class="wide">
 <img src="img/ch8-before-after.png" alt="Two charts of 2025 electric car sales. Before, labeled AI's first draft: a rainbow bar chart titled EV Sales by Entity that mixes World, Europe, and the European Union in with single countries, with a y-axis in scientific notation. After, labeled After you fix it: a gray bar chart of the top eight countries with China highlighted in blue at 13.3 million, titled China bought more than 8 times as many EVs as the U.S. in 2025.">
 <figcaption><strong>Before and after.</strong> AI's first draft looks finished, but it mixes "World," "Europe," and the EU in with single countries, so the bars count the same cars more than once. It also uses the raw column name, a confusing axis, and a color for every bar. Fixing it took a person who knew the data: keep only countries, sort them, label the numbers, color the one that matters, and say the point in the title. Data: IEA Global EV Outlook 2026, via Our World in Data.</figcaption>
@@ -80,7 +105,7 @@ lot of fast, mediocre work. What separates you from the floor is everything in t
 <p>AI isn't just a chat window anymore. It's built into the tools analysts use. Tableau has features that
 let people ask questions in plain English, build charts from a sentence, and get automatic summaries of
 what changed in their metrics. Platforms like Databricks let business users ask questions of company data
-in plain language and get back a table or a chart. More tools add these features every year.</p>
+in plain language and get back a table or a chart. Claude Data can draft a data story from a company's metrics. More tools add these features every year.</p>
 <p>These are useful, especially for monitoring dashboards (Chapter 3) and for people who don't build
 charts themselves. But they come with predictable problems:</p>
 <ul>
@@ -222,6 +247,7 @@ to take into your first job.</p>
 <h2 id="discussion"><span class="num">9</span>Discussion questions</h2>
 <ol class="dq">
 <li>Think back over this quarter. When did AI help most? When did you reject what it said, and were you right?</li>
+<li>Name one task from this quarter that you could hand to AI but wouldn't. Is it a bike ride or a job interview (section 2)?</li>
 <li>If AI tools can make charts from a sentence, what will entry-level analysts spend their time on in five years?</li>
 <li>Your manager wants to paste customer records into a free AI tool to "get insights fast." What do you say?</li>
 <li>Think of a decision at a job or club that could have been an A/B test. How would you have set it up?</li>
@@ -240,6 +266,7 @@ to take into your first job.</p>
 <li>Joshua N. Milligan, <em>Learning Tableau 2025</em> (Packt, 2025), chapter 17, on AI-assisted analysis in Tableau.</li>
 <li>Ron Kohavi, Diane Tang, and Ya Xu, <em>Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing</em> (Cambridge University Press, 2020).</li>
 <li>Brent Dykes, <em>Effective Data Storytelling</em> (Wiley, 2019), on why insights need a storyteller to drive change.</li>
+<li>Brent Dykes, two LinkedIn posts from 2026: <a href="https://www.linkedin.com/posts/brentdykes_for-most-of-my-career-in-analytics-polished-share-7523379004129693696-gpPx/" target="_blank" rel="noopener">on polish and rigor</a> (section 1), and <a href="https://www.linkedin.com/posts/brentdykes_anthropic-recently-announced-that-claude-share-7526333217021415425-MvEt/" target="_blank" rel="noopener">on what to hand to AI</a> (section 2), the source of the laundry, bike, and job interview comparison.</li>
 <li>NorthStar Retail and all its numbers are fictional, made up for teaching.</li>
 </ul>
 </details>

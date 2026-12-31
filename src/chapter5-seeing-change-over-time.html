@@ -73,6 +73,26 @@ and put the rest in light gray, or split them into small multiples.</li>
 <li><strong>Label the lines directly,</strong> at the end of each line, instead of using a legend.</li>
 </ul>
 
+<h3 id="spaghetti">Untangle the spaghetti</h3>
+<p>Here's what "too many lines" looks like, and two ways out. Brent Dykes lays out both in a
+<a href="https://www.linkedin.com/posts/brentdykes_weve-all-seen-spaghetti-charts-in-the-wild-share-7528479890325557250-hC_D/" target="_blank" rel="noopener">LinkedIn post</a>: zoom in on one line, or step back and compare them all. Which one you pick depends on your takeaway.</p>
+<figure class="wide">
+<img src="img/ch5-spaghetti.png" alt="Electric car sales in nine European countries, 2018 to 2025, drawn three ways. Before: nine colored lines tangled together with a legend. Option 1: Germany in blue and the other eight in light gray, showing sales falling from 830,000 in 2022 to 570,000 in 2024 and then reaching 860,000 in 2025. Option 2: nine small charts on the same scale, with the United Kingdom, Netherlands, and Spain in blue because they are the only three that grew every year.">
+<figcaption>Same data every time. The two options are from Brent Dykes; the charts are ours. Data: IEA Global EV Outlook 2026, via Our World in Data.</figcaption>
+</figure>
+<ul>
+<li><strong>Option 1: focus on one.</strong> Use it when your point is about one line. The gray lines stay as background, so
+readers can still see what's normal.</li>
+<li><strong>Option 2: compare them all.</strong> Use it when your point is about the whole group. Keep the same scale
+on every small chart, or a tiny country will look as big as Germany.</li>
+</ul>
+<p>Either way, you do the untangling so your reader doesn't have to.</p>
+<p><strong>Build it in Tableau.</strong> Connect to the <a href="data/electric-car-sales.csv">electric car sales file</a>. Tableau reads
+the year as a number to add up, so right-click <code>year</code> in the Data pane and choose Convert to Dimension. Filter <code>entity</code> to
+the nine countries and <code>year</code> to 2018 and later. Drag <code>year</code> to Columns, <code>ev_sales</code> to Rows, and <code>entity</code> to
+Color, and set the mark type to Line. That's the spaghetti. For option 1, click Color, then Edit Colors, and make every country light gray except
+Germany. For option 2, drag <code>entity</code> to Columns, in front of <code>year</code>. Now each country gets its own small chart.</p>
+
 <h2 id="like"><span class="num">3</span>Compare like with like</h2>
 <p>Most business data has <strong>seasonality</strong>: patterns that repeat on a calendar. Retail peaks
 in December. Ice cream peaks in July. Campus coffee shops empty out in the summer. Emergency rooms have
@@ -301,6 +321,8 @@ your own sentence, then have AI check it for overclaiming. Log what it caught an
 <summary><h3 id="sources">Sources and further reading</h3></summary>
 <ul>
 <li>Cole Nussbaumer Knaflic, <em>Storytelling with Data</em> (Wiley, 2015), on line charts, direct labels, and avoiding spaghetti.</li>
+<li>Brent Dykes, <a href="https://www.linkedin.com/posts/brentdykes_weve-all-seen-spaghetti-charts-in-the-wild-share-7528479890325557250-hC_D/" target="_blank" rel="noopener">LinkedIn post on spaghetti charts</a> (November 2026), the source of the two options in section 2.</li>
+<li>Electric car sales: IEA (2026), <em>Global EV Outlook 2026</em>, licence CC BY 4.0, as processed by <a href="https://ourworldindata.org/grapher/electric-car-sales" target="_blank" rel="noopener">Our World in Data</a>.</li>
 <li>Edward Tufte, <em>The Visual Display of Quantitative Information</em> (Graphics Press, 1983), on small multiples.</li>
 <li>Ronald L. Wasserstein and Nicole A. Lazar, "The ASA Statement on p-Values: Context, Process, and Purpose," <em>The American Statistician</em> 70, no. 2 (2016), on what p-values do and don't mean.</li>
 <li>Karina Samsonova's framing of the statistics every analyst needs inspired how this book places concepts like confidence intervals and p-values.</li>
