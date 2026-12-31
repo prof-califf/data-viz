@@ -648,3 +648,6 @@ html[data-theme=dark] .mt-fb.good{color:#6fd3a3}html[data-theme=dark] .mt-fb.bad
 [data-theme="dark"] .pb-sub a{color:#9cc2f0}
 [data-theme="dark"] .pb-sub a:hover{background:#222}
 [data-theme="dark"] .pb-sub a.on{background:#1f4e8c;color:#fff}
+
+/* finished viz at the end of a step */
+.chapwrap img.ui-shot.viz-final,img.ui-shot.viz-final{width:100%;max-width:100%}

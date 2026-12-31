@@ -5,7 +5,7 @@
 <title>HoA 2: Get to know Tableau, and meet your manager | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=849d40f0">
+<link rel="stylesheet" href="site.css?v=05ea6346">
 </head>
 <body>
 <a href="#main" class="skiplink">Skip to content</a>
@@ -188,10 +188,13 @@ she sends you this:</p>
 <img class="ui-shot" style="width:200px" src="img/tableau-marks-color.png" alt="The Marks card, with squares for Color, Size, Label, Detail, and Tooltip. A blue pill below them says Shoe Line, with four colored dots next to it."> The four dots next to <em>Shoe Line</em> mean Shoe Line is the color in your viz. <span class="see">each bar gets its own color. Tableau keeps these colors for each shoe line on every sheet, so they'll match your next viz.</span></li>
 <li>Your boss won't want to hover over every bar, so let's add some labels. Drag <em>Sales</em> into the <em>Label</em> square on the Marks card. <span class="see">the sales total printed at the end of each bar.</span> <span class="means">The Marks card controls how each bar looks. <em>Color</em> splits marks by a category; <em>Label</em> writes a value right on the mark, so the reader doesn't have to hover.</span></li>
 <li><strong>Title it with the answer.</strong> Now let's make it clear that Road sells the most. Double-click the title above the bars (it says <em>Sales by Line</em>), delete <em>&lt;Sheet Name&gt;</em>, and type <strong>Road sells the most: $4.7 million in 2026</strong>. Click OK. <span class="see">your new title above the bars.</span> <span class="means">Now your boss gets the answer before she even looks at the bars. The bars are there to back it up.</span></li>
-<li><strong>Make it easy to read.</strong> Notice that the words and numbers are pretty small. Let's make them bigger:
-<ul><li><strong>The names:</strong> right-click <em>Road</em> on the left side of the viz and choose <em>Format</em>. A Format pane opens on the left. On the <em>Header</em> tab, under <em>Default</em>, click the <em>Font</em> dropdown and set the size to <strong>12</strong>.</li>
+<li><strong>Make it easy to read.</strong> Notice that the bars are thin, and the words and numbers are pretty small. Let's fix that:
+<ul><li><strong>The bars:</strong> in the toolbar at the top, click the dropdown that says <em>Standard</em> and choose <em>Entire View</em>. Now the viz fills the screen.</li>
+<li><strong>The extra label:</strong> we don't need the words <em>Shoe Line</em> above the names, because anyone can see that Road, Trail, and Racing are shoe lines. Right-click <em>Shoe Line</em> and choose <em>Hide Field Labels for Rows</em>.</li>
+<li><strong>The names:</strong> right-click <em>Road</em> on the left side of the viz and choose <em>Format</em>. A Format pane opens on the left. On the <em>Header</em> tab, under <em>Default</em>, click the <em>Font</em> dropdown and set the size to <strong>12</strong>.</li>
 <li><strong>The sales numbers:</strong> click <em>Label</em> on the Marks card, click the <em>Font</em> dropdown, and set the size to <strong>12</strong>.</li></ul>
-When you're done, click the <em>X</em> at the top of the Format pane to get your Data pane back. <span class="see">bigger names on the left and bigger numbers at the end of the bars.</span> <span class="means">If your boss has to squint, she'll miss your point. Do this at the end of any viz you plan to show someone.</span></li>
+When you're done, click the <em>X</em> at the top of the Format pane to get your Data pane back. Your viz should look like this:
+<img class="ui-shot viz-final" src="img/hoa2-step3-final.png" alt="The finished bar chart, titled Road sells the most: $4.7 million in 2026. Road is $4,684,820, Trail is $2,730,975, and Racing is $2,524,520."> <span class="see">three thick bars, each with its name and its number, and no extra label above the names.</span> <span class="means">If your boss has to squint, she'll miss your point. Do this at the end of any viz you plan to show someone.</span></li>
 <li>Now let's go back to the big question: <em>"Which shoe line should we bet on, and where?"</em> The easy answer is Road, because it sells the most. But is the biggest line the best bet for <em>next</em> season? We'll see.</li>
 </ol>
 <h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Which shoe line is growing?&rdquo;</span></h3>
