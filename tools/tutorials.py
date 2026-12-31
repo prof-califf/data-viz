@@ -334,7 +334,7 @@ it?"</strong> You'll show the parts five ways and decide which one answers her b
         ("Part 5 (stretch): A waterfall", [
             "New sheet. <em>Sub-Category</em> to Columns, <em>Profit</em> to Rows. Sort by profit, descending.",
             "Right-click <em>SUM(Profit)</em>, <em>Quick Table Calculation</em>, <em>Running Total</em>.",
-            "On the Marks card, change the mark type from Automatic to <em>Gantt Bar</em>.",
+            "On the Marks card, open the dropdown that says Automatic and pick <em>Gantt Bar</em>.",
             "Create a calculated field called <strong>Negative Profit</strong>: <code>-[Profit]</code>. Drag it to Size. SEE: floating bars that step up and down.",
             "Drag <em>Profit</em> to Color, then from the <em>Analysis</em> menu choose <em>Totals</em>, <em>Show Row Grand Totals</em>. SEE: a waterfall from zero to total profit, with each sub-category's push up or pull down.",
         ]),

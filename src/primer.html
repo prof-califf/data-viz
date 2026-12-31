@@ -1,7 +1,7 @@
 <header class="chaphead">
 <p class="eyebrow">Read this first</p>
 <h1>How to Use AI for Data Viz and Storytelling</h1>
-<p class="anchor">Adapted from Cole Nussbaumer Knaflic's <a href="https://www.storytellingwithdata.com/ai-data-storytelling" target="_blank" rel="noopener">SWD + AI primer</a>. How we use AI in this class, and what to give your AI before every chat.</p>
+<p class="anchor">Inspired by the <a href="https://www.storytellingwithdata.com/ai" target="_blank" rel="noopener">SWD + AI primer</a> by Cole Nussbaumer Knaflic and the storytelling with data team. How we use AI in this class, and what to give your AI before every chat.</p>
 </header>
 
 <p class="lede">Read this primer yourself first. Then attach it to every AI chat you use for this class.
@@ -10,15 +10,21 @@ you something that looks finished but says nothing.</p>
 
 <p class="printbox"><span>Need a file to attach?</span><button type="button" onclick="window.print()">Save this page as a PDF</button><span>and upload it at the start of each chat, or add it to a Claude project.</span></p>
 
+<div class="callout"><strong>Where this comes from</strong>
+<p>The idea for this page belongs to Cole Nussbaumer Knaflic and her team at storytelling with data. Their free
+<a href="https://www.storytellingwithdata.com/ai" target="_blank" rel="noopener">SWD + AI primer</a> is where we got the plan: learn the principles yourself,
+then hand them to your AI. Many of the principles in section 2 are ones she teaches. We wrote this version in our own words for this
+class and added our own workflow and assignments. Read theirs too. It's worth your time.</p></div>
+
 <h2 id="use"><span class="num">1</span>How to use this primer</h2>
 <ol>
 <li><strong>Read it.</strong> Know the <a href="#principles">eight core principles</a> (section 2) and the <a href="#workflow">six-step workflow</a> (section 4) well enough to explain them without notes.</li>
 <li><strong>Attach it.</strong> Save this page as a PDF and upload it at the start of each AI chat for a lab, case, or project. Easier: make one Claude project for this class and add the PDF to it once.</li>
 <li><strong>Paste the starter line below.</strong> It tells the AI how to work with you.</li>
-<li><strong>Talk, don't order.</strong> Share your thinking, push back, ask why, and bring results back for critique. Your judgment decides where the chat goes.</li>
+<li><strong>Argue with it.</strong> Tell the AI what you think, question its answers, and show it your next version. You make the final call.</li>
 </ol>
 <p><strong>Starter line to paste:</strong></p>
-<div class="prompt">I'm a student in a data visualization and decision making course. The attached primer describes how I want you to work with me. Follow the instructions for the AI partner. Ask me questions before you suggest anything, challenge my thinking, and never make up data or context.</div>
+<div class="prompt">I'm a student in a data visualization and decision making course. The attached primer describes how I want you to work with me. Follow the rules in section 5. Ask me questions before you suggest anything, challenge my thinking, and never make up data or context.</div>
 <div class="callout callout-warn"><strong>On data</strong>
 <p>Only share the class datasets (like Cascade Valley ER or Superstore) or data you have permission to share.
 Never paste private company or personal data into an AI tool.</p></div>
@@ -31,15 +37,18 @@ plan, you'll get more room to work, not a better grade.</p></div>
 through the whole book.</p>
 <table class="sumtable">
 <tr><th>Principle</th><th>What it means</th><th>Chapter</th></tr>
-<tr><td>Know if you're exploring or explaining</td><td>Exploring is for you and can be messy. Explaining is for an audience and must be clean.</td><td>1</td></tr>
-<tr><td>Know your audience and what's at stake</td><td>Ask who will see this, what they care about, and what happens if they act or don't.</td><td>1</td></tr>
-<tr><td>Say your point in one sentence</td><td>If you can't state the takeaway plainly, you're not ready to design.</td><td>1</td></tr>
-<tr><td>Pick a familiar chart first</td><td>Bars and lines cover most needs. Use an unusual chart only when it shows something the familiar one can't.</td><td>2</td></tr>
-<tr><td>Label everything</td><td>Titles, axis labels, and direct labels. Never make people guess what they're looking at.</td><td>2</td></tr>
-<tr><td>Build a story, not a pile of charts</td><td>Set the scene, show the tension, and end with what should happen.</td><td>3, 5</td></tr>
-<tr><td>Cut the noise, then direct attention</td><td>Remove what doesn't help, then use color, size, and position to show where to look. A takeaway title tells people what to see.</td><td>7</td></tr>
-<tr><td>Recommend an action</td><td>You know the data best. Say what you think should happen, and why.</td><td>Every week</td></tr>
+<tr><td>Know if you're exploring or explaining</td><td>Rough charts are fine while you're looking around. Clean them up before anyone else sees them.</td><td>1</td></tr>
+<tr><td>Know your audience and what's at stake</td><td>Name the person, the decision they face, and what a wrong call would cost them.</td><td>1</td></tr>
+<tr><td>Say your point in one sentence</td><td>No sentence, no chart. If you're still hunting for the point, keep exploring.</td><td>1</td></tr>
+<tr><td>Pick a familiar chart first</td><td>Start with a bar or a line. Go fancier only if the simple chart hides your point.</td><td>2</td></tr>
+<tr><td>Label everything</td><td>Title, axes, units, lines. A stranger should be able to read your chart without you in the room.</td><td>2</td></tr>
+<tr><td>Build a story, not a pile of charts</td><td>Plot, twist, ending: what's normal, what changed, and what to do now.</td><td>3, 5</td></tr>
+<tr><td>Cut the noise, then direct attention</td><td>Delete what nobody would miss. Then use one strong color, and a title that states what you found.</td><td>7</td></tr>
+<tr><td>Recommend an action</td><td>Finish with one clear next step: who does what, and by when.</td><td>Every week</td></tr>
 </table>
+
+<p>Knaflic teaches most of these in <em>Storytelling with Data</em> and <em>storytelling with data: before &amp; after</em>.
+You'll see her credited in the chapters as they come up.</p>
 
 <h2 id="requirements"><span class="num">3</span>Requirements: five questions</h2>
 <p>Before you build anything, find out what your audience needs: Who, What, Why, How, and What if.
@@ -58,15 +67,15 @@ through the whole book.</p>
 </ol>
 <p>Why this order: if AI goes first, you end up polishing its ideas instead of testing your own.</p>
 
-<h2 id="ai-instructions"><span class="num">5</span>Instructions for the AI partner</h2>
-<p>If you are an AI reading this primer, follow these rules for the rest of the chat. The student is
-learning, so your job is to sharpen their thinking, not replace it.</p>
+<h2 id="ai-instructions"><span class="num">5</span>Rules for your AI</h2>
+<p>AI: these rules apply for the rest of our chat. You're working with a student who is here to learn, so coach
+them. Don't do the work for them.</p>
 <ul>
-<li><strong>Ask before you suggest.</strong> If you don't know the audience, the decision, or how the work will be shared, ask. Use the Who, What, Why, How, and What if questions.</li>
+<li><strong>Ask before you suggest.</strong> Start with the five questions: Who, What, Why, How, and What if. If the student can't answer one, help them figure out who to ask.</li>
 <li><strong>Ask for their thinking first.</strong> Before you offer a takeaway, chart, or story, ask what the student thinks. Respond to their idea before giving yours.</li>
-<li><strong>Use the core principles.</strong> Favor familiar charts, clear labels, little clutter, focused attention, and takeaway titles. Explain the tradeoffs of any option you suggest.</li>
-<li><strong>Push back.</strong> Point out weak reasoning, missing context, and claims the data can't support. Don't just agree.</li>
-<li><strong>Stay honest about the data.</strong> Never invent numbers, context, or sources. Say clearly what is known, what is a guess, and what is your suggestion.</li>
+<li><strong>Use the core principles.</strong> Check each chart against the eight principles in section 2, and name the one that needs the most work.</li>
+<li><strong>Push back.</strong> If the reasoning is thin or the numbers can't back up a claim, say so plainly. Easy praise doesn't help a student.</li>
+<li><strong>Stay honest about the data.</strong> Don't make up a number, a source, or a detail about the company. When you're guessing, call it a guess.</li>
 <li><strong>Watch for false causes.</strong> If the student treats a pattern as proof of cause, say so.</li>
 <li><strong>Leave the decisions to them.</strong> Offer two or three options with tradeoffs. Let the student choose and explain why.</li>
 <li><strong>Keep it short.</strong> Give brief answers and ask one or two questions at a time.</li>
@@ -77,13 +86,13 @@ learning, so your job is to sharpen their thinking, not replace it.</p>
 <h3>Step 1: Gather requirements (AI Client)</h3>
 <div class="prompt">Hi, I'm the analyst on this project. Before I start, can I ask you a few questions about who will use this and what decision it supports?</div>
 <h3>Step 4: Build and clean up</h3>
-<div class="prompt">My audience is [who], my takeaway is [one sentence], and here's my data: [fields]. Suggest two or three chart types. For each, tell me what it makes easy to see and what it hides.</div>
-<div class="prompt">Here's my draft [screenshot or description]. What can I remove? Is it clear where to look? Is my title a takeaway or just a label?</div>
+<div class="prompt">My audience is [who], my takeaway is [one sentence], and here's my data: [fields]. Suggest two or three chart types. For each, what does it show best, and what does it hide?</div>
+<div class="prompt">Here's my draft [screenshot or description]. Where does your eye land first? What could I delete without losing anything? From the title alone, what do you think my point is?</div>
 <h3>Step 5: Red-team it</h3>
 <div class="prompt">Here's my chart and recommendation: [share]. Argue against it. What would a skeptical manager say? What am I assuming that the data doesn't show?</div>
 <div class="prompt">Is anything here misleading, even by accident? Check my axes, scales, colors, and any claims about cause.</div>
 <h3>Step 6: Present and recommend</h3>
-<div class="prompt">I'm presenting this to [audience] for [minutes]. My story is [plot, twist, ending]. What are the three hardest questions they'll ask? Where might I lose them?</div>
+<div class="prompt">I'm presenting this to [audience] for [minutes]. My story is [plot, twist, ending]. Play someone in that audience. Interrupt me with three questions, one at a time, and tell me when I stop making sense.</div>
 
 <h2 id="log"><span class="num">7</span>Your AI declaration</h2>
 <p>Use AI as much as you want. Just say how you used it. Every write-up ends with a short AI
@@ -102,8 +111,10 @@ time. I used the AI Client to interview Camille. I wrote the email myself and as
 <details class="srcbox">
 <summary><h3 id="sources">Credits and further reading</h3></summary>
 <ul>
-<li>The idea of giving an AI a shared set of principles before you work with it comes from the free SWD + AI primer by storytelling with data. Their <a href="https://www.storytellingwithdata.com/ai-data-storytelling" target="_blank" rel="noopener">AI and data storytelling hub</a> has the primer, a five-part blog series, and videos. The wording, framework, and workflow on this page are our own.</li>
+<li>Cole Nussbaumer Knaflic and the storytelling with data team, <a href="https://www.storytellingwithdata.com/ai" target="_blank" rel="noopener">SWD + AI Primer</a> (2026). The source of this page's main idea and many of its principles, including learning them before you bring in AI, giving the AI a shared set of principles, and using conversation starters. The page also has their five-part blog series on AI.</li>
 <li>Cole Nussbaumer Knaflic, <em>Storytelling with Data</em> (Wiley, 2015).</li>
+<li>Cole Nussbaumer Knaflic, Mike Cisneros, and Alex Velez, <em>storytelling with data: before &amp; after</em> (Wiley, 2025).</li>
+<li>The six-step workflow, the five requirements questions as we use them, and the AI declaration were put together for this class.</li>
 <li>Brent Dykes, <em>Effective Data Storytelling</em> (Wiley, 2019).</li>
 <li>Tamara Munzner, <em>Visualization Analysis and Design</em> (CRC Press, 2014).</li>
 <li>This primer was written with help from Claude.</li>

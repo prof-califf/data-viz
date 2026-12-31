@@ -83,7 +83,7 @@
 <ol class="steps">
 <li>New sheet. <em>Sub-Category</em> to Columns, <em>Profit</em> to Rows. Sort by profit, descending.</li>
 <li>Right-click <em>SUM(Profit)</em>, <em>Quick Table Calculation</em>, <em>Running Total</em>. <span class="means">A running total adds each bar to everything before it, so each bar shows where the total stands after that step.</span></li>
-<li>On the Marks card, change the mark type from Automatic to <em>Gantt Bar</em>.</li>
+<li>On the Marks card, open the dropdown that says Automatic and pick <em>Gantt Bar</em>.</li>
 <li>Create a calculated field called <strong>Negative Profit</strong>: <code>-[Profit]</code>. Drag it to Size. <span class="see">floating bars that step up and down.</span> <span class="means">The minus sign flips each profit. Used as Size on a Gantt bar, it draws each bar downward from the running total by that step's profit, which is what makes the bars float.</span></li>
 <li>Drag <em>Profit</em> to Color, then from the <em>Analysis</em> menu choose <em>Totals</em>, <em>Show Row Grand Totals</em>. <span class="see">a waterfall from zero to total profit, with each sub-category's push up or pull down.</span></li>
 </ol>
@@ -188,7 +188,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <p><strong>Round 1: Critique and push.</strong> Take a screenshot of your dashboard. Start a new chat, attach the screenshot, and paste this prompt with the brackets filled in. Copy A, B, C, and E from your write-up; the screenshot is D. Don't attach the .twbx file: AI can't see your dashboard from it.</p>
 <div class="prompt">I'm a junior analyst. My manager, Camille Hartley (Director of Emergency Services), needs [her decision this week]. A screenshot of my dashboard is attached. Here's my Data Story Recipe card:
 A. Audience: [who's deciding, and what they care about]
-B. Big Idea: [one complete sentence: my point of view, and what's at stake]
+B. Big Idea: [one full sentence: my point, and why it matters to my boss]
 C. Context: [what I compared to, and the limits of the data]
 E. Ask: [what I want them to do, and by when]
 

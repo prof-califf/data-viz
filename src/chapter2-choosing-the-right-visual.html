@@ -8,7 +8,7 @@
 <div class="toc" id="toc"><strong>Contents</strong>
 <a href="#northstar"><span class="tnum">1.</span> Back to NorthStar: what that chart did to you</a>
 <a href="#question"><span class="tnum">2.</span> Start with the question, not the chart</a>
-<a href="#familiar"><span class="tnum">3.</span> Use familiar charts (mostly)</a>
+<a href="#familiar"><span class="tnum">3.</span> Familiar charts first</a>
 <a href="#zero"><span class="tnum">4.</span> Bars start at zero</a>
 <a href="#typical"><span class="tnum">5.</span> Typical vs. average: mean, median, and distributions</a>
 <a href="#clean"><span class="tnum">6.</span> Before you chart: check and clean your data</a>
@@ -120,14 +120,13 @@ Trail compared to the others, and drilling down to Bellingham. Use them every ti
 starting with Camille's.</p>
 
 
-<h2 id="familiar"><span class="num">3</span>Use familiar charts (mostly)</h2>
+<h2 id="familiar"><span class="num">3</span>Familiar charts first</h2>
 <p>Tableau can make dozens of chart types: treemaps, bubble charts, Sankey diagrams, radial charts.
 Some look impressive. Most of the time, a bar or a line is the better choice.</p>
-<p>The reason is a tradeoff. Before your audience can learn anything from a chart, they first have to
-figure out how to read it. A bar chart costs them almost nothing, because they've read thousands. An
-unusual chart costs time and attention, and if it's a busy executive, you may lose them before they
-get to your point.</p>
-<p>That doesn't mean never use an unusual chart. Use one when:</p>
+<p>Think of it as a price. Every chart charges its reader a little effort. A bar chart is nearly free, because we've
+all read thousands. A Sankey diagram is expensive, and a busy executive may walk away before paying. Knaflic makes this case in
+<a href="https://www.storytellingwithdata.com/books" target="_blank" rel="noopener"><em>Storytelling with Data</em></a> and <em>before &amp; after</em>: everyday charts handle most jobs, and a rare one has to be worth the trouble.</p>
+<p>She leaves room for exceptions, and so do we. Pay the price when:</p>
 <ul>
 <li>it shows something a familiar chart can't, and that something is your point; or</li>
 <li>your audience already reads that chart type every day (for example, engineers and their usual diagrams).</li>
@@ -146,6 +145,7 @@ digits than people need. A <strong>highlight table</strong> (a table with each c
 quick visual cue: darker cells jump out first.</li>
 </ul>
 <div class="callout"><strong>A few charts to avoid</strong>
+<p>All three are on Knaflic's own list of charts to avoid (<a href="https://www.storytellingwithdata.com/books" target="_blank" rel="noopener"><em>Storytelling with Data</em></a>, chapter 2). The reasons, in our words:</p>
 <ul>
 <li><strong>3D charts.</strong> The 3D effect distorts the sizes you're trying to compare. There's no good reason to use one.</li>
 <li><strong>Pies with many slices.</strong> People are bad at comparing angles. With more than three slices, use a bar chart.</li>
@@ -237,11 +237,12 @@ files, and a cleaning log template. You'll use it from HoA 3 on, and both case c
 with messy files you'll need to clean.</p>
 
 <h2 id="labels"><span class="num">7</span>Label everything</h2>
-<p>A chart should never make people guess what they're looking at. Words do a lot of the work.</p>
+<p>Without words, a chart is just shapes. This before-and-after is our version of a comparison in <em>storytelling with data: before &amp; after</em>,
+redone with the EV data.</p>
 <figure class="wide">
 <img src="img/ch2-labels.png" alt="Two line charts of the same U.S. EV sales data. The left one has no title, no axis labels, and raw numbers in scientific notation on the y-axis. The right one has a title, U.S. electric car sales per year, 2010 to 2025, labeled axes in millions, and the 2025 value of 1.53 million labeled at the end of the line.">
-<figcaption>Same data. On the left you could be looking at anything. On the right you know what, where,
-when, and how much.</figcaption>
+<figcaption>Same data. The left chart could be website visits or rainfall. The right one tells you what, where,
+when, and how much. Idea from Knaflic, Cisneros, and Velez; charts are ours. Data: IEA Global EV Outlook 2026, via Our World in Data.</figcaption>
 </figure>
 <p>A checklist for every chart you share:</p>
 <ul>
@@ -355,7 +356,7 @@ On a phone, tap a question, then tap a chart.</p>
 <p>This week AI joins your work for the first time. Its job here is narrow: help you see your options
 before you choose one. You still choose.</p>
 <p>Once you know your audience and your point, ask for options like this:</p>
-<div class="prompt">My audience is [who], and my takeaway is [one sentence]. My data has these fields: [list them]. Suggest two or three chart types that could work. For each, tell me what it makes easy to see and what it hides.</div>
+<div class="prompt">My audience is [who], and my takeaway is [one sentence]. My data has these fields: [list them]. Suggest two or three chart types that could work. For each, what does it show best, and what does it hide?</div>
 <p>Then decide. Pick one, and write one or two sentences on why it beats the others for this audience.
 That sentence is the part AI can't write for you, and it goes in your write-up under D.</p>
 <p>Two things to watch for:</p>
@@ -432,8 +433,8 @@ for chart 2 (put Region on Color instead). For chart 3, take Category off Column
 <details class="srcbox">
 <summary><h3 id="sources">Sources and further reading</h3></summary>
 <ul>
-<li>Cole Nussbaumer Knaflic, <em>Storytelling with Data: A Data Visualization Guide for Business Professionals</em> (Wiley, 2015), on choosing effective visuals and the case for familiar charts.</li>
-<li>Cole Nussbaumer Knaflic, Mike Cisneros, and Alex Velez, <em>storytelling with data: before &amp; after</em> (Wiley, 2025), on titling and labeling every graph.</li>
+<li>Cole Nussbaumer Knaflic, <em>Storytelling with Data: A Data Visualization Guide for Business Professionals</em> (Wiley, 2015), on choosing effective visuals, the case for familiar charts, simple text and tables, and charts to avoid.</li>
+<li>Cole Nussbaumer Knaflic, Mike Cisneros, and Alex Velez, <em>storytelling with data: before &amp; after</em> (Wiley, 2025), on familiar charts, and the source of the unlabeled vs. labeled comparison in section 7.</li>
 <li>storytelling with data, <a href="https://www.storytellingwithdata.com/chart-guide" target="_blank" rel="noopener">chart guide</a>.</li>
 <li>Brent Dykes, <a href="https://www.linkedin.com/posts/brentdykes_you-cant-show-everything-in-a-single-chart-share-7525959735464951808-3idJ/" target="_blank" rel="noopener">LinkedIn post on chart tradeoffs</a> (November 2026), the source of the "same numbers, three charts" idea in section 9.</li>
 <li>Electric car sales: IEA (2026), <em>Global EV Outlook 2026</em>, licence CC BY 4.0, as processed by <a href="https://ourworldindata.org/grapher/electric-car-sales" target="_blank" rel="noopener">Our World in Data</a>.</li>
