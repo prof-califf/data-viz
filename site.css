@@ -619,27 +619,32 @@ html[data-theme=dark] .mt-fb.good{color:#6fd3a3}html[data-theme=dark] .mt-fb.bad
 .chapwrap img.ui-icon,img.ui-icon{display:inline-block;width:auto;height:1.6em;max-width:none;margin:0 .15em;padding:0;vertical-align:middle;border:1px solid #c9c9c9;border-radius:4px;box-shadow:none;background:#e6e6e6}
 .chapwrap img.ui-shot,img.ui-shot{display:block;width:344px;max-width:100%;height:auto;margin:.6em 0;border:1px solid #c9c9c9;border-radius:4px;box-shadow:none}
 
-/* HoA jump-to menu, under the part bar */
-.pb-sub{position:absolute;left:0;right:0;top:100%;background:var(--bg,#fff);border-bottom:1px solid #e3e3e3}
-.pb-sub[hidden],.pb-menu[hidden]{display:none}
-.pb-btn{display:flex;width:100%;align-items:center;justify-content:space-between;gap:.6rem;padding:.5rem .65rem;border:0;background:none;
-  font:inherit;font-size:.86rem;font-weight:600;color:#1f4e8c;text-align:left;cursor:pointer}
-.pb-btn:hover{background:#f1f5fa}
-.pb-now{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.pb-car{flex:none;transition:transform .15s}
-.pb-btn[aria-expanded="true"] .pb-car{transform:rotate(180deg)}
-.pb-menu{position:absolute;left:0;right:0;top:100%;max-height:55vh;overflow-y:auto;background:var(--bg,#fff);border:1px solid #d5d5d5;border-radius:0 0 8px 8px;box-shadow:0 8px 20px rgba(0,0,0,.12)}
-.pb-menu a{display:block;padding:.5rem .65rem;font-size:.86rem;line-height:1.35;color:#333;text-decoration:none;border-bottom:1px solid #eee}
-.pb-menu a:last-child{border-bottom:0}
-.pb-menu a b{display:inline-block;min-width:4.2rem;color:#1f4e8c}
-.pb-menu a:hover{background:#f1f5fa}
-.pb-menu a.on{background:#e6eef8;font-weight:600}
-[data-theme="dark"] .pb-sub{background:var(--bg,#111);border-color:#333}
-[data-theme="dark"] .pb-btn,[data-theme="dark"] .pb-menu a b{color:#9cc2f0}
-[data-theme="dark"] .pb-btn:hover,[data-theme="dark"] .pb-menu a:hover{background:#222}
-[data-theme="dark"] .pb-menu{background:#161616;border-color:#3a3a3a}
-[data-theme="dark"] .pb-menu a{color:#ddd;border-color:#2a2a2a}
-[data-theme="dark"] .pb-menu a.on{background:#1f3350}
+/* HoA step numbers, under the part bar */
+.pb-sub{position:absolute;left:0;right:0;top:100%;display:flex;align-items:center;gap:.3rem;padding:.35rem 0;background:var(--bg,#fff);border-bottom:1px solid #e3e3e3}
+.pb-sub[hidden]{display:none}
+.pb-sub .pb-lab{font-size:.78rem;font-weight:600;color:#666;margin-right:.25rem}
+.pb-sub a{flex:0 1 2rem;min-width:0;text-align:center;font-size:.82rem;font-weight:600;line-height:1.7rem;border-radius:6px;color:#1f4e8c;text-decoration:none}
+.pb-sub a:hover{background:#e6eef8}
+.pb-sub a.on{background:#1f4e8c;color:#fff}
+@media (max-width:700px){.pb-sub{gap:.1rem}}
+.pb-sub a b{font-weight:600}
+.pb-sub a span{display:none}
+/* wide screens: the steps sit to the right of the lesson */
+@media (min-width:1180px){
+.pb-sub{position:fixed;top:6rem;right:auto;left:calc(50% + 372px);width:min(230px,calc(50vw - 400px));max-height:calc(100vh - 8rem);overflow-y:auto;flex-direction:column;align-items:stretch;gap:.1rem;padding:0;border-bottom:0;background:none}
+.pb-sub .pb-lab{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:0 .5rem .3rem;margin:0}
+.pb-sub a{flex:none;display:flex;gap:.5rem;text-align:left;font-size:.8rem;font-weight:400;line-height:1.35;padding:.35rem .5rem;color:#555}
+.pb-sub a b{flex:0 0 1.2rem;text-align:right;color:#1f4e8c}
+.pb-sub a span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pb-sub a.on b{color:#fff}
+}
+@media (max-width:1179px){[data-theme="dark"] .pb-sub{background:var(--bg,#111);border-color:#333}}
+[data-theme="dark"] .pb-sub a b{color:#9cc2f0}
+[data-theme="dark"] .pb-sub a.on b{color:#fff}
+[data-theme="dark"] .pb-sub .pb-lab{color:#aaa}
+[data-theme="dark"] .pb-sub a{color:#9cc2f0}
+[data-theme="dark"] .pb-sub a:hover{background:#222}
+[data-theme="dark"] .pb-sub a.on{background:#1f4e8c;color:#fff}
 
 /* HoA 2: big question to viz questions map */
 .qmap{border:1.5px solid #1f4e8c;border-radius:8px;padding:.9rem 1.1rem;margin:1.2rem 0}
