@@ -34,9 +34,9 @@
 <div class="tut-head">
 <p><strong>Your role.</strong> You're a junior analyst at Superstore. The CFO just looked at the monthly sales report and saw January fall hard from December.</p>
 </div>
-<div class="vp-q"><p class="vp-q-label">From the CFO</p>
+<div class="vp-q"><p class="vp-q-label">The big question, from the CFO</p>
 <p class="vp-q-text">&ldquo;Is something wrong with the business?&rdquo;</p>
-<p class="vp-q-note">That's a <strong>business question</strong>: a real decision someone has to make. Each step below tackles one smaller question in quotes, and together they add up to your answer.</p></div>
+<p class="vp-q-note">This is the <strong>big question</strong>: a real business decision someone has to make. One viz can't answer it. So each step below asks a smaller <strong>viz question</strong>, and you answer it with a viz. Put those answers together, and you can answer the big one.</p></div>
 <div class="tut-more">
 <p>You'll compare like with like, smooth out the wiggles, compare growth fairly, and test whether the trend is real.</p>
 <p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
@@ -44,62 +44,62 @@
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a time series</li><li>Show one line per year</li><li>Use year over year growth and moving averages</li><li>Index series to 100</li><li>Annotate an event</li><li>Add a trend line and read its p-value</li><li>Read a histogram, and know when the median beats the average</li><li>Show an average with a 95% confidence interval</li></ul>
 </div>
-<h3 class="sh" id="step-1"><span class="badge">Step 1</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Why does January look so bad?&rdquo;</span></h3>
+<h3 class="sh" id="step-1"><span class="badge">Step 1</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Why does January look so bad?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 1</span> <a href="chapter5-seeing-change-over-time.html#scare">The January scare</a></p>
-<p><strong>Where this fits:</strong> start with the chart the CFO saw. You need to see what scared them before you can explain it.</p>
+<p><strong>Back to the big question:</strong> start with the chart the CFO saw. You need to see what scared them before you can explain it.</p>
 <ol class="steps">
 <li>Let's make the chart the CFO saw. Connect to <em>Sample - Superstore</em> and click <em>Sheet 1</em>. Drag <em>Order Date</em> to Columns, right-click it, and choose the second <em>Month</em> (month and year). Drag <em>Sales</em> to Rows. <span class="see">a jagged line with a big drop every January.</span></li>
 <li>Yikes, right? You can see why the CFO got nervous. Let's save this one. Rename the sheet <strong>Monthly Sales</strong>.</li>
 </ol>
-<h3 class="sh" id="step-2"><span class="badge">Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Does every year look like this?&rdquo;</span></h3>
+<h3 class="sh" id="step-2"><span class="badge">Step 2</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Does every year look like this?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 3</span> <a href="chapter5-seeing-change-over-time.html#like">Compare like with like</a></p>
-<p><strong>Where this fits:</strong> one long line makes January look like a cliff. Put the years on top of each other and see if the same drop happens every time.</p>
+<p><strong>Back to the big question:</strong> one long line makes January look like a cliff. Put the years on top of each other and see if the same drop happens every time.</p>
 <ol class="steps">
 <li>Now let's line up the years, so January sits on top of January. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Order Date</em> to Columns, right-click it, and choose the first <em>Month</em> (just the month name). <span class="see">January to December along the bottom.</span></li>
 <li>Next, let's give each year its own line. Drag <em>Order Date</em> again, this time into the <em>Color</em> square on the Marks card. <span class="see">it shows as YEAR(Order Date), one line per year.</span></li>
 <li>Now we need something to measure. Drag <em>Sales</em> to Rows. Notice the shape of each line. Do the years look alike? Rename the sheet <strong>Years Compared</strong>.</li>
 </ol>
-<h3 class="sh" id="step-3"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Is this January worse than last January?&rdquo;</span></h3>
+<h3 class="sh" id="step-3"><span class="badge">Step 3</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Is this January worse than last January?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 3</span> <a href="chapter5-seeing-change-over-time.html#like">Compare like with like</a></p>
-<p><strong>Where this fits:</strong> January is always low. So comparing it to December isn't fair. Compare it to the January before.</p>
+<p><strong>Back to the big question:</strong> January is always low. So comparing it to December isn't fair. Compare it to the January before.</p>
 <ol class="steps">
 <li>We already have the years lined up, so let's copy that sheet. Right-click the <strong>Years Compared</strong> tab and choose <em>Duplicate</em>.</li>
 <li>Now let's compare each month to the same month last year. Tableau can do that math for us. Right-click <em>SUM(Sales)</em> on Rows, choose <em>Quick Table Calculation</em>, then <em>Year over Year Growth</em>. If the numbers look wrong, right-click it again, <em>Edit Table Calculation</em>, <em>Specific Dimensions</em>, and check only <em>Year of Order Date</em>. <span class="see">each month's growth vs. the same month last year.</span> <span class="means">Year over Year Growth compares each month with the same month one year earlier, so January is compared to last January, not to December. That takes the seasons out. Specific Dimensions tells Tableau to step through years, not through months.</span></li>
 <li>Let's pause and look at January. Is it usually up or down compared to the January before?</li>
 </ol>
-<h3 class="sh" id="step-4"><span class="badge">Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Which way are we heading?&rdquo;</span></h3>
+<h3 class="sh" id="step-4"><span class="badge">Step 4</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Which way are we heading?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 3</span> <a href="chapter5-seeing-change-over-time.html#like">Compare like with like</a></p>
-<p><strong>Where this fits:</strong> you know the drop is seasonal. But the monthly line jumps around so much that it's hard to see the direction. Smooth it out.</p>
+<p><strong>Back to the big question:</strong> you know the drop is seasonal. But the monthly line jumps around so much that it's hard to see the direction. Smooth it out.</p>
 <ol class="steps">
 <li>Let's smooth out the line. Duplicate the <strong>Monthly Sales</strong> sheet. Right-click <em>SUM(Sales)</em> on Rows, choose <em>Quick Table Calculation</em>, then <em>Moving Average</em>. <span class="see">a smoother line.</span> <span class="means">A moving average replaces each month with the average of it and the months just before it (by default, the two before). Single odd months matter less, so the trend underneath is easier to see.</span></li>
 <li>Let's smooth it a little more. Right-click the pill again, choose <em>Edit Table Calculation</em>, and set it to average the 3 previous values. Now what's the long-run direction?</li>
 </ol>
-<h3 class="sh" id="step-5"><span class="badge">Step 5</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Which category is growing the fastest?&rdquo;</span></h3>
+<h3 class="sh" id="step-5"><span class="badge">Step 5</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Which category is growing the fastest?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 4</span> <a href="chapter5-seeing-change-over-time.html#index">Different sizes? Index them</a></p>
-<p><strong>Where this fits:</strong> the whole business is heading up. Now see which part is behind it. The categories are different sizes, so start them all at 100 to compare them fairly.</p>
+<p><strong>Back to the big question:</strong> the whole business is heading up. Now see which part is behind it. The categories are different sizes, so start them all at 100 to compare them fairly.</p>
 <ol class="steps">
 <li>Let's slice sales by category. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Order Date</em> to Columns (it shows as YEAR) and <em>Sales</em> to Rows. Drag <em>Category</em> into the <em>Color</em> square on the Marks card. <span class="see">three lines of different sizes.</span></li>
 <li>Notice that it's hard to tell which one is growing fastest, because they start in different places. Let's start them all at 100. From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Index</strong> and type: <code>SUM([Sales]) / LOOKUP(SUM([Sales]), FIRST()) * 100</code>. <span class="means">LOOKUP(SUM([Sales]), FIRST()) grabs the sales from the first year in the chart. Dividing each year by that first year and multiplying by 100 makes every line start at 100. A category at 130 has grown 30% since the start, whatever its size, so big and small categories are compared fairly.</span></li>
 <li>Now let's use it. Drag <em>Index</em> on top of <em>SUM(Sales)</em> on Rows to replace it. Right-click <em>Index</em>, choose <em>Compute Using</em>, then <em>Order Date</em>. <span class="see">every line starts at 100. Which category grew fastest?</span></li>
 <li>Rename the sheet <strong>Indexed Growth</strong>.</li>
 </ol>
-<h3 class="sh" id="step-6"><span class="badge">Step 6</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What should I notice first?&rdquo;</span></h3>
+<h3 class="sh" id="step-6"><span class="badge">Step 6</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;What should I notice first?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 5</span> <a href="chapter5-seeing-change-over-time.html#events">Mark what happened</a></p>
-<p><strong>Where this fits:</strong> you've found the pattern. Now make sure the CFO sees it too. One short note on the chart saves a minute of explaining.</p>
+<p><strong>Back to the big question:</strong> you've found the pattern. Now make sure the CFO sees it too. One short note on the chart saves a minute of explaining.</p>
 <ol class="steps">
 <li>Let's add a note, so the CFO sees it right away. On <strong>Monthly Sales</strong>, right-click the highest point, choose <em>Annotate</em>, then <em>Point</em>, and type a short note, like "Holiday peak."</li>
 </ol>
-<h3 class="sh" id="step-7"><span class="badge">Step 7</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Is the growth real, or did we get lucky?&rdquo;</span></h3>
+<h3 class="sh" id="step-7"><span class="badge">Step 7</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Is the growth real, or did we get lucky?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 6.3</span> <a href="chapter5-seeing-change-over-time.html#regression">Trend lines are regression</a></p>
-<p><strong>Where this fits:</strong> the line looks like it's going up. The CFO will ask if you're sure. A trend line comes with a test for that.</p>
+<p><strong>Back to the big question:</strong> the line looks like it's going up. The CFO will ask if you're sure. A trend line comes with a test for that.</p>
 <ol class="steps">
 <li>Let's go a little further and add a trend line. On <strong>Monthly Sales</strong>, click the <em>Analytics</em> tab at the top of the Data pane. Drag <em>Trend Line</em> onto the viz and drop it on <em>Linear</em>. <span class="see">a straight line through the data.</span></li>
 <li>Now let's see what it says. Hover over the trend line. <span class="see">an equation, R-squared (about 0.25), and a p-value well below 0.05.</span> <span class="means">The trend line is a regression. The p-value says the upward trend is legit, not luck. The low R-squared says the trend explains only about a quarter of the ups and downs: the seasons explain much of the rest.</span></li>
 <li>So what? Let's put it in plain words. Write one sentence for the CFO, with no jargon: is the growth real, and what else moves sales?</li>
 </ol>
-<h3 class="sh" id="step-8"><span class="badge">Step 8</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What's a typical sale?&rdquo;</span></h3>
+<h3 class="sh" id="step-8"><span class="badge">Step 8</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;What's a typical sale?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 2, section 5</span> <a href="chapter2-choosing-the-right-visual.html#typical">Typical vs. average: mean, median, and distributions</a></p>
-<p><strong>Where this fits:</strong> next you'll compare averages. Before you trust an average, look at the numbers behind it. A few huge sales can pull an average way up, and then it stops describing a typical sale.</p>
+<p><strong>Back to the big question:</strong> next you'll compare averages. Before you trust an average, look at the numbers behind it. A few huge sales can pull an average way up, and then it stops describing a typical sale.</p>
 <div class="why-wrap"><div class="flow-card why-card" aria-hidden="true"><p class="flow-q">&ldquo;What's typical? How spread out is it?&rdquo;</p><div class="flow-icon"><svg viewBox="0 0 60 40"><rect x="4" y="28" width="8" height="8" fill="#c9ced6"/><rect x="13" y="16" width="8" height="20" fill="#c9ced6"/><rect x="22" y="6" width="8" height="30" fill="#D61F69"/><rect x="31" y="14" width="8" height="22" fill="#c9ced6"/><rect x="40" y="24" width="8" height="12" fill="#c9ced6"/><rect x="49" y="31" width="8" height="5" fill="#c9ced6"/></svg></div><p class="flow-c">Histogram</p></div><p class="why-chart"><strong>Why a histogram?</strong> This question is about what's typical and how spread out the numbers are. A histogram sorts every row into buckets by size and counts how many land in each. See the <a href="chart-chooser.html">Chart Chooser</a>.</p></div>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign"> and rename the tab <strong>Sale Sizes</strong>.</li>
@@ -114,35 +114,35 @@
 <li>Now let's zoom in on the shape. Drag <em>Sales</em> to the Filters shelf, choose <em>Range of values</em>, and set the top to 1,000. <span class="see">the bars step down from left to right: lots of small sales, fewer and fewer big ones.</span> <span class="means">You hid only about 5% of rows, the biggest sales, so you can see the shape of the other 95%. Most sales are under $100.</span></li>
 <li><strong>Title it with the answer.</strong> Double-click the title, delete <em>&lt;Sheet Name&gt;</em>, and type <strong>Most sales are under $100; a few are huge</strong>.</li>
 </ol>
-<h3 class="sh" id="step-9"><span class="badge">Step 9</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Can you give me one number?&rdquo;</span></h3>
+<h3 class="sh" id="step-9"><span class="badge">Step 9</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Can you give me one number?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 2, section 5</span> <a href="chapter2-choosing-the-right-visual.html#typical">Typical vs. average: mean, median, and distributions</a></p>
-<p><strong>Where this fits:</strong> the histogram shows the shape. The CFO will want one number. Check the average against the median.</p>
+<p><strong>Back to the big question:</strong> the histogram shows the shape. The CFO will want one number. Check the average against the median.</p>
 <div class="why-wrap"><div class="flow-card why-card" aria-hidden="true"><p class="flow-q">&ldquo;What's the one number that matters?&rdquo;</p><div class="flow-icon"><svg viewBox="0 0 60 40"><text x="30" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#D61F69">21M</text></svg></div><p class="flow-c">Big number</p></div><p class="why-chart"><strong>Why big numbers?</strong> Two numbers, side by side, answer this one. See the <a href="chart-chooser.html">Chart Chooser</a>.</p></div>
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign"> and rename it <strong>Average vs Median</strong>.</li>
 <li>Let's put the average and the median next to each other. Drag <em>Sales</em> into the <em>Text</em> square on the Marks card, right-click it, choose <em>Measure</em>, then <em>Average</em>. <span class="see">about $228.</span> Drag <em>Sales</em> into the <em>Text</em> square again and set it to <em>Median</em>. <span class="see">about $54.</span> <span class="means">The median is the middle: line up every sale from smallest to biggest, and it's the one in the middle. The average is four times bigger because the few huge sales pull it up. For "what's a typical sale?", the median is the honest answer. Keep this in mind in the next step: when you compare averages, a few big sales can move them a lot.</span></li>
 </ol>
 
-<h3 class="sh" id="step-10"><span class="badge">Step 10</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Are the categories really different?&rdquo;</span></h3>
+<h3 class="sh" id="step-10"><span class="badge">Step 10</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Are the categories really different?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 6</span> <a href="chapter5-seeing-change-over-time.html#noise">Is it real, or just noise?</a></p>
-<p><strong>Where this fits:</strong> you just saw how a few big sales can move an average. So when you compare averages, show how sure you are about each one.</p>
+<p><strong>Back to the big question:</strong> you just saw how a few big sales can move an average. So when you compare averages, show how sure you are about each one.</p>
 <ol class="steps">
 <li>Let's compare the average sale in each category. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Category</em> to Rows. Drag <em>Sales</em> to Columns, right-click it, choose <em>Measure</em>, then <em>Average</em>. <span class="see">the average sale per row (one product on one order) for each category.</span></li>
 <li>Now let's show how sure we are about each one. From the <em>Analytics</em> tab, drag <em>Average with 95% CI</em> onto the viz and drop it on <em>Cell</em>. <span class="see">a shaded band around each average. Where do the bands overlap?</span></li>
 </ol>
-<h3 class="sh" id="step-11"><span class="badge">Step 11</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What should we expect next?&rdquo;</span></h3>
+<h3 class="sh" id="step-11"><span class="badge">Step 11</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;What should we expect next?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 6.4</span> <a href="chapter5-seeing-change-over-time.html#forecast">Forecasting: what's next, and how sure are we?</a></p>
-<p><strong>Where this fits:</strong> the CFO's real worry is the future. You know the trend and you know the season, so let Tableau carry both forward.</p>
+<p><strong>Back to the big question:</strong> the CFO's real worry is the future. You know the trend and you know the season, so let Tableau carry both forward.</p>
 <ol class="steps">
 <li>Let's start from a chart we already have. Duplicate the <strong>Monthly Sales</strong> sheet and rename it <strong>Forecast</strong>. Remove the trend line (drag it off).</li>
 <li>Now let's have Tableau look ahead. From the <em>Analytics</em> tab, drag <em>Forecast</em> onto the viz. <span class="see">the line continues past the last month, with a shaded band around it, and next fall's jump shows up again.</span> <span class="means">Tableau copies both the trend and the seasonal pattern forward. The band is the range the future could plausibly land in. Notice it gets wider the further out it goes.</span></li>
 <li><strong>Title it with the answer,</strong> in words the CFO can use, like "Expect another January drop, then another record fall." Keep the band: it's the honest part.</li>
 </ol>
 <h3 id="recap">What you just did: the analyst's loop</h3>
-<p>The CFO asked one scary question. You didn't answer it with one chart. You broke it into smaller questions, picked the right chart for each, and built up to one answer:</p>
-<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into smaller questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
+<p>The CFO asked one scary question. You didn't answer it with one chart. You broke it into viz questions, picked the right chart for each, and built up to one answer:</p>
+<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into viz questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
 <table class="sumtable">
-<tr><th>Step</th><th>Smaller question</th><th>Chart</th><th>What you found</th></tr>
+<tr><th>Step</th><th>Viz question</th><th>Chart</th><th>What you found</th></tr>
 <tr><td>1</td><td>What scared the CFO?</td><td>Line, by month</td><td>A big drop every January</td></tr>
 <tr><td>2</td><td>Does every year look like this?</td><td>One line per year</td><td>Yes: every year starts low in January and peaks late in the year</td></tr>
 <tr><td>3</td><td>Is January worse than last January?</td><td>Year over year growth</td><td>No: each January beat the January before</td></tr>
@@ -169,7 +169,7 @@
 <p class="vp-q-note">You'll need to be signed in to Claude (the free account from HoA 1). If it opens to the wrong week, use the <strong>Request</strong> menu at the top right and pick <strong>Week 5</strong>. Read Camille's message, then reply with your questions until you know what she needs. <a href="clients.html">Meet Your Manager</a> explains how it works.</p></div>
 <p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (comparing years, year over year growth, moving averages, indexing, annotations, trend lines, histograms and medians, and confidence intervals) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
 
-<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 5</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Two things. First, the ER feels busier every year. Is it really, or is that just winter talking? Second, we started a fast-track lane for minor cases in July 2025. I need to know if it actually cut waits before I ask for money to keep it.</p><p><strong>The decision:</strong> Whether to plan for more staff, and whether to keep paying for the fast track.</p><p><strong>Listen for:</strong> what Camille compares against. Busier than when? Faster than what? Chapter 5's confidence intervals were made for her second question.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="bq" id="business-question"><p class="bq-label">This week's big question &middot; Week 5</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">Two things. First, the ER feels busier every year. Is it really, or is that just winter talking? Second, we started a fast-track lane for minor cases in July 2025. I need to know if it actually cut waits before I ask for money to keep it.</p><p><strong>The decision:</strong> Whether to plan for more staff, and whether to keep paying for the fast track.</p><p><strong>Listen for:</strong> what Camille compares against. Busier than when? Faster than what? Chapter 5's confidence intervals were made for her second question.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
 <div class="callout" id="business-problem"><strong>The business problem: Is demand really growing, and did the new program work?</strong>
 <p>Two of the most common questions in business. First: is a trend real, or just the season? Second: a team tried something new; did it actually work, compared fairly, and is it worth paying for?</p>
 <p><strong>Where you'd see this at any company:</strong> Did the new checkout page raise sales? Did a training program cut errors? Are sales up, or is it just the holidays? Should we keep paying for the pilot? Every company runs pilots and has seasons.</p>

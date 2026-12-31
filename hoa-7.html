@@ -5,7 +5,7 @@
 <title>HoA 7: Case competition 2: Cedar Ridge Outfitters | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=a25d9a02">
+<link rel="stylesheet" href="site.css?v=9732e6b8">
 </head>
 <body>
 <a href="#main" class="skiplink">Skip to content</a>
@@ -111,9 +111,9 @@
 <div class="tut-head">
 <p><strong>Your role.</strong> You're a junior analyst at Superstore. A default Tableau chart is about to go to a client, and your boss sends it back to you.</p>
 </div>
-<div class="vp-q"><p class="vp-q-label">From your boss, the VP of Sales</p>
+<div class="vp-q"><p class="vp-q-label">The big question, from your boss, the VP of Sales</p>
 <p class="vp-q-text">&ldquo;Make this client-ready. I should see the point in one second.&rdquo;</p>
-<p class="vp-q-note">That's a <strong>business question</strong>: a real decision someone has to make. Each step below tackles one smaller question in quotes, and together they add up to your answer.</p></div>
+<p class="vp-q-note">The <strong>big question</strong> behind that: is this chart ready for a client? Each step below asks a smaller <strong>viz question</strong> about your chart. By the last step, the answer should be yes.</p></div>
 <div class="tut-more">
 <p>You'll cut the clutter, use color only for the point, add a performance rule (a KPI), write a takeaway title, and find the months that don't fit.</p>
 <p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
@@ -121,49 +121,49 @@
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Remove gridlines, borders, axes, and legends</li><li>Use gray plus one color with a calculated field</li><li>Set a KPI threshold and show it with color or shapes</li><li>Write a takeaway title</li><li>Find outliers with a standard deviation band</li></ul>
 </div>
-<h3 class="sh" id="step-1"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What's wrong with this chart?&rdquo;</span></h3>
+<h3 class="sh" id="step-1"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;What's wrong with this chart?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 7, section 1</span> <a href="chapter7-cut-the-noise-then-direct-attention.html#same">Same data, different chart</a></p>
-<p><strong>Where this fits:</strong> start with what Tableau gives you, so you can see what your boss saw. Keep a copy to compare against at the end.</p>
+<p><strong>Back to the big question:</strong> start with what Tableau gives you, so you can see what your boss saw. Keep a copy to compare against at the end.</p>
 <ol class="steps">
 <li>Let's make the chart your boss sent back. Connect to <em>Sample - Superstore</em> and click <em>Sheet 1</em>. Drag <em>Sub-Category</em> to Rows and <em>Profit</em> to Columns. Drag <em>Category</em> into the <em>Color</em> square on the Marks card. <span class="see">a busy chart with three colors and a legend.</span></li>
 <li>Let's keep this one just the way it is, and clean up a copy. Right-click the tab and choose <em>Duplicate</em>, so you can compare before and after later. Rename the copy <strong>Clean</strong>.</li>
 </ol>
-<h3 class="sh" id="step-2"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What can I take away?&rdquo;</span></h3>
+<h3 class="sh" id="step-2"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;What can I take away?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 7, section 2</span> <a href="chapter7-cut-the-noise-then-direct-attention.html#clutter">Clutter is a cost</a></p>
-<p><strong>Where this fits:</strong> the numbers are fine. The problem is everything around them. Remove anything that doesn't help someone read the bars.</p>
+<p><strong>Back to the big question:</strong> the numbers are fine. The problem is everything around them. Remove anything that doesn't help someone read the bars.</p>
 <ol class="steps">
 <li>First, let's put the bars in order and get rid of the extra colors. On the <strong>Clean</strong> sheet, sort from largest to smallest with the sort icon <img class="ui-icon" src="img/tableau-sort.png" alt="Sort icon: three lines, longest to shortest, with a down arrow">. Then drag <em>Category</em> off the Marks card. <span class="see">one color.</span></li>
 <li>Now let's remove the lines nobody needs. From the <em>Format</em> menu, choose <em>Lines</em>, and set Grid Lines to None. Go back to the <em>Format</em> menu, choose <em>Borders</em>, and set Row Divider to None.</li>
 <li>Let's put the numbers right on the bars. Then we don't need the axis. Click <em>Show Mark Labels</em> in the toolbar (the <em>T</em> icon). Right-click the Profit axis and uncheck <em>Show Header</em>.</li>
 <li>Notice that the labels are hard to read. Let's round them to whole dollars. Right-click the <em>SUM(Profit)</em> pill on Columns and choose <em>Format</em>. In the Format pane on the left, click the <em>Pane</em> tab, open the <em>Numbers</em> dropdown, and choose <em>Currency (Custom)</em> with 0 decimals. <span class="see">a clean list of bars with round labels.</span></li>
 </ol>
-<h3 class="sh" id="step-3"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Which products are losing money?&rdquo;</span></h3>
+<h3 class="sh" id="step-3"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Which products are losing money?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 7, section 5</span> <a href="chapter7-cut-the-noise-then-direct-attention.html#color">Color with purpose</a></p>
-<p><strong>Where this fits:</strong> the chart is clean now, but every bar looks equally important. Your boss should see the problem first, so give it the only color.</p>
+<p><strong>Back to the big question:</strong> the chart is clean now, but every bar looks equally important. Your boss should see the problem first, so give it the only color.</p>
 <ol class="steps">
 <li>Let's make a rule that finds the products losing money. Still on <strong>Clean</strong>, open the <em>Analysis</em> menu and choose <em>Create Calculated Field</em>. Name it <strong>Profit KPI</strong> and type: <code>IF SUM([Profit]) &lt; 0 THEN "Losing money" ELSE "Making money" END</code>. <span class="means">A rule for each mark: if its total profit is below zero, label it "Losing money". Otherwise, "Making money". Put it on Color, and you get exactly two colors, with a meaning you chose.</span></li>
 <li>Now that we have a rule, let's use it for color. Drag <em>Profit KPI</em> into the <em>Color</em> square on the Marks card. Click <em>Color</em>, then <em>Edit Colors</em>. Pick gray for Making money and a strong color for Losing money. Click <em>Apply</em>, then <em>OK</em>. <span class="see">the money-losers jump out.</span></li>
 <li>We don't need the legend anymore, so let's hide it (click it on the sheet's right side, then the X or <em>Hide Card</em>). The title will do its job.</li>
 </ol>
-<h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Can I get the point in one second?&rdquo;</span></h3>
+<h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Can I get the point in one second?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 7, section 6</span> <a href="chapter7-cut-the-noise-then-direct-attention.html#words">Words that do work: takeaway titles</a></p>
-<p><strong>Where this fits:</strong> color shows people where to look. The title tells them what it means. Together they do the talking for you.</p>
+<p><strong>Back to the big question:</strong> color shows people where to look. The title tells them what it means. Together they do the talking for you.</p>
 <ol class="steps">
 <li>Now let's say the point out loud. Still on <strong>Clean</strong>, double-click the title. Replace it with your point as a sentence, like "Three sub-categories lose money; Tables loses the most."</li>
 <li>Let's also say what the numbers are. Add a second, smaller line: "Profit by sub-category, all years." Make it gray.</li>
 <li>Let's pause and admire your work. Flip between your original sheet and Clean. Which one shows the point in one second?</li>
 </ol>
-<h3 class="sh" id="step-5"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Were any months way off?&rdquo;</span></h3>
+<h3 class="sh" id="step-5"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Were any months way off?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 7, section 8</span> <a href="chapter7-cut-the-noise-then-direct-attention.html#outliers">Outliers: noise, error, or the story?</a></p>
-<p><strong>Where this fits:</strong> your chart shows which products lose money. A client will also ask if anything unusual happened. A band around the normal range shows which months don't fit.</p>
+<p><strong>Back to the big question:</strong> your chart shows which products lose money. A client will also ask if anything unusual happened. A band around the normal range shows which months don't fit.</p>
 <ol class="steps">
 <li>Let's look at profit month by month. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Order Date</em> to Columns, right-click it, and choose the second <em>Month</em> (month and year). Drag <em>Profit</em> to Rows. On the Marks card, open the dropdown that says Automatic and pick <em>Circle</em>.</li>
 <li>Now let's shade what's normal, so the odd months stand out. Click the <em>Analytics</em> tab at the top of the Data pane. Drag <em>Distribution Band</em> onto the viz and drop it on <em>Table</em>. Set the value to <em>Standard Deviation</em>, factors <strong>-2, 2</strong>, and click OK. <span class="see">a shaded band; most months sit inside it.</span></li>
 <li>Notice that a few months fall outside the band. Let's label them. Right-click each one, choose <em>Annotate</em>, then <em>Mark</em>. For each one, decide: error, noise, or story? Write one line on each.</li>
 </ol>
-<h3 class="sh" id="step-6"><span class="badge"><span class="b-part">Part 1</span> Step 6</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Can everyone read it, and will they say yes to it?&rdquo;</span></h3>
+<h3 class="sh" id="step-6"><span class="badge"><span class="b-part">Part 1</span> Step 6</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Can everyone read it, and will they say yes to it?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 7, section 7.1</span> <a href="chapter7-cut-the-noise-then-direct-attention.html#accepted">Getting your design accepted</a></p>
-<p><strong>Where this fits:</strong> a good chart still has to work for someone who can't see the color, and for a boss who was used to the old one.</p>
+<p><strong>Back to the big question:</strong> a good chart still has to work for someone who can't see the color, and for a boss who was used to the old one.</p>
 <ol class="steps">
 <li>Let's see if your chart works without color. Turn on grayscale (in your computer's display or accessibility settings) and look at your Clean sheet. Can you still see the one thing you highlighted? If not, make the highlight darker, not just a different color.</li>
 <li>Now let's show how far it's come. Click the <em>New Dashboard</em> icon at the bottom (the one with four boxes), and name it <strong>Before and After</strong>. Drag your original default sheet on the left and your Clean sheet on the right.</li>
@@ -171,9 +171,9 @@
 </ol>
 <h3 id="recap">What you just did: the analyst's loop</h3>
 <p>Your boss wanted the point in one second. You got there one question at a time:</p>
-<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into smaller questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
+<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into viz questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
 <table class="sumtable">
-<tr><th>Step</th><th>Smaller question</th><th>How you answered it</th><th>What you found</th></tr>
+<tr><th>Step</th><th>Viz question</th><th>How you answered it</th><th>What you found</th></tr>
 <tr><td>1</td><td>What's wrong with this chart?</td><td>The default bar chart</td><td>Three colors, a legend, and no point</td></tr>
 <tr><td>2</td><td>What can I take away?</td><td>Fewer lines, no axis, direct labels</td><td>The same numbers, and easier to read</td></tr>
 <tr><td>3</td><td>Which products are losing money?</td><td>Gray plus one color, with a rule</td><td>Tables, Bookcases, and Supplies</td></tr>

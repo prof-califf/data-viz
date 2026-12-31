@@ -5,7 +5,7 @@
 <title>HoA 3: Your first story dashboard | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=a25d9a02">
+<link rel="stylesheet" href="site.css?v=9732e6b8">
 </head>
 <body>
 <a href="#main" class="skiplink">Skip to content</a>
@@ -109,9 +109,9 @@
 <div class="tut-head">
 <p><strong>Your role.</strong> You're a junior analyst at Superstore, an office-supply company. Your boss, the VP of Sales, has to lock next quarter's budget on Friday, and she wants one screen she can decide from.</p>
 </div>
-<div class="vp-q"><p class="vp-q-label">From your boss, the VP of Sales</p>
+<div class="vp-q"><p class="vp-q-label">The big question, from your boss, the VP of Sales</p>
 <p class="vp-q-text">&ldquo;Where are we growing, where are we slipping, and what should I do about it? One screen.&rdquo;</p>
-<p class="vp-q-note">That's a <strong>business question</strong>: a real decision someone has to make. Each step below tackles one smaller question in quotes, and together they add up to your answer.</p></div>
+<p class="vp-q-note">This is the <strong>big question</strong>: a real business decision someone has to make. One viz can't answer it. So each step below asks a smaller <strong>viz question</strong>, and you answer it with a viz. Put those answers together, and you can answer the big one.</p></div>
 <div class="tut-more">
 <p>You'll build the dashboard from the <a href="./">home page of this book</a>, with real numbers: three tiles, a trend, a comparison, and the ask. Every piece matches one ingredient of the <a href="recipe.html">recipe</a>.</p>
 <p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
@@ -124,18 +124,18 @@
 to 2026, and a <em>Customer Name</em> field but no Customer ID. Older versions shift the years and some
 numbers a little. The formulas always use the latest year in your data, so they work either way. The
 numbers in "You should see" are rounded.</p></div>
-<h3 class="sh" id="step-1"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What does my boss need to see, and in what order?&rdquo;</span></h3>
+<h3 class="sh" id="step-1"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;What does my boss need to see, and in what order?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 3, section 4</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#storyboard">Storyboard before you build</a></p>
-<p><strong>Where this fits:</strong> your boss has a minute and one screen. So decide what goes on that screen before you open Tableau. This is your plan, and the next steps build it.</p>
+<p><strong>Back to the big question:</strong> your boss has a minute and one screen. So decide what goes on that screen before you open Tableau. This is your plan, and the next steps build it.</p>
 <ol class="steps">
 <li>Let's start on paper, not in Tableau. Write five lines: <strong>A</strong> who it's for (the VP of Sales), <strong>B</strong> leave blank for your Big Idea, <strong>C</strong> what you'll compare to (last year, other regions), <strong>D</strong> which region you'll color (blank for now), <strong>E</strong> leave blank for the ask.</li>
 <li><strong>Tell the 3-minute story first.</strong> Turn to the person next to you and tell them what you'd say to the VP if you had three minutes and no slides. Guess if you have to; you'll check it with data. Then cut it to one sentence. That's a first draft of your B (Chapter 1, section 7).</li>
 <li>Now let's pick your opener. Mark which number will be your <strong>hook</strong>: the first thing the VP sees that makes her pay attention (the Data Storytelling Arc in Chapter 3, section 3). It usually goes in a tile.</li>
 <li>Now let's draw it. Sketch the layout from the home page: a title on top, three tiles in a row, a trend chart on the left, a bar chart on the right, and the ask in a box.</li>
 </ol>
-<h3 class="sh" id="step-2"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How do we compare this year to last year?&rdquo;</span></h3>
+<h3 class="sh" id="step-2"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;How do we compare this year to last year?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 3, section 6</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#compare">Compared to what?</a></p>
-<p><strong>Where this fits:</strong> every number on your dashboard needs something to compare it to. Superstore doesn't come with "this year" and "last year" columns, so you'll make them once here and use them in almost every chart that follows.</p>
+<p><strong>Back to the big question:</strong> every number on your dashboard needs something to compare it to. Superstore doesn't come with "this year" and "last year" columns, so you'll make them once here and use them in almost every chart that follows.</p>
 <ol class="steps">
 <li>Let's connect to the data. On Tableau's start page, under <em>Saved Data Sources</em>, click <em>Sample - Superstore</em>. Then click <em>Sheet 1</em> at the bottom.</li>
 <li>First, let's have Tableau figure out what "this year" is. From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Latest Year</strong> and type <code>{ FIXED : MAX(YEAR([Order Date])) }</code>. Click OK. <span class="see">a new field in the Data pane. This finds the last year in your data, whatever it is.</span> <span class="means">YEAR([Order Date]) pulls the year out of each date, and MAX finds the biggest one. The curly braces with FIXED say: work this out once for the whole data set, not separately for each bar. So every row knows which year is "this year," and next version's data will still work.</span></li>
@@ -144,9 +144,9 @@ numbers in "You should see" are rounded.</p></div>
 <li>Let's do the same for customers. Make two more:<br><strong>This Year Customers</strong>: <code>COUNTD(IF YEAR([Order Date]) = [Latest Year] THEN [Customer Name] END)</code><br><strong>Customer Growth</strong>: <code>COUNTD(IF YEAR([Order Date]) = [Latest Year] THEN [Customer Name] END) / COUNTD(IF YEAR([Order Date]) = [Latest Year] - 1 THEN [Customer Name] END) - 1</code> <span class="means">COUNTD means count distinct: count each different customer once, however many orders they placed. The first formula counts this year's customers. The second divides this year's count by last year's and takes away 1, the same growth math as sales.</span></li>
 <li>Let's pause and check for typos. If a field shows a red error at the bottom of the box, compare it letter by letter with the formula above. Brackets and capital letters matter.</li>
 </ol>
-<h3 class="sh" id="step-3"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How are we doing overall?&rdquo;</span></h3>
+<h3 class="sh" id="step-3"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;How are we doing overall?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 3, section 6</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#compare">Compared to what?</a></p>
-<p><strong>Where this fits:</strong> your new fields are ready. Start with the big picture: three big numbers, each with its change from last year. Look for the one that doesn't match the others.</p>
+<p><strong>Back to the big question:</strong> your new fields are ready. Start with the big picture: three big numbers, each with its change from last year. Look for the one that doesn't match the others.</p>
 <ol class="steps">
 <li>Let's build the first tile: sales. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>This Year Sales</em> into the <em>Text</em> square on the Marks card. Then drag <em>Sales Growth</em> into the <em>Text</em> square too. <span class="see">two numbers, about $746K and 0.21.</span></li>
 <li>Notice that 0.21 doesn't mean much to anyone. Let's show it as +21%. To do so, right-click <em>Sales Growth</em> in the Data pane, choose <em>Default Properties</em>, <em>Number Format</em>, then <em>Custom</em>, and type <code>+0%;-0%</code>. Do the same for <em>Customer Growth</em>. For <em>Profit Ratio Change</em>, type <code>+0.0 "pts";-0.0 "pts"</code>. For <em>This Year Profit Ratio</em>, choose <em>Percentage</em>, 1 decimal. <span class="see">the tile now reads about $746K and +21%.</span> <span class="means">These number formats only change how the number looks, not the number. In +0%;-0%, the part before the semicolon is for positive numbers and the part after is for negatives, so you always see a + or - sign. Text in quotes, like "pts", is printed as is.</span></li>
@@ -154,26 +154,26 @@ numbers in "You should see" are rounded.</p></div>
 <li>We don't have to start over for the next tile. Let's copy this one. Right-click the sheet tab and choose <em>Duplicate</em>. Swap the two fields for <em>This Year Profit Ratio</em> and <em>Profit Ratio Change</em>, change the top line to "Profit ratio vs. last year," and make the change <strong>pink</strong>, because it went down. Rename it <strong>Tile Profit</strong>. <span class="see">about 12.9% and -0.6 pts.</span></li>
 <li>One more tile. Duplicate again for <em>This Year Customers</em> and <em>Customer Growth</em>, "Customers vs. last year," in teal. Rename it <strong>Tile Customers</strong>. <span class="see">about 700 and +8%.</span></li>
 </ol>
-<h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Our profit ratio slipped. Where?&rdquo;</span></h3>
+<h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Our profit ratio slipped. Where?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 3, section 5</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#layout">Layout: put the point where eyes land</a></p>
-<p><strong>Where this fits:</strong> sales and customers are up, but the profit ratio is down. One company-wide number can't tell you why. Split it by region, over time, and see if one of them is pulling it down.</p>
+<p><strong>Back to the big question:</strong> sales and customers are up, but the profit ratio is down. One company-wide number can't tell you why. Split it by region, over time, and see if one of them is pulling it down.</p>
 <ol class="steps">
 <li>Let's look at the profit ratio over time, and slice it by region. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Order Date</em> to Columns (it shows as YEAR). Drag <em>Profit Ratio</em> to Rows. Drag <em>Region</em> into the <em>Color</em> square on the Marks card. <span class="see">four lines, one per region. If your data has no <em>Profit Ratio</em> field, create it: <code>SUM([Profit]) / SUM([Sales])</code>.</span></li>
 <li>Let's pause a minute and look at the last year. Notice that one line falls much harder than the rest. <span class="see">Central drops from about 13.5% to about 5%. South dips too, but its sales grew a lot (you'll see that next). Central is your story.</span></li>
 <li>Now let's use color to point at Central. Click <em>Color</em> on the Marks card, then <em>Edit Colors</em>. Make Central pink, West teal, and East and South light gray. Click a region on the left, then a color on the right. To match the book exactly, double-click a color square and type the hex code: pink <code>#FF3D8A</code>, teal <code>#2FD3B5</code>. Click <em>Apply</em>, then <em>OK</em>.</li>
 <li>Now let's add labels and a title, so nobody has to guess. Click <em>Label</em> on the Marks card, check <em>Show mark labels</em>, and choose <em>Line Ends</em>. Double-click the title and write what it shows, like "Central's margin fell to 5% last year." Rename the sheet <strong>Trend</strong>.</li>
 </ol>
-<h3 class="sh" id="step-5"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Is Central at least growing?&rdquo;</span></h3>
+<h3 class="sh" id="step-5"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Is Central at least growing?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 3, section 3</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#shape">Plot, twist, ending</a></p>
-<p><strong>Where this fits:</strong> Central now keeps a lot less of each dollar it sells. That could be okay if its sales were growing fast. Check that before you blame it.</p>
+<p><strong>Back to the big question:</strong> Central now keeps a lot less of each dollar it sells. That could be okay if its sales were growing fast. Check that before you blame it.</p>
 <ol class="steps">
 <li>Let's see how fast each region is growing. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Region</em> to Rows and <em>Sales Growth</em> to Columns. Now sort it from largest to smallest with the sort icon <img class="ui-icon" src="img/tableau-sort.png" alt="Sort icon: three lines, longest to shortest, with a down arrow">. <span class="see">West near +37%, South near +31%, East near +19%, and Central about -1%: no growth at all.</span></li>
 <li>Now let's match the colors to the other chart. Drag <em>Region</em> into the <em>Color</em> square on the Marks card. <span class="see">Tableau reuses the colors you picked in Step 4, so Central is pink and West is teal on both charts.</span></li>
 <li>Let's put the numbers on the bars. Click <em>Label</em> on the Marks card and check <em>Show mark labels</em>. Title it "Growth by region." Rename the sheet <strong>Growth</strong>.</li>
 </ol>
-<h3 class="sh" id="step-6"><span class="badge"><span class="b-part">Part 1</span> Step 6</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Can I see it all on one screen?&rdquo;</span></h3>
+<h3 class="sh" id="step-6"><span class="badge"><span class="b-part">Part 1</span> Step 6</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Can I see it all on one screen?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 3, section 5</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#layout">Layout: put the point where eyes land</a></p>
-<p><strong>Where this fits:</strong> you have the numbers and the story. Now put them where your boss will see them in the right order: the point first, then the proof, then what to do.</p>
+<p><strong>Back to the big question:</strong> you have the numbers and the story. Now put them where your boss will see them in the right order: the point first, then the proof, then what to do.</p>
 <ol class="steps">
 <li>Now, it's time to put everything together! Click the <em>New Dashboard</em> icon at the bottom (the one with four boxes). Under <em>Size</em>, choose <em>Automatic</em>.</li>
 <li>Notice that your sheets are listed on the left. Now we just have to drag them in. First, drag a <em>Horizontal</em> container (under Objects) to the top, then drop <strong>Tile Sales</strong>, <strong>Tile Profit</strong>, and <strong>Tile Customers</strong> into it, side by side. Drop <strong>Trend</strong> below on the left and <strong>Growth</strong> on the right. Remove the legends (click, then the X).</li>
@@ -181,26 +181,26 @@ numbers in "You should see" are rounded.</p></div>
 <li>Let's say who it's for. Drag a <em>Text</em> object above the tiles and write who it's for: "For: VP of Sales." That's <strong>A</strong>.</li>
 <li>Now let's tell her what to do about it. Drag another <em>Text</em> object next to the Growth chart. Write "The ask" and one or two actions, like "Move Q1 growth budget to West. Find out why Central's margin fell." With the object selected, open the <em>Layout</em> pane and set <em>Background</em> to teal. That's <strong>E</strong>.</li>
 </ol>
-<h3 class="sh" id="step-7"><span class="badge"><span class="b-part">Part 1</span> Step 7</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Would she get it in one minute?&rdquo;</span></h3>
+<h3 class="sh" id="step-7"><span class="badge"><span class="b-part">Part 1</span> Step 7</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Would she get it in one minute?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 3, section 4</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#storyboard">Storyboard before you build</a></p>
-<p><strong>Where this fits:</strong> a dashboard can make perfect sense to the person who built it and nobody else. Read yours the way your boss will.</p>
+<p><strong>Back to the big question:</strong> a dashboard can make perfect sense to the person who built it and nobody else. Read yours the way your boss will.</p>
 <ol class="steps">
 <li>Let's see how yours compares. Put your dashboard next to the <a href="./">home page</a>. Find A to E on yours, the same way the pink markers show them on the book's. Anything missing? Fix it.</li>
 <li>Now let's test it. Read only the title, the chart titles, and the ask. Do they tell the whole story without the charts? If not, rewrite them until they do.</li>
 </ol>
-<h3 class="sh" id="step-8"><span class="badge"><span class="b-part">Part 1</span> Step 8</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Why is Central slipping?&rdquo;</span></h3>
+<h3 class="sh" id="step-8"><span class="badge"><span class="b-part">Part 1</span> Step 8</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Why is Central slipping?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 3, section 3</span> <a href="chapter3-building-dashboards-that-tell-a-story.html#shape">Plot, twist, ending</a></p>
-<p><strong>Where this fits:</strong> that's the first thing your boss will ask when she sees this. A good analyst has the answer ready, and it makes the ask stronger.</p>
+<p><strong>Back to the big question:</strong> that's the first thing your boss will ask when she sees this. A good analyst has the answer ready, and it makes the ask stronger.</p>
 <ol class="steps">
 <li>Let's see if discounts have something to do with it. First, we need groups. From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Discount Band</strong> and type: <code>IF [Discount] = 0 THEN "No discount" ELSEIF [Discount] <= 0.2 THEN "Up to 20%" ELSE "Over 20%" END</code>. <span class="means">A rule that sorts every order into one of three groups by its discount: none, 20% or less, or more than 20%. ELSEIF adds a second test if the first one fails. Groups like this let you compare profit across discount levels.</span></li>
 <li>Now that we have groups, let's slice Central's profit by them. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Discount Band</em> to Rows and <em>This Year Profit</em> to Columns. Drag <em>Region</em> to Filters and keep only Central. <span class="see">Central's orders discounted over 20% lost about $19.6K last year. That's the why, and it sharpens your ask: "Cap Central's discounts at 20%."</span></li>
 <li>We found the why! Let's go back to your dashboard and update the ask with it.</li>
 </ol>
 <h3 id="recap">What you just did: the analyst's loop</h3>
-<p>Your boss asked one big question. You didn't answer it with one chart. You broke it into smaller questions, answered each one, and put them on one screen:</p>
-<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into smaller questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
+<p>Your boss asked one big question. You didn't answer it with one chart. You broke it into viz questions, answered each one, and put them on one screen:</p>
+<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into viz questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
 <table class="sumtable">
-<tr><th>Step</th><th>Smaller question</th><th>How you answered it</th><th>What you found</th></tr>
+<tr><th>Step</th><th>Viz question</th><th>How you answered it</th><th>What you found</th></tr>
 <tr><td>1</td><td>What does she need to see?</td><td>A sketch, using A to E</td><td>Three tiles, a trend, a comparison, and an ask</td></tr>
 <tr><td>2</td><td>How do we compare to last year?</td><td>Calculated fields</td><td>This year and last year, side by side</td></tr>
 <tr><td>3</td><td>How are we doing overall?</td><td>Three big numbers</td><td>Sales up 21% and customers up 8%, but the profit ratio slipped to 12.9%</td></tr>
@@ -224,7 +224,7 @@ numbers in "You should see" are rounded.</p></div>
 <p class="vp-q-note">You'll need to be signed in to Claude (the free account from HoA 1). If it opens to the wrong week, use the <strong>Request</strong> menu at the top right and pick <strong>Week 3</strong>. Read Camille's message, then reply with your questions until you know what she needs. <a href="clients.html">Meet Your Manager</a> explains how it works.</p></div>
 <p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (storyboarding with the recipe, this year vs. last year calculations, tiles that show the change, one color for the one thing that matters, and the ask) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
 
-<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 3</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">I get five minutes at Thursday's board meeting. They always ask, "How is the ER doing?" I need one page I can stand behind. Heads up: one board member is convinced the new parking garage is what's hurting our satisfaction scores.</p><p><strong>The decision:</strong> What the board believes about the ER, and whether they go after the right problem.</p><p><strong>Listen for:</strong> when things changed. A good dashboard lets the board see the timing for themselves.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="bq" id="business-question"><p class="bq-label">This week's big question &middot; Week 3</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">I get five minutes at Thursday's board meeting. They always ask, "How is the ER doing?" I need one page I can stand behind. Heads up: one board member is convinced the new parking garage is what's hurting our satisfaction scores.</p><p><strong>The decision:</strong> What the board believes about the ER, and whether they go after the right problem.</p><p><strong>Listen for:</strong> when things changed. A good dashboard lets the board see the timing for themselves.</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
 <div class="callout" id="business-problem"><strong>The business problem: One page for the board, and a loud theory to test</strong>
 <p>Leaders want a one-page answer to "How are we doing?", and someone powerful already has a theory about what's wrong. You build an executive scorecard where every number is compared to something, and you let the data's timing test the theory.</p>
 <p><strong>Where you'd see this at any company:</strong> A monthly business review for a retail chain. A VP who blames the website redesign for falling sales. A nonprofit's quarterly scorecard for its board. Any time a leader asks "how are we doing?" and someone has already decided why.</p>

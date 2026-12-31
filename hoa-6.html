@@ -5,7 +5,7 @@
 <title>HoA 6: What's the mix, and where is it moving? | Data Viz &amp; Storytelling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=a25d9a02">
+<link rel="stylesheet" href="site.css?v=9732e6b8">
 </head>
 <body>
 <a href="#main" class="skiplink">Skip to content</a>
@@ -109,9 +109,9 @@
 <div class="tut-head">
 <p><strong>Your role.</strong> You're a junior analyst at Superstore. The new CEO wants to understand the business, and she asks you first.</p>
 </div>
-<div class="vp-q"><p class="vp-q-label">From the new CEO</p>
+<div class="vp-q"><p class="vp-q-label">The big question, from the new CEO</p>
 <p class="vp-q-text">&ldquo;Where does our money actually come from, and where are we losing it?&rdquo;</p>
-<p class="vp-q-note">That's a <strong>business question</strong>: a real decision someone has to make. Each step below tackles one smaller question in quotes, and together they add up to your answer.</p></div>
+<p class="vp-q-note">This is the <strong>big question</strong>: a real business decision someone has to make. One viz can't answer it. So each step below asks a smaller <strong>viz question</strong>, and you answer it with a viz. Put those answers together, and you can answer the big one.</p></div>
 <div class="tut-more">
 <p>You'll show the parts five ways and decide which one answers her best.</p>
 <p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
@@ -119,42 +119,42 @@
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a treemap</li><li>Show shares with Percent of Total</li><li>Build a 100% stacked bar</li><li>Make a map that uses a rate, not a count</li><li>Build a waterfall chart</li></ul>
 </div>
-<h3 class="sh" id="step-1"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What do we sell a lot of, and is it making money?&rdquo;</span></h3>
+<h3 class="sh" id="step-1"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;What do we sell a lot of, and is it making money?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 2</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#charts">Charts for parts of a whole</a></p>
-<p><strong>Where this fits:</strong> start with everything at once. A treemap shows size and profit together, so you can spot a big seller that loses money.</p>
+<p><strong>Back to the big question:</strong> start with everything at once. A treemap shows size and profit together, so you can spot a big seller that loses money.</p>
 <ol class="steps">
 <li>Let's start with a treemap. Connect to <em>Sample - Superstore</em> and click <em>Sheet 1</em>. In the Data pane, click <em>Sub-Category</em>, then Ctrl-click (Cmd on a Mac) <em>Sales</em> and <em>Profit</em>. Open <em>Show Me</em> (top right) and click the treemap.</li>
 <li>Let's pause a minute and look at the Marks card, which shows how Tableau built this. Make sure <em>SUM(Sales)</em> is on Size and <em>SUM(Profit)</em> is on Color (drag them there if not). Now let's make the losses stand out. Click <em>Color</em>, then <em>Edit Colors</em>, and pick a diverging palette. <span class="see">big boxes for big sellers, with money-losers in a different color.</span></li>
 <li>Rename the sheet <strong>Treemap</strong>. Now look closely. Which big boxes are losing money?</li>
 </ol>
-<h3 class="sh" id="step-2"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How much of our sales comes from each category?&rdquo;</span></h3>
+<h3 class="sh" id="step-2"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;How much of our sales comes from each category?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 6</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#addup">Make sure the parts add up</a></p>
-<p><strong>Where this fits:</strong> the treemap shows a lot of small pieces. The CEO will want the simple version first: three categories, and what share each one brings in.</p>
+<p><strong>Back to the big question:</strong> the treemap shows a lot of small pieces. The CEO will want the simple version first: three categories, and what share each one brings in.</p>
 <ol class="steps">
 <li>Let's make it simpler and slice sales by category. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Category</em> to Rows and <em>Sales</em> to Columns. Now sort it from largest to smallest with the sort icon <img class="ui-icon" src="img/tableau-sort.png" alt="Sort icon: three lines, longest to shortest, with a down arrow">.</li>
 <li>Now let's show each one's share. Drag <em>Sales</em> into the <em>Label</em> square on the Marks card. Right-click that label pill, choose <em>Quick Table Calculation</em>, then <em>Percent of Total</em>. <span class="see">BOOM! Three shares that add to 100%.</span> <span class="means">Percent of Total divides each piece by the total of all the pieces in the chart, so the shares add to 100%.</span></li>
 <li>Rename the sheet <strong>Category Share</strong>.</li>
 <li><strong>Try it as a pie.</strong> Everyone loves pie, so let's see how it does. Duplicate the sheet, open <em>Show Me</em>, and click the pie. <span class="see">three slices: about 36%, 32%, and 32%.</span> <span class="means">Without the labels, could you tell which slice is biggest? That's why the bar usually wins. A pie works when there are two or three slices and one is clearly bigger, or when the point is "about half" (Chapter 6, section 3).</span></li>
 </ol>
-<h3 class="sh" id="step-3"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Does every region sell to the same kinds of customers?&rdquo;</span></h3>
+<h3 class="sh" id="step-3"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Does every region sell to the same kinds of customers?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 1</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#mix">The total hides the mix</a></p>
-<p><strong>Where this fits:</strong> the categories split almost evenly. Maybe the difference is who we sell to. Compare each region's mix, not its size.</p>
+<p><strong>Back to the big question:</strong> the categories split almost evenly. Maybe the difference is who we sell to. Compare each region's mix, not its size.</p>
 <ol class="steps">
 <li>Let's slice sales two ways: by region, and by type of customer. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Drag <em>Segment</em> into the <em>Color</em> square on the Marks card.</li>
 <li>Notice that the bars are different lengths, so it's hard to compare the mix. Let's make every bar add up to 100%. Right-click <em>SUM(Sales)</em> on Columns, choose <em>Quick Table Calculation</em>, then <em>Percent of Total</em>. Right-click it again, choose <em>Compute Using</em>, then <em>Segment</em>. <span class="see">every bar is now 100%, split by segment.</span> <span class="means">Compute Using tells Tableau what "total" means. Computing by Segment means: within each region's bar, divide each segment by that region's total. So every bar adds to 100%, and you compare the mix, not the size.</span></li>
 <li>Now let's label each piece. Drag <em>Sales</em> into the <em>Label</em> square and repeat the Percent of Total steps so each piece is labeled. Does the mix differ by region? Rename the sheet <strong>Mix by Region</strong>.</li>
 </ol>
-<h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Which states make money for their size, and which don't?&rdquo;</span></h3>
+<h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Which states make money for their size, and which don't?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 5</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#maps">Parts on a map: count or rate?</a></p>
-<p><strong>Where this fits:</strong> the customer mix barely changes from region to region, so that's not where the problem is. Look at place instead. Big states will always have big numbers, so use a rate to be fair.</p>
+<p><strong>Back to the big question:</strong> the customer mix barely changes from region to region, so that's not where the problem is. Look at place instead. Big states will always have big numbers, so use a rate to be fair.</p>
 <ol class="steps">
 <li>Let's make a map of profit. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Double-click <em>State/Province</em> (or <em>State</em>) in the Data pane. Drag <em>Profit</em> into the <em>Color</em> square on the Marks card. <span class="see">big states look dramatic.</span></li>
 <li>Big states always look big, so let's use a rate instead. Drag <em>Profit Ratio</em> into the <em>Color</em> square to replace Profit. <span class="see">the picture changes. A rate compares states fairly, whatever their size.</span></li>
 <li>Rename the sheet <strong>Profit Ratio Map</strong>.</li>
 </ol>
-<h3 class="sh" id="step-5"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;How do all the parts add up to our total profit?&rdquo;</span></h3>
+<h3 class="sh" id="step-5"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;How do all the parts add up to our total profit?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 4</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#waterfall">Waterfalls: what changed the total</a></p>
-<p><strong>Where this fits:</strong> you've seen who's big and where we lose money. Now put it together: start at zero, add what each product type makes, and subtract what it loses.</p>
+<p><strong>Back to the big question:</strong> you've seen who's big and where we lose money. Now put it together: start at zero, add what each product type makes, and subtract what it loses.</p>
 <ol class="steps">
 <li>Now let's build the waterfall. First, we need regular bars. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Sub-Category</em> to Columns and <em>Profit</em> to Rows. Sort it from largest to smallest with the sort icon <img class="ui-icon" src="img/tableau-sort.png" alt="Sort icon: three lines, longest to shortest, with a down arrow">.</li>
 <li>Next, let's have each bar pick up where the last one stopped. Right-click <em>SUM(Profit)</em> on Rows, choose <em>Quick Table Calculation</em>, then <em>Running Total</em>. <span class="means">A running total adds each bar to everything before it, so each bar shows where the total stands after that step.</span></li>
@@ -164,9 +164,9 @@
 </ol>
 <h3 id="recap">What you just did: the analyst's loop</h3>
 <p>The CEO asked two questions: where does the money come from, and where are we losing it? You looked at the parts five ways:</p>
-<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into smaller questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
+<div class="recap-flow"><span class="hot">Big question</span><i>&rarr;</i><span>Break it into viz questions</span><i>&rarr;</i><span>Pick the right chart for each</span><i>&rarr;</i><span>Find out</span><i>&rarr;</i><span class="hot">One answer</span></div>
 <table class="sumtable">
-<tr><th>Step</th><th>Smaller question</th><th>How you answered it</th><th>What you found</th></tr>
+<tr><th>Step</th><th>Viz question</th><th>How you answered it</th><th>What you found</th></tr>
 <tr><td>1</td><td>What's big, and is it making money?</td><td>Treemap</td><td>Tables is one of our bigger sellers, and it loses money</td></tr>
 <tr><td>2</td><td>How much comes from each category?</td><td>Bar chart with shares</td><td>Almost even: about 36%, 32%, and 32%</td></tr>
 <tr><td>3</td><td>Does every region sell to the same customers?</td><td>100% stacked bar</td><td>Yes. Consumers are about half of sales everywhere</td></tr>
@@ -187,7 +187,7 @@
 <p class="vp-q-note">You'll need to be signed in to Claude (the free account from HoA 1). If it opens to the wrong week, use the <strong>Request</strong> menu at the top right and pick <strong>Week 7</strong>. Read Camille's message, then reply with your questions until you know what she needs. <a href="clients.html">Meet Your Manager</a> explains how it works.</p></div>
 <p><strong>Now do it yourself.</strong> Use what you practiced in the tutorial (treemaps, shares, 100% stacked bars, fair maps, and waterfalls) on Cascade Valley's ER data, for Camille's question. The tutorial showed you how. This part is where you decide what to build and why.</p>
 
-<div class="bq" id="business-question"><p class="bq-label">This week's business question &middot; Week 7</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">I can hire one specialist next year, and every department head says it should be theirs. Which department's demand is really growing? And is that growth doing anything to our waits?</p><p><strong>The decision:</strong> Which department gets the new specialist.</p><p><strong>Listen for:</strong> counts vs. shares. A department can gain visits just because the whole ER got busier. Ask Camille which one she'd call "really growing."</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
+<div class="bq" id="business-question"><p class="bq-label">This week's big question &middot; Week 7</p><div class="bq-tracks bq-one"><div class="bq-card"><p class="bq-who"><b>From your manager</b><span>Camille Hartley, Director of Emergency Services, Cascade Valley</span></p><p class="bq-msg">I can hire one specialist next year, and every department head says it should be theirs. Which department's demand is really growing? And is that growth doing anything to our waits?</p><p><strong>The decision:</strong> Which department gets the new specialist.</p><p><strong>Listen for:</strong> counts vs. shares. A department can gain visits just because the whole ER got busier. Ask Camille which one she'd call "really growing."</p></div></div><p class="bq-foot">This is how the request shows up in your <a href="clients.html">AI Client</a> workspace. It's where you start, not everything you need. Interview your client to find out the rest.</p></div>
 <div class="callout" id="business-problem"><strong>The business problem: Where should one hire go?</strong>
 <p>There's money for one new hire, and every team says it should be theirs. You find where demand is really growing, by share and not just by count, and whether that growth is hurting service. Then you make a recommendation that looks fair to everyone at the table.</p>
 <p><strong>Where you'd see this at any company:</strong> Which region gets the new sales rep. Which product line gets next year's marketing budget. Which store gets the remodel. Any time a limited budget meets competing teams.</p>
