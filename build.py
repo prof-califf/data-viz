@@ -147,16 +147,34 @@ SCRIPTS = '''<script>
   var t=document.getElementById('toc'),tb=document.getElementById('tocbtn');
   if(t&&tb){var u=function(){tb.hidden=t.getBoundingClientRect().bottom>0;};window.addEventListener('scroll',u,{passive:true});u();}
   var pb=document.querySelector('.partbar');
-  if(pb){var nv=document.querySelector('.topnav');var links=[].slice.call(pb.querySelectorAll('a[data-pb]'));
+  if(pb){var nv=document.querySelector('.topnav');var wr=pb.parentNode,sub=wr.querySelector('.pb-sub'),btn=sub.querySelector('.pb-btn'),now=sub.querySelector('.pb-now'),menu=sub.querySelector('.pb-menu');var links=[].slice.call(pb.querySelectorAll('a[data-pb]'));
     var secs=links.map(function(a){return document.getElementById(a.getAttribute('data-pb'));});
     var top=function(){return (nv?nv.offsetHeight:0);};
-    pb.style.top=top()+'px';
-    var upd=function(){var y=Math.max(top()+pb.offsetHeight+40,window.innerHeight*0.4),cur=-1;secs.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<=y)cur=i;});
+    wr.style.top=top()+'px';
+    /* the jump-to menu: every heading inside each part */
+    var groups=secs.map(function(){return [];});
+    document.querySelectorAll('main h3[id]').forEach(function(h){if(h.closest('details'))return;var k=-1;
+      secs.forEach(function(s,i){if(s&&(s.compareDocumentPosition(h)&4))k=i;});if(k<0)return;
+      var t=h.querySelector('.ttl'),c=(t||h).cloneNode(true),l=c.querySelector('.bq-label');if(l)l.remove();
+      var m=/^step-([0-9]+)$/.exec(h.id);groups[k].push({h:h,n:m?m[1]:'',t:c.textContent.trim()});});
+    var showMenu=function(o){menu.hidden=!o;btn.setAttribute('aria-expanded',o?'true':'false');};
+    btn.addEventListener('click',function(){showMenu(menu.hidden);});
+    document.addEventListener('click',function(e){if(!sub.contains(e.target)||e.target.closest('.pb-menu a'))showMenu(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){showMenu(false);btn.focus();}});
+    var fill=function(p){menu.textContent='';(groups[p]||[]).forEach(function(x){var a=document.createElement('a');a.href='#'+x.h.id;
+      if(x.n){var b=document.createElement('b');b.textContent='Step '+x.n;a.appendChild(b);}
+      a.appendChild(document.createTextNode(x.t));menu.appendChild(a);});};
+    var label=function(p,y){var g=groups[p]||[],j=-1;g.forEach(function(x,i){if(x.h.getBoundingClientRect().top<=y)j=i;});
+      var steps=g.filter(function(x){return x.n;}).length,x=g[j];
+      now.textContent=x?(x.n?'Step '+x.n+' of '+steps+': ':'')+x.t:(steps?'Jump to a step':'Jump to a section');
+      [].forEach.call(menu.children,function(a,i){a.classList.toggle('on',i===j);if(i===j)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});};
+    var upd=function(){var y=Math.max(top()+pb.offsetHeight+80,window.innerHeight*0.4),cur=-1;secs.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<=y)cur=i;});
       var start=secs[0]?secs[0].getBoundingClientRect().top>y:true;
       links.forEach(function(a,i){a.classList.toggle('on',i===cur);});
       if(cur>=0&&cur!==pb._c){pb._c=cur;var a=links[cur];pb.scrollLeft=a.offsetLeft-pb.offsetLeft-8;}
-      pb.classList.toggle('pb-pre',start);};
-    window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',function(){pb.style.top=top()+'px';upd();});upd();}
+      pb.classList.toggle('pb-pre',start);
+      var has=cur>=0&&!start&&groups[cur].length>0;if(sub._p!==cur){sub._p=cur;showMenu(false);fill(cur);}sub.hidden=!has;if(has)label(cur,y);};
+    window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',function(){wr.style.top=top()+'px';upd();});upd();}
   window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
 })();
 </script>'''
@@ -218,7 +236,9 @@ def partbar(fname, body):
             items.append(f'<a href="#{hid}" data-pb="{hid}" class="pb-up"><span class="pb-n">&#8679; Upload</span><span class="pb-t">to Canvas</span></a>')
     if len(items) < 2:
         return body
-    bar = '<nav class="partbar" aria-label="Parts of this assignment"><span class="pb-lbl">You are here:</span>' + "".join(items) + "</nav>\n"
+    bar = ('<div class="pbwrap"><nav class="partbar" aria-label="Parts of this assignment"><span class="pb-lbl">You are here:</span>' + "".join(items) + "</nav>"
+           '<div class="pb-sub" hidden><button type="button" class="pb-btn" aria-expanded="false" aria-controls="pb-menu"><span class="pb-now"></span><span class="pb-car" aria-hidden="true">&#9662;</span></button>'
+           '<div class="pb-menu" id="pb-menu" hidden></div></div></div>\n')
     k = body.find("<h2 ")
     return body[:k] + bar + body[k:]
 
