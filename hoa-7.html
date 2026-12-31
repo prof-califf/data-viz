@@ -125,7 +125,7 @@
 <p class="chref"><span>Chapter 7, section 1</span> <a href="chapter7-cut-the-noise-then-direct-attention.html#same">Same data, different chart</a></p>
 <p><strong>Where this fits:</strong> start with what Tableau gives you, so you can see what your boss saw. Keep a copy to compare against at the end.</p>
 <ol class="steps">
-<li>Let's make the chart your boss sent back. Connect to <em>Sample - Superstore</em> and click <em>Sheet 1</em>. Drag <em>Sub-Category</em> to Rows and <em>Profit</em> to Columns. Drag <em>Category</em> onto <em>Color</em> on the Marks card. <span class="see">a busy chart with three colors and a legend.</span></li>
+<li>Let's make the chart your boss sent back. Connect to <em>Sample - Superstore</em> and click <em>Sheet 1</em>. Drag <em>Sub-Category</em> to Rows and <em>Profit</em> to Columns. Drag <em>Category</em> into the <em>Color</em> square on the Marks card. <span class="see">a busy chart with three colors and a legend.</span></li>
 <li>Let's keep this one just the way it is, and clean up a copy. Right-click the tab and choose <em>Duplicate</em>, so you can compare before and after later. Rename the copy <strong>Clean</strong>.</li>
 </ol>
 <h3 class="sh" id="step-2"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;What can I take away?&rdquo;</span></h3>
@@ -142,7 +142,7 @@
 <p><strong>Where this fits:</strong> the chart is clean now, but every bar looks equally important. Your boss should see the problem first, so give it the only color.</p>
 <ol class="steps">
 <li>Let's make a rule that finds the products losing money. Still on <strong>Clean</strong>, open the <em>Analysis</em> menu and choose <em>Create Calculated Field</em>. Name it <strong>Profit KPI</strong> and type: <code>IF SUM([Profit]) &lt; 0 THEN "Losing money" ELSE "Making money" END</code>. <span class="means">A rule for each mark: if its total profit is below zero, label it "Losing money". Otherwise, "Making money". Put it on Color, and you get exactly two colors, with a meaning you chose.</span></li>
-<li>Now that we have a rule, let's use it for color. Drag <em>Profit KPI</em> onto <em>Color</em> on the Marks card. Click <em>Color</em>, then <em>Edit Colors</em>. Pick gray for Making money and a strong color for Losing money. Click <em>Apply</em>, then <em>OK</em>. <span class="see">the money-losers jump out.</span></li>
+<li>Now that we have a rule, let's use it for color. Drag <em>Profit KPI</em> into the <em>Color</em> square on the Marks card. Click <em>Color</em>, then <em>Edit Colors</em>. Pick gray for Making money and a strong color for Losing money. Click <em>Apply</em>, then <em>OK</em>. <span class="see">the money-losers jump out.</span></li>
 <li>We don't need the legend anymore, so let's hide it (click it on the sheet's right side, then the X or <em>Hide Card</em>). The title will do its job.</li>
 </ol>
 <h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Business question:</span> &ldquo;Can I get the point in one second?&rdquo;</span></h3>
