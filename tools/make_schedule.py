@@ -7,7 +7,7 @@ WU=lambda n: f'HoA {n}<span class="tag">due</span>'
 WUP='Your write-up for Camille, organized by the <a href="recipe.html#writeup">recipe</a>, A to E, with your Tableau Public profile link at the top. Attach your Tableau files (.twbx). 11:59 pm in Canvas.'
 WEEKS=[
  (1,'Thinking Like an Analyst','Jan 4 &ndash; 10',None,[
-  ('quiet','Monday','No class','The quarter begins Wednesday.'),
+  ('quiet','Monday','No class','Our class starts Wednesday.'),
   ('','Wednesday &middot; self-guided',f'<a href="first-day.html">First day</a> &middot; <a href="{C1}">Chapter 1</a>','No class meeting. Watch the welcome video, and start HoA 1: get set up, then find a data story you admire. Read Chapter 1: what makes a data story, and the recipe.'),
   ('due','Sunday &middot; 11:59','HoA 1: get set up, and explore Tableau Public<span class="tag">due</span>','Part 1: setup. Part 2: three questions on Chapter 1. Part 3: pick two vizzes on Tableau Public and look at them with a critical eye. One document in Canvas.')]),
  (2,'Match the Chart to the Question','Jan 11 &ndash; 17','guests',[
