@@ -40,7 +40,7 @@ season. Her question: <strong>"Which shoe line should we bet on, and where?"</st
             "Easy answer: Road. But is the biggest line the best bet for next season? Keep going.",
         ]),
         ("Part 3: What's growing?", [
-            "Click the <em>New Worksheet</em> icon (next to the sheet tabs).",
+            "Click the <em>New Worksheet</em> icon <img class=\"ui-icon\" src=\"img/tableau-new-worksheet.png\" alt=\"New Worksheet icon: a small bar chart with a plus sign\"> (next to the sheet tabs).",
             "Drag <em>Month</em> to Columns. Right-click it and choose the second <em>Month</em> in the list (the one that shows a month and year, like May 2026). SEE: the pill turns green.",
             "Drag <em>Sales</em> to Rows and <em>Shoe Line</em> to Color on the Marks card. SEE: three lines, one per shoe line.",
             "Which line is climbing? Which is flat? Rename the sheet <strong>Sales over Time</strong>.",
