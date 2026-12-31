@@ -656,3 +656,4 @@ html[data-theme=dark] .mt-fb.good{color:#6fd3a3}html[data-theme=dark] .mt-fb.bad
 
 /* finished viz at the end of a step */
 .chapwrap img.ui-shot.viz-final,img.ui-shot.viz-final{width:460px;max-width:100%}
+a.viz-big{display:block;width:fit-content;max-width:100%;cursor:zoom-in}
