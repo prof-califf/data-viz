@@ -121,7 +121,7 @@
 </div>
 <h3 class="sh" id="step-1"><span class="badge"><span class="b-part">Part 1</span> Step 1</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;What do we sell a lot of, and is it making money?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 2</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#charts">Charts for parts of a whole</a></p>
-<p><strong>Back to the biz question:</strong> start with everything at once. A treemap shows size and profit together, so you can spot a big seller that loses money.</p>
+<p><strong>Where this fits:</strong> start with everything at once. A treemap shows size and profit together, so you can spot a big seller that loses money.</p>
 <ol class="steps">
 <li>Let's start with a treemap. Connect to <em>Sample - Superstore</em> and click <em>Sheet 1</em>. In the Data pane, click <em>Sub-Category</em>, then Ctrl-click (Cmd on a Mac) <em>Sales</em> and <em>Profit</em>. Open <em>Show Me</em> (top right) and click the treemap.</li>
 <li>Let's pause a minute and look at the Marks card, which shows how Tableau built this. Make sure <em>SUM(Sales)</em> is on Size and <em>SUM(Profit)</em> is on Color (drag them there if not). Now let's make the losses stand out. Click <em>Color</em>, then <em>Edit Colors</em>, and pick a diverging palette. <span class="see">big boxes for big sellers, with money-losers in a different color.</span></li>
@@ -129,7 +129,7 @@
 </ol>
 <h3 class="sh" id="step-2"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;How much of our sales comes from each category?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 6</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#addup">Make sure the parts add up</a></p>
-<p><strong>Back to the biz question:</strong> the treemap shows a lot of small pieces. The CEO will want the simple version first: three categories, and what share each one brings in.</p>
+<p><strong>Where this fits:</strong> the treemap shows a lot of small pieces. The CEO will want the simple version first: three categories, and what share each one brings in.</p>
 <ol class="steps">
 <li>Let's make it simpler and slice sales by category. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Category</em> to Rows and <em>Sales</em> to Columns. Now sort it from largest to smallest with the sort icon <img class="ui-icon" src="img/tableau-sort.png" alt="Sort icon: three lines, longest to shortest, with a down arrow">.</li>
 <li>Now let's show each one's share. Drag <em>Sales</em> into the <em>Label</em> square on the Marks card. Right-click that label pill, choose <em>Quick Table Calculation</em>, then <em>Percent of Total</em>. <span class="see">BOOM! Three shares that add to 100%.</span> <span class="means">Percent of Total divides each piece by the total of all the pieces in the chart, so the shares add to 100%.</span></li>
@@ -138,7 +138,7 @@
 </ol>
 <h3 class="sh" id="step-3"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Does every region sell to the same kinds of customers?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 1</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#mix">The total hides the mix</a></p>
-<p><strong>Back to the biz question:</strong> the categories split almost evenly. Maybe the difference is who we sell to. Compare each region's mix, not its size.</p>
+<p><strong>Where this fits:</strong> the categories split almost evenly. Maybe the difference is who we sell to. Compare each region's mix, not its size.</p>
 <ol class="steps">
 <li>Let's slice sales two ways: by region, and by type of customer. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Region</em> to Rows and <em>Sales</em> to Columns. Drag <em>Segment</em> into the <em>Color</em> square on the Marks card.</li>
 <li>Notice that the bars are different lengths, so it's hard to compare the mix. Let's make every bar add up to 100%. Right-click <em>SUM(Sales)</em> on Columns, choose <em>Quick Table Calculation</em>, then <em>Percent of Total</em>. Right-click it again, choose <em>Compute Using</em>, then <em>Segment</em>. <span class="see">every bar is now 100%, split by segment.</span> <span class="means">Compute Using tells Tableau what "total" means. Computing by Segment means: within each region's bar, divide each segment by that region's total. So every bar adds to 100%, and you compare the mix, not the size.</span></li>
@@ -146,7 +146,7 @@
 </ol>
 <h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Which states make money for their size, and which don't?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 5</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#maps">Parts on a map: count or rate?</a></p>
-<p><strong>Back to the biz question:</strong> the customer mix barely changes from region to region, so that's not where the problem is. Look at place instead. Big states will always have big numbers, so use a rate to be fair.</p>
+<p><strong>Where this fits:</strong> the customer mix barely changes from region to region, so that's not where the problem is. Look at place instead. Big states will always have big numbers, so use a rate to be fair.</p>
 <ol class="steps">
 <li>Let's make a map of profit. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Double-click <em>State/Province</em> (or <em>State</em>) in the Data pane. Drag <em>Profit</em> into the <em>Color</em> square on the Marks card. <span class="see">big states look dramatic.</span></li>
 <li>Big states always look big, so let's use a rate instead. Drag <em>Profit Ratio</em> into the <em>Color</em> square to replace Profit. <span class="see">the picture changes. A rate compares states fairly, whatever their size.</span></li>
@@ -154,7 +154,7 @@
 </ol>
 <h3 class="sh" id="step-5"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;How do all the parts add up to our total profit?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 6, section 4</span> <a href="chapter6-showing-how-parts-make-up-the-whole.html#waterfall">Waterfalls: what changed the total</a></p>
-<p><strong>Back to the biz question:</strong> you've seen who's big and where we lose money. Now put it together: start at zero, add what each product type makes, and subtract what it loses.</p>
+<p><strong>Where this fits:</strong> you've seen who's big and where we lose money. Now put it together: start at zero, add what each product type makes, and subtract what it loses.</p>
 <ol class="steps">
 <li>Now let's build the waterfall. First, we need regular bars. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Sub-Category</em> to Columns and <em>Profit</em> to Rows. Sort it from largest to smallest with the sort icon <img class="ui-icon" src="img/tableau-sort.png" alt="Sort icon: three lines, longest to shortest, with a down arrow">.</li>
 <li>Next, let's have each bar pick up where the last one stopped. Right-click <em>SUM(Profit)</em> on Rows, choose <em>Quick Table Calculation</em>, then <em>Running Total</em>. <span class="means">A running total adds each bar to everything before it, so each bar shows where the total stands after that step.</span></li>
