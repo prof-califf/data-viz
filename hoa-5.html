@@ -114,7 +114,14 @@
 <p class="vp-q-note">This is the <strong>big biz question</strong>: a real business decision someone has to make. One viz can't answer it. So each step below asks a small <strong>viz question</strong>, and you answer it with a viz. <strong>The small viz questions get you to the big biz question.</strong></p></div>
 <div class="tut-more">
 <p>You'll compare like with like, smooth out the wiggles, compare growth fairly, and test whether the trend is real.</p>
-<p><strong>Same habit as HoA 2:</strong> every chart gets its own worksheet. Name the tab after the question, and title the chart with the answer.</p>
+<div class="callout" id="habits"><strong>Same habits as HoA 2</strong>
+<p>Every viz gets its own worksheet, and the tab is named after the question. Before you move on to the next step, finish the viz:</p>
+<ul>
+<li><strong>Title it with the answer.</strong> Say what you found, as a sentence. If it's long, press Enter to put it on two lines.</li>
+<li><strong>Make it easy to read.</strong> Set the names and the numbers to font size 12 (<a href="hoa-2.html#step-3">HoA 2, Step 3</a>). Lots of bars? Use <em>Entire View</em>. Only one or two? Skip it, or they'll be way too fat.</li>
+<li><strong>Take out what you don't need,</strong> like grid lines and borders (<a href="hoa-2.html#step-7">HoA 2, Step 7</a>), or a legend that repeats your labels (<a href="hoa-2.html#step-5">HoA 2, Step 5</a>).</li>
+<li><strong>Use color for the point.</strong> Color the one thing that matters, and make the rest gray (<a href="hoa-2.html#step-10">HoA 2, Step 10</a>).</li>
+</ul></div>
 <p><strong>How this connects to Chapter 5:</strong> every step below starts with a gray tag naming the chapter section it practices. Click the tag if you need a refresher.</p>
 <p><strong>You will need:</strong></p><ul><li>Tableau</li><li>Data: Sample - Superstore</li></ul>
 <p><strong>When you finish, you will be able to:</strong></p><ul><li>Build a time series</li><li>Show one line per year</li><li>Use year over year growth and moving averages</li><li>Index series to 100</li><li>Annotate an event</li><li>Add a trend line and read its p-value</li><li>Read a histogram, and know when the median beats the average</li><li>Show an average with a 95% confidence interval</li></ul>
@@ -123,8 +130,8 @@
 <p class="chref"><span>Chapter 5, section 1</span> <a href="chapter5-seeing-change-over-time.html#scare">The January scare</a></p>
 <p><strong>Where this fits:</strong> start with the chart the CFO saw. You need to see what scared them before you can explain it.</p>
 <ol class="steps">
-<li>Let's make the chart the CFO saw. Connect to <em>Sample - Superstore</em> and click <em>Sheet 1</em>. Drag <em>Order Date</em> to Columns, right-click it, and choose the second <em>Month</em> (month and year). Drag <em>Sales</em> to Rows. <span class="see">a jagged line with a big drop every January.</span></li>
-<li>Yikes, right? You can see why the CFO got nervous. Let's save this one. Rename the sheet <strong>Monthly Sales</strong>.</li>
+<li>Let's make the chart the CFO saw. Connect to <em>Sample - Superstore</em> and click <em>Sheet 1</em>. Drag <em>Order Date</em> to Columns, right-click it, and choose the second <em>Month</em>, in the lower list (month and year). The pill should turn green, like in <a href="hoa-2.html#step-4">HoA 2, Step 4</a>. Drag <em>Sales</em> to Rows. <span class="see">a jagged line with a big drop every January.</span></li>
+<li>Yikes, right? You can see why the CFO got nervous. Rename the sheet <strong>Monthly Sales</strong>, then title it with what the CFO saw. Double-click the title, delete <em>&lt;Sheet Name&gt;</em>, and type <strong>Sales drop every January</strong>. Click OK.</li>
 </ol>
 <h3 class="sh" id="step-2"><span class="badge"><span class="b-part">Part 1</span> Step 2</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Does every year look like this?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 3</span> <a href="chapter5-seeing-change-over-time.html#like">Compare like with like</a></p>
@@ -133,6 +140,7 @@
 <li>Now let's line up the years, so January sits on top of January. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Order Date</em> to Columns, right-click it, and choose the first <em>Month</em> (just the month name). <span class="see">January to December along the bottom.</span></li>
 <li>Next, let's give each year its own line. Drag <em>Order Date</em> again, this time into the <em>Color</em> square on the Marks card. <span class="see">it shows as YEAR(Order Date), one line per year.</span></li>
 <li>Now we need something to measure. Drag <em>Sales</em> to Rows. Notice the shape of each line. Do the years look alike? Rename the sheet <strong>Years Compared</strong>.</li>
+<li><strong>Title it with the answer.</strong> Double-click the title, delete <em>&lt;Sheet Name&gt;</em>, and type <strong>Every year starts slow and ends strong</strong>. Click OK. <span class="means">So January isn't a crisis. It's the calendar.</span></li>
 </ol>
 <h3 class="sh" id="step-3"><span class="badge"><span class="b-part">Part 1</span> Step 3</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Is this January worse than last January?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 3</span> <a href="chapter5-seeing-change-over-time.html#like">Compare like with like</a></p>
@@ -141,6 +149,7 @@
 <li>We already have the years lined up, so let's copy that sheet. Right-click the <strong>Years Compared</strong> tab and choose <em>Duplicate</em>.</li>
 <li>Now let's compare each month to the same month last year. Tableau can do that math for us. Right-click <em>SUM(Sales)</em> on Rows, choose <em>Quick Table Calculation</em>, then <em>Year over Year Growth</em>. If the numbers look wrong, right-click it again, <em>Edit Table Calculation</em>, <em>Specific Dimensions</em>, and check only <em>Year of Order Date</em>. <span class="see">each month's growth vs. the same month last year.</span> <span class="means">Year over Year Growth compares each month with the same month one year earlier, so January is compared to last January, not to December. That takes the seasons out. Specific Dimensions tells Tableau to step through years, not through months.</span></li>
 <li>Let's pause and look at January. Is it usually up or down compared to the January before?</li>
+<li><strong>Title it with the answer.</strong> Rename the sheet <strong>Year over Year</strong>. Then double-click the title, delete what's there, and type <strong>Every January beat the January before</strong>. Click OK.</li>
 </ol>
 <h3 class="sh" id="step-4"><span class="badge"><span class="b-part">Part 1</span> Step 4</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Which way are we heading?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 3</span> <a href="chapter5-seeing-change-over-time.html#like">Compare like with like</a></p>
@@ -148,6 +157,7 @@
 <ol class="steps">
 <li>Let's smooth out the line. Duplicate the <strong>Monthly Sales</strong> sheet. Right-click <em>SUM(Sales)</em> on Rows, choose <em>Quick Table Calculation</em>, then <em>Moving Average</em>. <span class="see">a smoother line.</span> <span class="means">A moving average replaces each month with the average of it and the months just before it (by default, the two before). Single odd months matter less, so the trend underneath is easier to see.</span></li>
 <li>Let's smooth it a little more. Right-click the pill again, choose <em>Edit Table Calculation</em>, and set it to average the 3 previous values. Now what's the long-run direction?</li>
+<li><strong>Title it with the answer.</strong> Rename the sheet <strong>Moving Average</strong>. Then double-click the title, delete what's there, and type <strong>Without the seasons, sales are still growing</strong>. Click OK.</li>
 </ol>
 <h3 class="sh" id="step-5"><span class="badge"><span class="b-part">Part 1</span> Step 5</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Which category is growing the fastest?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 4</span> <a href="chapter5-seeing-change-over-time.html#index">Different sizes? Index them</a></p>
@@ -156,7 +166,7 @@
 <li>Let's slice sales by category. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Order Date</em> to Columns (it shows as YEAR) and <em>Sales</em> to Rows. Drag <em>Category</em> into the <em>Color</em> square on the Marks card. <span class="see">three lines of different sizes.</span></li>
 <li>Notice that it's hard to tell which one is growing fastest, because they start in different places. Let's start them all at 100. From the <em>Analysis</em> menu, choose <em>Create Calculated Field</em>. Name it <strong>Index</strong> and type: <code>SUM([Sales]) / LOOKUP(SUM([Sales]), FIRST()) * 100</code>. <span class="means">LOOKUP(SUM([Sales]), FIRST()) grabs the sales from the first year in the chart. Dividing each year by that first year and multiplying by 100 makes every line start at 100. A category at 130 has grown 30% since the start, whatever its size, so big and small categories are compared fairly.</span></li>
 <li>Now let's use it. Drag <em>Index</em> on top of <em>SUM(Sales)</em> on Rows to replace it. Right-click <em>Index</em>, choose <em>Compute Using</em>, then <em>Order Date</em>. <span class="see">every line starts at 100. Which category grew fastest?</span></li>
-<li>Rename the sheet <strong>Indexed Growth</strong>.</li>
+<li><strong>Title it with the answer.</strong> Rename the sheet <strong>Indexed Growth</strong>. Drag <em>Category</em> into the <em>Label</em> square, click <em>Label</em>, and choose <em>Line Ends</em>, so each line says its name. Double-click the title, delete <em>&lt;Sheet Name&gt;</em>, and type <strong>Office Supplies is growing the fastest</strong>. Click OK.</li>
 </ol>
 <h3 class="sh" id="step-6"><span class="badge"><span class="b-part">Part 1</span> Step 6</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;What should I notice first?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 5</span> <a href="chapter5-seeing-change-over-time.html#events">Mark what happened</a></p>
@@ -196,6 +206,7 @@
 <ol class="steps">
 <li>Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign"> and rename it <strong>Average vs Median</strong>.</li>
 <li>Let's put the average and the median next to each other. Drag <em>Sales</em> into the <em>Text</em> square on the Marks card, right-click it, choose <em>Measure</em>, then <em>Average</em>. <span class="see">about $228.</span> Drag <em>Sales</em> into the <em>Text</em> square again and set it to <em>Median</em>. <span class="see">about $54.</span> <span class="means">The median is the middle: line up every sale from smallest to biggest, and it's the one in the middle. The average is four times bigger because the few huge sales pull it up. For "what's a typical sale?", the median is the honest answer. Keep this in mind in the next step: when you compare averages, a few big sales can move them a lot.</span></li>
+<li><strong>Title it with the answer.</strong> Double-click the title, delete <em>&lt;Sheet Name&gt;</em>, and type <strong>A typical sale is about $54, not $228</strong>. Click OK.</li>
 </ol>
 
 <h3 class="sh" id="step-10"><span class="badge"><span class="b-part">Part 1</span> Step 10</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;Are the categories really different?&rdquo;</span></h3>
@@ -204,6 +215,7 @@
 <ol class="steps">
 <li>Let's compare the average sale in each category. Click the <em>New Worksheet</em> icon <img class="ui-icon" src="img/tableau-new-worksheet.png" alt="New Worksheet icon: a small bar chart with a plus sign">. Drag <em>Category</em> to Rows. Drag <em>Sales</em> to Columns, right-click it, choose <em>Measure</em>, then <em>Average</em>. <span class="see">the average sale per row (one product on one order) for each category.</span></li>
 <li>Now let's show how sure we are about each one. From the <em>Analytics</em> tab, drag <em>Average with 95% CI</em> onto the viz and drop it on <em>Cell</em>. <span class="see">a shaded band around each average. Where do the bands overlap?</span></li>
+<li><strong>Title it with the answer.</strong> Rename the sheet <strong>Average by Category</strong>. Double-click the title, delete <em>&lt;Sheet Name&gt;</em>, and type <strong>Technology has the biggest average sale, and the gap is real</strong>. Click OK. <span class="means">How do we know it's real? The bands don't overlap. If they did, you couldn't be sure.</span></li>
 </ol>
 <h3 class="sh" id="step-11"><span class="badge"><span class="b-part">Part 1</span> Step 11</span><span class="ttl"><span class="bq-label">Viz question:</span> &ldquo;What should we expect next?&rdquo;</span></h3>
 <p class="chref"><span>Chapter 5, section 6.4</span> <a href="chapter5-seeing-change-over-time.html#forecast">Forecasting: what's next, and how sure are we?</a></p>
@@ -278,7 +290,7 @@ can't tell yet?</li>
 <li><strong>Look at the whole spread, not just the average.</strong> <span class="movefrom">(Part 1, <a href="#step-8">Step 8</a>, <a href="#step-9">Step 9</a>)</span> Wait times are like Superstore's sales: a few very long waits pull the average up. Make a histogram of <em>Wait (clean)</em>, and put the median next to the average, before and after the fast track. What share of patients are seen in under 15 minutes? How does that compare to the national numbers above?</li>
 <li><strong>Check your sentence with AI.</strong> Let's make sure you're not saying more than the data does. Use the prompt in <a href="chapter5-seeing-change-over-time.html#ai">Chapter 5, section 8</a>. Fix anything that
 overclaims.</li>
-<li><strong>Save and publish.</strong> Save it as <strong>Lastname_HoA5_Part2</strong> and publish it to Tableau Public. Then write it up in <a href="#writeup">Part 3</a>.</li>
+<li><strong>Save and publish.</strong> Save it as <strong>Lastname_HoA5_Part2</strong> and publish it to Tableau Public. For the name there, use <strong>Cascade Valley ER: Is It Busier, and Did the Fast Track Work</strong>. Before you publish, run the same check as <a href="hoa-2.html#publish-check">HoA 2, Part 2</a>: a title that gives the answer, units on the labels, and a viz that's easy to read. Then write it up in <a href="#writeup">Part 3</a>.</li>
 </ol>
 <p>When your chart is published, write it up in <a href="#writeup">Part 3</a>.</p>
 <h3 id="moves">Tableau moves you'll need</h3>
@@ -314,7 +326,7 @@ names below are what Tableau calls each column once it's loaded (it turns <em>pa
 <li><strong>B. Big Idea:</strong> one sentence. Your chart title should say the same thing.</li>
 <li><strong>C. Context and guardrails:</strong> what you compared to and why, whether the change looks real (with your trend line or confidence interval), one thing that could also explain it, and your <a href="cleaning.html#log">cleaning log</a>.</li>
 <li><strong>D. Design:</strong> your Tableau Public link, and why you chose that way of showing time.</li>
-<li><strong>E. The ask:</strong> your client email (about 150 words), ending with the ask.</li>
+<li><strong>E. The ask:</strong> your client email (about 150 words), ending with the ask. Want to see one? Here's the <a href="hoa-2.html#email-example">Fernway example from HoA 2</a>.</li>
 <li><strong>AI review log:</strong> your three suggestions (accept or reject, which ingredient, and why), your Big Idea before and after, and the pushback round. Use the <a href="assignments.html#ai-log">template</a>.</li>
 <li><strong>Reflection:</strong> your AI declaration (a few sentences on which AI tools you used and how), your pod meeting note, and one resume bullet.</li>
 </ol>
